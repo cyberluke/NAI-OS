@@ -196,7 +196,7 @@ Have an unconventional idea, a complex integration, or a requirement that doesn'
 
 **Let's talk. We like difficult engineering problems.**
 
-📩 [satin@nanotrik.cz](mailto:satin@nanotrik.cz)
+📩 [info@nai-haus.com](mailto:info@nai-haus.com)
 
 ---
 
