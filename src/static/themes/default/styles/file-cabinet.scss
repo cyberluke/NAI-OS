@@ -1,0 +1,210 @@
+// File Cabinet — classic Windows 3.1 File Manager look.
+// Self-contained retro palette (teal title bar, beige window, chunky bevels)
+// so the widget reads as a classic surface regardless of the active theme.
+.file-cabinet {
+  --fc-window: #ece9e4;
+  --fc-face: #c0c0c0;
+  --fc-bevel-light: #ffffff;
+  --fc-bevel-dark: #808080;
+  --fc-title: #000080;
+  --fc-teal: #008080;
+  --fc-fg: #1a1a1a;
+  --fc-fg-muted: #4a4a4a;
+
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  width: 340px;
+  background: var(--fc-window);
+  color: var(--fc-fg);
+  font-family: "72", "SAP 72", "Segoe UI", "MS Sans Serif", "Tahoma", sans-serif;
+
+  .fc-titlebar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: -12px -12px 0;
+    padding: 7px 10px;
+    background: linear-gradient(90deg, var(--fc-title), var(--fc-teal));
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+    border-bottom: 2px solid var(--fc-bevel-dark);
+
+    .fc-titlebar-icon {
+      display: inline-flex;
+      align-items: center;
+      color: #ffffff;
+    }
+
+    .fc-titlebar-title {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .fc-section {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .fc-title {
+    margin: 0;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--fc-fg-muted);
+  }
+
+  // Chunky classic bevel buttons (the 3.1 "raised" look).
+  .fc-drive {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 8px;
+    align-items: center;
+    min-width: 0;
+    padding: 8px;
+    text-align: left;
+    cursor: pointer;
+    background: var(--fc-face);
+    color: var(--fc-fg);
+    border: 1px solid;
+    border-color: var(--fc-bevel-light) var(--fc-bevel-dark) var(--fc-bevel-dark)
+      var(--fc-bevel-light);
+    box-shadow: inset 1px 1px 0 var(--fc-bevel-light), inset -1px -1px 0 var(--fc-bevel-dark);
+
+    &:hover {
+      background: #d4d0c8;
+    }
+
+    &:active {
+      border-color: var(--fc-bevel-dark) var(--fc-bevel-light) var(--fc-bevel-light)
+        var(--fc-bevel-dark);
+      box-shadow: inset 1px 1px 0 var(--fc-bevel-dark);
+    }
+
+    .fc-drive-icon {
+      grid-row: 1 / span 2;
+      width: 34px;
+      height: 34px;
+      color: #808080;
+
+      &[data-kind="fixed"] {
+        color: var(--fc-teal);
+      }
+      &[data-kind="removable"] {
+        color: #0000a8;
+      }
+      &[data-kind="network"] {
+        color: #800080;
+      }
+      &[data-kind="optical"] {
+        color: #808080;
+      }
+      &[data-kind="ram"] {
+        color: #808000;
+      }
+    }
+
+    .fc-drive-letter {
+      font-weight: 700;
+      font-size: 0.9rem;
+      line-height: 1.2;
+    }
+
+    .fc-drive-label,
+    .fc-drive-size {
+      font-size: 0.72rem;
+      line-height: 1.25;
+      color: var(--fc-fg-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .fc-drives {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+  }
+
+  .fc-folders {
+    display: grid;
+    gap: 6px;
+  }
+
+  .fc-folder {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 7px 9px;
+    text-align: left;
+    cursor: pointer;
+    background: var(--fc-window);
+    color: var(--fc-fg);
+    border: 1px solid var(--fc-bevel-dark);
+
+    &:hover {
+      background: #d4d0c8;
+    }
+
+    &:active {
+      background: var(--fc-bevel-dark);
+      color: #ffffff;
+    }
+
+    .svg-icon {
+      flex-shrink: 0;
+      color: var(--fc-teal);
+    }
+
+    .fc-folder-name {
+      flex-shrink: 0;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .fc-folder-path {
+      flex: 1;
+      min-width: 0;
+      font-size: 0.7rem;
+      color: var(--fc-fg-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .fc-empty {
+    margin: 0;
+    padding: 14px;
+    font-style: italic;
+    font-size: 0.78rem;
+    color: var(--fc-fg-muted);
+    text-align: center;
+  }
+
+  .fc-footer {
+    display: flex;
+    justify-content: flex-end;
+
+    .fc-totalcmd {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+
+      .fc-totalcmd-icon {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+}

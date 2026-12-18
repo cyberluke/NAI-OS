@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+    <link rel="stylesheet" href="./index.css" />
+    <script src="/vanilla/entry-point/index.js" type="module"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <div id="splashscreen">
+      <img id="splashscreen-image" class="splashscreen-image" src="./solaris-monogram-384.webp" alt="NAI OS" />
+    </div>
+    <script>
+      try {
+        if (localStorage.getItem("nai:solaris-theme-active") === "0") {
+          var img = document.getElementById("splashscreen-image");
+          if (img) img.setAttribute("src", "./splashscreen.png");
+        }
+      } catch (_) {}
+    </script>
+    <style>
+    #splashscreen {
+      position: fixed;
+      top: 0;
+      left: 0;
+
+      width: 100vw;
+      height: 100vh;
+      z-index: 1000;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      will-change: contents;
+
+      background-color: var(--color-gray-50);
+      transition: opacity 300ms linear;
+      opacity: 1;
+
+      &.hidden {
+        display: none;
+      }
+
+      &.vanish {
+        opacity: 0;
+      }
+
+      img.splashscreen-image {
+        width: min(36vw, 36vh);
+        max-width: 280px;
+        height: auto;
+        object-fit: contain;
+      }
+    }
+    </style>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+af: Enkelstapeluitleg met MRU-wisseling (mees onlangse eerste).
+am: ነጠላ ቁልል አቀማመጥ ከMRU መቀያየር ጋር።
+ar: تخطيط مكدس واحد مع تنقل MRU.
+az: MRU keçidi ilə tək yığın düzümü.
+bg: Един стек с MRU превключване.
+bn: MRU স্যুইচিং সহ একক স্ট্যাক লেআউট।
+bs: Izgled jednog steka s MRU prebacivanjem.
+ca: Disseny d'una sola pila amb canvi MRU.
+cs: Rozložení jednoho zásobníku s přepínáním MRU.
+cy: Cynllun pentwr sengl gyda newid MRU.
+da: Enkelt stak layout med MRU-skift.
+de: Einzelstapel-Layout mit MRU-Wechsel.
+el: Διάταξη μονής στοίβας με εναλλαγή MRU.
+en: Single stack layout with MRU switching (most recently used first).
+es: Diseño de pila única con cambio MRU.
+et: Ühe virna paigutus MRU vahetusega.
+eu: Pila bakarreko diseinua MRU aldaketarekin.
+fa: طرح بندی تک پشته ای با جابجایی MRU.
+fi: Yhden pinon asettelu MRU-vaihdolla.
+fr: Disposition à pile unique avec bascule MRU.
+gu: MRU સ્વિચિંગ સાથે સિંગલ સ્ટેક લેઆઉટ.
+he: פריסת מחסנית בודדת עם מיתוג MRU.
+hi: MRU स्विचिंग के साथ एकल स्टैक लेआउट।
+hr: Izgled jednog snopa s MRU prebacivanjem.
+hu: Egyköteges elrendezés MRU váltással.
+hy: "Մեկ կույտի դասավորություն MRU փոխարկմամբ:"
+id: Tata letak tumpukan tunggal dengan peralihan MRU.
+is: Einstök stafla skipulag með MRU skiptingu.
+it: Disposizione a pila singola con commutazione MRU.
+ja: MRU切り替え付きシングルスタックレイアウト。
+ka: ერთი დასტის განლაგება MRU-ს გადართვით.
+km: ប្លង់ជង់តែមួយជាមួយការប្ដូរ MRU។
+ko: MRU 전환 방식의 단일 스택 레이아웃.
+ku: Sêwirana stêrkek yekane bi veguherîna MRU.
+lb: Single Stack Layout mat MRU-Wiessel.
+lo: ການຈັດວາງ stack ດຽວກັບການປ່ຽນ MRU.
+lt: Vieno krūvos išdėstymas su MRU perjungimu.
+lv: Vienas kaudzes izkārtojums ar MRU pārslēgšanu.
+mk: Распоред на еден куп со MRU префрлање.
+mn: MRU шилжилттэй нэг стекийн зохион байгуулалт.
+ms: Susun atur tindanan tunggal dengan pensuisan MRU.
+mt: Tqassim ta 'munzell wieħed b'bidla MRU.
+ne: MRU स्विचिङको साथ एकल स्ट्याक लेआउट।
+nl: Enkelstapelindeling met MRU-wisseling.
+no: Enkel stabel layout med MRU-bytte.
+pa: MRU ਸਵਿਚਿੰਗ ਨਾਲ ਸਿੰਗਲ ਸਟੈਕ ਲੇਆਉਟ।
+pl: Układ z pojedynczym stosem z przełączaniem MRU.
+ps: د واحد سټیک ترتیب د MRU تګلارې سره.
+pt-BR: Single stack layout with MRU switching.
+pt-PT: Layout de pilha única com comutação MRU.
+ro: Aspect cu o singură stivă cu comutare MRU.
+ru: Компоновка с одним стеком с переключением MRU.
+si: MRU මාරු කිරීම සහිත තනි අට්ටි පිරිසැලසුම.
+sk: Usporiadanie s jedným zásobníkom s prepínaním MRU.
+so: Nashqadaynta hal xidhmo leh bedelka MRU
+sr: Изглед једног стека са MRU пребацивањем.
+sv: En stack layout med MRU-växling.
+sw: Mpangilio wa rafu moja na ubadilishaji wa MRU.
+ta: MRU மாற்றத்துடன் ஒற்றை அடுக்கு தளவமைப்பு.
+te: MRU స్విచింగ్తో సింగిల్ స్టాక్ లేఅవుట్.
+tg: Тарҳбандии ягонаи стек бо гузариши MRU.
+th: เค้าโครงสแต็กเดี่ยวพร้อมการสลับ MRU
+tl: Layout ng solong stack na may MRU switching.
+tr: MRU geçişli tek yığın düzeni.
+uk: Розкладка одного стека з перемиканням MRU.
+ur: MRU سوئچنگ کے ساتھ سنگل اسٹیک لے آؤٹ۔
+uz: MRU o'tishli yagona stek tartibi.
+vi: Bố trí ngăn xếp đơn có chuyển đổi MRU.
+yo: Ifilelẹ akopọ ẹyọkan pẹlu yiyi MRU.
+zh-CN: 单窗格布局，支持 MRU 切换。
+zh-TW: 單堆疊佈局，支援 MRU 切換。
+zu: Isakhiwo sesitaki esisodwa nokushintsha kwe-MRU.

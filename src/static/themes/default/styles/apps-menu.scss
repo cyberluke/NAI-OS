@@ -1,0 +1,654 @@
+:root {
+  /* The launcher is always a dark surface. The shared stylesheet sets
+     `body { color: var(--slu-std-fg-color) }` (near-black), which every
+     element without an explicit color inherits — black fonts on fresh
+     installs. Enforce light text at the document root and render native
+     controls (search input caret, <select> dropdown, scrollbars) dark. */
+  color-scheme: dark;
+  color: var(--nai-launcher-text, #f1ede6);
+  --nai-launcher-text: #f1ede6;
+  --nai-launcher-text-muted: #aba6a0;
+  --columns: 7;
+  --folder-columns: 5;
+  --bg-light: RGB(from var(--system-accent-color) r g b / 0.6);
+  --nai-lavender: var(--nai-lavender-core, #8d7cff);
+  --nai-teal: var(--nai-plasma-cyan, #5acfd9);
+  --nai-lavender-light: #c4bbff;
+  --nai-teal-light: #a5ecee;
+  --nai-lavender-dark: #5b4fd6;
+  --nai-teal-dark: #25aab6;
+  --nai-space-1: 4px;
+  --nai-space-2: 8px;
+  --nai-space-3: 12px;
+  --nai-space-4: 16px;
+  --nai-space-5: 24px;
+  --nai-space-6: 32px;
+  --nai-font-display: var(--nai-type-display);
+  --nai-font-title: var(--nai-type-title);
+  --nai-font-body: var(--nai-type-body);
+  --nai-font-caption: var(--nai-type-caption);
+}
+
+body {
+  background-color: transparent;
+  overflow: hidden;
+  color: var(--nai-launcher-text, #ecebf4);
+
+  // A wheel/trackpad overscroll must never become a WebView2 history
+  // navigation (back/forward). That reloads the launcher document, which is
+  // the "scrolling jumps the scrollbar back to the top" report: the SPA is
+  // re-mounted at scroll 0. Keep all overscroll inside the app.
+  overscroll-behavior: none;
+
+  #root {
+    width: 100vw;
+    height: 100vh;
+
+    &:has(.apps-menu[data-fullscreen="false"]) {
+      padding: 10px;
+    }
+  }
+}
+
+.apps-menu {
+  // =====================================================================
+  // NAI OS North Star launcher palette — the single authoritative token
+  // path for this surface. Interactive states never read legacy Seelen
+  // `--system-accent-*` / `--slu-std-ui-*` tokens.
+  // =====================================================================
+  --nai-launcher-bg: #0a0b10;
+  --nai-launcher-surface: rgba(26, 25, 36, 0.72);
+  --nai-launcher-surface-elevated: rgba(35, 34, 48, 0.85);
+  --nai-launcher-border: rgba(241, 237, 230, 0.11);
+  --nai-launcher-text: #f1ede6;
+  --nai-launcher-text-muted: #aba6a0;
+
+  --nai-primary: #8d7cff;
+  --nai-primary-hover: #9d8dff;
+  --nai-primary-active: #6f5dff;
+  --nai-primary-ring: rgba(141, 124, 255, 0.55);
+
+  --nai-semantic-cyan: #5acfd9;
+  --nai-semantic-lavender: #8d7cff;
+  --nai-semantic-magenta: #ff5d8f;
+  --nai-semantic-teal: #58e3ba;
+
+  --nai-danger: #ff5d5d;
+  --nai-warning: #ffc46b;
+  --nai-success: #56f5c2;
+
+  // =====================================================================
+  // Launcher accent — driven by the `data-accent` attribute on this root
+  // (General → Launcher accent). The primary token family is remapped so the
+  // whole launcher re-tints without touching every consumer below.
+  // =====================================================================
+  &[data-accent="lavender"] {
+    --nai-primary: #8d7cff;
+    --nai-primary-hover: #9d8dff;
+    --nai-primary-active: #6f5dff;
+    --nai-primary-ring: rgba(141, 124, 255, 0.55);
+  }
+  &[data-accent="teal"] {
+    --nai-primary: #2fd8d0;
+    --nai-primary-hover: #4ce2dc;
+    --nai-primary-active: #17b6ae;
+    --nai-primary-ring: rgba(47, 216, 208, 0.55);
+  }
+  &[data-accent="cyan"] {
+    --nai-primary: #4debff;
+    --nai-primary-hover: #6ef2ff;
+    --nai-primary-active: #1fc9e0;
+    --nai-primary-ring: rgba(77, 235, 255, 0.55);
+  }
+  &[data-accent="magenta"] {
+    --nai-primary: #ff5d8f;
+    --nai-primary-hover: #ff7aa4;
+    --nai-primary-active: #e63f73;
+    --nai-primary-ring: rgba(255, 93, 143, 0.55);
+  }
+  &[data-accent="emerald"] {
+    --nai-primary: #35e0a4;
+    --nai-primary-hover: #56eeb8;
+    --nai-primary-active: #1fbd88;
+    --nai-primary-ring: rgba(53, 224, 164, 0.55);
+  }
+  &[data-accent="gold"] {
+    --nai-primary: #f4b860;
+    --nai-primary-hover: #ffc97e;
+    --nai-primary-active: #e0a145;
+    --nai-primary-ring: rgba(244, 184, 96, 0.55);
+  }
+  &[data-accent="mono"] {
+    --nai-primary: #c8c6d8;
+    --nai-primary-hover: #d6d4e2;
+    --nai-primary-active: #a6a2ba;
+    --nai-primary-ring: rgba(200, 198, 216, 0.5);
+  }
+
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: min-content min-content 1fr min-content;
+  color: var(--nai-launcher-text, #ecebf4);
+  background-color: color-mix(in oklab, var(--nai-launcher-bg) 97%, transparent);
+  /* Bundled launcher artwork — stretched across the whole surface. The file
+     lives in the widget's public/ folder (dist/svelte/apps-menu/), so the
+     relative url() resolves against the widget origin.
+     Default: Solaris-Inspired Midnight Dunes. Classic: original day/night artwork. */
+  --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes.png');
+  background-image: var(--nai-launcher-artwork);
+
+  &[data-background="classic"],
+  &[data-artwork="classic"] {
+    --nai-launcher-artwork: url('./nai_os_apps_launcher_1.png');
+    &[data-night-artwork="true"] {
+      --nai-launcher-artwork: url('./nai_os_apps_launcher_night.png'), url('./nai_os_apps_launcher_1.png');
+    }
+  }
+
+  &[data-background="solaris"],
+  &[data-artwork="solaris"] {
+    --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes.png');
+  }
+
+  &[data-background="solaris-neutral"],
+  &[data-artwork="solaris-neutral"] {
+    --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes_neutral.png');
+  }
+
+  &[data-background="solaris-sunset"],
+  &[data-artwork="solaris-sunset"] {
+    --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes_sunset.png');
+  }
+
+  &[data-night-artwork="true"] {
+    --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes.png');
+
+    &[data-background="solaris-neutral"],
+    &[data-artwork="solaris-neutral"] {
+      --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes_neutral.png');
+    }
+
+    &[data-background="solaris-sunset"],
+    &[data-artwork="solaris-sunset"] {
+      --nai-launcher-artwork: url('./solaris_inspired_midnight_dunes_sunset.png');
+    }
+
+    &[data-background="classic"],
+    &[data-artwork="classic"] {
+      --nai-launcher-artwork: url('./nai_os_apps_launcher_night.png'), url('./nai_os_apps_launcher_1.png');
+    }
+  }
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+
+  &[data-fullscreen="false"] {
+    box-shadow: var(--shadow-m);
+    border-radius: 12px;
+  }
+
+  .apps-menu-header {
+    width: 100%;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    button {
+      flex-shrink: 0;
+    }
+
+    input[type="search"] {
+      flex: 1;
+    }
+  }
+
+  .apps-menu-body {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+    z-index: 1;
+
+    // Wheel scrolling stays inside the launcher viewport (never chains to the
+    // window), and the gutter is reserved so showing/hiding the thumb cannot
+    // reflow the grid and shift the scroll position.
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+
+    // Thin North Star scrollbar: the content viewport scrolls locally, the
+    // chrome around it never does (redesign spec §14).
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--nai-primary) 40%, transparent) transparent;
+
+    &::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: color-mix(in oklab, var(--nai-primary) 35%, transparent);
+      border-radius: 4px;
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+      background: color-mix(in oklab, var(--nai-primary) 55%, transparent);
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .apps-menu-footer {
+    width: 100%;
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .user-profile {
+      white-space: nowrap;
+      font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+      font-size: var(--nai-text-body, 14px);
+      font-weight: var(--nai-weight-semibold, 600);
+      line-height: 1.3;
+
+      .user-profile-picture {
+        height: 1.5rem !important;
+        width: 1.5rem !important;
+        border-radius: 50%;
+      }
+    }
+
+    .apps-menu-footer-left,
+    .apps-menu-footer-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.5rem;
+    }
+
+    .nai-cloud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--slu-std-fg-secondary-color, rgba(255, 255, 255, 0.78));
+      background: color-mix(in oklab, var(--nai-launcher-surface-elevated, #181a20) 80%, transparent);
+      border: 1px solid color-mix(in oklab, var(--nai-primary, #7c3aed) 22%, transparent);
+      white-space: nowrap;
+
+      .nai-cloud-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background-color: var(--slu-std-fg-muted-color, #9ca3af);
+        flex-shrink: 0;
+      }
+
+      &[data-auth-state="signed_in"] {
+        color: var(--nai-launcher-text, #f8fafc);
+        border-color: rgba(34, 197, 94, 0.35);
+
+        .nai-cloud-dot {
+          background-color: #4ade80;
+        }
+      }
+
+      &[data-auth-state="offline"] {
+        border-color: rgba(245, 158, 11, 0.35);
+
+        .nai-cloud-dot {
+          background-color: #fbbf24;
+        }
+      }
+
+      &[data-auth-state="expired"],
+      &[data-auth-state="revoked"] {
+        border-color: rgba(239, 68, 68, 0.4);
+        color: #fca5a5;
+
+        .nai-cloud-dot {
+          background-color: #f87171;
+        }
+      }
+    }
+  }
+
+  // =====================================================================
+  // North Star focus ring — all interactive elements inside the launcher.
+  // =====================================================================
+  :focus-visible {
+    outline: 2px solid var(--nai-primary-ring);
+    outline-offset: 2px;
+  }
+
+  // =====================================================================
+  // Button skins scoped to the launcher. The legacy Seelen skins derive
+  // from the runtime system accent; the launcher replaces them with North
+  // Star tokens so no brown/orange can leak into interactive state.
+  // =====================================================================
+  button[data-skin="solid"] {
+    background: linear-gradient(180deg, var(--nai-primary-hover), var(--nai-primary-active));
+    color: #ffffff;
+    border: 1px solid color-mix(in oklab, var(--nai-primary) 60%, transparent);
+    box-shadow:
+      0 0 14px color-mix(in oklab, var(--nai-primary) 28%, transparent),
+      0 2px 8px rgba(0, 0, 0, 0.5);
+
+    &:hover:enabled {
+      background: linear-gradient(180deg, var(--nai-primary-hover), var(--nai-primary));
+    }
+
+    &:active:enabled {
+      background: var(--nai-primary-active);
+    }
+  }
+
+  button[data-skin="default"] {
+    background: var(--nai-launcher-surface-elevated);
+    color: var(--nai-launcher-text);
+    border: 1px solid color-mix(in oklab, var(--nai-primary) 35%, transparent);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+
+    &:hover:enabled {
+      color: var(--nai-launcher-text);
+      background: color-mix(
+        in oklab,
+        var(--nai-primary) 16%,
+        var(--nai-launcher-surface-elevated)
+      );
+      border-color: color-mix(in oklab, var(--nai-primary) 60%, transparent);
+    }
+  }
+
+  button[data-skin="transparent"] {
+    color: var(--nai-launcher-text);
+
+    &:hover:enabled {
+      background-color: color-mix(in oklab, var(--nai-primary) 14%, transparent);
+    }
+
+    &:active:enabled {
+      background-color: color-mix(in oklab, var(--nai-primary) 24%, transparent);
+    }
+  }
+
+  // Form controls inside the launcher.
+  input[data-skin="default"],
+  input[data-skin="transparent"],
+  select[data-skin="default"],
+  select[data-skin="transparent"],
+  textarea {
+    background-color: var(--nai-launcher-surface-elevated);
+    color: var(--nai-launcher-text);
+    border-color: var(--nai-launcher-border);
+
+    &:focus {
+      border-color: color-mix(in oklab, var(--nai-primary) 60%, transparent);
+      box-shadow: 0 0 0 2px var(--nai-primary-ring);
+    }
+  }
+
+  .pinned-view {
+    padding: 1.25rem;
+
+    .pinned-view-list {
+      display: grid;
+      grid-template-columns: repeat(var(--columns), 1fr);
+      gap: 0.75rem;
+
+      // .app {}
+    }
+
+    // .pinned-view-empty {}
+  }
+
+  .all-apps-view {
+    padding: 1.25rem;
+
+    .all-apps-view-list {
+      display: grid;
+      grid-template-columns: repeat(var(--columns), 1fr);
+      gap: 0.75rem;
+
+      // .app {}
+    }
+
+    .all-apps-hardware {
+      margin-bottom: 1rem;
+    }
+
+    // .all-apps-view-empty {}
+  }
+
+  .pinned-view-empty,
+  .all-apps-view-empty {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--slu-std-fg-secondary-color);
+    font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+    font-size: var(--nai-text-body, 14px);
+    font-weight: var(--nai-weight-semibold, 600);
+    line-height: 1.3;
+    gap: 0.5rem;
+  }
+
+  .app {
+    display: grid;
+
+    align-items: center;
+    justify-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: transparent;
+
+    &:hover {
+      background-color: transparent;
+      border-color: var(--nai-primary);
+      box-shadow:
+        0 0 0 1px color-mix(in oklab, var(--nai-primary) 55%, transparent),
+        0 10px 24px -10px color-mix(in oklab, var(--nai-primary) 40%, transparent);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+
+    &.is-drop-target {
+      border: 3px dashed var(--nai-primary);
+      transform: scale(1.05);
+
+      .app-name {
+        opacity: 0;
+      }
+    }
+
+    > * {
+      pointer-events: none;
+    }
+
+    .app-icon {
+      width: 52px;
+      height: 52px;
+      aspect-ratio: 1/1;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .app-name {
+      width: 100%;
+      height: 2.4em;
+
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      overflow: hidden;
+
+      text-align: center;
+      font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+      font-size: var(--nai-text-caption, 12px);
+      font-weight: var(--nai-weight-semibold, 600);
+      line-height: 1.2;
+    }
+  }
+
+  // Folder styles
+  .folder {
+    display: grid;
+
+    align-items: center;
+    justify-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 10px;
+
+    > * {
+      pointer-events: none;
+    }
+
+    border: 1px solid transparent;
+    background-color: transparent;
+
+    &:hover {
+      background-color: transparent;
+      border-color: var(--nai-primary);
+      box-shadow:
+        0 0 0 1px color-mix(in oklab, var(--nai-primary) 55%, transparent),
+        0 10px 24px -10px color-mix(in oklab, var(--nai-primary) 40%, transparent);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+
+    &.is-drop-target {
+      border: 3px dashed var(--nai-primary);
+      transform: scale(1.05);
+
+      .folder-name {
+        opacity: 0;
+      }
+    }
+
+    .folder-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+
+      width: 60%;
+      aspect-ratio: 1/1;
+      gap: 4%;
+      padding: 8%;
+
+      .folder-preview {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .folder-preview-icon {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+
+    .folder-name {
+      width: 100%;
+      height: 2.4em;
+
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      overflow: hidden;
+
+      text-align: center;
+      font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+      font-size: var(--nai-text-caption, 12px);
+      line-height: 1.2;
+      font-weight: var(--nai-weight-semibold, 600);
+    }
+  }
+
+  .app,
+  .folder {
+    &:focus-visible,
+    &[aria-selected="true"] {
+      background-color: transparent;
+      border-color: var(--nai-primary);
+      box-shadow:
+        0 0 0 1px color-mix(in oklab, var(--nai-primary) 55%, transparent),
+        0 10px 24px -10px color-mix(in oklab, var(--nai-primary) 40%, transparent);
+      outline: 2px solid var(--nai-primary-ring);
+      outline-offset: 2px;
+    }
+  }
+
+  .folder-modal {
+    width: 70vw;
+    height: 70vh;
+    margin: auto;
+    z-index: 100;
+
+    background-color: var(--slu-std-bg-color);
+    border-radius: 16px;
+    box-shadow: var(--shadow-l);
+    overflow: hidden;
+
+    &:focus {
+      outline: none;
+    }
+
+    .folder-modal-content {
+      padding: 2rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .folder-modal-name {
+      font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+      font-size: var(--nai-text-display, 27px);
+      font-weight: var(--nai-weight-semibold, 600);
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      text-align: center;
+    }
+
+    .folder-modal-items {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(var(--folder-columns), 1fr);
+      gap: 1rem;
+      overflow-y: auto;
+      align-content: start;
+
+      // .app { .. }
+    }
+  }
+}

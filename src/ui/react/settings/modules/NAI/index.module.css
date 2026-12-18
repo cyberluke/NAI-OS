@@ -1,0 +1,248 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 0 1.4rem;
+  background: linear-gradient(120deg, #6557ff22, #56f5c222 55%, #4debff22);
+  border-radius: 12px;
+  border: 1px solid #8d7cff44;
+  padding-left: 1rem;
+
+  h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    background: linear-gradient(90deg, #8d7cff, #4debff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  p {
+    margin: 0;
+    opacity: 0.85;
+  }
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.actionButton {
+  align-self: flex-start;
+  margin-top: 0.3rem;
+  padding: 0.42rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--color-foreground, inherit);
+  background-color: var(--color-gray-100);
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+
+  &:hover:not(:disabled) {
+    border-color: #8d7cff99;
+    background-color: #6557ff22;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-block: 1rem;
+
+  h2 {
+    font-size: 1.05rem;
+    margin: 0;
+  }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.6rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.8rem;
+  border-radius: 10px;
+  background-color: var(--color-gray-100);
+  border: 1px solid var(--color-gray-300);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.cardDesc {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.85;
+  min-height: 2.2em;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.65;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.badge {
+  color: var(--color-green-900, #14532d);
+}
+
+.state {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+/* Status pills use the contrast-adaptive palette: 900 = highest contrast
+   against the current background (dark text in light mode, light text in
+   dark mode). Filled tints keep the label readable on the light settings
+   surface instead of relying on a single mid-tone hue. */
+.stateOk,
+.stateWarn,
+.stateErr,
+.stateMuted {
+  padding: 0.08em 0.4em;
+  border-radius: 6px;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.stateOk {
+  color: var(--color-green-900, #14532d);
+  background: rgba(22, 163, 74, 0.12);
+  background: color-mix(in oklab, var(--color-green-600, #16a34a) 12%, transparent);
+}
+
+/* Optional / device-dependent capability (for example vision without an NPU).
+   This is attention, not an error. */
+.stateWarn {
+  color: var(--color-orange-900, #7a3e00);
+  background: rgba(217, 119, 6, 0.14);
+  background: color-mix(in oklab, var(--color-orange-600, #d97706) 14%, transparent);
+}
+
+.stateErr {
+  color: var(--color-red-900, #7f1d1d);
+  background: rgba(220, 38, 38, 0.12);
+  background: color-mix(in oklab, var(--color-red-600, #dc2626) 12%, transparent);
+}
+
+.stateMuted {
+  color: var(--color-gray-700, #525252);
+  background: rgba(120, 120, 120, 0.1);
+}
+
+/* AI-after-sign-in setup panel: the blocker must stay visible, selectable and
+   copyable on both light and dark settings surfaces. */
+.setupPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--slu-std-border-color, #ffffff22);
+  background-color: var(--color-gray-100);
+}
+
+.setupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.setupNotice {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--color-gray-800, inherit);
+}
+
+.setupActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.errorBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.6rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  background: rgba(220, 38, 38, 0.1);
+  background: color-mix(in oklab, var(--color-red-600, #dc2626) 12%, transparent);
+  color: var(--color-red-900, #7f1d1d);
+  user-select: text;
+}
+
+.errorBox *,
+.errorText {
+  /* reset.css disables selection app-wide; the blocker must be copyable. */
+  user-select: text;
+}
+
+.errorText {
+  margin: 0;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Advanced / diagnostics disclosure (Premium Composer P0-D): technical
+   backend details are grouped under an explicit, collapsible disclosure. */
+.advanced {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--slu-std-border-color, #ffffff22);
+  font-size: 12.5px;
+}
+.advanced summary {
+  cursor: pointer;
+  font-weight: 600;
+  user-select: none;
+}
+.advanced[open] summary {
+  margin-bottom: 0.5rem;
+}
+
+.rows {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 8px;
+  background-color: var(--color-gray-100);
+}

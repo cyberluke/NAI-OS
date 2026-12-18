@@ -1,0 +1,10 @@
+{
+  "buildId": "local-93945b28666faafc",
+  "gitSha": "unknown",
+  "buildTimestamp": "2026-12-18T01:53:46.139Z",
+  "profile": "release",
+  "tauriMode": "custom-protocol",
+  "features": [
+    "custom-protocol"
+  ]
+}

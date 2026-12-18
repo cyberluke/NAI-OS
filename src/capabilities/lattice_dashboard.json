@@ -1,0 +1,11 @@
+{
+  "$schema": "../gen/schemas/windows-schema.json",
+  "identifier": "lattice-dashboard",
+  "description": "NAI Lattice observability dashboard served over loopback http. Grants ONLY the core event channel so the host-injected window.naiNpilot bridge can publish the selected context and hand bounded research requests to NAI OS. No custom command, no filesystem, no window control: replies travel back through WebviewWindow::eval.",
+  "local": false,
+  "windows": ["lattice-dashboard", "lattice-dashboard-*"],
+  "remote": {
+    "urls": ["http://127.0.0.1:*"]
+  },
+  "permissions": ["core:event:default"]
+}

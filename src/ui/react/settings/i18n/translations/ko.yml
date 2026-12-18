@@ -1,0 +1,648 @@
+action:
+  confirm: 확실합니까?
+  confirm_body: 이 조치는 취소 할 수 없습니다.
+apps_configurations:
+  app:
+    bindings: 바인딩 (두 옵션 모두 필요)
+    category: 카테고리
+    category_placeholder: 없음
+    monitor: 모니터
+    monitor_placeholder: 없음
+    name: 이름
+    ok_create: 만들기
+    ok_edit: 수정하기
+    ok_readonly: 복사본으로 편집
+    options:
+      NoInteractive: 대화형 없음
+      VdPinned: 모든 작업공간에 표시
+      WmFloat: Twm - 부동 시작
+      WmForce: Twm - 강제 관리
+      WmUnmanage: Twm - 관리 해제
+    options_label: 추가 옵션
+    title_create: '{{name}} 만들기'
+    title_edit: 편집 {{name}}
+    title_readonly: '{{name}} 보기'
+    weg_options_label: 독/작업 표시줄 옵션
+    wm_options_label: 윈도우 관리자 옵션
+    workspace: 작업 공간
+    workspace_placeholder: 없음
+  bundled_msg: >-
+    이러한 미리 구성된 설정은 편집할 수 없으며, 수정하지 않고 최상의 경험을 제공하도록 설계되었습니다. 자주 사용되는 프로그램을 자동으로
+    구성합니다.
+  bundled_title: NAI에서 제공한 설정
+  confirm_delete: 정말로 이 설정을 삭제하시겠습니까?
+  confirm_delete_title: 삭제하시겠습니까?
+  delete: 삭제
+  export: 내보내기
+  export_full: 애플리케이션별 설정 내보내기
+  extra_info: >-
+    NAI OS는 앱당 (가장 먼저 일치한) 하나의 식별자만 사용하므로 식별된 순서는 중요합니다. 가장 최근에 추가된 항목이 우선순위를
+    정합니다. 참고로 테이블은 기본적으로 최신순 부터 오래된 순서로 정렬됩니다.
+  identifier:
+    add_block: 블록 추가
+    and: 그리고
+    id: 식별자
+    kind: 식별 기준
+    matching_strategy: 식별 방법
+    matching_strategy_option:
+      contains: 포함
+      ends_with: 다음으로 끝남
+      equals: 같음
+      regex: 정규식
+      starts_with: 다음으로 시작
+    negation: 조건이 반대일때 식별하기
+    or: 또는
+    remove: 블록 삭제
+    type:
+      class: 수업
+      exe: exe
+      path: 길
+      title: 제목
+  import: 가져오기
+  import_full: 애플리케이션별 설정 가져오기
+  new: 신규
+  search: 검색
+  swap: 교체
+cancel: 취소
+close: 닫기
+delete: 삭제
+devtools:
+  app_folders: 앱 폴더
+  color_palette: 컬러 팔레트
+  color_palette_note: >-
+    이러한 색상은 밝은/어두운 모드에 자동으로 적용됩니다. 각 음영은 고정된 값이 아니라 현재 배경을 기준으로 대비됩니다. 자동 테마 지원을
+    받으려면 하드코딩된 색상 대신 이를 사용하십시오.
+  custom_config_file: 사용자 정의 구성 파일 로드
+  data_folder: 데이터 폴더
+  enable: 개발자 도구 활성화
+  enable_description: NAI OS 내부를 검사하고 디버깅하기 위한 고급 도구를 잠금 해제합니다. 정기적인 사용을 위한 것이 아닙니다.
+  icons: 캐시된 아이콘
+  install_folder: 설치 폴더
+  load: 로드
+  settings_file: 설정 파일
+  shared_components: SLU 표준 구성요소
+  simulate_dialog:
+    label: 대화 상자 시뮬레이션
+    trigger: 방아쇠
+  simulate_perm:
+    label: 위젯 권한 요청 시뮬레이션
+    result_allowed: ✓ 권한이 부여되었습니다
+    result_denied: ✗ 권한이 거부되었습니다
+    trigger: 시뮬레이션
+    widget_id_placeholder: '@작성자/위젯 이름'
+  tools: 도구
+  unlock_shortcuts: 읽기 전용 바로가기 잠금 해제
+  unlock_shortcuts_description: '일반적으로 읽기 전용인 편집 단축키를 허용합니다(예: 시스템 재정의).'
+  unstable_optimizations: 불안정한 최적화
+  unstable_optimizations_description: |-
+    RAM 사용량을 줄이는 실험적인 Chromium 플래그를 활성화합니다.
+    경고: 위젯이 충돌하면 동일한 로더를 공유하는 모든 위젯이 함께 충돌합니다.
+  widgets_debug:
+    actions: 행위
+    empty: 로드된 위젯이 없습니다. 새로 고침을 클릭합니다.
+    instance_id: 인스턴스 ID
+    monitor_id: 모니터 ID
+    open_devtools: 개발자 도구
+    refresh: 새로 고치다
+    status: 상태
+    tab: 위젯
+    widget_id: 위젯 ID
+discord_banner:
+  message: 다른 NAI OS 사용자와 연결하고, 도움을 받고, 테마를 공유하고, 최신 뉴스를 받아보세요.
+  title: 우리 커뮤니티에 가입하세요
+extras:
+  backup_group: 클라우드 백업
+  backup_last_sync: 마지막 동기화
+  backup_never_synced: 동기화되지 않음
+  backup_sync: 클라우드에 설정 동기화
+  backup_sync_description: 클라우드를 통해 설정을 자동으로 백업하고 복원합니다.
+  clear_icons: 시스템 아이콘 캐시 지우기
+  clear_icons_tooltip: 모든 위젯에 완전히 적용하려면 다시 시작해야 할 수 있습니다.
+  discord_rpc: 디스코드의 풍부한 존재감
+  discord_rpc_description: 당신의 스타일을 모두에게 보여주세요!
+  exit: 종료/나가기
+  relaunch: 다시 시작
+  streaming_mode: 스트리밍 모드
+  streaming_mode_description: '녹화 또는 스크린샷 중에 개인 정보를 보호하기 위해 중요한 정보(예: 이메일)를 자리 표시자로 대체합니다.'
+  version: 버전
+  version_fixed: >-
+    애플리케이션 및 WebView2 런타임 버전이 수정되었습니다. 이는 애플리케이션이 업데이트를 받지 않고 WebView2 Runtime이
+    Windows 업데이트로 자동 업데이트되지 않음을 의미합니다.
+general:
+  accent_color: 강조 색상
+  date_format: 날짜 형식
+  date_format_how_to: 날짜 형식을 작성하는 방법은 무엇입니까?
+  hardware_acceleration: 하드웨어 가속
+  hardware_acceleration_description: >-
+    하드웨어 가속을 비활성화하면 메모리 사용량이 줄어듭니다. 무거운 애니메이션을 사용하지 않는 경우 비활성화하는 것이 안전하지만, 개별
+    위젯은 이 설정에 관계없이 여전히 GPU 사용을 강제할 수 있습니다.
+  icon_pack:
+    available: 사용 가능한 아이콘 팩
+    selected: 현재 아이콘 팩
+  language: 언어
+  monday: 월요일
+  performance_mode:
+    label: 최적화
+    on_battery: 배터리에
+    on_energy_saver: 에너지 세이버에서
+    options:
+      disabled: 장애가 있는
+      extreme: 극심한
+      minimal: 최소
+    plugged: 플러그 또는 충전
+  polling_interval: 시스템 폴링 간격
+  polling_interval_description: >-
+    NAI OS가 CPU, RAM, 네트워크 및 디스크 활동과 같은 시스템 리소스를 확인하는 빈도(초)입니다. 숫자가 작을수록 업데이트
+    빈도가 높아지지만 리소스 사용량이 약간 높아집니다.
+  saturday: 토요일
+  start_of_week: 주의 시작
+  startup: 시작 시 실행
+  sunday: 일요일
+  suspend_on_game_mode: 게임 모드에서 위젯 일시 중지
+  suspend_on_game_mode_description: >-
+    Windows 게임 모드가 활성화되면 게임에 대한 CPU 및 메모리를 확보하기 위해 모든 위젯 웹뷰가 삭제됩니다. 게임 모드가 종료되면
+    위젯이 자동으로 복원됩니다.
+  theme:
+    available: 사용 가능한 테마
+    selected: 현재 테마
+global: 글로벌
+header:
+  labels:
+    config: 구성
+    developer: 개발자용
+    extras: 추가 정보
+    general: 일반
+    home: 홈
+    iconpack: 아이콘 팩
+    monitors: 모니터
+    plugin: 플러그인
+    resources: 리소스
+    session: 계정
+    shortcuts: 단축키
+    soundpack: 사운드 팩
+    specific_apps: 애플리케이션별 설정
+    theme: 테마
+    virtual_desk: 가상 데스크톱
+    wallpaper: 배경 화면
+    widget: 위젯
+home:
+  new_resources: 새로운 리소스
+inherit: 상속
+inProgress: 진행 중...
+insert: 추가
+join_us: 우리와 함께하세요!
+loading: 로딩 중...
+miscellaneous: 기타
+monitors_configurations:
+  label: 모니터 {{index}}
+more: 더보기
+'no': 아니요
+open: 열기
+quit: 종료
+remove: 제거
+reset_all_to_default: 모두 기본값으로 초기화
+reset_configurations: 구성 재설정
+reset_to_default: 기본값으로 재설정
+resources:
+  affected_widgets: 영향을 받는 위젯
+  app_outdated: 이 리소스가 제대로 작동하려면 최신 버전의 NAI OS가 필요합니다.
+  coming_soon: 출시 예정
+  corrupted_wallpaper: 썸네일 추출 실패 - 손상되었거나 지원되지 않는 비디오 형식
+  delete: 리소스 삭제
+  discover: 더 많은 리소스 살펴보기
+  has_update: 업데이트를 사용할 수 있습니다
+  high_impact: 성능에 큰 영향
+  import_wallpapers: 로컬 배경화면 가져오기
+  included_plugins: 포함된 플러그인
+  modified: 수정됨
+  open_folder: 리소스 폴더 열기
+  outdated: 이 리소스는 이전 버전의 NAI OS용으로 설계되었으며 제대로 작동하지 않을 수 있습니다.
+  see_on_website: 웹사이트에서 확인하세요
+  update_now: 업데이트
+  updates_available: 업데이트 가능
+  updates_available_description: 다음 리소스에는 사용 가능한 업데이트가 있습니다.
+review_request:
+  not_now: 지금은 아님
+  sure: 확신하는!
+  title: NAI OS를 즐기고 계시나요?
+save: 저장
+save_and_restart: 저장 및 재시작
+search: 찾다
+see_more: 자세히 보기
+session:
+  logout: 로그아웃
+  plan: 계획
+  sign_in: 로그인
+  sign_in_hint: 안전하게 로그인할 수 있도록 브라우저가 열립니다.
+  upgrade_to: 업그레이드
+shortcuts:
+  disabled_tooltip: 위젯과 해당 바로가기가 비활성화되었습니다.
+  duplicate_error: 충돌하는 바로가기가 감지되었습니다.
+  duplicate_error_hint: 일부 단축키는 여러 작업에 할당됩니다. 충돌하는 위젯 중 하나를 비활성화하거나 중복 키 바인딩을 다시 할당하여 문제를 해결하세요.
+  enable: 내장 단축키 시스템을 활성화하십시오
+  enable_tooltip: NAI OS 클라이언트를 사용하여 자신의 바로 가기 시스템을 구현하는 경우 비활성화하십시오.
+  labels:
+    create_new_workspace: 새 작업 공간을 만듭니다
+    create_new_workspace_row: 새 작업공간 행 생성
+    destroy_current_workspace: 현재 작업 공간을 파괴하십시오
+    misc_force_quit: 힘을 끊으십시오
+    misc_force_restart: 강제 재시작
+    move_to_workspace: 작업 공간으로 이동 {{0}}
+    pause_toggle: 일시중지/재개 바로가기
+    send_to_next_workspace: 창을 다음 작업 공간으로 보내기
+    send_to_previous_workspace: 이전 작업 공간으로 창 보내기
+    send_to_workspace: 작업 공간으로 보내 {{0}}
+    send_to_workspace_down: 창을 아래 작업 공간으로 보내기
+    send_to_workspace_up: 창을 위의 작업 공간으로 보내기
+    switch_to_next_workspace: 다음 작업 공간으로 전환하십시오
+    switch_to_previous_workspace: 이전 작업 공간으로 전환하십시오
+    switch_to_workspace_down: 아래 작업공간으로 전환
+    switch_to_workspace_up: 위 작업공간으로 전환
+    switch_workspace: 작업 공간으로 전환 {{0}}
+  readonly_tooltip: 이것은 읽기 전용 단축키입니다
+  reset: 기본값으로 재설정하십시오
+sides:
+  bottom: 아래
+  left: 왼쪽
+  right: 오른쪽
+  top: 위
+toolbar:
+  auto_hide: 자동 숨기기
+  auto_hide_touch_disabled: 터치 스크린 장치에서는 자동 숨기기를 사용할 수 없습니다.
+  delay_to_hide: 숨기기 지연
+  delay_to_show: 표시 지연
+  dock_side: 위치
+  enable: 툴바 활성화
+  hide_mode:
+    always: 항상
+    never: 안 함
+    on_overlap: 오버랩 시
+  item_size: 품목 크기
+  label: 도구 모음
+  margin: 여백 크기
+  padding: 패딩 크기
+  placeholder: {}
+update:
+  available: 사용 가능한 업데이트가 존재합니다!
+  downloading: 다운로드 중...
+  channel: 업데이트 채널
+wall:
+  blur: 블러
+  cancel: 취소
+  close: 닫다
+  collection_name: 컬렉션 이름
+  collections: 컬렉션
+  contrast: 대비
+  corrupted_wallpapers_message: '손상된 배경화면은 삭제하는 것이 좋습니다:'
+  coverage_pause_threshold: 일시중지 임계값(창 적용 범위)
+  create: 만들다
+  create_collection: 컬렉션 만들기
+  default_collection: 기본 배경화면 또는 컬렉션
+  default_collection_description: 특정 재정의가 설정되지 않은 모든 모니터 및 작업 공간에 적용됩니다.
+  delete_collection: 컬렉션 삭제
+  edit_collection: 컬렉션 편집
+  extend: 기본 확장
+  fit:
+    contain: 포함
+    cover: 커버
+    fill: 채우기
+  flipHorizontal: 가로로 뒤집기
+  flipVertical: 세로로 뒤집기
+  generating_thumbnails: 배경화면 썸네일 생성
+  hours: 시간
+  interval: 배경화면 변경 주기
+  minutes: 분
+  monitor_collection: 모니터 컬렉션
+  multimonitor_behaviour: 다중 모니터 동작
+  muted: 비디오 오디오 음소거
+  no_background: 배경화면이 없으면, 테마에 내장된 배경화면을 대신 사용합니다.
+  no_collections: 아직 생성된 컬렉션이 없습니다. + 버튼을 클릭하여 생성하세요.
+  objectFit: 배경 맞춤
+  objectPosition: 배경 위치
+  overlayColor: 오버레이 색상
+  overlayMixBlendMode: 오버레이 믹스 블렌드 모드
+  per_monitor: 모니터당
+  per_monitor_config: 모니터별 구성
+  playback: 재생 속도
+  position:
+    bottom: 하단
+    center: 센터
+    left: 왼쪽
+    right: 오른쪽
+    top: Top
+  processing_video: 비디오 처리 중
+  random: 슬라이드 쇼 무작위
+  saturation: 채도
+  seconds: 초
+  select_collection: 컬렉션 선택
+  thumbnail_generation_complete: 썸네일 생성 완료
+  thumbnail_generation_finished: 썸네일 생성이 성공적으로 완료되었습니다.
+  use_accent_color: 벽지 강조 색상 사용
+  wallpaper_collection: 배경화면 모음
+  wallpaper_settings: 배경화면 설정
+  wallpapers: 배경화면
+  wallpapers_and_collections: 배경화면 및 컬렉션
+  withOverlay: 오버레이 사용
+  workspace_collections: 작업공간 컬렉션
+weg:
+  auto_hide: 자동 숨기기
+  auto_hide_touch_disabled: 터치 스크린 장치에서는 자동 숨기기를 사용할 수 없습니다.
+  automation:
+    enabled: 제어 영역 활성화
+    flight_recorder: 비행 기록 장치
+    label: 자동화(MCP/REST/CLI)
+    mcp_enabled: MCP 서버
+    rest_enabled: REST 어댑터
+    rest_port: REST 포트(0 = 자동)
+  delay_to_hide: 숨기기 지연
+  delay_to_show: 표시 지연
+  dock_side: 위치
+  filtering: 항목 필터링
+  gap: 간격
+  hide_mode:
+    always: 항상
+    never: 안 함
+    on_overlap: 오버랩 시
+  import_error: 작업 표시줄 항목을 가져오지 못했습니다.
+  import_from_taskbar:
+    button: Windows 작업 표시줄에서 가져오기
+    label: 고정된 항목 가져오기
+  import_no_items: Windows 작업 표시줄에 고정된 항목이 없습니다.
+  import_success: Windows 작업 표시줄에서 {{count}}개 항목을 성공적으로 가져왔습니다.
+  items:
+    gap: 항목 간 간격
+    label: 항목
+    middle_click_action:
+      close_app: 앱 닫기
+      label: 중간 클릭 동작
+      open_new_instance: 새 인스턴스 열기
+    pinned_visibility:
+      always: 항상
+      label: 고정된 항목 가시성
+      when_primary: 모니터가 기본인 경우
+    show_instance_counter: 열린 창 카운터 표시
+    show_window_title: 열린 창 제목 표시(가로만)
+    size: 항목 크기
+    split_windows: 창 분할(창당 하나의 항목)
+    temporal_visibility:
+      all: 모두
+      label: 고정 해제된 항목 가시성
+      on_monitor: 모니터에서
+  label: 독/작업 표시줄
+  margin: 바깥 여백
+  mode:
+    full_width: 전체 화면 너비
+    min_content: 최대한 작게
+  padding: 안쪽 여백
+  predictiveDock:
+    browser_title_change_features: 브라우저 탭도 예측
+    browser_title_change_features_desc: >-
+      활성 브라우저 탭 제목을 예측 대상으로 사용합니다(Chrome/Firefox/Edge). 기본적으로 OFF: 브라우저 탭 제목은 모든 탭
+      스위치에서 변경되므로 이를 활성화하면 창 대신 탭을 예측하여 더 세밀하지만 노이즈가 많은 측정항목을 제공합니다. 창 수준 예측이 켜져
+      있어야 합니다.
+    clipboard_change_feature: 클립보드 변경 기능
+    clipboard_change_feature_desc: 예측 힌트로 "클립보드 변경" 신호를 추가합니다. 클립보드가 변경되었다는 사실만 사용되며 해당 내용은 읽거나 저장되지 않습니다.
+    debug_overlay: 디버그 오버레이
+    debug_overlay_desc: 예측기가 수행하는 작업을 검사할 수 있도록 상위 예측과 해당 점수를 표시하는 오버레이를 그립니다.
+    enabled: 예측 도크 활성화
+    enabled_desc: 포커스 수집기를 실행하고 다음 창을 예측합니다. 예측기가 준비되고 최소 전환에 도달할 때까지 시각적인 내용이 표시되지 않습니다.
+    keyboard_rate_features: 키보드 활동률 기능
+    keyboard_rate_features_desc: 입력 속도를 예측 힌트로 사용합니다. 집계 요율만 사용되며 키 ID는 캡처되지 않습니다.
+    label: 예측 도크
+    neural_lusi: 신경 예측(LUSI 엔진 NPU)
+    neural_lusi_desc: >-
+      신경망 다음 초점 채점은 공유 LUSI 엔진(Qwen3-Reranker 재순위 레인, NPU 우선)의 CLIENT로 실행됩니다. NAI
+      OS는 프로세스 중인 모델을 로드하지 않습니다. 모델 에이전트는 NPU를 소유합니다. 로컬 게이트웨이가 실행되면 위의 "신경 승격"을
+      활성화하여 LUSI 재순위 점수를 기본 예측에 혼합합니다. 그렇지 않으면 CPU Markov 기준이 기본으로 유지됩니다.
+    neural_lusi_status: >-
+      LUSI 엔진 순위 재지정 레인(NPU → GPU → CPU)에서 실행됩니다. 별도의 장치 선택기 없음: 공유 게이트웨이가 장치 라우팅을
+      소유합니다.
+    min_transitions_for_visuals: 영상 전 최소 전환
+    min_transitions_for_visuals_desc: 가시적인 예측을 표시하기 전에 예측기가 관찰해야 하는 초점 변경 수입니다. 값이 높을수록 더 보수적입니다.
+    neural_primary: 신경 촉진(LUSI NPU 사용)
+    neural_primary_desc: >-
+      LUSI 엔진(NPU 재순위)의 다음 목표 점수를 기본 예측에 혼합합니다. 로컬 게이트웨이가 실행되고 있지 않으면 신뢰할 수 있는 CPU
+      Markov 기준이 기본으로 유지되며 이는 아무런 영향을 미치지 않습니다.
+    pointer_features: 포인터 궤적 기능
+    pointer_features_desc: 마우스를 움직이는 동안 포인터 궤적과 도킹까지의 거리 신호를 사용하여 예측을 구체화합니다.
+    shadow_only: 섀도우 모드(예측, 시각적 요소 없음)
+    shadow_only_desc: 시각적 개체를 표시하지 않고 데이터 수집을 위해 백그라운드에서 예측을 실행합니다. 예측기가 조용히 예열되도록 하려면 이 기능을 켜십시오.
+    surface_predicted_window: 도크에 예상 창 표시
+    surface_predicted_window_desc: >-
+      예측된 WINDOW를 그룹 아이콘 옆에 임시 클릭 가능한 칩으로 표시합니다(클릭하면 정확한 창에 초점이 맞춰짐). 순전히 시각적인 단서를
+      위해 끄십시오. 앱 아이콘 후광/외부 광선은 여전히 ​​예측을 표시하지만 도크에 추가로 주입되거나 초점이 맞춰지는 것은 없습니다.
+    strength_band_breath: 호흡 밴드 최소(0-1)
+    strength_band_breath_desc: 첫 번째(호흡하는) 시각적 밴드를 생성하는 최소 하이라이트 강도입니다. 낮음 = 도크가 약한 예측에 반응합니다.
+    strength_band_halo: 헤일로 밴드 최소값(0-1)
+    strength_band_halo_desc: 후광 밴드의 최소 하이라이트 강도입니다. 호흡 밴드 최소값 이상을 유지해야 합니다.
+    strength_band_strong: 강력한 대역 최소값(0-1)
+    strength_band_strong_desc: 강한 밴드에 대한 최소 하이라이트 강도입니다. 후광 밴드 최소값 이상을 유지해야 합니다.
+    strength_band_pulse: 펄스 대역 최소(0-1)
+    strength_band_pulse_desc: 가장 강한(펄스) 밴드에 대한 최소 하이라이트 강도입니다. 강한 밴드 최소값 이상으로 유지되어야 합니다.
+    activation_threshold: 활성화 임계값 강조 표시(0-1)
+    activation_threshold_desc: >-
+      예측 창 강조 표시를 시작하려면 예측 신뢰도(0-1, 예: 0.38 = 38%)가 필요합니다. 도크가 즉시 반응할 때 막대를 올리거나
+      내립니다. 다시 계산할 때마다 실시간으로 적용됩니다.
+    deactivation_threshold: 비활성화 임계값 강조 표시(0-1)
+    deactivation_threshold_desc: >-
+      활성 하이라이트가 삭제되는 예측 신뢰도입니다(기본값 0.18). 안정적인 히스테리시스를 위해 활성화 임계값보다 확실히 아래로
+      유지하십시오.
+    window_level: 창 수준 예측
+    window_level_desc: 앱 자체만 예측하는 것이 아니라 앱 내부의 구체적인 창을 예측합니다.
+    profiles: 예측 프로필
+    active_profile: 활성 프로필
+    active_profile_desc: 프로필은 템플릿입니다. 하나를 선택하면 해당 임계값, 대상 세분성, 모델 선택 및 자동 초점 정책이 실시간 구성에 적용됩니다.
+    profile_actions: 프로필 관리
+    profile_edit: 프로필 수정
+    profile_duplicate: 복제하다
+    profile_delete: 삭제
+    profile_delete_confirm: 이 맞춤 프로필을 삭제하시겠습니까? 활성 프로필은 삭제할 수 없습니다.
+    profile_saved: 프로필이 저장되었습니다.
+    profile_duplicated: 프로필이 중복되었습니다.
+    profile_applied: 프로필이 적용되었습니다.
+    profile_builtin: 기본 제공 프로필은 읽기 전용입니다. 사용자 정의 프로필을 만들려면 하나를 복제하세요.
+    profile_modified_hint: 프로필 제어 값을 변경하면 사용자 정의 프로필이 수동으로 생성/업데이트되므로 구성이 자동으로 덮어쓰여지는 일이 없습니다.
+    profile_export: 내보내다
+    profile_import: 수입
+    profile_import_hint: 다른 NAI OS 설치에서 내보낸 프로필 번들을 ​​붙여넣습니다. 내장 ID는 거부됩니다. 대신 사용자 정의 프로필로 가져오세요.
+    profile_imported: 프로필을 가져왔습니다.
+    profile_export_hint: 사용자 정의 프로필을 백업하거나 이동하려면 이 번들을 복사하세요.
+    profile_copy: 복사
+    profile_reset: 공장 초기화
+    profile_reset_confirm: 내장 프로필을 복원하고 Balanced?를 적용하시겠습니까? 맞춤 프로필이 삭제됩니다.
+    profile_reset_done: 프로필이 공장 기본값으로 재설정됩니다.
+    profile_name: 프로필 이름
+    profile_save: 구하다
+    profile_cancel: 취소
+    target_label: 예측 대상
+    browser_tab_granularity: 대상 세분성
+    browser_tab_granularity_desc: >-
+      응용 프로그램은 모든 창을 축소합니다. Window는 작업 공간과 브라우저가 아닌 창을 예측합니다. Tab은 활성 브라우저 탭의 안정적인
+      사이트 토큰을 추가로 예측합니다. 개인/시크릿 창은 항상 제외됩니다.
+    browser_tab_granularity_app: 애플리케이션
+    browser_tab_granularity_window: 창 / 작업 공간
+    browser_tab_granularity_tab: 브라우저 탭/사이트
+    shadow_models: NAI Multi-Hop 및 평가
+    shadow_model_enabled: 섀도우 평가 실행
+    shadow_model_enabled_desc: 생산 모델과 독립적으로 모든 전환에 대해 도전자 모델을 평가합니다. 측정항목은 Inspector에 표시됩니다.
+    shadow_model: 섀도우 챌린저
+    shadow_model_desc: 생산 예측 변수와 병렬로 NAI Multi-Hop 엔진(Multi-Hop-1)을 실행합니다. 초점 자체는 절대 바뀌지 않습니다.
+    shadow_model_none: 없음
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + 기준선
+    multi_hop_enabled: NAI Multi-Hop(Multi-Hop-1) 활성화
+    multi_hop_enabled_desc: >-
+      NAI Multi-Hop 엔진(모델 Multi-Hop-1, Multi-Hop 다중 홉 인텐트 그래프, arXiv
+      2603.21653)을 섀도우 및/또는 기본으로 실행합니다. 번들 체크포인트는 프로비저닝 없이 작동합니다.
+    multi_hop_hops: Multi-Hop 홉(1-3)
+    multi_hop_hops_desc: 추론에 사용된 다중 홉 세션 그래프 수입니다. 3은 전체 Multi-Hop-1 아키텍처입니다. 1은 홉 제거 기준선입니다.
+    multi_hop_eta: 학습된 ETA 헤드(Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      전환 시간을 위해 Multi-Hop-1의 별도로 훈련된 측두엽을 사용합니다. 이것이 없으면 ETA가 표시되지 않습니다. 절대 일정한 자리
+      표시자가 아닙니다.
+    multi_hop_device: Multi-Hop 실행 장치(LUSI)
+    multi_hop_device_desc: >-
+      CPU는 프로세스 내에서 정확한 Multi-Hop-1 그래프를 실행합니다(LUSI 레인은 아직 라우팅되지 않음). NPU/GPU 선택은 사용
+      가능한 경우 공유 LUSI/OpenVINO 레인을 통해 라우팅됩니다. 그렇지 않으면 런타임에서 CPU 대체 이유를 보고합니다.
+    multi_hop_device_cpu: CPU(진행 중인 Rust)
+    multi_hop_device_xe: 인텔 GPU(LUSI/OpenVINO)
+    multi_hop_device_dgpu: 개별 GPU(LUSI/OpenVINO)
+    multi_hop_device_npu: 인텔 NPU(LUSI/OpenVINO)
+    multi_hop_primary: NAI Multi-Hop(Multi-Hop-1)을 기본 모델로 사용
+    multi_hop_primary_desc: >-
+      기본적으로 꺼져 있습니다. Inspector가 실제 데이터에서 이전 창/Markov 기준을 능가하는 Multi-Hop-1을 보여준 후에만
+      활성화하십시오. 교정 게이트는 자동 초점을 독립적으로 수행합니다.
+    multi_hop_tagline: 당신 앞에는 세 홉이 있습니다. 🐇
+    model_status: 모델현황
+    model_checkpoint: 검문소
+    model_train: 로컬 모델 학습
+    model_promote: 체크포인트 활성화
+    model_rollback: 롤백
+    model_training_started: 훈련은 백그라운드에서 시작되었습니다. Inspector에 진행 상황이 나타납니다.
+    model_promoted: 체크포인트가 활성화되었습니다.
+    model_rolled_back: 이전 체크포인트가 복원되었습니다.
+    training_ready: 로컬 PyTorch 트레이너와 Multi-Hop-아키텍처 교육 도구를 사용할 수 있습니다.
+    training_unavailable: '교육을 이용할 수 없습니다: {{reason}}'
+    offline_metrics: >-
+      오프라인 재생 · 테스트 acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd {{walk}}% ·
+      n={{n}}
+    calibration_label: 교정 및 기권
+    abstain_threshold: 자신감 이하 자제
+    abstain_threshold_desc: >-
+      이 원시 확률 미만에서는 런타임에 예측이 표시되지 않습니다(적용 범위 감소, 기권 증가). 순위에서는 여전히 전체 후보자 목록을
+      사용합니다.
+    min_calibration_samples: 교정 빈당 최소 샘플
+    min_calibration_samples_desc: 보정된 확률은 확률 상자에 관찰된 결과가 이렇게 많을 때만 방출됩니다. 그때까지는 원시 순위 점수가 보정되지 않은 것으로 표시됩니다.
+    activation_requires_calibration: 자동 초점을 위한 보정 필요
+    activation_requires_calibration_desc: 임계값이 낮아지더라도 확률 빈이 보정될 때까지 자동 초점이 거부됩니다.
+    auto_focus_label: 자동 초점 보호 장치
+    automatic_focus_enabled: 자동 초점 허용
+    automatic_focus_enabled_desc: >-
+      기본적으로 비활성화되어 있습니다. WM AutoFocus 모드도 필요합니다. 입력/드래그 중, 전체 화면/모달/잠금 컨텍스트 중, 쿨다운
+      중 또는 정지 중에는 실행되지 않습니다.
+    automatic_focus_min_confidence: 최소 보정 신뢰도
+    automatic_focus_min_confidence_desc: 자동 초점에는 최소한 이 보정 신뢰도가 필요합니다. 높게 유지하세요.
+    automatic_focus_cooldown_ms: 활성화 간 쿨다운(ms)
+    automatic_focus_cooldown_ms_desc: 두 개의 프로그래밍 방식 포커스 작업 사이의 최소 시간입니다.
+    automatic_focus_max_false_streak: N번의 잘못된 활성화 후 일시중지
+    automatic_focus_max_false_streak_desc: 사용자가 즉시 취소한 연속 활성화입니다. 이에 도달하면 자동 초점이 일시 중지됩니다.
+    automatic_focus_suspend_ms: 정지 기간(ms)
+    automatic_focus_suspend_ms_desc: 거짓 줄무늬에 도달한 후 자동 초점이 꺼진 상태로 유지되는 시간입니다.
+    prediction_horizon_ms: 예측 범위(ms)
+    prediction_horizon_ms_desc: 긴급 가중치 부여 및 ETA 표시에 사용되는 시간 창입니다. Markov 스위치 내 확률은 별도의 경험적 신호로 유지됩니다.
+    legacy_neural_label: 레거시 신경 순위 재지정
+  preview:
+    animated: 생기 있는
+    animation_duration: 애니메이션 기간(ms)
+    app_aware_titles: 애플리케이션 인식 타이틀
+    aspect_fixed: 결정된
+    aspect_mode: 종횡비 모드
+    aspect_ratio: 고정 비율(분자)
+    aspect_source: 소스 창
+    auto_grid: 자동 그리드
+    cache_enabled: 미리보기 캐시
+    card_height: 카드 높이(px, 0 = 자동)
+    card_width: 카드 너비(px)
+    columns: 열
+    compact_titles: 간결한 제목
+    gap: 카드 간 간격(px)
+    grouped_click_label: 그룹화된 아이콘 클릭
+    grouped_click_last_used: 마지막으로 사용한 활성화
+    grouped_click_minimize_restore: 그룹 최소화/복원
+    grouped_click_preview: 미리보기 열기
+    hover_open_delay: 호버 열기 지연(ms)
+    label: 창 미리보기
+    max_columns: 최대 열
+    max_height: 최대 팝업 높이(px)
+    max_rows: 스크롤 전 최대 행 수
+    max_width: 최대 팝업 너비(px)
+    min_columns: 최소 열
+    nearest_first: 가장 가까운 첫 번째 투영
+    ordering: 주문
+    ordering_alphabetical: 알파벳순
+    ordering_application_defined: 정의된 애플리케이션
+    ordering_hybrid: 하이브리드(수동 우선)
+    ordering_manual: 수동
+    ordering_mru: MRU
+    ordering_stable: 안정적인
+    padding: 팝업 패딩(px)
+    prepared_entries: 메모리 예산(KiB)
+    prewarm: 예열보기
+    radius: 테두리 반경(px)
+    stale_while_refresh: 새로 고치는 동안 오래된 것
+    titles: 제목
+    titles_hidden: 숨겨진
+    titles_one_line: 한 줄
+    titles_two_lines: 두 줄
+    trigger: 미리보기 트리거
+    trigger_click: 딸깍 하는 소리
+    trigger_hover: 호버
+    trigger_hover_and_click: 호버 + 클릭
+  show_end_task: 작업 표시줄에 종료 작업 표시
+  width: 너비
+welcome:
+  give_a_review: 리뷰를 남겨주세요
+  message: >-
+    NAI OS는 Windows용 무료 오픈 소스 데스크톱 환경입니다. 여기에서 데스크탑의 모양과 동작을 완전히 제어할 수 있으므로
+    작업 흐름과 스타일에 맞게 모든 세부 사항을 사용자 정의할 수 있습니다.
+  ok: 시작하자!
+  review: NAI OS를 즐겨 사용하신다면 스토어에 리뷰를 남겨보세요. 여러분의 피드백은 프로젝트 성장과 개선에 도움이 됩니다.
+  title: NAI OS에 오신 것을 환영합니다!
+widget:
+  default_instance: 기본 인스턴스
+  default_instance_hint: 항상 활성 상태이며 루트 위젯 구성을 사용합니다.
+  enable: 이 위젯 활성화
+  enable_for_monitor: 이 모니터에서 활성화
+  extra_instances: 추가 인스턴스
+  instance: 사례
+  instances: 인스턴스
+wm:
+  animations:
+    duration: 애니메이션 지속 시간 (MS)
+    ease_function: 애니메이션 완화 기능
+    enable: 창의 애니메이션을 활성화합니다
+  author: 작성자
+  auto_stack: 앱 카테고리별 자동 스택
+  border:
+    enable: 창 테두리 활성화
+    offset: 테두리 여백
+    width: 테두리 너비
+  description: 설명
+  drag_behavior: 드래그 동작
+  drag_behavior_options:
+    sort: 정렬(드래그하는 동안 창 재정렬)
+    swap: 교환(드래그 끝에서 창 교환)
+  floating:
+    height: 부동 창 높이
+    title: 부동 창 크기
+    width: 부동 창 너비
+  layout: 레이아웃
+  resize_delta: 크기 조정 수치 (%)
+  space_between_containers: 컨테이너 간 간격
+  stack_bar_visibility: 스택 막대 가시성
+  stack_bar_visibility_options:
+    always: 언제나
+    as_needed: 필요에 따라
+  workspace_offset: 작업 공간 바깥 여백
+  workspace_padding: 작업 공간 안쪽 여백
+'yes': 예

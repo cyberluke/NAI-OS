@@ -1,0 +1,191 @@
+auth:
+  login_failed_body: >-
+    Počas prihlasovania sa niečo pokazilo. Ak to pretrváva, skontrolujte, či je
+    povolená a spustená služba Windows 'Credential Manager' (VaultSvc), potom
+    skúste znova.
+  login_failed_title: Prihlásenie zlyhalo
+cancel: Zrušiť
+done: Vykonaný
+elevated:
+  description: >-
+    Používateľské rozhranie NAI OS je spustené s oprávneniami správcu.
+
+    Toto nepridáva ani nevylepšuje žiadne funkcie a môže predstavovať
+    bezpečnostné riziko.
+
+    Pre lepšiu bezpečnosť ho reštartujte bez oprávnení správcu.
+  title: Beží ako správca
+file_explorer: Prieskumník súborov
+resource:
+  added: Bol pridaný nový zdroj
+  download_failed_body: >-
+    Pri sťahovaní zdroja sa niečo pokazilo, nahláste to prosím vývojárskemu tímu
+    NAI OS.
+  download_failed_title: Stiahnutie zdroja sa nepodarilo
+  downloading: Sťahovanie aktív...
+  downloading_body: Môže to trvať niekoľko sekúnd, nezatvárajte okno.
+  enable: Povolenie stránky
+  login_required_action: Prihlásiť sa
+  login_required_body: Na stiahnutie tohto zdroja sa musíte prihlásiť.
+  login_required_title: Vyžaduje sa prihlásenie
+runtime:
+  corrupted_data: Poškodené údaje
+  corrupted_file: >-
+    Konfiguračný súbor je poškodený a namiesto neho sa používajú predvolené
+    hodnoty.
+  corrupted_file_path: Poškodená cesta k súboru
+  download: Prejdite na stránku sťahovania
+  files_integrity: >-
+    Nepodarilo sa nám overiť integritu súborov aplikácie.
+
+    To sa môže stať, ak boli súbory upravené, poškodené alebo inštalácia nie je
+    dokončená.
+
+    Z bezpečnostných dôvodov nemôže používateľské rozhranie NAI OS pokračovať.
+
+    Preinštalujte ho z oficiálnej webovej stránky.
+  files_integrity_title: Bezpečnostné upozornenie – kontrola integrity súborov zlyhala
+  not_found: WebView2 Runtime sa nenašlo
+  not_found_description: >-
+    Používateľské rozhranie NAI OS vyžaduje Webview2 Runtime. Nainštalujte si
+    ho.
+  outdated: WebView2 Runtime je zastarané
+  outdated_description: >-
+    Používateľské rozhranie NAI OS vyžaduje Webview2 Runtime %{min_version}
+    alebo vyššie. Aktualizujte ho.
+service:
+  not_running: Služba používateľského rozhrania NAI OS nie je spustená
+  not_running_description: >-
+    NAI OS Service (nai-os-service) je závislosť/pomocník pre správne fungovanie
+    aplikácie.
+  not_running_ok: Spustite službu
+shortcut:
+  conflicts:
+    body: Niektoré skratky sú priradené k viacerým akciám, zmeňte ich priradenie.
+    dismiss: Odmietnuť
+    review: recenzia
+    title: Zistené konflikty skratiek
+  register:
+    placeholder: Stlačte ľubovoľnú kombináciu klávesov
+    title: Registrácia novej skratky
+widget_liveness:
+  failed_description: |-
+    Miniaplikácia '%{widget_name}' prestala reagovať príliš veľakrát.
+
+    Môžete skúsiť reštartovať aplikáciu.
+  failed_title: Chyba miniaplikácie
+widget_permissions:
+  perm_open_file: otvorené súbory
+  perm_run: spúšťať programy
+  request_description: |-
+    Miniaplikácia '%{widget_name}' požaduje povolenie pre %{command}.
+
+    Chcete to povoliť?
+  request_title: Žiadosť o povolenie miniaplikácie
+
+setup:
+  app:
+    name: "NAI OS  ·  SETUP CENTER"
+  buttons:
+    install: Nainštalovať
+    repair: Opraviť
+    launch: Spustiť
+    quit: Ukončiť
+    retry: Skúsiť znova
+    close: Zavrieť
+    show_details: Zobraziť podrobnosti
+    setup_details: Podrobnosti inštalácie
+    copy_error: Kopírovať chybu
+    copied: Skopírované
+    open_logs: Otvoriť protokoly
+  welcome:
+    title: Vitajte v NAI OS
+    phrase: Prémiové miesto. Prineste si vlastný PC.
+  ready:
+    phrase: Business class. Bez letenky.
+    headline: KOMPLETNÝ ZÁŽITOK
+    attention_optional: Voliteľné komponenty vyžadujú pozornosť. Povinné komponenty sú pripravené.
+    attention_component: "{0} vyžaduje pozornosť. Povinné komponenty sú pripravené."
+  error:
+    title: Inštalácia potrebuje ďalší pokus
+    verify: Overenie našlo komponenty, ktoré vyžadujú pozornosť.
+    unverified: Stav povinných komponentov sa nepodarilo overiť.
+    incomplete: Inštalácia nebola dokončená. Skúste to znova.
+    copied_notice: Chyba bola skopírovaná do schránky.
+    needs_attention_single: "{0} vyžaduje pozornosť."
+    needs_attention_multiple: "{0} vyžadujú pozornosť."
+    open_details_hint: Otvorte podrobnosti pre úplnú chybu a cestu k protokolom.
+  stage:
+    checking: Kontrolujem váš počítač
+    planning: Zostavujem nový plán inštalácie…
+    verifying: Overujem nainštalované komponenty…
+    installing: Inštalujem váš zážitok
+    starting: Spúšťam NAI OS…
+    lighting: Rozsvecujem váš desktop…
+    preparing: Pripravujem váš zážitok
+    authorizing: Jedno potvrdenie vo Windows
+    provisioning: Dokončujem váš zážitok
+    preparing_launch: Pripravujem spustenie…
+    recovering: Obnovujem vašu inštaláciu
+  state:
+    installed: Nainštalované
+    preparing: Príprava
+    verifying: Overovanie
+    installing: Inštalácia
+    recovering: Obnovovanie
+    needs_attention: Vyžaduje pozornosť
+    blocked: Blokované
+    queued: V rade
+  activity:
+    ready: Pripravené, kedykoľvek budete chcieť.
+    installed: Všetko je už nainštalované.
+    blocked: "{0} komponentov vyžaduje pozornosť pred inštaláciou."
+    looking_at_machine: Prezerám váš počítač
+    working_details: Spracovávam podrobnosti
+    needs_attention_details: "{0}  ·  Vyžaduje pozornosť · otvorte podrobnosti"
+  alliance:
+    title: Vyberte si spojenca
+    establishing: NAVAZUJEM KOMUNIKÁCIU...
+    established: SPOJENIE NAVIAZANÉ.
+    offline: SPOJENIE OFFLINE. NOVÉ MOŽNOSTI VÝSTAVBY.
+  details:
+    plan: PLÁN
+    error: CHYBA
+    components: KOMPONENTY
+    activity: AKTIVITA
+    source: Zdroj
+    manifest: Manifest
+    run: Beh
+    state: Stav
+    worker: Worker
+    plan_label: Plán
+    verify: Overenie
+    disk: Disk
+    not_run_yet: Zatiaľ nespustené
+    no_plan_yet: Zatiaľ žiadny plán
+  disk:
+    free: "{0} voľných"
+    needs: "Vyžaduje {0}, k dispozícii {1} na {2}."
+    install_drive: inštalačnom disku
+    unavailable: Voľné miesto nie je k dispozícii
+  components:
+    sovereign-certificates: Nadviazanie dôvery
+    vcredist-2015-2022-x64: Visual C++ 2015-2022 Redistributable (x64)
+    webview2-evergreen: Microsoft Edge WebView2 Runtime
+    python-3.13: Python 3.13 (x64)
+    powershell: PowerShell 7
+    nai-os: NAI OS
+    nai-files: NAI Files
+    nai-lattice: NAI Lattice
+    lusi-host: LUSI Host
+    lusi-runtime-addon: LUSI Runtime Addon Pack
+    beehive: Beehive OSS
+    lfm2.5-350m-qad-q4_0: LiquidAI LFM 2.5 350M
+    chatgpt-desktop: ChatGPT
+    codex-cli: Codex CLI
+    claude-desktop: Claude
+    claude-code: Claude Code CLI
+    qwen-code-desktop: Qwen Code Desktop
+    qwen-code-cli: Qwen Code CLI
+    google-antigravity: Antigravity 2.0 Desktop
+    google-antigravity-cli: Antigravity CLI

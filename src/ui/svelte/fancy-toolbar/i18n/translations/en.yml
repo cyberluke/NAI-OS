@@ -1,0 +1,157 @@
+battery:
+  remaining: '{{0}}% Remaining'
+  smart_charge: Smart Charge
+bluetooth:
+  available: Available Devices (Not Paired)
+  cancel: Cancel
+  connected: Connected Devices
+  forget: Forget
+  lowenergy: Low Energy
+  more: More Bluetooth Settings
+  not_found: No Bluetooth devices found
+  pair: Pair
+  paired: Saved Devices
+  placeholder:
+    passphrase: Passphrase, Code or PIN
+  scanning: Scanning for devices
+context_menu:
+  add_custom_text: Add custom text item
+  modules: Modules
+  remove: Remove Module
+  reorder_disable: Lock toolbar
+  reorder_enable: Unlock toolbar
+  restore: Restore to Default
+  settings: Settings
+  task_manager: Task Manager
+media:
+  default_multimedia_volume: Multimedia Volume
+  device:
+    channel:
+      system: System sounds
+    comunications: Communications
+    missing: Missing Device
+    mixer: Volume Mixer
+    multimedia: Multimedia
+    settings: More Device Settings
+    volume: Device Volume
+  input_devices: Input devices
+  output_devices: Output devices
+  players: Media Players
+notifications:
+  clear: Clear all
+  empty: No notifications
+  settings: More Notifications Settings
+  title: Notifications
+placeholder:
+  bluetooth_devices: Bluetooth & Devices
+  ethernet_connected: Internet access
+  ethernet_disconnected: No internet access
+  notifications: Notifications
+  settings: Quick Settings
+  volume: Volume
+plugged: Plugged
+settings:
+  app_settings: App Settings
+  brightness: Brightness
+  power: Power
+  restart: Restart
+  title: Settings
+show_desktop: Show Desktop
+
+agentic_queue:
+  title: AI Install Queue
+  phases:
+    Queued: Queued
+    Downloading: Downloading
+    Installing: Installing
+    WaitingForUser: Finish the installer wizard
+    Processing: Processing
+    Scripting: Scripting
+    Initializing: Initializing
+    Verifying: Verifying
+    Done: Done
+    Failed: Failed
+    Cancelled: Cancelled
+  cancel: Cancel
+  retry: Retry
+  open: Open Enhancer
+  active: "{count} active"
+
+lattice:
+  tooltip: NAI Lattice — open dashboard
+  offline: NAI Lattice host offline; hardware uses the native sampler
+  stale: last measured snapshot is stale
+  collapse: Fold Lattice widgets
+  expand: Unfold Lattice widgets
+  open_dashboard: Open Lattice Dashboard
+  open_lusi_studio: Open LUSI Studio
+  open_lusi_dashboard: Open LUSI in Lattice
+  toggle_density: Switch Compact / Full View
+  ticker_all: "Ticker: Show All"
+  ticker_rotate: "Ticker: Rotate"
+  ticker_static: "Ticker: Static"
+  refresh: Refresh Status
+  configure_widgets: Configure Toolbar Widgets
+
+predictor:
+  tooltip: Focus predictor — open inspector
+  empty: No focus prediction yet
+  open_inspector: Open Predictor Inspector
+
+theselfie:
+  title: The Selfie!
+  rec: REC
+  capture_rect: Capture Region
+  take_selfie: Take Selfie! Kakakaka!
+  save_viral: Save Viral Moment
+  toggle_viral: Start Rolling Buffer
+  stop_viral: Stop Rolling Buffer
+  controller: Macro Keyboard
+  open_last: Open Last Capture
+  open_app: Open The Selfie! & History
+  start_tray: Start Background Tray
+
+toolbar_menus:
+  open_launcher: Open NAI Launcher & Apps
+  open_store: Open AI & Agentic Store
+  open_settings: Open NAI OS Settings
+  open_module: Open
+  open_keyboard: Switch Keyboard Layout
+  win_keyboard_settings: Keyboard & Language Settings
+  open_network: Open Network
+  win_network_settings: Network & Internet Settings
+  open_bluetooth: Open Bluetooth
+  win_bluetooth_settings: Bluetooth & Devices Settings
+  open_media: Open Volume Mixer
+  win_sound_settings: Sound Settings
+  open_notifications: Open Notifications
+  clear_notifications: Clear All Notifications
+  win_notification_settings: Notification Settings
+  open_calendar: Open Calendar
+  win_datetime_settings: Date & Time Settings
+  open_quick_settings: Open Quick Controls
+  win_settings: Windows Settings
+  open_power: Open Power Menu
+  win_power_settings: Power & Sleep Settings
+  open_user_menu: Open Account Menu
+
+updates:
+  open_manager: Open Transfer Manager
+  up_to_date: All up to date
+  checking: Checking for updates…
+  updating_item: "{{0}} · {{1}}%"
+  finishing: Finishing update…
+  restarting_in: "Finishing in {{0}}s"
+  paused: Paused
+  paused_until_restart: Paused until restart
+  just_updated: Updated
+  later: Later
+  resume: Resume
+  pause_1h: Pause for 1 hour
+  pause_4h: Pause for 4 hours
+  pause_restart: Pause until restart
+  resume_now: Resume updates
+  check_now: Check for updates
+  clear_recent: Clear recent
+  smart_delta: "Smart delta saved {{0}} MB"
+  install_failed: "{{0}} couldn't finish — click to retry"

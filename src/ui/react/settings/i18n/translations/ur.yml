@@ -1,0 +1,703 @@
+action:
+  confirm: کیا آپ کو یقین ہے؟
+  confirm_body: اس عمل کو ختم نہیں کیا جاسکتا۔
+apps_configurations:
+  app:
+    bindings: بائنڈنگ (نوٹ دونوں اختیارات کی ضرورت ہے)
+    category: قسم
+    category_placeholder: کوئی نہیں
+    monitor: مانیٹر
+    monitor_placeholder: کوئی نہیں
+    name: نام
+    ok_create: بنانا
+    ok_edit: اپ ڈیٹ
+    ok_readonly: نئے کے طور پر ترمیم کریں
+    options:
+      NoInteractive: کوئی انٹرایکٹو نہیں
+      VdPinned: تمام ورک اسپیس میں دکھائیں
+      WmFloat: TWM - تیرنا شروع کریں
+      WmForce: TWM - فورس کا انتظام کریں
+      WmUnmanage: TWM - غیر منظم
+    options_label: اضافی اختیارات
+    title_create: '{{نام}} بنانا'
+    title_edit: ترمیم {{نام}}
+    title_readonly: '{{نام}} دیکھ رہا ہے'
+    weg_options_label: گودی/ٹاسک بار کے اختیارات
+    wm_options_label: ونڈو مینیجر کے اختیارات
+    workspace: ورک اسپیس
+    workspace_placeholder: کوئی نہیں
+  bundled_msg: >-
+    یہ بنڈل تشکیلات قابل تدوین نہیں ہیں اور آپ کو حسب ضرورت کے بغیر بہترین تجربہ
+    فراہم کرنے کے لئے ڈیزائن کی گئی ہیں۔ وہ خود بخود آپ کے لئے سب سے عام ایپلی
+    کیشنز کو تشکیل دیتے ہیں۔
+  bundled_title: ایپ کنفیگ سیلن کے ساتھ بنڈل
+  confirm_delete: کیا آپ واقعی اس ترتیب کو حذف کرنا چاہتے ہیں؟
+  confirm_delete_title: حذف کرنے کی تصدیق کریں
+  delete: حذف کریں
+  export: برآمد
+  export_full: درخواست کے ذریعہ ترتیبات برآمد کریں
+  extra_info: >-
+    NAI OS فی ایپ صرف ایک شناخت کنندہ کا استعمال کرتا ہے (پہلا میچ ملا) لہذا
+    ترتیب کس طرح مخصوص کی گئی ہے اہم ہے، تازہ ترین شامل کو ترجیح دی جائے گی،
+    کیونکہ نوٹ کریں کہ جدول کو ڈیفالٹ سے تازہ ترین سے پرانے تک ترتیب دیا جاتا
+    ہے۔
+  identifier:
+    add_block: بلاک شامل کریں
+    and: اور
+    id: شناخت کنندہ
+    kind: بذریعہ شناخت کریں
+    matching_strategy: مماثل حکمت عملی
+    matching_strategy_option:
+      contains: پر مشتمل ہے۔
+      ends_with: کے ساتھ ختم ہوتا ہے۔
+      equals: برابر ہے۔
+      regex: باقاعدہ اظہار
+      starts_with: سے شروع ہوتا ہے۔
+    negation: نفی مماثل
+    or: یا
+    remove: بلاک کو حذف کریں
+    type:
+      class: کلاس
+      exe: Exe
+      path: راستہ
+      title: عنوان
+  import: درآمد
+  import_full: درخواست کے ذریعہ ترتیبات درآمد کریں
+  new: نئی
+  search: تلاش
+  swap: تبادلہ
+cancel: منسوخ کریں
+close: بند کریں
+delete: حذف کریں
+devtools:
+  app_folders: ایپ فولڈرز
+  color_palette: کلر پیلیٹ
+  color_palette_note: >-
+    یہ رنگ خود بخود لائٹ/ڈارک موڈ میں ڈھل جاتے ہیں — ہر شیڈ موجودہ پس منظر کے
+    برعکس ہے، ایک مقررہ قدر نہیں۔ خودکار تھیم سپورٹ حاصل کرنے کے لیے ہارڈ کوڈ
+    والے رنگوں کے بجائے ان کا استعمال کریں۔
+  custom_config_file: کسٹم کنفیگ فائل لوڈ کریں
+  data_folder: ڈیٹا فولڈر
+  enable: ڈویلپر ٹولز کو فعال کریں
+  enable_description: >-
+    NAI OS انٹرنلز کا معائنہ اور ڈیبگ کرنے کے لیے جدید ٹولز کو غیر مقفل کرتا
+    ہے۔ باقاعدہ استعمال کے لیے نہیں ہے۔
+  icons: کیشڈ آئیکنز
+  install_folder: انسٹالیشن فولڈر
+  load: لوڈ
+  settings_file: سیٹنگ فاعل
+  shared_components: SLU معیاری اجزاء
+  simulate_dialog:
+    label: ڈائیلاگ کی تقلید کریں۔
+    trigger: محرک
+  simulate_perm:
+    label: ویجیٹ کی اجازت کی درخواست کی تقلید کریں۔
+    result_allowed: ✓ اجازت دی گئی۔
+    result_denied: ✗ اجازت مسترد کر دی گئی۔
+    trigger: نقل کرنا
+    widget_id_placeholder: '@author/widget-name'
+  tools: اوزار
+  unlock_shortcuts: صرف پڑھنے کے لیے شارٹ کٹس کو غیر مقفل کریں۔
+  unlock_shortcuts_description: >-
+    شارٹ کٹس میں ترمیم کی اجازت دیں جو عام طور پر صرف پڑھنے کے لیے ہوتے ہیں
+    (جیسے سسٹم اوور رائیڈز)۔
+  unstable_optimizations: غیر مستحکم اصلاح
+  unstable_optimizations_description: >-
+    تجرباتی Chromium جھنڈوں کو فعال کریں جو RAM کے استعمال کو کم کرتے ہیں۔ 
+
+    انتباہ: اگر کوئی ویجیٹ کریش ہو جاتا ہے تو ایک ہی لوڈر کو شیئر کرنے والے تمام
+    ویجٹ ایک ساتھ کریش ہو جائیں گے۔
+  widgets_debug:
+    actions: اعمال
+    empty: کوئی ویجٹ لوڈ نہیں ہوا۔ ریفریش پر کلک کریں۔
+    instance_id: مثال کی شناخت
+    monitor_id: مانیٹر ID
+    open_devtools: ڈیو ٹولز
+    refresh: ریفریش کریں۔
+    status: حیثیت
+    tab: وجیٹس
+    widget_id: ویجیٹ ID
+discord_banner:
+  message: >-
+    دوسرے NAI OS صارفین کے ساتھ جڑیں، مدد حاصل کریں، تھیمز کا اشتراک کریں،
+    اور تازہ ترین خبروں سے باخبر رہیں۔
+  title: ہماری کمیونٹی میں شامل ہوں۔
+extras:
+  backup_group: کلاؤڈ بیک اپ
+  backup_last_sync: آخری مطابقت پذیری۔
+  backup_never_synced: کبھی مطابقت پذیر نہیں ہوا۔
+  backup_sync: کلاؤڈ کے ساتھ مطابقت پذیری کی ترتیبات
+  backup_sync_description: خودکار طور پر بیک اپ لیں اور کلاؤڈ کے ذریعے اپنی ترتیبات کو بحال کریں۔
+  clear_icons: صاف نظام شبیہیں کیشے
+  clear_icons_tooltip: دوبارہ شروع کرنے کے لئے تمام ویجٹوں پر مکمل اثر ڈالنے کی ضرورت ہوسکتی ہے
+  discord_rpc: امیر کی موجودگی کو مسترد کریں۔
+  discord_rpc_description: ہر ایک کو دکھائیں جس کا آپ کا انداز ہے!
+  exit: چھوڑ دیں/باہر نکلیں
+  relaunch: دوبارہ لانچ
+  streaming_mode: اسٹریمنگ موڈ
+  streaming_mode_description: >-
+    ریکارڈنگ یا اسکرین شاٹس کے دوران رازداری کی حفاظت کے لیے حساس معلومات (جیسے
+    ای میلز) کو پلیس ہولڈرز سے بدل دیتا ہے۔
+  version: ورژن
+  version_fixed: >-
+    ایپلی کیشن اور ویب ویو 2 رن ٹائم ورژن طے شدہ ہیں۔ اس کا مطلب یہ ہے کہ ایپلی
+    کیشن کو اپ ڈیٹس موصول نہیں ہوں گے اور ویب ویو 2 رن ٹائم کو ونڈوز کی تازہ
+    کاریوں کے ساتھ خود بخود اپ ڈیٹ نہیں کیا جائے گا۔
+general:
+  accent_color: رنگ
+  date_format: تاریخ کی شکل
+  date_format_how_to: تاریخ کی شکل کیسے لکھیں؟
+  hardware_acceleration: ہارڈ ویئر ایکسلریشن
+  hardware_acceleration_description: >-
+    ہارڈویئر ایکسلریشن کو غیر فعال کرنے سے میموری کا استعمال کم ہو جائے گا۔ اگر
+    آپ بھاری اینیمیشنز استعمال نہیں کر رہے ہیں تو اسے غیر فعال کرنا محفوظ ہے،
+    حالانکہ انفرادی ویجٹ اس ترتیب سے قطع نظر GPU کے استعمال پر مجبور کر سکتے
+    ہیں۔
+  icon_pack:
+    available: دستیاب آئیکن پیک
+    selected: ایکٹو آئیکن پیک
+  language: زبان
+  monday: پیر
+  performance_mode:
+    label: اصلاح
+    on_battery: بیٹری پر
+    on_energy_saver: انرجی سیور پر
+    options:
+      disabled: غیر فعال
+      extreme: انتہائی
+      minimal: کم سے کم
+    plugged: پلگ ان یا چارجنگ
+  polling_interval: سسٹم پولنگ وقفہ
+  polling_interval_description: >-
+    سیلین UI کتنی بار (سیکنڈوں میں) سسٹم کے وسائل جیسے CPU، RAM، نیٹ ورک، اور
+    ڈسک کی سرگرمی کو چیک کرتا ہے۔ ایک چھوٹی تعداد کا مطلب ہے زیادہ بار بار اپ
+    ڈیٹس، لیکن وسائل کا تھوڑا سا زیادہ استعمال۔
+  saturday: ہفتہ
+  start_of_week: ہفتے کا آغاز
+  startup: اسٹارٹ اپ پر چلائیں؟
+  sunday: اتوار
+  suspend_on_game_mode: گیم موڈ پر وجیٹس کو معطل کریں۔
+  suspend_on_game_mode_description: >-
+    جب Windows گیم موڈ فعال ہوتا ہے تو، تمام ویجیٹ ویب ویوز کو مفت CPU اور گیم
+    کے لیے میموری کے لیے تباہ کر دیا جاتا ہے۔ گیم موڈ ختم ہونے پر وجیٹس خود بخود
+    بحال ہو جاتے ہیں۔
+  theme:
+    available: دستیاب تھیمز
+    selected: ایکٹو تھیمز
+global: عالمی
+header:
+  labels:
+    config: تشکیلات
+    developer: ڈویلپرز کے لئے
+    extras: ایکسٹرا
+    general: جنرل
+    home: گھر
+    iconpack: آئیکن پیک
+    monitors: مانیٹر
+    plugin: پلگ ان
+    resources: وسائل
+    session: اکاؤنٹ
+    shortcuts: شارٹ کٹ
+    soundpack: ساؤنڈ پیک
+    specific_apps: درخواست کے ذریعہ ترتیبات
+    theme: موضوعات
+    virtual_desk: ورچوئل ڈیسک ٹاپس
+    wallpaper: وال پیپر
+    widget: ویجٹ
+home:
+  new_resources: نئے وسائل
+inherit: وراثت
+inProgress: کام جاری ہے...
+insert: داخل کریں
+join_us: ہمارے ساتھ شامل ہوں!
+loading: لوڈنگ ...
+miscellaneous: متفرق
+monitors_configurations:
+  label: مانیٹر {{انڈیکس}}
+more: زیادہ
+'no': نہیں
+open: کھلا
+quit: چھوڑ دیں
+remove: ہٹا دیں
+reset_all_to_default: سب کو پہلے سے طے شدہ اقدار پر دوبارہ ترتیب دیں
+reset_configurations: کنفیگریشنز کو ری سیٹ کریں۔
+reset_to_default: ڈیفالٹ ویلیو پر دوبارہ سیٹ کریں
+resources:
+  affected_widgets: متاثرہ وجیٹس
+  app_outdated: >-
+    اس وسیلہ کے لئے مناسب طریقے سے کام کرنے کے لئے سیلین UI کا ایک نیا ورژن
+    درکار ہے۔
+  coming_soon: جلد آرہا ہے۔
+  corrupted_wallpaper: تھمب نیل نکالنے میں ناکام - خراب یا غیر تعاون یافتہ ویڈیو فارمیٹ
+  delete: وسائل کو حذف کریں
+  discover: مزید وسائل دریافت کریں
+  has_update: ایک تازہ کاری دستیاب ہے
+  high_impact: کارکردگی پر زیادہ اثر
+  import_wallpapers: مقامی وال پیپر درآمد کریں
+  included_plugins: شامل پلگ انز
+  modified: تبدیل شدہ
+  open_folder: اوپن ریسورس فولڈر
+  outdated: >-
+    یہ وسیلہ سیلین UI کے پرانے ورژن کے لئے ڈیزائن کیا گیا تھا اور ہوسکتا ہے کہ
+    وہ صحیح طریقے سے کام نہ کرے۔
+  see_on_website: ویب سائٹ پر دیکھیں
+  update_now: اپڈیٹ کریں۔
+  updates_available: اپ ڈیٹس دستیاب ہیں۔
+  updates_available_description: درج ذیل وسائل میں اپ ڈیٹس دستیاب ہیں۔
+review_request:
+  not_now: اب نہیں
+  sure: یقینا!
+  title: سیلین UI سے لطف اندوز ہو رہے ہو؟
+save: محفوظ کریں
+save_and_restart: محفوظ کریں اور دوبارہ شروع کریں
+search: تلاش کریں۔
+see_more: مزید دیکھیں
+session:
+  logout: سائن آؤٹ کریں۔
+  plan: منصوبہ
+  sign_in: سائن ان کریں۔
+  sign_in_hint: آپ کا براؤزر کھل جائے گا تاکہ آپ محفوظ طریقے سے سائن ان کر سکیں۔
+  upgrade_to: میں اپ گریڈ کریں۔
+shortcuts:
+  disabled_tooltip: ویجیٹ اور اس کے شارٹ کٹس غیر فعال ہیں۔
+  duplicate_error: متضاد شارٹ کٹس کا پتہ چلا
+  duplicate_error_hint: >-
+    کچھ شارٹ کٹ متعدد کارروائیوں کے لیے تفویض کیے گئے ہیں۔ متضاد ویجٹ میں سے ایک
+    کو غیر فعال کریں یا حل کرنے کے لیے ڈپلیکیٹ کلید بائنڈنگ کو دوبارہ تفویض
+    کریں۔
+  enable: بلٹ ان شارٹ کٹ سسٹم کو فعال کریں
+  enable_tooltip: >-
+    اگر آپ سیلین UI کلائنٹ کا استعمال کرتے ہوئے اپنے شارٹ کٹ سسٹم کو نافذ کریں
+    گے تو غیر فعال کریں
+  labels:
+    create_new_workspace: نیا ورک اسپیس بنائیں
+    create_new_workspace_row: نئی ورک اسپیس قطار بنائیں
+    destroy_current_workspace: موجودہ ورک اسپیس کو ختم کریں
+    misc_force_quit: فورس چھوڑ دیں
+    misc_force_restart: زبردستی دوبارہ شروع کریں
+    move_to_workspace: ورک اسپیس {{0}} میں منتقل کریں
+    pause_toggle: شارٹ کٹس کو موقوف/دوبارہ شروع کریں۔
+    send_to_next_workspace: ونڈو کو نیکسٹ ورک اسپیس پر بھیجیں۔
+    send_to_previous_workspace: ونڈو کو پچھلے ورک اسپیس پر بھیجیں۔
+    send_to_workspace: ورک اسپیس کو بھیجیں {{0}}
+    send_to_workspace_down: ونڈو کو نیچے ورک اسپیس پر بھیجیں۔
+    send_to_workspace_up: ونڈو کو اوپر والے ورک اسپیس پر بھیجیں۔
+    switch_to_next_workspace: اگلی ورک اسپیس پر سوئچ کریں
+    switch_to_previous_workspace: پچھلے ورک اسپیس پر سوئچ کریں
+    switch_to_workspace_down: ذیل میں ورک اسپیس پر سوئچ کریں۔
+    switch_to_workspace_up: اوپر ورک اسپیس پر سوئچ کریں۔
+    switch_workspace: ورک اسپیس {{0}} پر سوئچ کریں
+  readonly_tooltip: یہ صرف ایک پڑھنے والا شارٹ کٹ ہے
+  reset: ڈیفالٹس کو دوبارہ ترتیب دیں
+sides:
+  bottom: نیچے
+  left: بائیں
+  right: دائیں
+  top: اوپر
+toolbar:
+  auto_hide: آٹو چھپائیں
+  auto_hide_touch_disabled: ٹچ اسکرین آلات پر آٹو چھپائیں دستیاب نہیں ہے۔
+  delay_to_hide: چھپانے میں تاخیر
+  delay_to_show: دکھانے میں تاخیر
+  dock_side: پوزیشن
+  enable: فینسی ٹول بار کو فعال کریں
+  hide_mode:
+    always: ہمیشہ
+    never: کبھی نہیں
+    on_overlap: اوورلیپ پر
+  item_size: آئٹم کا سائز
+  label: ٹول بار
+  margin: مارجن سائز
+  padding: پیڈنگ سائز
+  placeholder: {}
+update:
+  available: تازہ کاری دستیاب!
+  channel: چینل کو اپ ڈیٹ کریں
+  downloading: ڈاؤن لوڈ کرنا ...
+wall:
+  blur: دھندلا
+  cancel: منسوخ کریں
+  close: بند کریں
+  collection_name: جمع کرنے کا نام
+  collections: مجموعے
+  contrast: اس کے برعکس
+  corrupted_wallpapers_message: 'خراب وال پیپرز ، ان کو حذف کرنے پر غور کریں:'
+  coverage_pause_threshold: توقف کی حد (ونڈو کوریج)
+  create: تخلیق کریں
+  create_collection: مجموعہ بنائیں
+  default_collection: پہلے سے طے شدہ وال پیپر یا مجموعہ
+  default_collection_description: >-
+    ان تمام مانیٹروں اور ورک اسپیس پر لاگو ہوتا ہے جن میں کوئی مخصوص اوور رائڈ
+    سیٹ نہیں ہوتا ہے۔
+  delete_collection: مجموعہ حذف کریں
+  edit_collection: مجموعہ میں ترمیم کریں
+  extend: پرائمری میں توسیع کریں
+  fit:
+    contain: مشتمل
+    cover: کور
+    fill: پُر کریں
+  flipHorizontal: افقی پلٹائیں
+  flipVertical: عمودی پلٹائیں
+  generating_thumbnails: وال پیپر تھمب نیل تیار کرنا
+  hours: گھنٹے
+  interval: ہر ایک وال پیپر کو تبدیل کریں
+  minutes: منٹ
+  monitor_collection: مانیٹر کلیکشن
+  multimonitor_behaviour: کثیر الجہتی سلوک
+  muted: خاموش ویڈیو آڈیو
+  no_background: اس کے بجائے تھیم کے پس منظر کا استعمال کرتے ہوئے ، خالی سلائیڈ شو۔
+  no_collections: ابھی تک کوئی مجموعہ پیدا نہیں ہوا۔ ایک بنانے کے لئے + بٹن پر کلک کریں۔
+  objectFit: پس منظر فٹ
+  objectPosition: پس منظر کی پوزیشن
+  overlayColor: اوورلے رنگ
+  overlayMixBlendMode: اوورلے مکس مرکب موڈ
+  per_monitor: فی مانیٹر
+  per_monitor_config: فی مانیٹر کنفیگریشن
+  playback: پلے بیک کی رفتار
+  position:
+    bottom: نیچے
+    center: مرکز
+    left: بائیں
+    right: دائیں
+    top: اوپر
+  processing_video: پروسیسنگ ویڈیو
+  random: سلائیڈ شو کو بے ترتیب بنائیں
+  saturation: سنترپتی
+  seconds: سیکنڈ
+  select_collection: مجموعہ منتخب کریں
+  thumbnail_generation_complete: تھمب نیل جنریشن مکمل
+  thumbnail_generation_finished: تھمب نیل جنریشن نے کامیابی کے ساتھ ختم کیا ہے
+  use_accent_color: وال پیپر کے لہجے کا رنگ استعمال کریں۔
+  wallpaper_collection: وال پیپر مجموعہ
+  wallpaper_settings: وال پیپر کی ترتیبات
+  wallpapers: وال پیپرز
+  wallpapers_and_collections: وال پیپرز اور کلیکشنز
+  withOverlay: اوورلے کے ساتھ
+  workspace_collections: ورک اسپیس کلیکشن
+weg:
+  auto_hide: خود بخود چھپ جانا
+  auto_hide_touch_disabled: ٹچ اسکرین آلات پر آٹو چھپائیں دستیاب نہیں ہے۔
+  delay_to_hide: چھپانے میں تاخیر
+  delay_to_show: دکھانے میں تاخیر
+  dock_side: پوزیشن
+  filtering: آئٹم فلٹرنگ
+  gap: گیپ
+  hide_mode:
+    always: ہمیشہ
+    never: کبھی نہیں
+    on_overlap: اوورلیپ پر
+  import_error: ٹاسک بار آئٹمز درآمد کرنے میں ناکام
+  import_from_taskbar:
+    button: ونڈوز ٹاسک بار سے درآمد کریں۔
+    label: پن کی ہوئی اشیاء درآمد کریں۔
+  import_no_items: ونڈوز ٹاسک بار میں کوئی پن شدہ آئٹم نہیں ملا
+  import_success: ونڈوز ٹاسک بار سے کامیابی کے ساتھ {{count}} آئٹمز درآمد کی گئیں۔
+  items:
+    gap: اشیاء کے درمیان جگہ
+    label: اشیاء
+    middle_click_action:
+      close_app: ایپ بند کریں۔
+      label: مڈل کلک ایکشن
+      open_new_instance: نئی مثال کھولیں۔
+    pinned_visibility:
+      always: ہمیشہ
+      label: پن کی ہوئی اشیاء کی مرئیت
+      when_primary: جب مانیٹر پرائمری ہو۔
+    show_instance_counter: کھلی ونڈوز کاؤنٹر دکھائیں
+    show_window_title: کھلی ونڈو ٹائٹل دکھائیں (صرف افقی)
+    size: آئٹم کا سائز
+    split_windows: اسپلٹ ونڈوز (ایک آئٹم فی ونڈو)
+    temporal_visibility:
+      all: تمام
+      label: ان پن کردہ آئٹمز کی مرئیت
+      on_monitor: مانیٹر پر
+  label: ٹاسک بار
+  margin: مارجن
+  mode:
+    full_width: پوری سکرین کی چوڑائی
+    min_content: جتنا چھوٹا ہو سکتا ہے۔
+  padding: بھرتی
+  show_end_task: ٹاسک بار میں اختتامی کام دکھائیں
+  width: چوڑائی
+  predictiveDock:
+    browser_title_change_features: براؤزر ٹیبز کی بھی پیش گوئی کریں۔
+    browser_title_change_features_desc: >-
+      فعال براؤزر ٹیب ٹائٹل کو بطور پیشن گوئی ہدف (Chrome/Firefox/Edge) استعمال
+      کرتا ہے۔ بطور ڈیفالٹ آف: براؤزر کے ٹیب کے عنوان ہر ٹیب سوئچ پر تبدیل ہوتے
+      ہیں، لہذا اس کو فعال کرنے سے ونڈوز کے بجائے ٹیبز کی پیش گوئی کی جاتی ہے، جو
+      بہتر لیکن شور والے میٹرکس دیتا ہے۔ ونڈو لیول کی پیشن گوئی آن ہونے کی ضرورت
+      ہے۔
+    clipboard_change_feature: کلپ بورڈ تبدیل کرنے کی خصوصیت
+    clipboard_change_feature_desc: >-
+      پیشین گوئی کے اشارے کے طور پر "کلپ بورڈ تبدیل شدہ" سگنل شامل کرتا ہے۔ صرف
+      حقیقت یہ ہے کہ کلپ بورڈ کو تبدیل کیا گیا ہے - اس کے مواد کو کبھی پڑھا یا
+      ذخیرہ نہیں کیا جاتا ہے۔
+    debug_overlay: ڈیبگ اوورلے
+    debug_overlay_desc: >-
+      سرفہرست پیشین گوئیاں اور ان کے اسکور دکھاتا ہوا ایک اوورلے بناتا ہے تاکہ آپ
+      اس بات کا معائنہ کر سکیں کہ پیشن گوئی کرنے والا کیا کر رہا ہے۔
+    enabled: پیشین گوئی گودی کو فعال کریں۔
+    enabled_desc: >-
+      فوکس کلیکٹر چلاتا ہے اور آپ کی اگلی ونڈو کی پیش گوئی کرتا ہے۔ کوئی بصری اس
+      وقت تک نہیں دکھائے جاتے جب تک کہ پیشن گوئی کرنے والا گرم نہ ہو جائے اور کم
+      از کم ٹرانزیشن تک پہنچ جائے۔
+    keyboard_rate_features: کی بورڈ سرگرمی کی شرح کی خصوصیات
+    keyboard_rate_features_desc: >-
+      پیشن گوئی کے اشارے کے طور پر استعمال کرتا ہے کہ آپ کتنی تیزی سے ٹائپ کرتے
+      ہیں۔ صرف مجموعی شرحیں استعمال کی جاتی ہیں - کلیدی شناخت کبھی حاصل نہیں کی
+      جاتی ہے۔
+    label: پیش گوئی گودی
+    neural_lusi: اعصابی پیشین گوئی (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      نیورل نیکسٹ فوکس اسکورنگ مشترکہ LUSI انجن (Qwen3-Reranker rerank لین،
+      NPU-first) کے کلائنٹ کے طور پر چلتا ہے۔ NAI OS کبھی بھی ماڈلز کو عمل میں لوڈ
+      نہیں کرتا ہے - ماڈلز ایجنٹ NPU کا مالک ہے۔ مقامی گیٹ وے کے چلنے کے بعد LUSI
+      ری رینک سکور کو بنیادی پیشین گوئی میں ملانے کے لیے اوپر "پروموٹ نیورل" کو
+      فعال کریں۔ بصورت دیگر CPU مارکوف بیس لائن پرائمری رہتی ہے۔
+    neural_lusi_status: >-
+      LUSI انجن رینک لین (NPU → GPU → CPU) پر چلتا ہے۔ کوئی علیحدہ ڈیوائس سلیکٹر
+      نہیں: مشترکہ گیٹ وے ڈیوائس روٹنگ کا مالک ہے۔
+    min_transitions_for_visuals: بصری سے پہلے کم از کم ٹرانزیشن
+    min_transitions_for_visuals_desc: >-
+      پیش گوئی کرنے والے کو مرئی پیشین گوئیاں دکھانا شروع کرنے سے پہلے کتنی توجہ
+      کی تبدیلیوں کا مشاہدہ کرنے کی ضرورت ہے۔ اعلی اقدار اسے زیادہ قدامت پسند
+      بناتی ہیں۔
+    neural_primary: اعصابی کو فروغ دیں (LUSI NPU استعمال کریں)
+    neural_primary_desc: >-
+      LUSI انجن کے (NPU رینک) اگلے ہدف کے اسکور کو بنیادی پیشین گوئی میں ملا دیتا
+      ہے۔ جب مقامی گیٹ وے نہیں چل رہا ہے، تو قابل اعتماد CPU مارکوف بیس لائن
+      پرائمری رہتی ہے اور اس کا کوئی اثر نہیں ہوتا ہے۔
+    pointer_features: پوائنٹر کی رفتار کی خصوصیات
+    pointer_features_desc: >-
+      جب آپ ماؤس کو حرکت دیتے ہیں تو پیشین گوئیوں کو بہتر بنانے کے لیے پوائنٹر
+      ٹریکٹری اور فاصلہ سے گودی سگنلز کا استعمال کرتا ہے۔
+    shadow_only: شیڈو موڈ (پیش گوئی، کوئی بصری نہیں)
+    shadow_only_desc: >-
+      بغیر کسی بصری کو دکھائے ڈیٹا اکٹھا کرنے کے لیے پس منظر میں پیشین گوئی چلاتا
+      ہے۔ پیشن گوئی کرنے والے کو خاموشی سے گرم ہونے دینے کے لیے اسے آن کریں۔
+    surface_predicted_window: گودی میں پیشین گوئی شدہ ونڈو دکھائیں۔
+    surface_predicted_window_desc: >-
+      پیشن گوئی شدہ ونڈو کو اس کے گروپ آئیکن کے آگے ایک عارضی کلک کرنے کے قابل چپ
+      کے طور پر سرفیس کرتا ہے (اس پر کلک کرنے سے عین ونڈو پر فوکس ہوتا ہے)۔ مکمل
+      طور پر بصری اشارے کے لیے آف کریں: ایپ آئیکن ہالو / بیرونی چمک اب بھی پیشین
+      گوئی ظاہر کرتی ہے، لیکن گودی میں کوئی اضافی چیز نہیں لگائی جاتی یا فوکس نہیں
+      کیا جاتا۔
+    strength_band_breath: بریتھ بینڈ کم از کم (0-1)
+    strength_band_breath_desc: >-
+      کم از کم نمایاں طاقت جو پہلا (سانس لینے والا) بصری بینڈ تیار کرتی ہے۔ زیریں
+      = گودی کمزور پیشین گوئیوں پر رد عمل ظاہر کرتی ہے۔
+    strength_band_halo: ہیلو بینڈ کم از کم (0-1)
+    strength_band_halo_desc: >-
+      ہالو بینڈ کے لیے کم از کم ہائی لائٹ طاقت۔ سانس بینڈ سے کم از کم اوپر رہنا
+      چاہیے۔
+    strength_band_strong: مضبوط بینڈ کم از کم (0-1)
+    strength_band_strong_desc: >-
+      مضبوط بینڈ کے لیے کم از کم ہائی لائٹ طاقت۔ ہالو بینڈ سے کم از کم اوپر رہنا
+      چاہیے۔
+    strength_band_pulse: پلس بینڈ کم از کم (0-1)
+    strength_band_pulse_desc: >-
+      مضبوط ترین (پلس) بینڈ کے لیے کم از کم ہائی لائٹ طاقت۔ مضبوط بینڈ کم از کم سے
+      اوپر رہنا چاہیے۔
+    activation_threshold: ایکٹیویشن کی حد کو نمایاں کریں (0-1)
+    activation_threshold_desc: >-
+      پیشین گوئی کا اعتماد (0-1، مثال کے طور پر 0.38 = 38%) پیشین گوئی شدہ ونڈو کو
+      نمایاں کرنا شروع کرنے کے لیے درکار ہے۔ جب گودی فوری طور پر رد عمل ظاہر کرتی
+      ہے تو اس کے لیے بار کو بڑھاتا/کم کرتا ہے۔ ہر دوبارہ گنتی پر براہ راست لاگو
+      کیا گیا۔
+    deactivation_threshold: غیر فعال کرنے کی حد کو نمایاں کریں (0-1)
+    deactivation_threshold_desc: >-
+      پیشین گوئی کا اعتماد جس کے نیچے ایک فعال ہائی لائٹ چھوڑی گئی ہے (پہلے سے طے
+      شدہ 0.18)۔ مستحکم ہسٹریسس کے لیے اسے ایکٹیویشن کی حد سے واضح طور پر نیچے
+      رکھیں۔
+    window_level: ونڈو سطح کی پیشن گوئی
+    window_level_desc: >-
+      صرف ایپ کی ہی پیش گوئی کرنے کے بجائے ایپس کے اندر کنکریٹ ونڈوز کی پیش گوئی
+      کرتا ہے۔
+    profiles: پیشن گوئی پروفائلز
+    active_profile: فعال پروفائل
+    active_profile_desc: >-
+      پروفائلز ٹیمپلیٹس ہیں۔ کسی ایک کو منتخب کرنے سے لائیو کنفیگریشن پر اس کی
+      دہلیز، ٹارگٹ گرینولریٹی، ماڈل سلیکشن اور آٹومیٹک فوکس پالیسی لاگو ہوتی ہے۔
+    profile_actions: پروفائلز کا نظم کریں۔
+    profile_edit: پروفائل میں ترمیم کریں۔
+    profile_duplicate: نقل
+    profile_delete: حذف کریں۔
+    profile_delete_confirm: اس حسب ضرورت پروفائل کو حذف کریں؟ فعال پروفائل کو حذف نہیں کیا جا سکتا۔
+    profile_saved: پروفائل محفوظ ہو گیا۔
+    profile_duplicated: پروفائل ڈپلیکیٹ
+    profile_applied: پروفائل لاگو کر دیا گیا۔
+    profile_builtin: >-
+      بلٹ ان پروفائلز صرف پڑھنے کے لیے ہیں۔ اپنی مرضی کے مطابق پروفائل بنانے کے
+      لیے ایک کو ڈپلیکیٹ کریں۔
+    profile_modified_hint: >-
+      پروفائل کے زیر کنٹرول اقدار کو تبدیل کرنا دستی طور پر ایک حسب ضرورت پروفائل
+      بناتا ہے/اپ ڈیٹ کرتا ہے تاکہ آپ کی ترتیب کبھی بھی خاموشی سے اوور رائٹ نہ ہو۔
+    profile_export: برآمد کریں۔
+    profile_import: درآمد کریں۔
+    profile_import_hint: >-
+      ایک اور NAI OS انسٹالیشن سے برآمد کردہ پروفائل بنڈل چسپاں کریں۔ بلٹ ان آئی
+      ڈیز کو مسترد کر دیا گیا ہے۔ اس کے بجائے انہیں حسب ضرورت پروفائلز کے طور پر
+      درآمد کریں۔
+    profile_imported: پروفائلز درآمد کی گئیں۔
+    profile_export_hint: >-
+      اپنے حسب ضرورت پروفائلز کا بیک اپ لینے یا منتقل کرنے کے لیے اس بنڈل کو کاپی
+      کریں۔
+    profile_copy: کاپی
+    profile_reset: فیکٹری ری سیٹ
+    profile_reset_confirm: >-
+      بلٹ ان پروفائلز کو بحال کریں اور بیلنسڈ لاگو کریں؟ حسب ضرورت پروفائلز کو ہٹا
+      دیا جائے گا۔
+    profile_reset_done: پروفائلز کو فیکٹری ڈیفالٹس پر دوبارہ ترتیب دیا گیا ہے۔
+    profile_name: پروفائل کا نام
+    profile_save: محفوظ کریں۔
+    profile_cancel: منسوخ کریں۔
+    target_label: پیشن گوئی کا ہدف
+    browser_tab_granularity: ٹارگٹ گرینولریٹی
+    browser_tab_granularity_desc: >-
+      ایپلیکیشن تمام ونڈوز کو گرا دیتی ہے۔ ونڈو ورک اسپیس اور غیر براؤزر ونڈوز کی
+      پیش گوئی کرتی ہے۔ ٹیب اضافی طور پر فعال براؤزر ٹیب کے مستحکم سائٹ ٹوکن کی
+      پیش گوئی کرتا ہے۔ پرائیویٹ/پوشیدگی ونڈوز کو ہمیشہ خارج کر دیا جاتا ہے۔
+    browser_tab_granularity_app: درخواست
+    browser_tab_granularity_window: ونڈو / ورک اسپیس
+    browser_tab_granularity_tab: براؤزر ٹیب / سائٹ
+    shadow_models: NAI Multi-Hop اور تشخیص
+    shadow_model_enabled: سائے کی تشخیص چلائیں۔
+    shadow_model_enabled_desc: >-
+      پروڈکشن ماڈل سے آزادانہ طور پر ہر منتقلی پر چیلنجر ماڈل کا اندازہ کرتا ہے۔
+      انسپکٹر میں میٹرکس ظاہر ہوتے ہیں۔
+    shadow_model: شیڈو چیلنجر
+    shadow_model_desc: >-
+      NAI Multi-Hop انجن (Multi-Hop-1) کو پروڈکشن پیشن گوئی کے متوازی طور پر
+      چلاتا ہے۔ یہ کبھی بھی خود سے توجہ نہیں بدلتا۔
+    shadow_model_none: کوئی نہیں۔
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + بنیادی خطوط
+    multi_hop_enabled: فعال کریں NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      NAI Multi-Hop انجن (ماڈل Multi-Hop-1، Multi-Hop ملٹی ہاپ انٹینٹ گرافس،
+      arXiv 2603.21653) کو شیڈو اور/یا پرائمری کے طور پر چلاتا ہے۔ بنڈل چوکی بغیر
+      فراہمی کے کام کرتی ہے۔
+    multi_hop_hops: Multi-Hop ہاپس (1-3)
+    multi_hop_hops_desc: >-
+      تخمینہ میں استعمال ہونے والے ملٹی ہاپ سیشن گرافس کی تعداد۔ 3 مکمل Multi-Hop-1
+      فن تعمیر ہے۔ 1 ہاپ ایبلیشن بیس لائن ہے۔
+    multi_hop_eta: سیکھا ETA ہیڈ (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      ٹائم ٹو سوئچ کے لیے Multi-Hop-1 کا الگ سے تربیت یافتہ وقتی ہیڈ استعمال کرتا ہے۔
+      اس کے بغیر کوئی ETA نہیں دکھایا جاتا ہے — کبھی بھی مستقل پلیس ہولڈر نہیں۔
+    multi_hop_device: Multi-Hop عملدرآمد آلہ (LUSI)
+    multi_hop_device_desc: >-
+      CPU عین عمل میں Multi-Hop-1 گراف چلاتا ہے (LUSI لین ابھی تک روٹ نہیں ہوئی ہے)۔
+      NPU/GPU انتخاب کے راستے مشترکہ LUSI/OpenVINO لین کے ذریعے دستیاب ہونے پر؛
+      بصورت دیگر رن ٹائم CPU فال بیک کی وجہ بتاتا ہے۔
+    multi_hop_device_cpu: CPU (دوران عمل زنگ)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: مجرد GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: NAI Multi-Hop (Multi-Hop-1) کو بنیادی ماڈل کے طور پر استعمال کریں۔
+    multi_hop_primary_desc: >-
+      بطور ڈیفالٹ آف۔ انسپکٹر Multi-Hop-1 کو اصلی ڈیٹا پر پچھلی ونڈو/مارکوف بیس لائنز
+      کو شکست دینے کے بعد ہی فعال کریں۔ انشانکن دروازے خود کار طریقے سے توجہ مرکوز
+      کرتے ہیں.
+    multi_hop_tagline: آپ سے تین ہاپس آگے۔ 🐇
+    model_status: ماڈل کی حیثیت
+    model_checkpoint: چوکی
+    model_train: مقامی ماڈل کو ٹرین کریں۔
+    model_promote: چیک پوائنٹ کو فعال کریں۔
+    model_rollback: رول بیک
+    model_training_started: پس منظر میں تربیت شروع ہوئی؛ انسپکٹر میں ترقی ظاہر ہوتی ہے۔
+    model_promoted: چوکی چالو کر دی گئی۔
+    model_rolled_back: پچھلی چوکی بحال کر دی گئی۔
+    training_ready: مقامی PyTorch ٹرینر اور Multi-Hop-آرکیٹیکچر ٹریننگ ٹولز دستیاب ہیں۔
+    training_unavailable: 'ٹریننگ دستیاب نہیں ہے: {{reason}}'
+    offline_metrics: >-
+      آف لائن ری پلے · ٹیسٹ acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd {{walk}}%
+      · n={{n}}
+    calibration_label: انشانکن اور پرہیز
+    abstain_threshold: کم اعتماد سے پرہیز کریں۔
+    abstain_threshold_desc: >-
+      اس خام امکان کے نیچے رن ٹائم کوئی پیشین گوئی نہیں دکھاتا ہے (کوریج میں کمی،
+      پرہیز میں اضافہ)۔ درجہ بندی اب بھی امیدواروں کی مکمل فہرست کا استعمال کرتی
+      ہے۔
+    min_calibration_samples: کم از کم نمونے فی کیلیبریشن بن
+    min_calibration_samples_desc: >-
+      ایک کیلیبریٹڈ امکان صرف اس وقت خارج ہوتا ہے جب اس کے امکانی بن میں بہت سے
+      مشاہدہ شدہ نتائج ہوتے ہیں۔ اس وقت تک خام رینکنگ اسکور کو غیر کیلیبریٹ کے طور
+      پر دکھایا جاتا ہے۔
+    activation_requires_calibration: خودکار فوکس کے لیے انشانکن کی ضرورت ہے۔
+    activation_requires_calibration_desc: >-
+      خودکار فوکس سے انکار کر دیا جاتا ہے جب تک کہ امکانی بِن کیلیبریٹ نہ ہو جائے،
+      یہاں تک کہ جب حد کم ہو جائے۔
+    auto_focus_label: خودکار فوکس کے تحفظات
+    automatic_focus_enabled: خودکار فوکس کی اجازت دیں۔
+    automatic_focus_enabled_desc: >-
+      بطور ڈیفالٹ غیر فعال۔ WM آٹو فوکس موڈ کی بھی ضرورت ہے۔ ٹائپنگ/ڈریگ کرتے وقت،
+      فل سکرین/موڈل/لاک سیاق و سباق کے دوران، کولڈاؤن کے دوران، یا معطل ہونے کے
+      دوران کبھی بھی فائر نہ کریں۔
+    automatic_focus_min_confidence: کم از کم کیلیبریٹڈ اعتماد
+    automatic_focus_min_confidence_desc: >-
+      خودکار توجہ کے لیے کم از کم اس کیلیبریٹڈ اعتماد کی ضرورت ہوتی ہے۔ اسے اونچا
+      رکھیں۔
+    automatic_focus_cooldown_ms: ایکٹیویشن کے درمیان کولڈاؤن (ms)
+    automatic_focus_cooldown_ms_desc: دو پروگرامی فوکس ایکشنز کے درمیان کم از کم وقت۔
+    automatic_focus_max_false_streak: N غلط ایکٹیویشن کے بعد معطل کریں۔
+    automatic_focus_max_false_streak_desc: >-
+      لگاتار ایکٹیویشنز صارف کو فوری طور پر ختم کر دیتی ہیں۔ اس تک پہنچنے سے
+      خودکار فوکس معطل ہو جاتا ہے۔
+    automatic_focus_suspend_ms: معطلی کا دورانیہ (ms)
+    automatic_focus_suspend_ms_desc: جھوٹی لکیر تک پہنچنے کے بعد کتنی دیر تک خودکار فوکس بند رہتا ہے۔
+    prediction_horizon_ms: پیشین گوئی افق (ms)
+    prediction_horizon_ms_desc: >-
+      ٹائم ونڈو کا استعمال انتہائی وزن اور ETA پریزنٹیشن کے لیے کیا جاتا ہے۔
+      مارکوف سوئچ-اندر احتمالات الگ الگ تجرباتی سگنل رہتے ہیں۔
+    legacy_neural_label: میراثی نیورل رینک
+welcome:
+  give_a_review: ایک جائزہ دیں
+  message: >-
+    سیلن UI ونڈوز کے لئے ایک مفت اور اوپن سورس ڈیسک ٹاپ ماحول ہے۔ یہاں آپ کا
+    مکمل کنٹرول ہے کہ آپ کا ڈیسک ٹاپ کس طرح نظر آتا ہے اور برتاؤ کرتا ہے ، جس سے
+    آپ اپنے ورک فلو اور انداز سے ملنے کے لئے ہر تفصیل کو اپنی مرضی کے مطابق
+    بناتے ہیں۔
+  ok: آئیے شروع کریں!
+  review: >-
+    اگر آپ سیلین UI کے استعمال سے لطف اندوز ہوتے ہیں تو ، اسٹور پر جائزہ لینے پر
+    غور کریں - آپ کی رائے منصوبے کو بڑھنے اور بہتر بنانے میں مدد دیتی ہے۔
+  title: سیلین UI میں خوش آمدید!
+widget:
+  default_instance: پہلے سے طے شدہ مثال
+  default_instance_hint: ہمیشہ فعال، روٹ ویجیٹ کی تشکیل کا استعمال کرتا ہے۔
+  enable: اس ویجیٹ کو فعال کریں
+  enable_for_monitor: اس مانیٹر کو قابل بنائیں
+  extra_instances: اضافی مثالیں۔
+  instance: مثال
+  instances: مثال کے طور پر
+wm:
+  animations:
+    duration: حرکت پذیری کا دورانیہ (ایم ایس)
+    ease_function: حرکت پذیری میں آسانی پیدا کرنا
+    enable: ونڈو کے متحرک تصاویر کو فعال کریں
+  author: مصنف
+  auto_stack: ایپ کے زمرے کے لحاظ سے آٹو اسٹیک
+  border:
+    enable: ونڈو کی بارڈر کو فعال کریں
+    offset: بارڈر آفسیٹ
+    width: بارڈر کی چوڑائی
+  description: تفصیل
+  drag_behavior: ڈریگ سلوک
+  drag_behavior_options:
+    sort: ترتیب دیں (گھسیٹتے وقت ونڈوز کو دوبارہ ترتیب دیں)
+    swap: تبادلہ (ڈریگ اینڈ پر ونڈوز تبدیل)
+  floating:
+    height: فلوٹنگ ونڈوز کی اونچائی
+    title: فلوٹنگ ونڈوز سائز
+    width: فلوٹنگ ونڈوز چوڑائی
+  layout: ترتیب
+  resize_delta: ڈیلٹا کا سائز (٪)
+  space_between_containers: کنٹینرز کے درمیان جگہ
+  stack_bar_visibility: اسٹیک بار کی مرئیت
+  stack_bar_visibility_options:
+    always: ہمیشہ
+    as_needed: ضرورت کے مطابق
+  workspace_offset: ورک اسپیس آفسیٹ (مارجن)
+  workspace_padding: ورک اسپیس پیڈنگ
+'yes': ہاں

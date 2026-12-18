@@ -1,0 +1,710 @@
+action:
+  confirm: Int żgur?
+  confirm_body: Din l-azzjoni ma tistax titneħħa.
+apps_configurations:
+  app:
+    bindings: Torbot (innota ż-żewġ għażliet huma meħtieġa)
+    category: Kategorija
+    category_placeholder: Xejn
+    monitor: Tissorvelja
+    monitor_placeholder: Xejn
+    name: Isem
+    ok_create: Oħloq
+    ok_edit: Aġġornament
+    ok_readonly: Editja bħala ġdida
+    options:
+      NoInteractive: Nru Interattiv
+      VdPinned: Uri fl-ispazji tax-xogħol kollha
+      WmFloat: Twm - Ibda f'wiċċ l-ilma
+      WmForce: Twm - Force Manage
+      WmUnmanage: Twm - Unmanage
+    options_label: Għażliet żejda
+    title_create: Ħolqien ta '{{isem}}
+    title_edit: Editjar {{isem}}
+    title_readonly: Wiri {{isem}}
+    weg_options_label: Għażliet tal-baċir / taskbar
+    wm_options_label: Għażliet tal-Maniġer tat-Tieqa
+    workspace: Spazju ta 'xogħol
+    workspace_placeholder: Xejn
+  bundled_msg: >-
+    Dawn il-konfigurazzjonijiet miġbura mhumiex editabbli u huma mfassla biex
+    jipprovdulek l-aħjar esperjenza mingħajr personalizzazzjoni. Huma
+    awtomatikament jikkonfiguraw l-aktar applikazzjonijiet komuni għalik.
+  bundled_title: App konfigurazzjoni miġbura ma 'NAI OS
+  confirm_delete: Int żgur li trid tħassar din il-konfigurazzjoni / i?
+  confirm_delete_title: Ikkonferma Ħassar
+  delete: Ħassar
+  export: Esportazzjoni
+  export_full: Settings tal-Esportazzjoni skont l-Applikazzjoni
+  extra_info: >-
+    NAI OS tuża identifikatur wieħed biss għal kull app (l-ewwel tqabbil
+    misjub) sabiex l-ordni ta 'kif huma speċifikati hija importanti, l-aħħar
+    miżjuda se tkun prijoritizzata, peress li nnota li t-tabella hija magħżula
+    b'mod awtomatiku mill-aktar tard għall-qadim.
+  identifier:
+    add_block: Żid blokka
+    and: U
+    id: Identifikatur
+    kind: Identifika minn
+    matching_strategy: Strateġija ta 'tqabbil
+    matching_strategy_option:
+      contains: Fih
+      ends_with: Tispiċċa bi
+      equals: Indaqs
+      regex: Espressjoni regolari
+      starts_with: Jibda bi
+    negation: Iċħad it-tqabbil
+    or: Jew
+    remove: Ħassar il-blokka
+    type:
+      class: Klassi
+      exe: Exe
+      path: Mogħdija
+      title: Titolu
+  import: Importa
+  import_full: Settings tal-importazzjoni skont l-applikazzjoni
+  new: Ġdid
+  search: Tfittxija
+  swap: Tpartit
+cancel: Ikkanċella
+close: Viċin
+delete: Ħassar
+devtools:
+  app_folders: Folders tal-app
+  color_palette: Paletta tal-Kulur
+  color_palette_note: >-
+    Dawn il-kuluri jadattaw awtomatikament għall-modalità tad-dawl/dlam — kull
+    dell huwa kuntrast relattiv għall-isfond kurrenti, mhux valur fiss. Użahom
+    minflok kuluri hardcoded biex tikseb appoġġ awtomatiku tat-tema.
+  custom_config_file: Tagħbija Fajl tal-Konfigurazzjoni Custom
+  data_folder: Folder tad-dejta
+  enable: Ippermetti għodod għall-iżviluppaturi
+  enable_description: >-
+    Jiżblokka għodod avvanzati għall-ispezzjoni u l-iddibaggjar tal-interns
+    tal-UI NAI OS. Mhux maħsub għal użu regolari.
+  icons: Ikoni Cached
+  install_folder: Folder tal-installazzjoni
+  load: Tagħbija
+  settings_file: Settings Fajl
+  shared_components: Komponenti Standard SLU
+  simulate_dialog:
+    label: Issimula Djalogu
+    trigger: Trigger
+  simulate_perm:
+    label: Issimula Talba ta' Permess għal Widget
+    result_allowed: ✓ Permess mogħti
+    result_denied: ✗ Permess miċħud
+    trigger: Issimula
+    widget_id_placeholder: '@ awtur/widget-isem'
+  tools: Għodda
+  unlock_shortcuts: Nisfruttaw Shortcuts tal-Qari biss
+  unlock_shortcuts_description: >-
+    Ippermetti shortcuts tal-editjar li normalment jinqraw biss (eż. overrides
+    tas-sistema).
+  unstable_optimizations: Ottimizzazzjonijiet instabbli
+  unstable_optimizations_description: >-
+    Ippermetti bnadar sperimentali tal-Kromju li jnaqqsu l-użu tar-RAM.
+
+    Twissija: jekk widget jiġġarraf, il-widgets kollha li jaqsmu l-istess loader
+    jiġġarraf flimkien.
+  widgets_debug:
+    actions: Azzjonijiet
+    empty: Ebda widgets mgħobbija. Ikklikkja Aġġorna.
+    instance_id: ID tal-istanza
+    monitor_id: Monitor ID
+    open_devtools: DevTools
+    refresh: Aġġorna
+    status: Status
+    tab: Widgets
+    widget_id: ID tal-widget
+discord_banner:
+  message: >-
+    Ikkonnettja ma' utenti oħra ta' NAI OS, ikseb għajnuna, taqsam it-temi, u
+    żomm ruħek aġġornat bl-aħħar aħbarijiet.
+  title: Ingħaqad fil-Komunità tagħna
+extras:
+  backup_group: Cloud Backup
+  backup_last_sync: L-aħħar sinkronizzazzjoni
+  backup_never_synced: Qatt issinkronizzat
+  backup_sync: Issinkronizza s-settings mal-cloud
+  backup_sync_description: >-
+    Awtomatikament tagħmel backup u restawra s-settings tiegħek permezz
+    tas-sħab.
+  clear_icons: Ikoni tas-sistema ċara cache
+  clear_icons_tooltip: >-
+    Jista 'jkun meħtieġ li jerġa' jkun meħtieġ biex jidħol fis-seħħ fuq
+    il-widgets kollha
+  discord_rpc: Discord preżenza rikka
+  discord_rpc_description: Uri lil kulħadd li għandek stil!
+  exit: Nieqaf / ħruġ
+  relaunch: Tnedija mill-ġdid
+  streaming_mode: Modalità Streaming
+  streaming_mode_description: >-
+    Tissostitwixxi informazzjoni sensittiva (eż. emails) b'placeholders biex
+    tipproteġi l-privatezza waqt reġistrazzjonijiet jew screenshots.
+  version: Verżjoni
+  version_fixed: >-
+    L-applikazzjoni u l-verżjonijiet tal-WebView2 Runtime huma ffissati. Dan
+    ifisser li l-applikazzjoni mhux se tirċievi aġġornamenti u l-WebView2
+    Runtime mhux se jiġi aġġornat awtomatikament bl-aġġornamenti tal-Windows.
+general:
+  accent_color: Kulur tal-aċċent
+  date_format: Format tad-data
+  date_format_how_to: Kif tikteb format tad-data?
+  hardware_acceleration: Aċċelerazzjoni tal-Hardware
+  hardware_acceleration_description: >-
+    Id-diżattivazzjoni tal-aċċelerazzjoni tal-ħardwer tnaqqas l-użu tal-memorja.
+    Huwa sikur li tiddiżattiva jekk ma tkunx qed tuża animazzjonijiet tqal,
+    għalkemm widgets individwali xorta jistgħu jġiegħlu l-użu tal-GPU
+    irrispettivament minn dan is-setting.
+  icon_pack:
+    available: Pakketti ta' Ikoni Disponibbli
+    selected: Pakketti tal-Ikoni Attivi
+  language: Lingwa
+  monday: it-Tnejn
+  performance_mode:
+    label: Ottimizzazzjonijiet
+    on_battery: Fuq batterija
+    on_energy_saver: Fuq l-enerġija li tiffranka
+    options:
+      disabled: B'diżabilità
+      extreme: Estrem
+      minimal: Minimu
+    plugged: Imqabbad jew iċċarġjar
+  polling_interval: Intervall tal-votazzjoni tas-sistema
+  polling_interval_description: >-
+    Kemm-il darba (f'sekondi) NAI OS tiċċekkja r-riżorsi tas-sistema bħal
+    CPU, RAM, netwerk, u attività tad-disk. Numru iżgħar ifisser aġġornamenti
+    aktar frekwenti, iżda użu tar-riżorsi kemmxejn ogħla.
+  saturday: is-Sibt
+  start_of_week: Bidu tal-Ġimgħa
+  startup: Mexxi fuq l-istartjar?
+  sunday: il-Ħadd
+  suspend_on_game_mode: Issospendi l-widgets fuq il-Modalità tal-Logħba
+  suspend_on_game_mode_description: >-
+    Meta l-Modalità tal-Logħba tal-Windows tkun attiva, il-webviews kollha
+    tal-widget jinqerdu biex jinħelsu CPU u memorja għal-logħba. Widgets jiġu
+    restawrati awtomatikament meta jintemm il-Modalità tal-Logħba.
+  theme:
+    available: Temi Disponibbli
+    selected: Temi Attivi
+global: Globali
+header:
+  labels:
+    config: Konfigurazzjonijiet
+    developer: Għall-iżviluppaturi
+    extras: Ekstras
+    general: Ġenerali
+    home: Id-dar
+    iconpack: Pakketti tal-ikona
+    monitors: Monitors
+    plugin: Plugins
+    resources: Riżorsi
+    session: Kont
+    shortcuts: Shortcuts
+    soundpack: Pakketti tal-ħoss
+    specific_apps: Settings skont l-applikazzjoni
+    theme: Temi
+    virtual_desk: Desktops virtwali
+    wallpaper: Wallpapers
+    widget: Widgets
+home:
+  new_resources: Riżorsi ġodda
+inherit: Jirtu
+inProgress: Fil-progress...
+insert: Daħħal
+join_us: Ingħaqad magħna!
+loading: Tagħbija...
+miscellaneous: Varji
+monitors_configurations:
+  label: Monitor {{indiċi}}
+more: Aktar
+'no': LE
+open: Miftuħa
+quit: Nieqaf
+remove: Neħħi
+reset_all_to_default: Irrisettja l-valuri kollha tal-inadempjenza
+reset_configurations: Irrisettja l-konfigurazzjonijiet
+reset_to_default: Irrisettja għall-valur awtomatiku
+resources:
+  affected_widgets: Widgets Affettwati
+  app_outdated: Din ir-riżorsa teħtieġ verżjoni aktar ġdida ta 'NAI OS biex taħdem sew.
+  coming_soon: Dalwaqt
+  corrupted_wallpaper: >-
+    Naqas milli jiġi estratt thumbnail - format tal-vidjo korrotta jew mhux
+    appoġġjata
+  delete: Ħassar ir-riżorsa
+  discover: Skopri aktar riżorsi
+  has_update: Aġġornament huwa disponibbli
+  high_impact: Impatt għoli fuq il-prestazzjoni
+  import_wallpapers: Importa wallpapers lokali
+  included_plugins: Plugins Inklużi
+  modified: Modifikat
+  open_folder: Folder tar-Riżorsi Miftuħa
+  outdated: >-
+    Din ir-riżorsa kienet iddisinjata għal verżjoni aktar antika ta 'NAI OS u
+    tista' ma taħdimx sew.
+  see_on_website: Ara fuq il-websajt
+  update_now: Aġġornament
+  updates_available: Aġġornamenti Disponibbli
+  updates_available_description: Ir-riżorsi li ġejjin għandhom aġġornamenti disponibbli.
+review_request:
+  not_now: Mhux issa
+  sure: Żgur!
+  title: Tgawdi NAI OS?
+save: Ħlief
+save_and_restart: Issejvja u terġa 'tibda
+search: Fittex
+see_more: Ara aktar
+session:
+  logout: Sign Out
+  plan: Pjan
+  sign_in: Idħol
+  sign_in_hint: Il-browser tiegħek se jiftaħ sabiex tkun tista' tidħol b'mod sigur.
+  upgrade_to: Taġġorna għal
+shortcuts:
+  disabled_tooltip: Il-widget u s-shortcuts tiegħu huma diżattivati
+  duplicate_error: Instabu shortcuts konfliġġenti
+  duplicate_error_hint: >-
+    Xi shortcuts huma assenjati għal azzjonijiet multipli. Itfi wieħed
+    mill-widgets konfliġġenti jew tassenja mill-ġdid l-irbit taċ-ċavetta
+    duplikat biex issolvi.
+  enable: Ippermetti s-sistema shortcuts inkorporati
+  enable_tooltip: >-
+    Itfi jekk timplimentax is-sistema shortcuts tiegħek stess billi tuża
+    l-klijent NAI OS
+  labels:
+    create_new_workspace: Oħloq spazju ta 'xogħol ġdid
+    create_new_workspace_row: Oħloq Ringiela ta' Spazju tax-Xogħol Ġdid
+    destroy_current_workspace: Jeqirdu l-ispazju ta 'xogħol attwali
+    misc_force_quit: Forza nieqaf
+    misc_force_restart: Startjar mill-ġdid tal-forza
+    move_to_workspace: Mexxi għal Workspace {{0}}
+    pause_toggle: Waqfa/Ibda Shortcuts
+    send_to_next_workspace: Ibgħat Tieqa lill-Ispazju tax-Xogħol Li jmiss
+    send_to_previous_workspace: Ibgħat Tieqa lill-Ispazju tax-Xogħol Preċedenti
+    send_to_workspace: Ibgħat lil Workspace {{0}}
+    send_to_workspace_down: Ibgħat Tieqa għall-Ispazju tax-Xogħol Hawn taħt
+    send_to_workspace_up: Ibgħat Tieqa lill-Ispazju tax-Xogħol Fuq
+    switch_to_next_workspace: Aqleb għall-Ispazju tax-Xogħol li jmiss
+    switch_to_previous_workspace: Aqleb għall-ispazju ta 'xogħol preċedenti
+    switch_to_workspace_down: Aqleb għall-Ispazju tax-Xogħol Hawn taħt
+    switch_to_workspace_up: Aqleb għall-Ispazju tax-Xogħol Fuq
+    switch_workspace: Aqleb għal Workspace {{0}}
+  readonly_tooltip: Din hija shortcut li jinqara biss
+  reset: Irrisettja għal nuqqasijiet
+sides:
+  bottom: Qiegħ
+  left: Xellug
+  right: Dritt
+  top: Quċċata
+toolbar:
+  auto_hide: Auto Hide
+  auto_hide_touch_disabled: Auto hide mhix disponibbli fuq apparati touch screen
+  delay_to_hide: Dewmien biex jinħbew
+  delay_to_show: Dewmien biex juri
+  dock_side: Pożizzjoni
+  enable: Jippermetti toolbar tal-fancy
+  hide_mode:
+    always: Dejjem
+    never: Qatt
+    on_overlap: Fuq koinċidenza
+  item_size: Daqs tal-Oġġett
+  label: Toolbar
+  margin: Daqs tal-Marġini
+  padding: Daqs tal-ikkuttunar
+  placeholder: {}
+update:
+  available: Aġġornament disponibbli!
+  channel: Aġġorna l-kanal
+  downloading: Tniżżil ...
+wall:
+  blur: Ċċajpar
+  cancel: Ikkanċella
+  close: Agħlaq
+  collection_name: Isem tal-Ġbir
+  collections: Kollezzjonijiet
+  contrast: Kuntrast
+  corrupted_wallpapers_message: 'Wallpapers korrotta, ikkunsidra li tħassar dawn:'
+  coverage_pause_threshold: Pawża limitu (kopertura tat-tieqa)
+  create: Oħloq
+  create_collection: Oħloq Ġbir
+  default_collection: Wallpaper default jew ġbir
+  default_collection_description: >-
+    Applikata għall-monitors u l-ispazji tax-xogħol kollha li m'għandhomx sett
+    ta' override speċifiku.
+  delete_collection: Ħassar Ġbir
+  edit_collection: Edit Ġbir
+  extend: Estendi primarja
+  fit:
+    contain: Fihom
+    cover: Għata
+    fill: Imla
+  flipHorizontal: Flip orizzontali
+  flipVertical: Flip vertikali
+  generating_thumbnails: Ġenerazzjoni tal-Minjaturi tal-Wallpaper
+  hours: sigħat
+  interval: Ibdel il-wallpaper kull
+  minutes: minuti
+  monitor_collection: Ġbir Monitor
+  multimonitor_behaviour: Multimonitor Imġieba
+  muted: Mute video awdjo
+  no_background: Slideshow vojta, billi tuża l-isfond tat-tema minflok.
+  no_collections: S'issa ma nħolqotx kollezzjonijiet. Ikklikkja l-buttuna + biex toħloq waħda.
+  objectFit: L-isfond jaqbel
+  objectPosition: Pożizzjoni ta 'sfond
+  overlayColor: Kulur overlay
+  overlayMixBlendMode: Modalità ta 'taħlita ta' taħlita overlay
+  per_monitor: Għal kull monitor
+  per_monitor_config: Konfigurazzjoni Per-Monitor
+  playback: Veloċità tad-daqq
+  position:
+    bottom: Qiegħ
+    center: Ċentru
+    left: Xellug
+    right: Dritt
+    top: Quċċata
+  processing_video: Ipproċessar tal-vidjo
+  random: Randomize slideshow
+  saturation: Saturazzjoni
+  seconds: sekondi
+  select_collection: Agħżel Ġbir
+  thumbnail_generation_complete: Ġenerazzjoni Thumbnail Tlesti
+  thumbnail_generation_finished: Il-ġenerazzjoni ta' miniatures spiċċat b'suċċess
+  use_accent_color: Uża l-kulur tal-aċċent tal-wallpaper
+  wallpaper_collection: Ġbir tal-wallpaper
+  wallpaper_settings: Settings tal-wallpaper
+  wallpapers: Wallpapers
+  wallpapers_and_collections: Wallpapers u Kollezzjonijiet
+  withOverlay: Bil-overlay
+  workspace_collections: Kollezzjonijiet tal-Ispazji tax-Xogħol
+weg:
+  auto_hide: Auto Hide
+  auto_hide_touch_disabled: Auto hide mhix disponibbli fuq apparati touch screen
+  delay_to_hide: Dewmien biex jinħbew
+  delay_to_show: Dewmien biex juri
+  dock_side: Pożizzjoni
+  filtering: Iffiltrar tal-Oġġett
+  gap: Vojt
+  hide_mode:
+    always: Dejjem
+    never: Qatt
+    on_overlap: Fuq koinċidenza
+  import_error: Naqas milli jimporta oġġetti tal-bar tat-task
+  import_from_taskbar:
+    button: Importa mill-Windows Taskbar
+    label: Importa Oġġetti Pinnjati
+  import_no_items: L-ebda oġġett ippinjat misjub fit-taskbar tal-Windows
+  import_success: Importati b'suċċess {{count}} oġġett(i) mit-taskbar tal-Windows
+  items:
+    gap: Spazju bejn l-oġġetti
+    label: Oġġetti
+    middle_click_action:
+      close_app: Agħlaq l-App
+      label: Azzjoni Ikklikkja Nofsani
+      open_new_instance: Iftaħ Istanza Ġdida
+    pinned_visibility:
+      always: Dejjem
+      label: Oġġetti Pinnjati Viżibilità
+      when_primary: Meta l-monitor huwa primarju
+    show_instance_counter: Uri Open Windows Counter
+    show_window_title: Uri t-titlu tat-tieqa miftuħa (orizzontali biss)
+    size: Daqs tal-oġġett
+    split_windows: Twieqi maqsuma (oġġett wieħed għal kull tieqa)
+    temporal_visibility:
+      all: Kollha
+      label: Oġġetti Unpinned Viżibilità
+      on_monitor: Fuq Monitor
+  label: Dock / Taskbar
+  margin: Marġni
+  mode:
+    full_width: Wisa 'tal-iskrin sħiħ
+    min_content: Żgħir kemm jista’ jkun
+  padding: Ikkuttunar
+  show_end_task: Uri l-kompitu finali fit-taskbar
+  width: Wisa '
+  predictiveDock:
+    browser_title_change_features: Tbassar tabs tal-browser ukoll
+    browser_title_change_features_desc: >-
+      Juża t-titolu tat-tab tal-browser attiv bħala mira ta' tbassir (Chrome /
+      Firefox / Edge). OFF b'mod awtomatiku: it-titli tat-tab tal-brawżer jinbidlu
+      f'kull swiċċ tat-tab, għalhekk dan ikun jista' jbassar tabs aktar milli
+      twieqi, li jagħti metriċi ifjen iżda storbjużi. Jeħtieġ li tbassir
+      fil-livell tat-tieqa tkun mixgħula.
+    clipboard_change_feature: Clipboard-bidla karatteristika
+    clipboard_change_feature_desc: >-
+      Iżżid sinjal "clipboard mibdul" bħala ħjiel ta' tbassir. Jintuża biss
+      il-fatt li l-clipboard inbidel - il-kontenut tiegħu qatt ma jinqara jew
+      jinħażen.
+    debug_overlay: Debug overlay
+    debug_overlay_desc: >-
+      Jiġbed overlay li juri l-aqwa tbassir u l-punteġġi tagħhom sabiex tkun
+      tista' tispezzjona dak li qed jagħmel il-preditur.
+    enabled: Ippermetti l-baċir tat-tbassir
+    enabled_desc: >-
+      Imexxi l-kollettur tal-fokus u jbassar it-tieqa li jmiss tiegħek. Ma
+      jintwerew l-ebda viżwali sakemm it-tbassir ikun jisħon u jintlaħqu
+      t-tranżizzjonijiet minimi.
+    keyboard_rate_features: Karatteristiċi tar-rata ta 'attività tat-tastiera
+    keyboard_rate_features_desc: >-
+      Juża kemm tittajpja malajr bħala ħjiel ta' tbassir. Jintużaw biss rati
+      aggregati - l-identità ewlenija qatt ma tinqabad.
+    label: Baċir ta' Tbassir
+    neural_lusi: Tbassir newrali (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Il-punteġġ tal-fokus newrali li jmiss jaħdem bħala KLIJENT tal-Magna LUSI
+      kondiviża (Qwen3-Reranker rerank lane, NPU-first). NAI OS qatt ma jgħabbi
+      mudelli fil-proċess — l-aġent tal-Mudelli għandu l-NPU. Ippermetti
+      "Ippromwovi newrali" hawn fuq biex tħallat il-punteġġ mill-ġdid tal-LUSI
+      fil-previżjoni primarja ladarba l-portal lokali jkun qed jaħdem; inkella
+      l-linja bażi tas-CPU Markov tibqa 'primarja.
+    neural_lusi_status: >-
+      Timxi fuq il-korsija mill-ġdid tal-klassifikazzjoni tal-magna LUSI (NPU →
+      GPU → CPU). L-ebda selettur tal-apparat separat: il-portal kondiviż għandu
+      r-rotot tal-apparat.
+    min_transitions_for_visuals: Transizzjonijiet minimi qabel viżwali
+    min_transitions_for_visuals_desc: >-
+      Kemm-il bidla fil-fokus jeħtieġ li josserva l-preditur qabel ma jibda juri
+      tbassir viżibbli. Valuri ogħla jagħmluha aktar konservattiva.
+    neural_primary: Ippromwovi newrali (uża LUSI NPU)
+    neural_primary_desc: >-
+      Tħallat il-punteġġ fil-mira li jmiss tal-LUSI Engine (NPU rerank)
+      fil-previżjoni primarja. Meta l-portal lokali ma jkunx qed jaħdem, il-linja
+      bażi affidabbli tas-CPU Markov tibqa 'primarja u dan m'għandu l-ebda effett.
+    pointer_features: Karatteristiċi tat-trajettorja tal-pointer
+    pointer_features_desc: >-
+      Juża trajettorja tal-pointer u sinjali mid-distanza sal-baċir biex jirfina
+      t-tbassir waqt li ċċaqlaq il-maws.
+    shadow_only: Modalità Shadow (tbassar, l-ebda viżwali)
+    shadow_only_desc: >-
+      Tmexxi tbassir fl-isfond għall-ġbir tad-dejta mingħajr ma turi l-ebda
+      viżwali. Ixgħel dan biex ħalli l-predictor jisħon bil-kwiet.
+    surface_predicted_window: Uri tieqa mbassra fil-baċir
+    surface_predicted_window_desc: >-
+      Jidher fuq it-TIEQA mbassra bħala ċippa temporanja li tista' tikklikkja
+      ħdejn l-ikona tal-grupp tagħha (li tikklikkjaha tiffoka dik it-tieqa
+      eżatta). Itfi għal ħjiel purament viżwali: il-halo tal-ikona tal-app /
+      tiddix estern għadhom juru t-tbassir, iżda xejn żejjed ma jiġi injettat
+      fil-baċir jew iffukat.
+    strength_band_breath: Faxxa minima tan-nifs (0-1)
+    strength_band_breath_desc: >-
+      Qawwa minima tal-enfasi li tipproduċi l-ewwel faxxa viżwali (nifs). Lower =
+      il-baċir jirreaġixxi għal tbassir aktar dgħajfa.
+    strength_band_halo: Faxxa halo minima (0-1)
+    strength_band_halo_desc: >-
+      Qawwa minima tal-enfasi għall-faxxa tal-halo. Għandu jibqa' 'l fuq
+      mill-minimu tal-faxxa tan-nifs.
+    strength_band_strong: Faxxa minima b'saħħitha (0-1)
+    strength_band_strong_desc: >-
+      Qawwa minima tal-enfasi għall-faxxa qawwija. Għandu jibqa' 'l fuq
+      mill-minimu tal-medda tal-halo.
+    strength_band_pulse: Faxxa tal-impuls minimu (0-1)
+    strength_band_pulse_desc: >-
+      Qawwa minima tal-enfasi għall-medda l-aktar b'saħħitha (polz). Għandu jibqa'
+      'l fuq mill-minimu tal-medda qawwija.
+    activation_threshold: Jenfasizza l-limitu ta' attivazzjoni (0-1)
+    activation_threshold_desc: >-
+      Il-kunfidenza tat-tbassir (0-1, eż. 0.38 = 38%) meħtieġa biex TINBEDA
+      tenfasizza tieqa mbassra. Jgħolli/jbaxxi l-bar għal meta l-baċir jirreaġixxi
+      immedjatament. Applikata ħaj fuq kull kalkolu mill-ġdid.
+    deactivation_threshold: Jenfasizza l-limitu tad-diżattivazzjoni (0-1)
+    deactivation_threshold_desc: >-
+      Kunfidenza tat-tbassir li taħtha titnaqqas enfasi attiva (default 0.18).
+      Żommha b'mod ċar taħt il-limitu ta 'attivazzjoni għal isteresi stabbli.
+    window_level: Tbassir fil-livell tat-tieqa
+    window_level_desc: Tbassar twieqi konkreti ġewwa apps minflok tbassar biss l-app innifsu.
+    profiles: Profili ta' tbassir
+    active_profile: Profil attiv
+    active_profile_desc: >-
+      Il-profili huma mudelli. L-għażla waħda tapplika l-limiti tagħha,
+      il-granularità tal-mira, l-għażla tal-mudell u l-politika ta 'fokus
+      awtomatiku għall-konfigurazzjoni diretta.
+    profile_actions: Immaniġġja profili
+    profile_edit: Editja l-profil
+    profile_duplicate: Duplikat
+    profile_delete: Ħassar
+    profile_delete_confirm: Tħassar dan il-profil personalizzat? Il-profil attiv ma jistax jitħassar.
+    profile_saved: Profil salvat.
+    profile_duplicated: Profil duplikat.
+    profile_applied: Profil applikat.
+    profile_builtin: >-
+      Il-profili integrati jinqraw biss. Idduplika waħda biex toħloq profil
+      tad-dwana.
+    profile_modified_hint: >-
+      It-tibdil tal-valuri kkontrollati mill-profil manwalment joħloq/jaġġorna
+      profil Custom sabiex il-konfigurazzjoni tiegħek qatt ma tinkiteb fuq
+      is-skiet.
+    profile_export: Esportazzjoni
+    profile_import: Importazzjoni
+    profile_import_hint: >-
+      Paste pakkett profil esportat minn installazzjoni oħra NAI OS. Built-in ids
+      huma miċħuda; jimportahom bħala profili tad-dwana minflok.
+    profile_imported: Profili importati.
+    profile_export_hint: >-
+      Ikkopja dan il-pakkett biex tagħmel backup jew iċċaqlaq il-profili tad-dwana
+      tiegħek.
+    profile_copy: Kopja
+    profile_reset: Reset tal-fabbrika
+    profile_reset_confirm: >-
+      Irrestawra l-profili integrati u applika Balanced? Il-profili tad-dwana se
+      jitneħħew.
+    profile_reset_done: Profili reset għal defaults tal-fabbrika.
+    profile_name: Isem tal-profil
+    profile_save: Ħlief
+    profile_cancel: Ikkanċella
+    target_label: Mira ta' tbassir
+    browser_tab_granularity: Granularità fil-mira
+    browser_tab_granularity_desc: >-
+      Applikazzjoni kollass twieqi kollha; Tieqa tbassar spazji tax-xogħol u
+      twieqi mhux tal-browser; Barra minn hekk, Tab tbassar it-token tas-sit
+      stabbli tat-tab tal-browser attiv. Twieqi privati/incognito huma dejjem
+      esklużi.
+    browser_tab_granularity_app: Applikazzjoni
+    browser_tab_granularity_window: Tieqa / spazju tax-xogħol
+    browser_tab_granularity_tab: Tab/sit tal-browser
+    shadow_models: NAI Multi-Hop & evalwazzjoni
+    shadow_model_enabled: Mexxi valutazzjoni dell
+    shadow_model_enabled_desc: >-
+      Jevalwa mudell challenger fuq kull transizzjoni indipendentement mill-mudell
+      tal-produzzjoni. Il-metriċi jidhru fl-Ispettur.
+    shadow_model: Shadow challenger
+    shadow_model_desc: >-
+      Iħaddem il-magna NAI Multi-Hop (Multi-Hop-1) b'mod parallel
+      mal-preditur tal-produzzjoni. Qatt ma tbiddel il-fokus waħdu.
+    shadow_model_none: Xejn
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + linji bażi
+    multi_hop_enabled: Attiva NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Iħaddem il-magna NAI Multi-Hop (mudell Multi-Hop-1, Multi-Hop multi-hop
+      intent graphs, arXiv 2603.21653) bħala dell u/jew primarju. Il-punt ta'
+      kontroll miġbur jaħdem mingħajr provvediment.
+    multi_hop_hops: Multi-Hop hops (1-3)
+    multi_hop_hops_desc: >-
+      Numru ta' graffs ta' sessjoni multi-hop użati fl-inferenza. 3 hija
+      l-arkitettura sħiħa Multi-Hop-1; 1 hija l-linja bażi tal-ablazzjoni tal-ħops.
+    multi_hop_eta: Kap tal-ETA mgħallem (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Juża r-ras temporali mħarrġa separatament ta' Multi-Hop-1 għall-ħin
+      għall-bidla. Mingħajr ma jintwera l-ebda ETA — qatt placeholder kostanti.
+    multi_hop_device: Multi-Hop apparat ta' eżekuzzjoni (LUSI)
+    multi_hop_device_desc: >-
+      Is-CPU imexxi l-grafika eżatta Multi-Hop-1 waqt il-proċess (il-korsija LUSI
+      għadha mhix irrotta). Rotot tal-għażla NPU/GPU permezz tal-karreġġjata
+      kondiviża LUSI/OpenVINO meta tkun disponibbli; inkella r-runtime jirrapporta
+      r-raġuni ta' fallback tas-CPU.
+    multi_hop_device_cpu: CPU (sadid fil-proċess)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: GPU diskreta (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Uża NAI Multi-Hop (Multi-Hop-1) bħala mudell primarju
+    multi_hop_primary_desc: >-
+      Mitfi awtomatikament. Attiva biss wara li l-Ispettur juri Multi-Hop-1 li
+      jħabbat il-linji bażi tat-tieqa preċedenti/Markov fuq data reali. Kalibrar
+      fokus awtomatiku b'mod indipendenti.
+    multi_hop_tagline: Tliet ħops quddiemek. 🐇
+    model_status: Status tal-mudell
+    model_checkpoint: Punt ta' kontroll
+    model_train: Ferrovija mudell lokali
+    model_promote: Attiva l-punt ta 'kontroll
+    model_rollback: Qlib lura
+    model_training_started: It-taħriġ beda fl-isfond; progress jidher fl-Ispettur.
+    model_promoted: Checkpoint attivat.
+    model_rolled_back: Il-punt ta' kontroll preċedenti ġie restawrat.
+    training_ready: >-
+      It-trejner lokali ta' PyTorch u l-għodod ta' taħriġ tal-Multi-Hop-arkitettura
+      huma disponibbli.
+    training_unavailable: 'Taħriġ mhux disponibbli: {{reason}}'
+    offline_metrics: >-
+      Replay offline · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd {{walk}}%
+      · n={{n}}
+    calibration_label: Kalibrazzjoni u astensjoni
+    abstain_threshold: Astjeni taħt il-fiduċja
+    abstain_threshold_desc: >-
+      Taħt din il-probabbiltà mhux ipproċessata l-runtime ma juri l-ebda tbassir
+      (il-kopertura tinżel, l-astensjoni tiżdied). Il-klassifikazzjoni għadha tuża
+      l-lista sħiħa tal-kandidati.
+    min_calibration_samples: Kampjuni minimi għal kull bin tal-kalibrazzjoni
+    min_calibration_samples_desc: >-
+      Probabbiltà kalibrata tinħareġ biss meta l-binja tal-probabbiltà tagħha
+      jkollha dawn il-ħafna riżultati osservati. Sa dak iż-żmien il-punteġġ
+      tal-klassifikazzjoni mhux ipproċessat jintwera bħala mhux ikkalibrat.
+    activation_requires_calibration: Jeħtieġ kalibrazzjoni għal fokus awtomatiku
+    activation_requires_calibration_desc: >-
+      L-attenzjoni awtomatika tiġi rrifjutata sakemm il-bin tal-probabbiltà jiġi
+      kkalibrat, anke meta l-limitu jitbaxxa.
+    auto_focus_label: Salvagwardji awtomatiċi ta 'fokus
+    automatic_focus_enabled: Ħalli fokus awtomatiku
+    automatic_focus_enabled_desc: >-
+      B'diżabilita' awtomatikament. Jeħtieġ ukoll il-modalità WM AutoFocus. Qatt
+      ma jispara waqt li qed tittajpja/tkaxkar, waqt kuntesti
+      fullscreen/modali/lock, waqt cooldown, jew waqt sospiż.
+    automatic_focus_min_confidence: Kunfidenza minima kalibrata
+    automatic_focus_min_confidence_desc: >-
+      Il-fokus awtomatiku jeħtieġ mill-inqas din il-kunfidenza kalibrata. Żommha
+      għolja.
+    automatic_focus_cooldown_ms: Tkessiħ bejn attivazzjonijiet (ms)
+    automatic_focus_cooldown_ms_desc: Ħin minimu bejn żewġ azzjonijiet ta' fokus programmatiku.
+    automatic_focus_max_false_streak: Issospendi wara N attivazzjonijiet żbaljati
+    automatic_focus_max_false_streak_desc: >-
+      Attivazzjonijiet konsekuttivi li l-utent ħalla immedjatament. Li jintlaħaq
+      dan jissospendi l-fokus awtomatiku.
+    automatic_focus_suspend_ms: Tul tas-sospensjoni (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Kemm idum l-attenzjoni awtomatika li tibqa' mitfija wara li tintlaħaq
+      l-istrixxa falza.
+    prediction_horizon_ms: Orizzont ta' tbassir (ms)
+    prediction_horizon_ms_desc: >-
+      Tieqa taż-żmien użata għall-ippeżar imminenza u l-preżentazzjoni tal-ETA.
+      Il-probabbiltajiet ta' swiċċ ta' Markov jibqgħu sinjali empiriċi separati.
+    legacy_neural_label: Rerank newrali tal-wirt
+welcome:
+  give_a_review: Agħti Reviżjoni
+  message: >-
+    NAI OS huwa ambjent desktop b'xejn u open source għall-Windows. Hawnhekk
+    għandek kontroll sħiħ fuq kif id-desktop tiegħek jidher u jaġixxi, li
+    jippermettilek tippersonalizza kull dettall biex jaqbel mal-fluss tax-xogħol
+    u l-istil tiegħek.
+  ok: Nibdew!
+  review: >-
+    Jekk tieħu pjaċir tuża NAI OS, ikkunsidra li tħalli reviżjoni fuq
+    il-maħżen — ir-rispons tiegħek jgħin lill-proġett jikber u jitjieb.
+  title: Merħba għal NAI OS!
+widget:
+  default_instance: Istanza Default
+  default_instance_hint: Dejjem attiv, juża l-konfigurazzjoni tal-widget tal-għeruq
+  enable: Ippermetti dan il-widget
+  enable_for_monitor: Jippermetti fuq dan il-monitor
+  extra_instances: Każijiet Extra
+  instance: Istanza
+  instances: Każijiet
+wm:
+  animations:
+    duration: Tul tal-Animazzjoni (MS)
+    ease_function: Funzjoni li tittaffa l-animazzjoni
+    enable: Ippermetti l-animazzjonijiet tat-tieqa
+  author: Awtur
+  auto_stack: Munzell awtomatiku skont il-kategorija tal-app
+  border:
+    enable: Ippermetti l-fruntiera tat-tieqa
+    offset: Offset tal-fruntiera
+    width: Wisa 'tal-fruntiera
+  description: Deskrizzjoni
+  drag_behavior: Drag Imġieba
+  drag_behavior_options:
+    sort: Issortja (ordna mill-ġdid it-twieqi waqt li tkaxkar)
+    swap: Ibdel (tbiddel it-twieqi fit-tarf tat-tkaxkir)
+  floating:
+    height: Għoli tal-Windows f'wiċċ l-ilma
+    title: Daqs tal-Windows f'wiċċ l-ilma
+    width: Wisa' tal-Windows f'wiċċ l-ilma
+  layout: Tqassim
+  resize_delta: Daqs mill-ġdid Delta (%)
+  space_between_containers: Spazju bejn il-kontenituri
+  stack_bar_visibility: Munzell Bar Viżibilità
+  stack_bar_visibility_options:
+    always: Dejjem
+    as_needed: Kif meħtieġ
+  workspace_offset: Spazji tax-Xogħol Offset (Marġini)
+  workspace_padding: Padding tal-ispazji tax-xogħol
+'yes': IVA

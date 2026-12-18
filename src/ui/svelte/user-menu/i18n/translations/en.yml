@@ -1,0 +1,49 @@
+empty_list: No items
+folders:
+  desktop: Desktop
+  documents: Documents
+  downloads: Downloads
+  more_items: Show more...
+  music: Music
+  pictures: Pictures
+  recent: Recently used
+  reduce_items: Show less...
+  title: User directories
+  videos: Videos
+nai_account:
+  account_settings: Account settings
+  active_unit: active
+  add_funds: Add funds
+  compute_sessions: Compute
+  continue_locally: Continue locally
+  create_account: Create account
+  guest_name: NAI Cloud User
+  local_hint: NAI OS works with no cloud account required.
+  local_mode_title: Signed out
+  optional_badge: Optional
+  refresh: Refresh account state
+  report_bug: Report bug
+  report_bug_hint: Send a bug report to bugs@nai-haus.com
+  sign_in: Sign in
+  sign_in_again: Sign in again
+  sign_out: Sign out
+  sign_out_hint: Sign out of NAI Cloud Account only (keeps Windows signed in)
+  status_anonymous: Signed out
+  status_expired: Expired
+  status_offline: Offline
+  status_revoked: Revoked
+  status_signed_in: Signed in
+  support_project: Support the project
+  supporter_active: Supporter
+  switch_account: Switch account
+  title: Account
+  wallet_balance: Balance
+profile:
+  accounts: Open account settings
+  log_out: Log out
+  open_onedrive: Open OneDrive directory
+  open_user_folder: Open user directory
+seelen_options:
+  open_installation_folder: Open NAI OS settings folder
+  open_log_folder: Open NAI OS log folder
+  title: NAI OS directories

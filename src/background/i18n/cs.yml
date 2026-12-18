@@ -1,0 +1,187 @@
+auth:
+  login_failed_body: >-
+    Při přihlašování se něco pokazilo. Pokud to přetrvává, ujistěte se, že je
+    služba Windows 'Credential Manager' (VaultSvc) povolena a spuštěna, a zkuste
+    to znovu.
+  login_failed_title: Přihlášení se nezdařilo
+cancel: Zrušit
+done: Hotovo
+elevated:
+  description: >-
+    NAI OS běží s oprávněními správce.
+
+    To nepřidává ani nevylepšuje žádné funkce a může představovat bezpečnostní
+    riziko.
+
+    Pro lepší zabezpečení jej restartujte bez oprávnění správce.
+  title: Spuštění jako správce
+file_explorer: Průzkumník souborů
+resource:
+  added: Byl přidán nový zdroj
+  download_failed_body: >-
+    Při stahování zdroje se něco pokazilo, nahlaste to prosím týmu vývojářů
+    NAIu.
+  download_failed_title: Stažení prostředků se nezdařilo
+  downloading: Stahování aktiv...
+  downloading_body: To může trvat několik sekund, nezavírejte proto okno.
+  enable: Povolit
+  login_required_action: Přihlaste se
+  login_required_body: Chcete-li stáhnout tento zdroj, musíte se přihlásit.
+  login_required_title: Je vyžadováno přihlášení
+runtime:
+  corrupted_data: Poškozená data
+  corrupted_file: Konfigurační soubor je poškozen a místo něj se používají výchozí hodnoty.
+  corrupted_file_path: Poškozená cesta k souboru
+  download: Přejděte na stránku stahování
+  files_integrity: >-
+    Nepodařilo se nám ověřit integritu souborů aplikace.
+
+    K tomu může dojít, pokud byly soubory změněny, poškozeny nebo instalace není
+    úplná.
+
+    Z bezpečnostních důvodů nemůže NAI OS pokračovat.
+
+    Nainstalujte jej znovu z oficiálních stránek.
+  files_integrity_title: Výstraha zabezpečení – Kontrola integrity souborů se nezdařila
+  not_found: WebView2 Runtime nebyl nalezen
+  not_found_description: NAI OS vyžaduje Webview2 Runtime. Nainstalujte jej prosím.
+  outdated: WebView2 Runtime je zastaralé
+  outdated_description: >-
+    NAI OS vyžaduje Webview2 Runtime %{min_version} nebo vyšší. Aktualizujte
+    jej.
+service:
+  not_running: Služba NAI OS neběží
+  not_running_description: >-
+    NAI OS Service (nai-os-service) je závislost/pomocník pro správné fungování
+    aplikace.
+  not_running_ok: Spusťte službu
+shortcut:
+  conflicts:
+    body: Některé zkratky jsou přiřazeny více akcím, změňte jejich přiřazení.
+    dismiss: Propustit
+    review: Recenze
+    title: Zjištěny konflikty zkratek
+  register:
+    placeholder: Stiskněte libovolnou kombinaci klíčů
+    title: Registrace nové zkratky
+widget_liveness:
+  failed_description: |-
+    Widget '%{widget_name}' přestal reagovat příliš mnohokrát.
+
+    Můžete zkusit restartovat aplikaci.
+  failed_title: Chyba widgetu
+widget_permissions:
+  perm_open_file: otevřít soubory
+  perm_run: spouštět programy
+  request_description: |-
+    Widget '%{widget_name}' požaduje oprávnění k %{command}.
+
+    Chcete to povolit?
+  request_title: Žádost o povolení k widgetu
+
+setup:
+  app:
+    name: "NAI OS  ·  SETUP CENTER"
+  buttons:
+    install: Instalovat
+    repair: Opravit
+    launch: Spustit
+    quit: Ukončit
+    retry: Zkusit znovu
+    close: Zavřít
+    show_details: Zobrazit podrobnosti
+    setup_details: Podrobnosti instalace
+    copy_error: Kopírovat chybu
+    copied: Zkopírováno
+    open_logs: Otevřít protokoly
+  welcome:
+    title: Vítejte v NAI OS
+    phrase: Prémiové místo. Přineste si vlastní PC.
+  ready:
+    phrase: Business class. Bez letenky.
+    headline: KOMPLETNÍ ZÁŽITEK
+    attention_optional: Volitelné komponenty vyžadují pozornost. Povinné komponenty jsou připraveny.
+    attention_component: "{0} vyžaduje pozornost. Povinné komponenty jsou připraveny."
+  error:
+    title: Instalace potřebuje další pokus
+    verify: Ověření našlo komponenty, které vyžadují pozornost.
+    unverified: Stav povinných komponent se nepodařilo ověřit.
+    incomplete: Instalace nebyla dokončena. Zkuste to znovu.
+    copied_notice: Chyba byla zkopírována do schránky.
+    needs_attention_single: "{0} vyžaduje pozornost."
+    needs_attention_multiple: "{0} vyžadují pozornost."
+    open_details_hint: Otevřete podrobnosti pro úplnou chybu a cestu k protokolům.
+  stage:
+    checking: Kontroluji váš počítač
+    planning: Sestavuji nový plán instalace…
+    verifying: Ověřuji nainstalované komponenty…
+    installing: Instaluji váš zážitek
+    starting: Spouštím NAI OS…
+    lighting: Rozsvěcuji váš desktop…
+    preparing: Připravuji váš zážitek
+    authorizing: Jedno potvrzení ve Windows
+    provisioning: Dokončuji váš zážitek
+    preparing_launch: Připravuji spuštění…
+    recovering: Obnovuji vaši instalaci
+  state:
+    installed: Nainstalováno
+    preparing: Příprava
+    verifying: Ověřování
+    installing: Instalace
+    recovering: Obnovování
+    needs_attention: Vyžaduje pozornost
+    blocked: Blokováno
+    queued: Ve frontě
+  activity:
+    ready: Připraveno, kdykoli budete chtít.
+    installed: Vše je již nainstalováno.
+    blocked: "{0} komponent vyžaduje pozornost před instalací."
+    looking_at_machine: Prohlížím váš počítač
+    working_details: Zpracovávám podrobnosti
+    needs_attention_details: "{0}  ·  Vyžaduje pozornost · otevřete podrobnosti"
+  alliance:
+    title: Vyberte si spojence
+    establishing: NAVAZUJI KOMUNIKACI...
+    established: SPOJENÍ NAVÁZÁNO.
+    offline: SPOJENÍ OFFLINE. NOVÉ MOŽNOSTI VÝSTAVBY.
+  details:
+    plan: PLÁN
+    error: CHYBA
+    components: KOMPONENTY
+    activity: AKTIVITA
+    source: Zdroj
+    manifest: Manifest
+    run: Běh
+    state: Stav
+    worker: Worker
+    plan_label: Plán
+    verify: Ověření
+    disk: Disk
+    not_run_yet: Zatím nespuštěno
+    no_plan_yet: Zatím žádný plán
+  disk:
+    free: "{0} volných"
+    needs: "Vyžaduje {0}, k dispozici {1} na {2}."
+    install_drive: instalačním disku
+    unavailable: Volné místo není k dispozici
+  components:
+    sovereign-certificates: Navázání důvěry
+    vcredist-2015-2022-x64: Visual C++ 2015-2022 Redistributable (x64)
+    webview2-evergreen: Microsoft Edge WebView2 Runtime
+    python-3.13: Python 3.13 (x64)
+    powershell: PowerShell 7
+    nai-os: NAI OS
+    nai-files: NAI Files
+    nai-lattice: NAI Lattice
+    lusi-host: LUSI Host
+    lusi-runtime-addon: LUSI Runtime Addon Pack
+    beehive: Beehive OSS
+    lfm2.5-350m-qad-q4_0: LiquidAI LFM 2.5 350M
+    chatgpt-desktop: ChatGPT
+    codex-cli: Codex CLI
+    claude-desktop: Claude
+    claude-code: Claude Code CLI
+    qwen-code-desktop: Qwen Code Desktop
+    qwen-code-cli: Qwen Code CLI
+    google-antigravity: Antigravity 2.0 Desktop
+    google-antigravity-cli: Antigravity CLI

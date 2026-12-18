@@ -1,0 +1,980 @@
+action:
+  confirm: Bạn có chắc chắn không?
+  confirm_body: Thao tác này không thể hoàn tác.
+apps_configurations:
+  app:
+    bindings: 'Ràng buộc màn hình và không gian làm việc (lưu ý: bắt buộc cả hai tùy chọn)'
+    category: Danh mục
+    category_placeholder: Không có
+    monitor: Màn hình
+    monitor_placeholder: Không có
+    name: Tên ứng dụng
+    ok_create: Tạo mới
+    ok_edit: Cập nhật
+    ok_readonly: Chỉnh sửa dưới dạng bản sao
+    options:
+      NoInteractive: Không nhận tương tác
+      VdPinned: Hiển thị trên mọi không gian làm việc
+      WmFloat: Twm - Luôn mở dạng cửa sổ nổi
+      WmForce: Twm - Bắt buộc quản lý cửa sổ
+      WmUnmanage: Twm - Bỏ qua (không quản lý)
+    options_label: Tùy chọn nâng cao
+    title_create: Tạo cấu hình {{name}}
+    title_edit: Chỉnh sửa cấu hình {{name}}
+    title_readonly: Xem cấu hình {{name}}
+    weg_options_label: Tùy chọn Dock / Thanh tác vụ
+    wm_options_label: Tùy chọn Trình quản lý cửa sổ (TWM)
+    workspace: Không gian làm việc
+    workspace_placeholder: Không có
+  bundled_msg: >-
+    Các cấu hình tích hợp sẵn này ở chế độ chỉ đọc, được tối ưu sẵn nhằm mang lại
+    trải nghiệm tốt nhất cho các ứng dụng phổ biến nhất mà bạn không cần phải tự
+    cấu hình.
+  bundled_title: Cấu hình ứng dụng tích hợp sẵn với NAI OS
+  confirm_delete: Bạn có chắc chắn muốn xóa cấu hình này không?
+  confirm_delete_title: Xác nhận xóa
+  delete: Xóa
+  export: Xuất
+  export_full: Xuất cấu hình theo ứng dụng
+  extra_info: >-
+    NAI OS chỉ áp dụng định danh đầu tiên khớp với ứng dụng (first match), do đó
+    thứ tự sắp xếp rất quan trọng. Mục mới thêm sẽ được ưu tiên cao hơn (bảng sắp
+    xếp mặc định từ mới đến cũ).
+  identifier:
+    add_block: Thêm khối điều kiện
+    and: VÀ
+    id: Định danh
+    kind: Nhận diện theo
+    matching_strategy: Quy tắc so khớp
+    matching_strategy_option:
+      contains: Chứa
+      ends_with: Kết thúc bằng
+      equals: Bằng chính xác
+      regex: Biểu thức chính quy (Regex)
+      starts_with: Bắt đầu bằng
+    negation: Đảo ngược điều kiện (Phủ định)
+    or: HOẶC
+    remove: Xóa khối
+    type:
+      class: Tên lớp cửa sổ (Window Class)
+      exe: Tên tệp thực thi (.exe)
+      path: Đường dẫn tệp
+      title: Tiêu đề cửa sổ
+  import: Nhập
+  import_full: Nhập cấu hình theo ứng dụng
+  new: Tạo mới
+  search: Tìm kiếm
+  swap: Đổi vị trí
+cancel: Hủy
+close: Đóng
+delete: Xóa
+devtools:
+  app_folders: Thư mục ứng dụng
+  color_palette: Bảng màu hệ thống
+  color_palette_note: >-
+    Các màu này tự động thích ứng với chế độ Sáng/Tối — độ tương phản của từng
+    sắc thái được tính toán dựa trên màu nền hiện tại thay vì một giá trị cố định.
+    Hãy sử dụng các biến màu này thay vì mã màu cố định để hỗ trợ giao diện tự động.
+  custom_config_file: Tải tệp cấu hình tùy chỉnh
+  data_folder: Thư mục dữ liệu
+  enable: Bật công cụ dành cho nhà phát triển (DevTools)
+  enable_description: >-
+    Mở khóa các công cụ chuyên sâu để kiểm tra và gỡ lỗi nội bộ NAI OS. Không
+    dành cho mục đích sử dụng thông thường.
+  icons: Biểu tượng trong bộ nhớ đệm
+  install_folder: Thư mục cài đặt
+  load: Nạp tệp
+  settings_file: Tệp cài đặt
+  shared_components: Thành phần chuẩn SLU
+  simulate_dialog:
+    label: Mô phỏng hộp thoại
+    trigger: Kích hoạt
+  simulate_perm:
+    label: Mô phỏng yêu cầu quyền widget
+    result_allowed: ✓ Đã cấp quyền
+    result_denied: ✗ Đã từ chối quyền
+    trigger: Mô phỏng
+    widget_id_placeholder: '@tac-gia/ten-widget'
+  tools: Công cụ
+  unlock_shortcuts: Mở khóa phím tắt chỉ đọc
+  unlock_shortcuts_description: >-
+    Cho phép chỉnh sửa các phím tắt hệ thống vốn bị khóa ở chế độ chỉ đọc.
+  unstable_optimizations: Tối ưu hóa thử nghiệm (Không ổn định)
+  unstable_optimizations_description: |-
+    Bật các cờ Chromium thử nghiệm giúp giảm dung lượng RAM sử dụng.
+    Cảnh báo: Nếu một tiện ích bị lỗi/crash, tất cả các tiện ích dùng chung trình nạp sẽ bị đóng cùng lúc.
+  widgets_debug:
+    actions: Thao tác
+    empty: Chưa có tiện ích nào được tải. Nhấn Làm mới.
+    instance_id: ID phiên bản
+    monitor_id: ID màn hình
+    open_devtools: Mở DevTools
+    refresh: Làm mới
+    status: Trạng thái
+    tab: Tiện ích (Widgets)
+    widget_id: ID tiện ích
+discord_banner:
+  message: >-
+    Kết nối với cộng đồng người dùng NAI OS, nhận trợ giúp, chia sẻ giao diện
+    và cập nhật tin tức mới nhất.
+  title: Tham gia cộng đồng của chúng tôi
+extras:
+  backup_group: Sao lưu đám mây
+  backup_last_sync: Lần đồng bộ gần nhất
+  backup_never_synced: Chưa từng đồng bộ
+  backup_sync: Đồng bộ cài đặt lên đám mây
+  backup_sync_description: Tự động sao lưu và khôi phục cài đặt của bạn thông qua đám mây.
+  clear_icons: Xóa bộ nhớ đệm biểu tượng hệ thống
+  clear_icons_tooltip: >-
+    Có thể cần khởi động lại để áp dụng đầy đủ trên tất cả tiện ích
+  discord_rpc: Discord Rich Presence
+  discord_rpc_description: Hiển thị trạng thái phong cách của bạn trên Discord!
+  exit: Thoát ứng dụng
+  relaunch: Khởi động lại ứng dụng
+  streaming_mode: Chế độ Livestream / Quay màn hình
+  streaming_mode_description: >-
+    Ẩn thông tin nhạy cảm (như email, tài khoản) bằng văn bản giữ chỗ để bảo vệ
+    quyền riêng tư khi quay màn hình hoặc chụp ảnh.
+  version: Phiên bản
+  version_fixed: >-
+    Phiên bản ứng dụng và WebView2 Runtime đã được cố định. Điều này có nghĩa là
+    ứng dụng sẽ không nhận bản cập nhật mới và WebView2 Runtime sẽ không tự động
+    cập nhật cùng với Windows Update.
+  backup_export: Xuất sao lưu trình khởi chạy NAI
+  backup_import: Nhập sao lưu trình khởi chạy NAI
+general:
+  accent_color: Màu chủ đạo (Accent Color)
+  date_format: Định dạng ngày tháng
+  date_format_how_to: Cách thiết lập định dạng ngày tháng?
+  hardware_acceleration: Tăng tốc phần cứng (GPU)
+  hardware_acceleration_description: >-
+    Tắt tăng tốc phần cứng sẽ giúp giảm mức chiếm dụng RAM/VRAM. Tính năng này
+    an toàn để tắt nếu bạn không sử dụng các hiệu ứng chuyển động nặng, tuy nhiên
+    một số tiện ích riêng lẻ vẫn có thể yêu cầu GPU bất kể cài đặt này.
+  icon_pack:
+    available: Gói biểu tượng có sẵn
+    selected: Gói biểu tượng đang dùng
+    system_name: Hệ thống
+    system_description: Biểu tượng được trích xuất từ Windows và các ứng dụng đã cài đặt của bạn.
+    user_name: Biểu tượng tùy chỉnh
+    user_description: Các biểu tượng bạn đã tùy chỉnh bằng trình chỉnh sửa biểu tượng.
+  language: Ngôn ngữ
+  monday: Thứ Hai
+  performance_mode:
+    label: Chế độ tối ưu hiệu năng
+    on_battery: Khi dùng pin
+    on_energy_saver: Khi bật Tiết kiệm pin
+    options:
+      disabled: Tắt (Mặc định)
+      extreme: Tối đa (Cực hạn)
+      minimal: Cơ bản
+    plugged: Khi cắm sạc
+  polling_interval: Chu kỳ quét tài nguyên hệ thống
+  polling_interval_description: >-
+    Tần suất (tính bằng giây) NAI OS kiểm tra các tài nguyên như CPU, RAM,
+    mạng và ổ đĩa. Số giây càng nhỏ thì cập nhật càng tức thì nhưng sẽ tốn thêm
+    một chút tài nguyên máy.
+  saturday: Thứ Bảy
+  start_of_week: Ngày bắt đầu tuần
+  startup: Khởi động cùng Windows?
+  sunday: Chủ Nhật
+  suspend_on_game_mode: Tạm dừng các tiện ích khi chơi game (Game Mode)
+  suspend_on_game_mode_description: >-
+    Khi Windows Game Mode được kích hoạt, toàn bộ webview của các tiện ích sẽ được
+    giải phóng để nhường tối đa CPU và RAM cho game. Các tiện ích sẽ tự động khôi
+    phục khi bạn thoát game.
+  theme:
+    available: Giao diện có sẵn
+    selected: Giao diện đang dùng
+  nai_group: Trình khởi chạy NAI và phương tiện
+  youtube_key: Khóa YouTube Data API
+  youtube_key_description: >-
+    Tùy chọn. Theo mặc định dùng khóa NAI OS dùng chung, khả dụng cho mọi người
+    dùng. Dán khóa YouTube Data API v3 của riêng bạn để ghi đè khi chạy. Khóa đã
+    lưu không bao giờ hiển thị; để trống để xóa ghi đè và quay lại khóa dùng
+    chung.
+  youtube_key_placeholder: Dán khóa của bạn (trống = khóa NAI OS dùng chung)
+  youtube_client_id: YouTube OAuth client ID
+  youtube_client_id_description: Tùy chọn. Để trống sẽ giữ giá trị đã lưu hoặc
+    dùng client tích hợp của NAI OS.
+  youtube_client_id_placeholder: Dán OAuth client ID của bạn
+  youtube_client_secret: YouTube OAuth client secret
+  youtube_client_secret_description: >-
+    Bắt buộc để đăng nhập. Để trống sẽ giữ giá trị đã lưu. Được lưu trong
+    Windows Credential Manager, không bao giờ trong prefs.json.
+  youtube_client_secret_placeholder: Dán OAuth client secret của bạn
+  youtube_signin: Đăng nhập YouTube
+  youtube_signed_in: Đã đăng nhập YouTube
+  telemetry_opt_in: Chia sẻ telemetry phần cứng ẩn danh
+  telemetry_opt_in_description: Tắt theo mặc định. Khi bật, NAI OS có thể lấy mẫu
+    mức sử dụng CPU/RAM/NPU để chẩn đoán cục bộ.
+  launcher_placement: Vị trí trình khởi chạy
+  launcher_centered: Giữa màn hình
+  launcher_cursor: Gần con trỏ chuột
+  launcher_density: Mật độ trình khởi chạy
+  launcher_accent: Màu nhấn
+  reduce_motion: Giảm chuyển động
+  high_contrast: Tương phản cao
+  quiet_hours: Giờ yên tĩnh
+  autoplay_media: Tự phát phương tiện
+  labs_scratchpad: Giấy nháp
+  labs_clipboard_shelf: Kệ bộ nhớ tạm
+global: Toàn cục
+header:
+  labels:
+    config: Cấu hình
+    developer: Cho nhà phát triển
+    extras: Mở rộng
+    general: Cài đặt chung
+    home: Trang chủ
+    iconpack: Gói biểu tượng
+    monitors: Màn hình
+    plugin: Tiện ích mở rộng (Plugins)
+    resources: Kho tài nguyên
+    session: Tài khoản
+    shortcuts: Phím tắt
+    soundpack: Gói âm thanh
+    specific_apps: Cấu hình theo ứng dụng
+    theme: Giao diện
+    virtual_desk: Màn hình ảo (Workspaces)
+    wallpaper: Hình nền
+    widget: Tiện ích (Widgets)
+    agent: Runtime tác nhân
+    connections: Kết nối
+    platform: Nền tảng phát triển
+    store: Cửa hàng ứng dụng AI
+home:
+  new_resources: Tài nguyên mới
+inherit: Kế thừa
+inProgress: Đang xử lý...
+insert: Chèn
+join_us: Tham gia cùng chúng tôi!
+loading: Đang tải...
+miscellaneous: Khác
+monitors_configurations:
+  label: Màn hình {{index}}
+more: Thêm
+'no': 'Không'
+open: Mở
+quit: Thoát
+remove: Xóa bỏ
+reset_all_to_default: Khôi phục tất cả về mặc định
+reset_configurations: Đặt lại cấu hình
+reset_to_default: Khôi phục về mặc định
+resources:
+  affected_widgets: Tiện ích bị ảnh hưởng
+  app_outdated: Tài nguyên này yêu cầu phiên bản NAI OS mới hơn để hoạt động chính xác.
+  coming_soon: Sắp ra mắt
+  corrupted_wallpaper: >-
+    Không thể tạo ảnh thu nhỏ - tệp video bị lỗi hoặc không được hỗ trợ định dạng
+  delete: Xóa tài nguyên
+  discover: Khám phá thêm tài nguyên
+  has_update: Có bản cập nhật mới
+  high_impact: Tác động lớn đến hiệu năng
+  import_wallpapers: Thêm hình nền từ máy
+  included_plugins: Tiện ích đi kèm
+  modified: Đã chỉnh sửa
+  open_folder: Mở thư mục tài nguyên
+  outdated: >-
+    Tài nguyên này được thiết kế cho phiên bản NAI OS cũ hơn và có thể hoạt
+    động không đúng.
+  see_on_website: Xem trên trang web
+  update_now: Cập nhật ngay
+  updates_available: Có bản cập nhật
+  updates_available_description: Các tài nguyên sau đây đã có phiên bản cập nhật mới.
+review_request:
+  not_now: Để sau
+  sure: Chắc chắn rồi!
+  title: Bạn có thích NAI OS không?
+save: Lưu
+save_and_restart: Lưu & Khởi động lại
+search: Tìm kiếm
+security:
+  empty: Chưa có quyền truy cập tiện ích nào được cấp hoặc bị từ chối.
+  perms:
+    kill_processes: Buộc đóng ứng dụng
+    manage_app_windows: Điều khiển cửa sổ của các ứng dụng khác
+    modify_configuration: Chỉnh sửa cấu hình NAI OS
+    open_file: Mở tệp tin
+    run: Khởi chạy chương trình
+see_more: Xem thêm
+session:
+  logout: Đăng xuất
+  plan: Gói tài khoản
+  sign_in: Đăng nhập
+  sign_in_hint: Trình duyệt sẽ mở ra để bạn đăng nhập an toàn.
+  upgrade_to: Nâng cấp lên
+shortcuts:
+  disabled_tooltip: Tiện ích này và các phím tắt của nó đang bị tắt
+  duplicate_error: Phát hiện xung đột phím tắt
+  duplicate_error_hint: >-
+    Một số phím tắt đang được gán cho nhiều hành động cùng lúc. Vui lòng tắt một trong
+    các tiện ích xung đột hoặc đổi tổ hợp phím để giải quyết.
+  enable: Bật hệ thống phím tắt tích hợp
+  enable_tooltip: >-
+    Tắt nếu bạn muốn tự cấu hình hệ thống phím tắt riêng thông qua NAI OS Client
+  labels:
+    create_new_workspace: Tạo không gian làm việc mới
+    create_new_workspace_row: Tạo hàng không gian làm việc mới
+    destroy_current_workspace: Đóng không gian làm việc hiện tại
+    misc_force_quit: Buộc thoát ứng dụng
+    misc_force_restart: Buộc khởi động lại
+    move_to_workspace: Chuyển đến Không gian làm việc {{0}}
+    pause_toggle: Tạm dừng / Tiếp tục phím tắt
+    send_to_next_workspace: Chuyển cửa sổ sang không gian làm việc kế tiếp
+    send_to_previous_workspace: Chuyển cửa sổ sang không gian làm việc trước
+    send_to_workspace: Gửi đến Không gian làm việc {{0}}
+    send_to_workspace_down: Chuyển cửa sổ sang không gian làm việc bên dưới
+    send_to_workspace_up: Chuyển cửa sổ sang không gian làm việc phía trên
+    switch_to_next_workspace: Chuyển sang không gian làm việc kế tiếp
+    switch_to_previous_workspace: Chuyển sang không gian làm việc trước
+    switch_to_workspace_down: Chuyển sang không gian làm việc bên dưới
+    switch_to_workspace_up: Chuyển sang không gian làm việc phía trên
+    switch_workspace: Chuyển sang Không gian làm việc {{0}}
+  readonly_tooltip: Đây là phím tắt chỉ đọc
+  reset: Khôi phục về mặc định
+sides:
+  bottom: Dưới
+  left: Trái
+  right: Phải
+  top: Trên
+toolbar:
+  auto_hide: Tự động ẩn
+  auto_hide_touch_disabled: Tính năng tự động ẩn không hỗ trợ trên thiết bị màn hình cảm ứng
+  delay_to_hide: Độ trễ trước khi ẩn
+  delay_to_show: Độ trễ trước khi hiện
+  dock_side: Vị trí thanh công cụ
+  enable: Bật thanh công cụ (Fancy Toolbar)
+  hide_mode:
+    always: Luôn ẩn
+    never: Không bao giờ ẩn
+    on_overlap: Khi bị cửa sổ che khuất
+  item_size: Kích thước mục
+  label: Thanh công cụ
+  margin: Khoảng cách lề ngoài (Margin)
+  padding: Khoảng cách đệm trong (Padding)
+  placeholder: {}
+update:
+  available: Đã có bản cập nhật mới!
+  channel: Kênh cập nhật
+  downloading: Đang tải bản cập nhật...
+wall:
+  blur: Độ mờ (Blur)
+  cancel: Hủy
+  close: Đóng
+  collection_name: Tên bộ sưu tập
+  collections: Bộ sưu tập
+  contrast: Độ tương phản
+  corrupted_wallpapers_message: 'Hình nền bị lỗi, hãy cân nhắc xóa các tệp này:'
+  coverage_pause_threshold: Ngưỡng tạm dừng khi cửa sổ che khuất (%)
+  create: Tạo
+  create_collection: Tạo bộ sưu tập mới
+  default_collection: Hình nền hoặc bộ sưu tập mặc định
+  default_collection_description: >-
+    Áp dụng cho mọi màn hình và không gian làm việc chưa được thiết lập riêng.
+  delete_collection: Xóa bộ sưu tập
+  edit_collection: Chỉnh sửa bộ sưu tập
+  extend: Trải rộng màn hình chính
+  fit:
+    contain: Vừa vặn (Contain)
+    cover: Phủ kín (Cover)
+    fill: Lấp đầy (Fill)
+  flipHorizontal: Lật ngang
+  flipVertical: Lật dọc
+  generating_thumbnails: Đang tạo ảnh thu nhỏ hình nền
+  hours: giờ
+  interval: Tự động đổi hình nền mỗi
+  minutes: phút
+  monitor_collection: Bộ sưu tập theo màn hình
+  multimonitor_behaviour: Chế độ đa màn hình
+  muted: Tắt tiếng video hình nền
+  no_background: Trình chiếu trống, sử dụng màu nền của giao diện.
+  no_collections: Chưa có bộ sưu tập nào. Nhấn nút + để tạo mới.
+  objectFit: Kiểu hiển thị hình nền
+  objectPosition: Vị trí căn chỉnh hình nền
+  overlayColor: Màu lớp phủ (Overlay)
+  overlayMixBlendMode: Chế độ hòa trộn lớp phủ (Mix Blend Mode)
+  per_monitor: Theo từng màn hình
+  per_monitor_config: Cấu hình riêng cho từng màn hình
+  playback: Tốc độ phát video
+  position:
+    bottom: Dưới
+    center: Giữa
+    left: Trái
+    right: Phải
+    top: Trên
+  processing_video: Đang xử lý tệp video
+  random: Trình chiếu ngẫu nhiên (Shuffle)
+  saturation: Độ bão hòa màu
+  seconds: giây
+  select_collection: Chọn bộ sưu tập
+  thumbnail_generation_complete: Tạo ảnh thu nhỏ hoàn tất
+  thumbnail_generation_finished: Đã tạo xong ảnh thu nhỏ thành công
+  use_accent_color: Lấy màu chủ đạo từ hình nền
+  wallpaper_collection: Bộ sưu tập hình nền
+  wallpaper_settings: Cài đặt hình nền
+  wallpapers: Hình nền
+  wallpapers_and_collections: Hình nền & Bộ sưu tập
+  withOverlay: Bật lớp phủ
+  workspace_collections: Bộ sưu tập theo không gian làm việc
+  ambientPresetOff: Tắt
+weg:
+  auto_hide: Tự động ẩn
+  auto_hide_touch_disabled: Tính năng tự động ẩn không hỗ trợ trên thiết bị màn hình cảm ứng
+  delay_to_hide: Độ trễ trước khi ẩn
+  delay_to_show: Độ trễ trước khi hiện
+  dock_side: Vị trí Dock
+  filtering: Bộ lọc ứng dụng
+  gap: Khoảng cách
+  hide_mode:
+    always: Luôn ẩn
+    never: Không bao giờ ẩn
+    on_overlap: Khi bị cửa sổ che khuất
+  import_error: Không thể nhập các mục từ thanh tác vụ
+  import_from_taskbar:
+    button: Nhập từ thanh tác vụ Windows
+    label: Nhập ứng dụng đã ghim
+  import_no_items: Không tìm thấy ứng dụng nào được ghim trên thanh tác vụ Windows
+  import_success: Đã nhập thành công {{count}} mục từ thanh tác vụ Windows
+  items:
+    gap: Khoảng cách giữa các biểu tượng
+    label: Biểu tượng ứng dụng
+    middle_click_action:
+      close_app: Đóng ứng dụng
+      label: Thao tác khi nhấn chuột giữa
+      open_new_instance: Mở cửa sổ mới
+    pinned_visibility:
+      always: Luôn hiển thị
+      label: Hiển thị ứng dụng đã ghim
+      when_primary: Chỉ trên màn hình chính
+    show_instance_counter: Hiển thị số lượng cửa sổ đang mở
+    show_window_title: Hiển thị tiêu đề cửa sổ đang mở (chỉ khi dock nằm ngang)
+    size: Kích thước biểu tượng
+    split_windows: Tách riêng các cửa sổ (mỗi cửa sổ một biểu tượng)
+    temporal_visibility:
+      all: Tất cả
+      label: Hiển thị ứng dụng chưa ghim (đang chạy)
+      on_monitor: Chỉ trên màn hình chứa cửa sổ
+  label: Dock / Thanh tác vụ
+  margin: Lề ngoài (Margin)
+  mode:
+    full_width: Trải rộng toàn màn hình
+    min_content: Thu gọn vừa khít nội dung
+  padding: Đệm trong (Padding)
+  show_end_task: Hiện nút "Kết thúc tác vụ" (End Task) trong menu ngữ cảnh
+  width: Độ rộng
+  automation:
+    enabled: Bật mặt phẳng điều khiển
+    flight_recorder: Máy ghi chuyến bay
+    label: Tự động hóa (MCP / REST / CLI)
+    mcp_enabled: Máy chủ MCP
+    rest_enabled: Bộ chuyển đổi REST
+    rest_port: Cổng REST (0 = tự động)
+  predictiveDock:
+    browser_title_change_features: Dự đoán các tab trình duyệt quá
+    browser_title_change_features_desc: >-
+      Sử dụng tiêu đề tab trình duyệt đang hoạt động làm mục tiêu dự đoán
+      (Chrome / Firefox / Edge). TẮT theo mặc định: tiêu đề tab trình duyệt thay
+      đổi trên mỗi lần chuyển đổi tab, do đó, việc bật tính năng này sẽ dự đoán
+      các tab thay vì cửa sổ, điều này mang lại số liệu chính xác hơn nhưng ồn
+      ào hơn. Yêu cầu bật tính năng dự đoán ở cấp cửa sổ.
+    clipboard_change_feature: Tính năng thay đổi bộ nhớ tạm
+    clipboard_change_feature_desc: >-
+      Thêm tín hiệu "bộ nhớ tạm đã thay đổi" như một gợi ý dự đoán. Chỉ dùng sự
+      kiện bộ nhớ tạm thay đổi — nội dung không bao giờ được đọc hoặc lưu.
+    debug_overlay: Lớp phủ gỡ lỗi
+    debug_overlay_desc: >-
+      Vẽ lớp phủ hiển thị các dự đoán hàng đầu và điểm số để bạn xem bộ dự đoán
+      đang làm gì.
+    enabled: Bật dock dự đoán
+    enabled_desc: >-
+      Chạy bộ thu thập tiêu điểm và dự đoán cửa sổ tiếp theo của bạn. Không hiển
+      thị hình ảnh cho đến khi bộ dự đoán khởi động xong và đạt số chuyển đổi
+      tối thiểu.
+    keyboard_rate_features: Tính năng tốc độ bàn phím
+    keyboard_rate_features_desc: >-
+      Dùng tốc độ gõ như một gợi ý dự đoán. Chỉ dùng tốc độ tổng hợp — danh tính
+      phím không bao giờ bị ghi lại.
+    label: Dock dự đoán
+    neural_lusi: Dự đoán thần kinh (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Tính điểm tập trung tiếp theo thần kinh chạy với tư cách là KHÁCH HÀNG của
+      Công cụ LUSI được chia sẻ (Làn xếp hạng lại Qwen3-Reranker, NPU-đầu tiên).
+      NAI OS không bao giờ tải các mô hình đang được xử lý - tác nhân Mô hình sở
+      hữu NPU. Bật "Thúc đẩy thần kinh" ở trên để kết hợp điểm xếp hạng lại LUSI
+      vào dự đoán chính sau khi cổng cục bộ đang chạy; nếu không thì đường cơ sở
+      CPU Markov vẫn là đường cơ sở.
+    neural_lusi_status: >-
+      Chạy trên làn xếp hạng lại LUSI Engine (NPU → GPU → CPU). Không có bộ chọn
+      thiết bị riêng biệt: cổng chia sẻ sở hữu định tuyến thiết bị.
+    min_transitions_for_visuals: Số chuyển đổi tối thiểu trước khi hiển thị
+    min_transitions_for_visuals_desc: >-
+      Bộ dự đoán cần quan sát bao nhiêu thay đổi tiêu điểm trước khi hiển thị dự
+      đoán. Giá trị cao hơn thận trọng hơn.
+    neural_primary: Thúc đẩy thần kinh (sử dụng LUSI NPU)
+    neural_primary_desc: >-
+      Trộn điểm mục tiêu tiếp theo của Công cụ LUSI (xếp hạng lại NPU) vào dự
+      đoán chính. Khi cổng cục bộ không chạy, đường cơ sở CPU Markov đáng tin
+      cậy vẫn là đường cơ sở và điều này không có hiệu lực.
+    pointer_features: Tính năng quỹ đạo con trỏ
+    pointer_features_desc: >-
+      Dùng quỹ đạo con trỏ và khoảng cách tới dock để tinh chỉnh dự đoán khi bạn
+      di chuyển chuột.
+    shadow_only: Chế độ bóng (dự đoán, không hình ảnh)
+    shadow_only_desc: >-
+      Chạy dự đoán nền để thu thập dữ liệu mà không hiển thị hình ảnh. Bật để bộ
+      dự đoán khởi động âm thầm.
+    surface_predicted_window: Hiển thị cửa sổ dự đoán trong dock
+    surface_predicted_window_desc: >-
+      Hiển thị CỬA SỔ được dự đoán dưới dạng một khối có thể nhấp tạm thời bên
+      cạnh biểu tượng nhóm của nó (nhấp vào nó sẽ tập trung vào cửa sổ chính xác
+      đó). TẮT để có manh mối trực quan thuần túy: hào quang / ánh sáng bên
+      ngoài của biểu tượng ứng dụng vẫn hiển thị dự đoán nhưng không có gì bổ
+      sung được đưa vào đế hoặc tập trung.
+    strength_band_breath: Dải hơi thở tối thiểu (0-1)
+    strength_band_breath_desc: >-
+      Cường độ nổi bật tối thiểu tạo ra dải hình ảnh (thở) đầu tiên. Thấp hơn =
+      bến tàu phản ứng với những dự đoán yếu hơn.
+    strength_band_halo: Dải Halo tối thiểu (0-1)
+    strength_band_halo_desc: >-
+      Cường độ nổi bật tối thiểu cho dải quầng. Phải ở trên mức tối thiểu của
+      dải hơi thở.
+    strength_band_strong: Dải mạnh tối thiểu (0-1)
+    strength_band_strong_desc: >-
+      Cường độ nổi bật tối thiểu cho dải mạnh. Phải ở trên mức tối thiểu của dải
+      hào quang.
+    strength_band_pulse: Dải xung tối thiểu (0-1)
+    strength_band_pulse_desc: >-
+      Cường độ nổi bật tối thiểu cho dải (xung) mạnh nhất. Phải ở trên mức tối
+      thiểu của dải mạnh.
+    activation_threshold: Đánh dấu ngưỡng kích hoạt (0-1)
+    activation_threshold_desc: >-
+      Cần có độ tin cậy dự đoán (0-1, ví dụ: 0,38 = 38%) để BẮT ĐẦU làm nổi bật
+      cửa sổ dự đoán. Tăng/hạ thanh khi đế phản ứng ngay lập tức. Áp dụng trực
+      tiếp trên mọi tính toán lại.
+    deactivation_threshold: Đánh dấu ngưỡng hủy kích hoạt (0-1)
+    deactivation_threshold_desc: >-
+      Độ tin cậy dự đoán mà dưới mức đánh dấu đang hoạt động sẽ bị loại bỏ (mặc
+      định là 0,18). Giữ nó rõ ràng dưới ngưỡng kích hoạt để có độ trễ ổn định.
+    window_level: Dự đoán cấp cửa sổ
+    window_level_desc: Dự đoán các cửa sổ cụ thể trong ứng dụng thay vì chỉ ứng dụng.
+    profiles: Hồ sơ dự đoán
+    active_profile: Hồ sơ hoạt động
+    active_profile_desc: >-
+      Hồ sơ là mẫu. Việc chọn một sẽ áp dụng các ngưỡng, độ chi tiết mục tiêu,
+      lựa chọn mô hình và chính sách lấy nét tự động cho cấu hình trực tiếp.
+    profile_actions: Quản lý hồ sơ
+    profile_edit: Chỉnh sửa hồ sơ
+    profile_duplicate: Nhân bản
+    profile_delete: Xóa bỏ
+    profile_delete_confirm: Xóa hồ sơ tùy chỉnh này? Không thể xóa hồ sơ đang hoạt động.
+    profile_saved: Đã lưu hồ sơ.
+    profile_duplicated: Hồ sơ bị trùng lặp.
+    profile_applied: Hồ sơ được áp dụng.
+    profile_builtin: >-
+      Cấu hình tích hợp ở chế độ chỉ đọc. Sao chép một cái để tạo một hồ sơ tùy
+      chỉnh.
+    profile_modified_hint: >-
+      Việc thay đổi các giá trị do cấu hình kiểm soát sẽ tạo/cập nhật cấu hình
+      Tùy chỉnh theo cách thủ công để cấu hình của bạn không bao giờ bị ghi đè
+      âm thầm.
+    profile_export: Xuất khẩu
+    profile_import: Nhập khẩu
+    profile_import_hint: >-
+      Dán gói hồ sơ được xuất từ ​​bản cài đặt hệ điều hành NAI khác. Id tích
+      hợp bị từ chối; thay vào đó hãy nhập chúng dưới dạng hồ sơ tùy chỉnh.
+    profile_imported: Hồ sơ đã được nhập.
+    profile_export_hint: Sao chép gói này để sao lưu hoặc di chuyển hồ sơ tùy chỉnh của bạn.
+    profile_copy: Sao chép
+    profile_reset: Khôi phục cài đặt gốc
+    profile_reset_confirm: Khôi phục cấu hình tích hợp và áp dụng Cân bằng? Hồ sơ tùy chỉnh sẽ bị xóa.
+    profile_reset_done: Cấu hình được đặt lại về mặc định ban đầu.
+    profile_name: Tên hồ sơ
+    profile_save: Cứu
+    profile_cancel: Hủy bỏ
+    target_label: Mục tiêu dự đoán
+    browser_tab_granularity: Mức độ chi tiết của mục tiêu
+    browser_tab_granularity_desc: >-
+      Ứng dụng đóng tất cả các cửa sổ; Cửa sổ dự đoán không gian làm việc và cửa
+      sổ không có trình duyệt; Ngoài ra, Tab còn dự đoán mã thông báo trang web
+      ổn định của tab trình duyệt đang hoạt động. Cửa sổ riêng tư/ẩn danh luôn
+      bị loại trừ.
+    browser_tab_granularity_app: Ứng dụng
+    browser_tab_granularity_window: Cửa sổ/không gian làm việc
+    browser_tab_granularity_tab: Tab trình duyệt/trang web
+    shadow_models: NAI Multi-Hop & đánh giá
+    shadow_model_enabled: Chạy đánh giá bóng
+    shadow_model_enabled_desc: >-
+      Đánh giá mô hình thách thức trong mỗi lần chuyển đổi một cách độc lập với
+      mô hình sản xuất. Số liệu xuất hiện trong Thanh tra.
+    shadow_model: Kẻ thách thức bóng tối
+    shadow_model_desc: >-
+      Chạy động cơ NAI Multi-Hop (Multi-Hop-1) song song với bộ dự báo sản
+      xuất. Nó không bao giờ tự thay đổi trọng tâm.
+    shadow_model_none: Không có
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + đường cơ sở
+    multi_hop_enabled: Bật NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Chạy công cụ NAI Multi-Hop (model Multi-Hop-1, Multi-Hop biểu đồ mục
+      đích nhiều bước nhảy, arXiv 2603.21653) dưới dạng bóng và/hoặc chính. Điểm
+      kiểm tra đi kèm hoạt động mà không cần cung cấp.
+    multi_hop_hops: Multi-Hop hoa bia (1-3)
+    multi_hop_hops_desc: >-
+      Số lượng biểu đồ phiên nhiều bước nhảy được sử dụng khi suy luận. 3 là
+      kiến ​​trúc Multi-Hop-1 đầy đủ; 1 là đường cơ sở cắt bỏ hoa bia.
+    multi_hop_eta: Đã học đầu ETA (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Sử dụng đầu tạm thời được huấn luyện riêng biệt của Multi-Hop-1 để chuyển đổi
+      thời gian. Không có nó thì không có ETA nào được hiển thị - không bao giờ
+      là một trình giữ chỗ cố định.
+    multi_hop_device: Multi-Hop thiết bị thực thi (LUSI)
+    multi_hop_device_desc: >-
+      CPU chạy biểu đồ Multi-Hop-1 chính xác trong quá trình xử lý (làn LUSI chưa
+      được định tuyến). Các tuyến lựa chọn NPU/GPU thông qua làn LUSI/OpenVINO
+      chung khi có sẵn; nếu không thì thời gian chạy sẽ báo cáo lý do dự phòng
+      CPU.
+    multi_hop_device_cpu: CPU (Rỉ sét đang xử lý)
+    multi_hop_device_xe: GPU Intel (LUSI/OpenVINO)
+    multi_hop_device_dgpu: GPU rời (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Sử dụng NAI Multi-Hop (Multi-Hop-1) làm mẫu chính
+    multi_hop_primary_desc: >-
+      Tắt theo mặc định. Chỉ bật sau khi Thanh tra hiển thị Multi-Hop-1 đánh bại
+      các đường cơ sở của cửa sổ trước/Markov trên dữ liệu thực. Cổng hiệu chuẩn
+      tự động lấy nét độc lập.
+    multi_hop_tagline: Ba bước nhảy phía trước bạn. 🐇
+    model_status: Trạng thái mô hình
+    model_checkpoint: Điểm kiểm tra
+    model_train: Đào tạo mô hình địa phương
+    model_promote: Kích hoạt điểm kiểm tra
+    model_rollback: Khôi phục
+    model_training_started: Quá trình đào tạo bắt đầu trong nền; sự tiến bộ xuất hiện trong Thanh tra.
+    model_promoted: Điểm kiểm tra được kích hoạt.
+    model_rolled_back: Điểm kiểm tra trước đó được khôi phục.
+    training_ready: >-
+      Hiện có sẵn chương trình đào tạo PyTorch địa phương và công cụ đào tạo
+      kiến ​​trúc Multi-Hop.
+    training_unavailable: 'Không có đào tạo: {{reason}}'
+    offline_metrics: >-
+      Phát lại ngoại tuyến · kiểm tra acc@1 {{acc1}}% · acc@3 {{acc3}}% · đi bộ
+      {{walk}}% · n={{n}}
+    calibration_label: Hiệu chuẩn và bỏ phiếu trắng
+    abstain_threshold: Kiêng dưới mức tự tin
+    abstain_threshold_desc: >-
+      Dưới mức xác suất thô này, thời gian chạy không hiển thị dự đoán nào (mức
+      độ phù hợp giảm, mức độ bỏ qua tăng). Bảng xếp hạng vẫn sử dụng danh sách
+      ứng viên đầy đủ.
+    min_calibration_samples: Mẫu tối thiểu cho mỗi thùng hiệu chuẩn
+    min_calibration_samples_desc: >-
+      Xác suất đã hiệu chỉnh chỉ được đưa ra khi thùng xác suất của nó có nhiều
+      kết quả được quan sát như vậy. Cho đến lúc đó, điểm xếp hạng thô được hiển
+      thị là chưa được hiệu chỉnh.
+    activation_requires_calibration: Yêu cầu hiệu chuẩn để lấy nét tự động
+    activation_requires_calibration_desc: >-
+      Tự động lấy nét bị từ chối cho đến khi ngăn xác suất được hiệu chỉnh, ngay
+      cả khi ngưỡng được hạ xuống.
+    auto_focus_label: Các biện pháp bảo vệ lấy nét tự động
+    automatic_focus_enabled: Cho phép lấy nét tự động
+    automatic_focus_enabled_desc: >-
+      Bị tắt theo mặc định. Cũng yêu cầu chế độ WM AutoFocus. Không bao giờ kích
+      hoạt khi đang gõ/kéo, trong bối cảnh toàn màn hình/chế độ/khóa, trong thời
+      gian hồi chiêu hoặc khi bị treo.
+    automatic_focus_min_confidence: Độ tin cậy hiệu chuẩn tối thiểu
+    automatic_focus_min_confidence_desc: >-
+      Lấy nét tự động đòi hỏi ít nhất sự tự tin được hiệu chỉnh này. Giữ nó ở
+      mức cao.
+    automatic_focus_cooldown_ms: Thời gian hồi chiêu giữa các lần kích hoạt (ms)
+    automatic_focus_cooldown_ms_desc: Thời gian tối thiểu giữa hai hành động lấy nét theo chương trình.
+    automatic_focus_max_false_streak: Đình chỉ sau N lần kích hoạt sai
+    automatic_focus_max_false_streak_desc: >-
+      Kích hoạt liên tiếp người dùng ngay lập tức hoàn tác. Đạt được điều này sẽ
+      tạm dừng lấy nét tự động.
+    automatic_focus_suspend_ms: Thời gian tạm dừng (ms)
+    automatic_focus_suspend_ms_desc: Khoảng thời gian lấy nét tự động tắt sau khi đạt đến vệt sai.
+    prediction_horizon_ms: Chân trời dự đoán (ms)
+    prediction_horizon_ms_desc: >-
+      Cửa sổ thời gian được sử dụng để tính trọng số sắp xảy ra và trình bày
+      ETA. Xác suất chuyển đổi bên trong Markov vẫn là những tín hiệu thực
+      nghiệm riêng biệt.
+    legacy_neural_label: Xếp hạng lại thần kinh kế thừa
+  preview:
+    animation_duration: Thời lượng hoạt ảnh (ms)
+    animated: Hoạt ảnh
+    app_aware_titles: Tiêu đề theo ứng dụng
+    aspect_fixed: Cố định
+    aspect_mode: Chế độ tỷ lệ khung hình
+    aspect_ratio: Tỷ lệ cố định (tử số)
+    aspect_source: Cửa sổ nguồn
+    auto_grid: Lưới tự động
+    cache_enabled: Bộ nhớ đệm xem trước
+    card_height: Chiều cao thẻ (px, 0 = tự động)
+    card_width: Chiều rộng thẻ (px)
+    columns: Cột
+    compact_titles: Tiêu đề gọn
+    gap: Khoảng cách giữa các thẻ (px)
+    grouped_click_last_used: Kích hoạt dùng gần nhất
+    grouped_click_label: Nhấp biểu tượng nhóm
+    grouped_click_minimize_restore: Thu nhỏ/khôi phục nhóm
+    grouped_click_preview: Mở xem trước
+    hover_open_delay: Độ trễ mở khi di chuột (ms)
+    label: Xem trước cửa sổ
+    max_columns: Số cột tối đa
+    max_height: Chiều cao cửa sổ bật lên tối đa (px)
+    max_rows: Số hàng tối đa trước khi cuộn
+    max_width: Chiều rộng cửa sổ bật lên tối đa (px)
+    min_columns: Số cột tối thiểu
+    nearest_first: Chiếu gần nhất trước
+    ordering: Thứ tự
+    ordering_alphabetical: Theo bảng chữ cái
+    ordering_alphabetical_desc: Các cửa sổ được sắp xếp theo tiêu đề. Thứ tự cập
+      nhật khi tiêu đề thay đổi, không phải khi nhấp hoặc tập trung.
+    ordering_application_defined: Do ứng dụng xác định
+    ordering_application_defined_desc: Cửa sổ theo thứ tự mà ứng dụng tự báo cáo
+      (thứ tự cửa sổ gốc). Hiếm khi khác thứ tự tạo.
+    ordering_hybrid: Kết hợp (thủ công trước)
+    ordering_hybrid_desc: Thứ tự kéo của bạn được giữ; cửa sổ chưa kéo được thêm
+      theo thứ tự dùng gần nhất.
+    ordering_manual: Thủ công
+    ordering_manual_desc: >-
+      Bạn sắp xếp cửa sổ bằng cách kéo. Thứ tự đã lưu được giữ và cửa sổ mới
+      xuất hiện sau chúng; nhấp và tập trung không di chuyển chúng.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      Cửa sổ dùng gần nhất lên đầu. Thứ tự thay đổi sau mỗi lần nhấp hoặc thay
+      đổi tiêu điểm, nên các thẻ liên tục di chuyển.
+    ordering_stable: Ổn định
+    ordering_stable_desc: >-
+      Cửa sổ giữ thứ tự tạo. Vị trí không bao giờ thay đổi khi nhấp hoặc thay
+      đổi tiêu điểm — chỉ đóng/mở lại cửa sổ mới thay đổi chúng.
+    padding: Đệm cửa sổ bật lên (px)
+    prepared_entries: Ngân sách bộ nhớ (KiB)
+    prewarm: Làm nóng trước chế độ xem
+    radius: Bán kính bo góc (px)
+    single_row: Một hàng/cột theo hướng dock
+    stale_while_refresh: Cũ-trong-lúc-làm-mới
+    titles: Tiêu đề
+    titles_hidden: Ẩn
+    titles_one_line: Một dòng
+    titles_two_lines: Hai dòng
+    trigger: Kích hoạt xem trước
+    trigger_click: Nhấp
+    trigger_hover: Di chuột
+    trigger_hover_and_click: Di chuột + nhấp
+    anchor_to_icon: Căn cửa sổ bật lên theo biểu tượng dock được di chuột
+  reveal_on_attention:
+    label: Hiện Dock khi ứng dụng cần chú ý
+    never: Không bao giờ
+    until_activated: Cho đến khi ứng dụng được mở
+    while_flashing: Khi biểu tượng đang nhấp nháy
+welcome:
+  give_a_review: Đánh giá ứng dụng
+  message: >-
+    NAI OS là môi trường desktop mã nguồn mở và miễn phí dành cho Windows. Tại
+    đây, bạn có toàn quyền kiểm soát cách thức giao diện máy tính hiển thị và vận
+    hành, cho phép bạn tinh chỉnh từng chi tiết nhỏ nhất để tối ưu cho luồng làm
+    việc và phong cách cá nhân của mình.
+  ok: Bắt đầu ngay!
+  review: >-
+    Nếu bạn thấy thích NAI OS, hãy dành chút thời gian để lại đánh giá trên
+    cửa hàng — phản hồi của bạn sẽ giúp dự án ngày càng hoàn thiện và phát
+    triển hơn.
+  title: Chào mừng bạn đến với NAI OS!
+  back: Quay lại
+widget:
+  default_instance: Phiên bản mặc định
+  default_instance_hint: Luôn hoạt động, sử dụng cấu hình gốc của widget
+  enable: Bật tiện ích này
+  enable_for_monitor: Bật trên màn hình này
+  extra_instances: Phiên bản bổ sung
+  instance: Phiên bản (Instance)
+  instances: Danh sách phiên bản
+wm:
+  animations:
+    duration: Thời lượng chuyển động (ms)
+    ease_function: Hàm gia tốc chuyển động (Easing Function)
+    enable: Bật hiệu ứng chuyển động của cửa sổ
+  author: Tác giả
+  auto_stack: Tự động xếp chồng theo danh mục ứng dụng
+  border:
+    enable: Bật viền cửa sổ
+    offset: Khoảng cách thụt lề viền (Offset)
+    width: Độ dày viền
+  description: Mô tả
+  drag_behavior: Thao tác khi kéo cửa sổ
+  drag_behavior_options:
+    sort: Sắp xếp lại (đổi vị trí các cửa sổ trực tiếp khi đang kéo)
+    swap: Hoán đổi (hoán đổi vị trí cửa sổ khi thả chuột)
+  floating:
+    height: Chiều cao cửa sổ nổi
+    title: Kích thước mặc định của cửa sổ nổi
+    width: Chiều rộng cửa sổ nổi
+  layout: Bố cục chia lưới
+  resize_delta: Bước thay đổi kích thước (%)
+  space_between_containers: Khoảng cách giữa các khung cửa sổ (Gaps)
+  stack_bar_visibility: Hiển thị thanh tab xếp chồng (Stack Bar)
+  stack_bar_visibility_options:
+    always: Luôn hiển thị
+    as_needed: Khi cần thiết (nhiều cửa sổ xếp chồng)
+  workspace_offset: Lề ngoài không gian làm việc (Margins)
+  workspace_padding: Khoảng đệm không gian làm việc (Padding)
+  keep_stack_bar_when_unfocused: Giữ thanh xếp chồng khi không tập trung
+'yes': 'Có'
+install: Cài đặt
+nai:
+  npilot_preferred_alliance: Đồng minh ưu tiên (Alliance)
+  npilot_preferred_alliance_placeholder: Chọn đồng minh ưu tiên
+  npilot_preferred_alliance_hint: Lưu từ NAI Setup Center. Dùng khi N-Pilot Flyout chuyển sang chế độ Cloud (CLI hoặc API).
+  lusi_bootstrap_models: Mô hình LUSI Bootstrap
+  lusi_model_active: Đang hoạt động
+  lusi_model_installed: Đã cài đặt
+  lusi_model_download: Tải qua LUSI
+  lusi_model_download_size: Tải qua LUSI (~{{size}} MiB)
+  lusi_activating_model: Đang kích hoạt {{model}} qua LUSI…
+  lusi_downloading_model: Đang tải và cài đặt {{model}} qua LUSI…
+  lusi_model_provisioned: '{{model}} đã được cài đặt và kích hoạt qua LUSI.'
+  lusi_provision_label: Cài đặt runtime LUSI
+  lusi_provision_button: Cấp phép qua LUSI
+  lusi_provisioning_runtime: Đang thiết lập LUSI OpenVINO, Vision, Voice và OCR…
+  lusi_provisioning_runtime_done: Hoàn tất thiết lập LUSI và đã làm mới trạng thái.
+  activities: Hoạt động
+  apps: Ứng dụng NAI
+  capabilities: Sổ đăng ký khả năng
+  capsules: Viên nang ngữ cảnh
+  control_planes: Mặt phẳng điều khiển
+  npilot: Hỏi N-Pilot
+  npilot_desc: >-
+    Trình soạn thảo trên thanh tác vụ trong Dock. Hỏi, tìm ứng dụng của bạn và
+    nhận câu trả lời cục bộ từ Kelvin AI Workstation.
+  npilot_enabled: Hiển thị trong Dock
+  npilot_side: Vị trí trong Dock
+  npilot_side_center: Giữa
+  npilot_side_left: Trái (sau biểu tượng trình khởi chạy)
+  npilot_side_right: Phải
+  npilot_width: Chiều rộng ô (px)
+  npilot_placeholder: Văn bản gợi ý
+  npilot_voice: Nút giọng nói (Experimental Cast)
+  npilot_vision: Nút thị giác (dán hình ảnh)
+  npilot_model: Mô hình trò chuyện
+  npilot_model_auto: Tự động
+  npilot_kelvin_paired: Đã ghép Kelvin — có {{count}} mô hình trò chuyện
+  npilot_kelvin_unpaired: Ghép Kelvin trong Kết nối để bật câu trả lời
+  files_dialogs: Hộp thoại tệp
+  files_dialogs_desc: >-
+    Ứng dụng Files đi kèm trả lời các bộ chọn tệp hệ thống. Các công tắc áp dụng
+    ngay lập tức (theo người dùng, không cần nâng quyền).
+  files_dialogs_folder: Bộ chọn thư mục
+  files_dialogs_folder_desc: Tôn trọng yêu cầu chỉ thư mục (FOS_PICKFOLDERS) như một bộ chọn thư mục
+  files_dialogs_legacy: Hộp thoại cũ
+  files_dialogs_legacy_desc: >-
+    Chặn các bộ chọn cũ GetOpenFileName / GetSaveFileName / SHBrowseForFolder
+    qua hook bảng nhập. Tùy chọn: hook nạp vào các tiến trình có vòng lặp thông
+    báo (64-bit và 32-bit).
+  files_dialogs_open: Hộp thoại Mở
+  files_dialogs_open_desc: Thay thế bộ chọn Mở / tải lên — bao gồm cả trình duyệt
+  files_dialogs_save: Hộp thoại Lưu
+  files_dialogs_save_desc: Thay thế các bộ chọn Lưu / Lưu dưới dạng
+  gateway: Cổng mô hình
+  installed: Đã cài đặt
+  nai_apps: Ứng dụng NAI
+  no_results: Chưa có đối tượng nào trong đồ thị ngữ nghĩa
+  not_installed: Chưa cài đặt
+  open_cast_experimental: Experimental Cast
+  pinned: Đã ghim
+  recent: Gần đây
+  restart: Khởi động lại NAI OS
+  running: Đang chạy
+  semantic_graph: Đồ thị màn hình ngữ nghĩa
+  store: Cửa hàng ứng dụng AI
+  system: Phím tắt hệ thống
+  tagline: Trạm làm việc Windows bản địa AI
+  queue_history: Lịch sử cài đặt tác nhân
+  queue_history_desc: >-
+    Các tác vụ hàng đợi cài đặt đã hoàn tất được giữ lại sau khi khởi động lại —
+    ứng dụng, phạm vi, kết quả và thời điểm.
+  queue_history_empty: >-
+    Chưa có tác vụ cài đặt nào hoàn tất. Chạy trình hướng dẫn Enhancer hoặc một
+    tác vụ hàng đợi và kết quả sẽ xuất hiện ở đây.
+  queue_history_clear: Xóa lịch sử
+  queue_history_scope: Phạm vi
+  queue_history_outcome: Kết quả
+  queue_history_finished: Đã hoàn tất
+  queue_history_error: Lỗi
+  undo: Hoàn tác thao tác cuối
+  unknown: Không xác định
+  update: Cập nhật
+  yes: Đúng
+  no: KHÔNG
+  npilot_frequency_off: Tắt
+  ready_unknown: Không xác định
+  engine_start: Khởi động LUSI Engine
+  npilot_backend: Backend AI
+  npilot_backend_auto: Tự động
+  npilot_backend_kelvin: Kelvin
+  npilot_cloud_boost: Cho phép tăng tốc đám mây có nhãn
+  npilot_capable_off: Tắt
+  lusi_keep_ready_unavailable: Chưa cài đặt
+  toolbar_remove: Di dời
+  toolbar_presentation_auto: Tự động
+  toolbar_presentation_status: Trạng thái
+settings_search: Tìm kiếm cài đặt
+system_tray:
+  label: Khay hệ thống
+  pinned_position: Vị trí biểu tượng đã ghim
+  pinned_position.before: Trước mũi tên tràn
+  pinned_position.after: Sau mũi tên tràn
+  offline_pinned: Biểu tượng đã ghim ngoại tuyến
+  offline_pinned.hide: Ẩn
+  offline_pinned.disabled: Hiển thị đã tắt
+  icon_spacing: Khoảng cách biểu tượng
+  icon_size: Kích thước biểu tượng
+  show_tooltips: Hiển thị chú giải
+  drag_reorder: Bật sắp xếp lại bằng kéo
+  overflow_arrow: Mũi tên tràn
+connections:
+  kelvin:
+    title: Kelvin AI Workstation
+    description: >-
+      Ghép NAI OS để định tuyến trò chuyện, embedding, xếp hạng lại, AI Vision,
+      phiên âm Whisper, giọng nói Supertonic và tìm kiếm ngữ nghĩa trình khởi
+      chạy qua Kelvin.
+    privacy: >-
+      Thông tin đăng nhập nằm trong Windows Credential Vault. Kelvin kiểm soát
+      định tuyến cục bộ/đám mây. Nếu Kelvin không khả dụng, yêu cầu AI thất bại
+      rõ ràng; tìm kiếm cục bộ thông thường vẫn hoạt động. Hủy liên kết ở đây
+      không thu hồi danh tính trong Kelvin.
+    unavailable: Đã ghép nhưng chưa xác minh
+    pair: Ghép / sửa ghép nối
+    verify: Xác minh kết nối
+    unpair: Hủy liên kết với NAI
+  connected: Đã kết nối
+  not_connected: Chưa kết nối
+  present: Hiện diện
+  missing: Thiếu
+  sign_out: Đăng xuất
+  youtube:
+    title: YouTube
+    account: Tài khoản
+    oauth_status: Trạng thái OAuth
+    scopes: Phạm vi
+    credentials: Thông tin đăng nhập
+    api_key: Khóa API
+    client_secret: Client secret
+    reconnect: Kết nối lại
+  cast:
+    title: Experimental Cast Cast
+    service: Dịch vụ
+    start: Khởi động Experimental Cast
+    reconnect: Kết nối lại
+  club:
+    title: Mạng xã hội (club.v271.cz)
+    connect: Kết nối
+    disconnect: Ngắt kết nối
+provisioning:
+  install: Cài đặt
+  repair: Sửa chữa
+  open: Mở
+  logs: Nhật ký
+  endpoint: Điểm cuối
+  model: Mô hình
+  api_key: Khóa API

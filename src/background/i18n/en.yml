@@ -1,0 +1,184 @@
+auth:
+  login_failed_body: >-
+    Something went wrong during login. If this persists, make sure the Windows
+    'Credential Manager' service (VaultSvc) is enabled and running, then try
+    again.
+  login_failed_title: Login failed
+cancel: Cancel
+done: Done
+elevated:
+  description: |-
+    NAI OS is running with administrator privileges.
+    This does not add or improve any features, and it may pose a security risk.
+    For better security, please restart it without administrator permissions.
+  title: Running as Administrator
+file_explorer: File Explorer
+resource:
+  added: A new resource has been added
+  download_failed_body: >-
+    Something went wrong while downloading the resource, please report it to the
+    NAI OS developer team.
+  download_failed_title: Resource download failed
+  downloading: Downloading assets...
+  downloading_body: This might take a few seconds, please don't close the window.
+  enable: Enable
+  login_required_action: Sign In
+  login_required_body: You need to sign in to download this resource.
+  login_required_title: Sign in Required
+runtime:
+  corrupted_data: Corrupted data
+  corrupted_file: A configuration file is corrupted, using default values instead.
+  corrupted_file_path: Corrupted file path
+  download: Go to download page
+  files_integrity: >-
+    We couldn't verify the integrity of the application files.
+
+    This can happen if files were modified, corrupted, or the installation is
+    incomplete.
+
+    For security reasons, NAI OS cannot continue.
+
+    Please reinstall it from the official website.
+  files_integrity_title: Security Alert - Files Integrity Check Failed
+  not_found: WebView2 Runtime not found
+  not_found_description: NAI OS requires Webview2 Runtime. Please install it.
+  outdated: WebView2 Runtime outdated
+  outdated_description: >-
+    NAI OS requires Webview2 Runtime %{min_version} or higher. Please update
+    it.
+service:
+  not_running: NAI OS Service not running
+  not_running_description: >-
+    NAI OS Service (nai-os-service) is a dependency/helper for the app to work
+    properly.
+  not_running_ok: Start service
+shortcut:
+  conflicts:
+    body: Some shortcuts are assigned to multiple actions, please reassign them.
+    dismiss: Dismiss
+    review: Review
+    title: Shortcut Conflicts Detected
+  register:
+    placeholder: Press any key combination
+    title: Registering new shortcut
+widget_liveness:
+  failed_description: |-
+    The widget '%{widget_name}' stopped responding too many times.
+
+    You can try restarting the app.
+  failed_title: Widget Error
+widget_permissions:
+  perm_open_file: open files
+  perm_run: run programs
+  request_description: |-
+    The widget '%{widget_name}' is requesting permission to %{command}.
+
+    Do you want to allow this?
+  request_title: Widget Permission Request
+
+setup:
+  app:
+    name: "NAI OS  ·  SETUP CENTER"
+  buttons:
+    install: Install
+    repair: Repair
+    launch: Launch
+    quit: Quit
+    retry: Retry
+    close: Close
+    show_details: Show details
+    setup_details: Setup details
+    copy_error: Copy error
+    copied: Copied
+    open_logs: Open logs
+  welcome:
+    title: Welcome to NAI OS
+    phrase: Premium seating. Bring your own PC.
+  ready:
+    phrase: Business class. No boarding pass required.
+    headline: THE COMPLETE EXPERIENCE
+    attention_optional: Optional components need attention. Required components are ready.
+    attention_component: "{0} needs attention. Required components are ready."
+  error:
+    title: Setup needs another try
+    verify: Verification found components that need attention.
+    unverified: The required component state could not be verified.
+    incomplete: The install did not complete. Try again.
+    copied_notice: Error copied to clipboard.
+    needs_attention_single: "{0} needs attention."
+    needs_attention_multiple: "{0} need attention."
+    open_details_hint: Open details for the full error and log path.
+  stage:
+    checking: Checking your PC
+    planning: Building a fresh install plan…
+    verifying: Verifying the installed components…
+    installing: Installing your experience
+    starting: Starting NAI OS…
+    lighting: Lighting up your desktop…
+    preparing: Preparing your experience
+    authorizing: One Windows approval
+    provisioning: Finishing your experience
+    preparing_launch: Preparing for launch…
+    recovering: Recovering your setup
+  state:
+    installed: Installed
+    preparing: Preparing
+    verifying: Verifying
+    installing: Installing
+    recovering: Recovering
+    needs_attention: Needs attention
+    blocked: Blocked
+    queued: Queued
+  activity:
+    ready: Ready when you are.
+    installed: Everything is already installed.
+    blocked: "{0} component(s) need attention before installing."
+    looking_at_machine: Looking at your machine
+    working_details: Working through the details
+    needs_attention_details: "{0}  ·  Needs attention · open details"
+  alliance:
+    title: Choose your alliance
+    establishing: ESTABLISHING COM-LINK...
+    established: COM-LINK ESTABLISHED.
+    offline: COM-LINK OFFLINE. NEW CONSTRUCTION OPTIONS.
+  details:
+    plan: PLAN
+    error: ERROR
+    components: COMPONENTS
+    activity: ACTIVITY
+    source: Source
+    manifest: Manifest
+    run: Run
+    state: State
+    worker: Worker
+    plan_label: Plan
+    verify: Verify
+    disk: Disk
+    not_run_yet: Not run yet
+    no_plan_yet: No plan yet
+  disk:
+    free: "{0} free"
+    needs: "Needs {0}, have {1} on {2}."
+    install_drive: the install drive
+    unavailable: Free space unavailable
+  components:
+    sovereign-certificates: Establishing trust
+    vcredist-2015-2022-x64: Visual C++ 2015-2022 Redistributable (x64)
+    webview2-evergreen: Microsoft Edge WebView2 Runtime
+    python-3.13: Python 3.13 (x64)
+    powershell: PowerShell 7
+    nai-os: NAI OS
+    nai-files: NAI Files
+    nai-lattice: NAI Lattice
+    lusi-host: LUSI Host
+    lusi-runtime-addon: LUSI Runtime Addon Pack
+    beehive: Beehive OSS
+    lfm2.5-350m-qad-q4_0: LiquidAI LFM 2.5 350M
+    chatgpt-desktop: ChatGPT
+    codex-cli: Codex CLI
+    claude-desktop: Claude
+    claude-code: Claude Code CLI
+    qwen-code-desktop: Qwen Code Desktop
+    qwen-code-cli: Qwen Code CLI
+    google-antigravity: Antigravity 2.0 Desktop
+    google-antigravity-cli: Antigravity CLI

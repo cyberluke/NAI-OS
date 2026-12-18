@@ -1,0 +1,507 @@
+import { SUPPORTED_VIDEO_WALLPAPER_EXTENSIONS, WallpaperConfiguration } from "@seelen-ui/lib";
+import {
+  AmbientLightPreset,
+  type AmbientLightSettings,
+  type PlaybackSpeed,
+  type WallpaperId,
+  type WallpaperInstanceSettings,
+} from "@seelen-ui/lib/types";
+import { Icon } from "libs/ui/react/components/Icon/index.tsx";
+import { ResourceText } from "libs/ui/react/components/ResourceText/index.tsx";
+import { Wallpaper } from "libs/ui/react/components/Wallpaper/index.tsx";
+import { Button, ColorPicker, Select, Slider, Switch } from "antd";
+import { useTranslation } from "react-i18next";
+import { useSearchParams } from "react-router";
+
+import { patchWallpaperSettings, resetWallpaperSettings } from "./application.ts";
+import {
+  getActiveWallpaperIds,
+  getOrCreateHiddenCollection,
+  setDefaultWallpaperCollection,
+} from "../Widget/Wall/application.ts";
+import { wallpapers } from "../../../state/resources.ts";
+
+import { SettingsGroup, SettingsOption, SettingsSubGroup } from "../../../components/SettingsBox/index.tsx";
+import { ResourceDescription, resolveDisplayName } from "../ResourceCard.tsx";
+
+import styles from "./View.module.css";
+import { settings } from "../../../state/mod.ts";
+
+const playbackSpeeds: `${PlaybackSpeed}`[] = [
+  "xDot25",
+  "xDot5",
+  "xDot75",
+  "x1",
+  "x1Dot25",
+  "x1Dot5",
+  "x1Dot75",
+  "x2",
+];
+const playbackSpeedOptions = playbackSpeeds.map((s) => ({
+  label: s.replace("Dot", ".").replace("x.", "x0."),
+  value: s,
+}));
+
+const defaultWallpaperConfig = await WallpaperConfiguration.default();
+
+const ambientPresetOptions: { label: string; value: AmbientLightPreset }[] = [
+  { label: "Off", value: AmbientLightPreset.off },
+  { label: "Subtle", value: AmbientLightPreset.subtle },
+  { label: "Golden Silk", value: AmbientLightPreset.goldenSilk },
+  { label: "Custom", value: AmbientLightPreset.custom },
+];
+
+function ambientPatch(
+  base: AmbientLightSettings | undefined,
+  patch: Partial<AmbientLightSettings>,
+): AmbientLightSettings {
+  const fallback = defaultWallpaperConfig.ambientLight ?? {
+    enabled: false,
+    preset: "off" as AmbientLightPreset,
+    intensity: 0.08,
+    timing: { passDurationMs: 25000, restDurationMs: 120000 },
+    hotspot1: { x: 0.6, y: 0.21 },
+    hotspot2: { x: 0.83, y: 0.82 },
+  };
+  return {
+    ...fallback,
+    ...(base || {}),
+    ...patch,
+  };
+}
+
+export function SingleWallpaperView() {
+  const [searchParams] = useSearchParams();
+  const resourceId = searchParams.get("id") as WallpaperId;
+
+  const editingWallpaper = wallpapers.value.find((wallpaper) => wallpaper.id === resourceId);
+
+  const storedSettings = settings.value.byWallpaper;
+  const config = {
+    ...defaultWallpaperConfig,
+    ...(storedSettings[resourceId] || {}),
+  };
+
+  const { t, i18n } = useTranslation();
+
+  if (!editingWallpaper) {
+    return <div>Ups 404</div>;
+  }
+
+  const isActiveOnDesktop = getActiveWallpaperIds().has(resourceId);
+  const displayName = resolveDisplayName(editingWallpaper.metadata.displayName, i18n.language);
+
+  function patchWallpaperConfig(patch: Partial<WallpaperInstanceSettings>) {
+    patchWallpaperSettings(resourceId, patch);
+  }
+
+  function patchAmbient(patch: Partial<AmbientLightSettings>) {
+    patchWallpaperConfig({
+      ambientLight: ambientPatch(config.ambientLight, patch),
+    });
+  }
+
+  const ambient = config.ambientLight;
+
+  function onReset() {
+    resetWallpaperSettings(resourceId);
+  }
+
+  return (
+    <>
+      <div className={styles.previewContainer}>
+        <div className={styles.preview}>
+          <Wallpaper definition={editingWallpaper} config={config} muted />
+        </div>
+      </div>
+
+      <SettingsGroup>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 10 }}>
+          <b style={{ textAlign: "center", fontSize: "1.1rem" }}>
+            <ResourceText text={editingWallpaper.metadata.displayName} />
+          </b>
+          {isActiveOnDesktop ? (
+            <span
+              style={{
+                fontSize: "0.75rem",
+                fontWeight: 600,
+                padding: "2px 9px",
+                borderRadius: 999,
+                background: "var(--color-blue-500)",
+                color: "#fff",
+              }}
+            >
+              {t("wall.active", { defaultValue: "Active" })}
+            </span>
+          ) : (
+            <Button
+              size="small"
+              type="primary"
+              onClick={() => {
+                const colId = getOrCreateHiddenCollection(resourceId, displayName);
+                setDefaultWallpaperCollection(colId);
+              }}
+            >
+              {t("wall.set_active", { defaultValue: "Set as Desktop Wallpaper" })}
+            </Button>
+          )}
+        </div>
+        <ResourceDescription text={editingWallpaper.metadata.description} />
+      </SettingsGroup>
+
+      <SettingsGroup>
+        <SettingsOption
+          label={t("reset_all_to_default")}
+          action={
+            <Button onClick={onReset}>
+              <Icon iconName="RiResetLeftLine" />
+            </Button>
+          }
+        />
+      </SettingsGroup>
+
+      <SettingsGroup>
+        <SettingsOption
+          label={t("wall.playback")}
+          action={
+            <Select
+              value={config.playbackSpeed}
+              options={playbackSpeedOptions}
+              onSelect={(playbackSpeed) => {
+                patchWallpaperConfig({ playbackSpeed });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.flipHorizontal")}
+          action={
+            <Switch
+              value={config.flipHorizontal}
+              onChange={(flipHorizontal) => {
+                patchWallpaperConfig({ flipHorizontal });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.flipVertical")}
+          action={
+            <Switch
+              value={config.flipVertical}
+              onChange={(flipVertical) => {
+                patchWallpaperConfig({ flipVertical });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.blur")}
+          action={
+            <Slider
+              value={config.blur}
+              min={0}
+              max={50}
+              onChange={(blur) => {
+                patchWallpaperConfig({ blur });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.objectFit")}
+          action={
+            <Select
+              value={config.objectFit}
+              options={[
+                { label: t("wall.fit.cover"), value: "cover" },
+                { label: t("wall.fit.contain"), value: "contain" },
+                { label: t("wall.fit.fill"), value: "fill" },
+              ]}
+              onSelect={(objectFit) => {
+                patchWallpaperConfig({ objectFit });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.objectPosition")}
+          action={
+            <Select
+              value={config.objectPosition}
+              options={[
+                { label: t("wall.position.top"), value: "top" },
+                { label: t("wall.position.center"), value: "center" },
+                { label: t("wall.position.bottom"), value: "bottom" },
+                { label: t("wall.position.left"), value: "left" },
+                { label: t("wall.position.right"), value: "right" },
+              ]}
+              onSelect={(objectPosition) => {
+                patchWallpaperConfig({ objectPosition });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.saturation")}
+          action={
+            <Slider
+              value={config.saturation}
+              min={0}
+              step={0.01}
+              max={2}
+              onChange={(saturation) => {
+                patchWallpaperConfig({ saturation });
+              }}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.contrast")}
+          action={
+            <Slider
+              value={config.contrast}
+              min={0}
+              step={0.01}
+              max={2}
+              onChange={(contrast) => {
+                patchWallpaperConfig({ contrast });
+              }}
+            />
+          }
+        />
+      </SettingsGroup>
+
+      <SettingsGroup>
+        <b style={{ textAlign: "center", fontSize: "1.05rem", display: "block" }}>
+          {t("wall.ambientLight")}
+        </b>
+        <p style={{ margin: "0 0 12px", fontSize: "12px", opacity: 0.7 }}>
+          {t("wall.ambientLightHint")}
+        </p>
+
+        <SettingsOption
+          label={t("wall.ambientPreset")}
+          action={
+            <Select
+              value={ambient?.preset ?? "off"}
+              options={ambientPresetOptions.map((o) => ({
+                label: o.value === AmbientLightPreset.off
+                  ? t("wall.ambientPresetOff")
+                  : o.value === AmbientLightPreset.subtle
+                  ? t("wall.ambientPresetSubtle")
+                  : o.value === AmbientLightPreset.goldenSilk
+                  ? t("wall.ambientPresetGoldenSilk")
+                  : t("wall.ambientPresetCustom"),
+                value: o.value,
+              }))}
+              onSelect={(preset) => {
+                const enabled = preset !== "off";
+                patchAmbient({ preset, enabled });
+              }}
+            />
+          }
+        />
+        {ambient?.preset === "custom" && (
+          <SettingsSubGroup
+            label={<p style={{ margin: 0, fontSize: "12px", opacity: 0.7 }}>{t("wall.ambientPresetHelper")}</p>}
+          >
+            <SettingsOption
+              label={t("wall.ambientHotspot", { n: 1 })}
+              action={
+                <div style={{ display: "flex", gap: 8 }}>
+                  <Slider
+                    value={ambient.hotspot1?.x ?? 0.5}
+                    min={0}
+                    step={0.01}
+                    max={1}
+                    onChange={(x) => patchAmbient({ hotspot1: { x, y: ambient.hotspot1?.y ?? 0.5 } })}
+                  />
+                  <Slider
+                    value={ambient.hotspot1?.y ?? 0.5}
+                    min={0}
+                    step={0.01}
+                    max={1}
+                    onChange={(y) => patchAmbient({ hotspot1: { x: ambient.hotspot1?.x ?? 0.5, y } })}
+                  />
+                </div>
+              }
+            />
+            <SettingsOption
+              label={t("wall.ambientHotspot", { n: 2 })}
+              action={
+                <div style={{ display: "flex", gap: 8 }}>
+                  <Slider
+                    value={ambient.hotspot2?.x ?? 0.83}
+                    min={0}
+                    step={0.01}
+                    max={1}
+                    onChange={(x) => patchAmbient({ hotspot2: { x, y: ambient.hotspot2?.y ?? 0.82 } })}
+                  />
+                  <Slider
+                    value={ambient.hotspot2?.y ?? 0.82}
+                    min={0}
+                    step={0.01}
+                    max={1}
+                    onChange={(y) => patchAmbient({ hotspot2: { x: ambient.hotspot2?.x ?? 0.83, y } })}
+                  />
+                </div>
+              }
+            />
+          </SettingsSubGroup>
+        )}
+
+        <SettingsOption
+          label={t("wall.ambientIntensity")}
+          action={
+            <Slider
+              value={ambient?.intensity ?? 0.08}
+              min={0.02}
+              step={0.01}
+              max={0.18}
+              onChange={(intensity) => patchAmbient({ intensity })}
+            />
+          }
+        />
+        <SettingsOption
+          label={t("wall.ambientPassDuration")}
+          action={
+            <Slider
+              value={(ambient?.timing.passDurationMs ?? 25000) / 1000}
+              min={10}
+              step={1}
+              max={60}
+              onChange={(seconds) =>
+                patchAmbient({
+                  timing: {
+                    ...(ambient?.timing ?? { restDurationMs: 120000 }),
+                    passDurationMs: Math.round(seconds * 1000),
+                  },
+                })}
+            />
+          }
+        />
+        <SettingsOption
+          label={t("wall.ambientRestDuration")}
+          action={
+            <Slider
+              value={(ambient?.timing.restDurationMs ?? 120000) / 1000}
+              min={30}
+              step={5}
+              max={300}
+              onChange={(seconds) =>
+                patchAmbient({
+                  timing: {
+                    ...(ambient?.timing ?? { passDurationMs: 25000 }),
+                    restDurationMs: Math.round(seconds * 1000),
+                  },
+                })}
+            />
+          }
+        />
+
+        <SettingsOption
+          label={t("wall.ambientGamingPause")}
+          action={
+            <span
+              style={{
+                fontWeight: 600,
+                color: "var(--slu-accent-color, #8d7cff)",
+                userSelect: "none",
+              }}
+            >
+              {t("wall.ambientGamingPauseStatus")}
+            </span>
+          }
+          description={t("wall.ambientGamingPauseHint")}
+        />
+      </SettingsGroup>
+
+      <SettingsGroup>
+        <SettingsSubGroup
+          label={
+            <SettingsOption
+              label={t("wall.withOverlay")}
+              action={
+                <Switch
+                  value={config.withOverlay}
+                  onChange={(withOverlay) => {
+                    patchWallpaperConfig({ withOverlay });
+                  }}
+                />
+              }
+            />
+          }
+        >
+          <SettingsOption
+            label={t("wall.overlayMixBlendMode")}
+            action={
+              <Select
+                value={config.overlayMixBlendMode}
+                options={[
+                  { label: "normal", value: "normal" },
+                  { label: "multiply", value: "multiply" },
+                  { label: "screen", value: "screen" },
+                  { label: "overlay", value: "overlay" },
+                  { label: "darken", value: "darken" },
+                  { label: "lighten", value: "lighten" },
+                  { label: "color-dodge", value: "color-dodge" },
+                  { label: "color-burn", value: "color-burn" },
+                  { label: "hard-light", value: "hard-light" },
+                  { label: "soft-light", value: "soft-light" },
+                  { label: "difference", value: "difference" },
+                  { label: "exclusion", value: "exclusion" },
+                  { label: "hue", value: "hue" },
+                  { label: "saturation", value: "saturation" },
+                  { label: "color", value: "color" },
+                  { label: "luminosity", value: "luminosity" },
+                  { label: "plus-darker", value: "plus-darker" },
+                  { label: "plus-lighter", value: "plus-lighter" },
+                ]}
+                onSelect={(overlayMixBlendMode) => {
+                  patchWallpaperConfig({ overlayMixBlendMode });
+                }}
+              />
+            }
+          />
+
+          <SettingsOption
+            label={t("wall.overlayColor")}
+            action={
+              <ColorPicker
+                showText
+                value={config.overlayColor}
+                onChangeComplete={(color) => {
+                  patchWallpaperConfig({ overlayColor: color.toHexString() });
+                }}
+              />
+            }
+          />
+        </SettingsSubGroup>
+      </SettingsGroup>
+
+      {SUPPORTED_VIDEO_WALLPAPER_EXTENSIONS.some((ext) => editingWallpaper.filename?.toLowerCase()?.endsWith(ext)) && (
+        <SettingsGroup>
+          <SettingsOption
+            label={t("wall.muted")}
+            action={
+              <Switch
+                value={config.muted}
+                onChange={(muted) => {
+                  patchWallpaperConfig({ muted });
+                }}
+              />
+            }
+          />
+        </SettingsGroup>
+      )}
+    </>
+  );
+}

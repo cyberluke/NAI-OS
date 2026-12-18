@@ -1,0 +1,88 @@
+battery:
+  remaining: Zostáva {{0}} %.
+  smart_charge: Inteligentné nabíjanie
+bluetooth:
+  available: Dostupné zariadenia (nespárované)
+  cancel: Zrušiť
+  connected: Pripojené zariadenia
+  forget: Zabudnite na
+  lowenergy: Nízka energia
+  more: Ďalšie nastavenia Bluetooth
+  not_found: Nenašli sa žiadne zariadenia Bluetooth
+  pair: Pár
+  paired: Uložené zariadenia
+  placeholder:
+    passphrase: Fráza, kód alebo PIN
+  scanning: Skenovanie zariadení
+context_menu:
+  add_custom_text: Pridanie vlastnej textovej položky
+  modules: Moduly
+  remove: Odstrániť modul
+  reorder_disable: Uzamknutie panela nástrojov
+  reorder_enable: Odomknutie panela nástrojov
+  restore: Obnovenie predvoleného nastavenia
+  settings: Nastavenia
+  task_manager: Správca úloh
+media:
+  default_multimedia_volume: Multimediálny objem
+  device:
+    channel:
+      system: Zvuky systému
+    comunications: Komunikácia
+    missing: Chýbajúce zariadenie
+    mixer: Zmiešavač hlasitosti
+    multimedia: Multimédiá
+    settings: Ďalšie nastavenia zariadenia
+    volume: Objem zariadenia
+  input_devices: Vstupné zariadenia
+  output_devices: Výstupné zariadenia
+  players: Médiá
+notifications:
+  clear: Vymazať všetko
+  empty: Žiadne oznámenia
+  settings: Ďalšie nastavenia oznámení
+  title: Oznámenia
+placeholder:
+  bluetooth_devices: Bluetooth a zariadenia
+  ethernet_connected: Prístup na internet
+  ethernet_disconnected: Žiadny prístup na internet
+  notifications: Oznámenia
+  settings: Rýchle nastavenia
+  volume: Zväzok
+plugged: Zapojené
+settings:
+  app_settings: Nastavenia aplikácií
+  brightness: Jas
+  power: Moc
+  restart: Reštart
+  title: nastavenie
+show_desktop: Zobraziť pracovnú plochu
+agentic_queue:
+  title: Fronta AI inštalácií
+  phases:
+    Queued: Vo fronte
+    Downloading: Sťahovanie
+    Installing: Inštalácia
+    WaitingForUser: Dokončite inštalačného sprievodcu
+    Processing: Spracovanie
+    Scripting: Skriptovanie
+    Initializing: Inicializácia
+    Verifying: Overovanie
+    Done: Hotovo
+    Failed: Zlyhalo
+    Cancelled: Zrušené
+  cancel: Zrušiť
+  open: Otvoriť Vylepšiť
+  active: '{count} aktívnych'
+  retry: Skúsiť znova
+
+lattice:
+  tooltip: NAI Lattice — otvoriť dashboard
+  offline: Hostiteľ NAI Lattice nebeží; hardvér používa natívne vzorkovanie
+  stale: posledný nameraný snapshot je zastaraný
+  collapse: Zbaliť widgety Lattice
+  expand: Rozbaliť widgety Lattice
+
+predictor:
+  tooltip: Prediktor fokusu — otvoriť inšpektor
+  empty: Zatiaľ žiadna predikcia fokusu

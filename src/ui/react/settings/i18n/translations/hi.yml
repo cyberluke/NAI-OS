@@ -1,0 +1,774 @@
+action:
+  confirm: क्या आपको यकीन है?
+  confirm_body: इस एक्शन को वापस नहीं किया जा सकता।
+apps_configurations:
+  app:
+    bindings: बाइंडिंग (ध्यान दें कि दोनों विकल्पों की आवश्यकता है)
+    category: वर्ग
+    category_placeholder: कोई नहीं
+    monitor: निगरानी करना
+    monitor_placeholder: कोई नहीं
+    name: नाम
+    ok_create: बनाएं
+    ok_edit: अद्यतन
+    ok_readonly: नए के रूप में संपादित करें
+    options:
+      NoInteractive: कोई इंटरैक्टिव नहीं
+      VdPinned: सभी कार्यस्थानों में दिखाएं
+      WmFloat: Twm - तैरना प्रारंभ करें
+      WmForce: Twm - फोर्स मैनेज
+      WmUnmanage: Twm - अनमैनेज
+    options_label: अतिरिक्त विकल्प
+    title_create: '{{नाम}} बनाना'
+    title_edit: संपादन {{नाम}}
+    title_readonly: '{{नाम}} देखना'
+    weg_options_label: डॉक/टास्कबार विकल्प
+    wm_options_label: विंडो मैनेजर विकल्प
+    workspace: कार्यस्थान
+    workspace_placeholder: कोई नहीं
+  bundled_msg: >-
+    ये बंडल किए गए कॉन्फ़िगरेशन संपादन योग्य नहीं हैं और आपको अनुकूलन के बिना
+    सबसे अच्छा अनुभव प्रदान करने के लिए डिज़ाइन किए गए हैं। वे स्वचालित रूप से
+    आपके लिए सबसे आम अनुप्रयोगों को कॉन्फ़िगर करते हैं।
+  bundled_title: ऐप कॉन्फ़िगरेशन सेलेन के साथ बंडल किया गया
+  confirm_delete: क्या आप सुनिश्चित हैं कि आप इस कॉन्फ़िगरेशन/एस को हटाना चाहते हैं?
+  confirm_delete_title: हटाने की पुष्टि करें
+  delete: मिटाना
+  export: निर्यात
+  export_full: आवेदन द्वारा निर्यात सेटिंग्स
+  extra_info: >-
+    एनएआई ओएस प्रति ऐप केवल एक पहचानकर्ता का उपयोग करता है (पहला मिलान पाया गया)
+    इसलिए निर्दिष्ट करने का क्रम महत्वपूर्ण है, नवीनतम जोड़े गए को प्राथमिकता दी
+    जाएगी, ध्यान दें कि तालिका डिफ़ॉल्ट रूप से नवीनतम से पुराने तक क्रमबद्ध है।
+  identifier:
+    add_block: ब्लॉक जोड़ें
+    and: और
+    id: पहचानकर्ता
+    kind: से पहचानना
+    matching_strategy: मिलान रणनीति
+    matching_strategy_option:
+      contains: रोकना
+      ends_with: इसी के साथ समाप्त होता है
+      equals: बराबर
+      regex: नियमित अभिव्यक्ति
+      starts_with: इसके साथ आरंभ होता है
+    negation: नकारात्मक मिलान
+    or: या
+    remove: ब्लॉक हटाएं
+    type:
+      class: कक्षा
+      exe: प्रोग्राम फ़ाइल
+      path: पथ
+      title: शीर्षक
+  import: आयात
+  import_full: आवेदन द्वारा आयात सेटिंग्स
+  new: नया
+  search: खोज
+  swap: बदलना
+cancel: रद्द करना
+close: बंद करना
+delete: मिटाना
+devtools:
+  app_folders: ऐप फ़ोल्डर्स
+  color_palette: रंगो की पटिया
+  color_palette_note: >-
+    ये रंग स्वचालित रूप से प्रकाश/अंधेरे मोड के अनुकूल हो जाते हैं - प्रत्येक
+    शेड वर्तमान पृष्ठभूमि के विपरीत-सापेक्ष होता है, कोई निश्चित मान नहीं।
+    स्वचालित थीम समर्थन प्राप्त करने के लिए हार्डकोडेड रंगों के बजाय उनका उपयोग
+    करें।
+  custom_config_file: कस्टम कॉन्फ़िगर फ़ाइल लोड करें
+  data_folder: डेटा फ़ोल्डर
+  enable: डेवलपर टूल सक्षम करें
+  enable_description: >-
+    एनएआई ओएस आंतरिक निरीक्षण और डिबगिंग के लिए उन्नत टूल अनलॉक करता है। नियमित
+    उपयोग के लिए अभिप्रेत नहीं है.
+  icons: कैश्ड चिह्न
+  install_folder: स्थापना फ़ोल्डर
+  load: भार
+  settings_file: सेटिंग संचिका
+  shared_components: एसएलयू मानक घटक
+  simulate_dialog:
+    label: संवाद का अनुकरण करें
+    trigger: चालू कर देना
+  simulate_perm:
+    label: विजेट अनुमति अनुरोध का अनुकरण करें
+    result_allowed: ✓ अनुमति दी गई
+    result_denied: ✗ अनुमति अस्वीकृत
+    trigger: अनुकरण
+    widget_id_placeholder: '@लेखक/विजेट-नाम'
+  tools: औजार
+  unlock_shortcuts: केवल पढ़ने योग्य शॉर्टकट अनलॉक करें
+  unlock_shortcuts_description: >-
+    ऐसे शॉर्टकट संपादित करने की अनुमति दें जो सामान्य रूप से केवल-पढ़ने के लिए
+    होते हैं (उदाहरण के लिए सिस्टम ओवरराइड)।
+  unstable_optimizations: अस्थिर अनुकूलन
+  unstable_optimizations_description: >-
+    प्रयोगात्मक क्रोमियम फ़्लैग सक्षम करें जो RAM उपयोग को कम करते हैं।
+
+    चेतावनी: यदि कोई विजेट क्रैश हो जाता है, तो समान लोडर साझा करने वाले सभी
+    विजेट एक साथ क्रैश हो जाएंगे।
+  widgets_debug:
+    actions: कार्रवाई
+    empty: कोई विजेट लोड नहीं हुआ. ताज़ा करें पर क्लिक करें.
+    instance_id: उदाहरण आईडी
+    monitor_id: मॉनिटर आईडी
+    open_devtools: देवटूल्स
+    refresh: ताज़ा करना
+    status: स्थिति
+    tab: विजेट
+    widget_id: विजेट आईडी
+discord_banner:
+  message: >-
+    अन्य एनएआई ओएस उपयोगकर्ताओं से जुड़ें, सहायता प्राप्त करें, थीम साझा करें और
+    नवीनतम समाचारों से अपडेट रहें।
+  title: हमारे समुदाय में शामिल हों
+extras:
+  backup_group: मेघ बैकअप
+  backup_last_sync: अंतिम समन्वयन
+  backup_never_synced: कभी समन्वयित नहीं किया गया
+  backup_sync: सेटिंग्स को क्लाउड में सिंक करें
+  backup_sync_description: >-
+    क्लाउड के माध्यम से अपनी सेटिंग्स का स्वचालित रूप से बैकअप लें और
+    पुनर्स्थापित करें।
+  clear_icons: स्पष्ट प्रणाली आइकन कैश
+  clear_icons_tooltip: >-
+    सभी विजेट पर पूरी तरह से प्रभावी होने के लिए एक पुनरारंभ की आवश्यकता हो सकती
+    है
+  discord_rpc: कलह समृद्ध उपस्थिति
+  discord_rpc_description: हर किसी को दिखाएँ कि आपके पास स्टाइल है!
+  exit: छोड़ देना/बाहर निकलना
+  relaunch: 'पुन: लॉन्च'
+  streaming_mode: स्ट्रीमिंग मोड
+  streaming_mode_description: >-
+    रिकॉर्डिंग या स्क्रीनशॉट के दौरान गोपनीयता की सुरक्षा के लिए संवेदनशील
+    जानकारी (जैसे ईमेल) को प्लेसहोल्डर से बदल देता है।
+  version: संस्करण
+  version_fixed: >-
+    एप्लिकेशन और WebView2 रनटाइम संस्करण ठीक हो गए हैं। इसका मतलब यह है कि
+    एप्लिकेशन को अपडेट प्राप्त नहीं होंगे और WebView2 रनटाइम स्वचालित रूप से
+    विंडोज अपडेट के साथ अपडेट नहीं होगा।
+general:
+  accent_color: स्वरोंका रंग
+  date_format: तारिख का प्रारूप
+  date_format_how_to: दिनांक प्रारूप कैसे लिखें?
+  hardware_acceleration: हार्डवेयर एक्सिलरेशन
+  hardware_acceleration_description: >-
+    हार्डवेयर एक्सेलेरेशन को अक्षम करने से मेमोरी का उपयोग कम हो जाएगा। यदि आप
+    भारी एनिमेशन का उपयोग नहीं कर रहे हैं तो इसे अक्षम करना सुरक्षित है, हालांकि
+    व्यक्तिगत विजेट इस सेटिंग की परवाह किए बिना अभी भी GPU उपयोग को बाध्य कर
+    सकते हैं।
+  icon_pack:
+    available: उपलब्ध चिह्न पैक
+    selected: सक्रिय चिह्न पैक
+  language: भाषा
+  monday: सोमवार
+  performance_mode:
+    label: अनुकूलन
+    on_battery: बैटरी पर
+    on_energy_saver: ऊर्जा सेवर पर
+    options:
+      disabled: अक्षम
+      extreme: चरम
+      minimal: न्यूनतम
+    plugged: प्लग या चार्जिंग
+  polling_interval: सिस्टम मतदान अंतराल
+  polling_interval_description: >-
+    NAI OS कितनी बार (सेकंड में) सीपीयू, रैम, नेटवर्क और डिस्क गतिविधि जैसे
+    सिस्टम संसाधनों की जांच करता है। छोटी संख्या का अर्थ है अधिक लगातार अपडेट,
+    लेकिन थोड़ा अधिक संसाधन उपयोग।
+  saturday: शनिवार
+  start_of_week: सप्ताह की शुरुआत
+  startup: स्टार्टअप पर चलाएं?
+  sunday: रविवार
+  suspend_on_game_mode: गेम मोड पर विजेट निलंबित करें
+  suspend_on_game_mode_description: >-
+    जब विंडोज़ गेम मोड सक्रिय होता है, तो गेम के लिए सीपीयू और मेमोरी खाली करने
+    के लिए सभी विजेट वेबव्यू नष्ट हो जाते हैं। गेम मोड समाप्त होने पर विजेट
+    स्वचालित रूप से पुनर्स्थापित हो जाते हैं।
+  theme:
+    available: उपलब्ध थीम्स
+    selected: सक्रिय विषय-वस्तु
+global: वैश्विक
+header:
+  labels:
+    config: विन्यास
+    developer: डेवलपर्स के लिए
+    extras: अतिरिक्त
+    general: सामान्य
+    home: घर
+    iconpack: आइकन पैक
+    monitors: पर नज़र रखता है
+    plugin: प्लग-इन
+    resources: संसाधन
+    session: खाता
+    shortcuts: शॉर्टकट
+    soundpack: साउंड पैक
+    specific_apps: आवेदन द्वारा सेटिंग्स
+    theme: विषय-वस्तु
+    virtual_desk: आभासी डेस्कटॉप्स
+    wallpaper: वॉलपेपर
+    widget: विजेट
+home:
+  new_resources: नए संसाधन
+inherit: इनहेरिट
+inProgress: प्रगति पर है...
+insert: डालना
+join_us: हमसे जुड़ें!
+loading: लोड हो रहा है...
+miscellaneous: मिश्रित
+monitors_configurations:
+  label: मॉनिटर {{इंडेक्स}}
+more: अधिक
+'no': नहीं
+open: खुला
+quit: छोड़ना
+remove: निकालना
+reset_all_to_default: सभी को डिफ़ॉल्ट मानों पर रीसेट करें
+reset_configurations: कॉन्फ़िगरेशन रीसेट करें
+reset_to_default: डिफ़ॉल्ट मान पर रीसेट करें
+resources:
+  affected_widgets: प्रभावित विजेट
+  app_outdated: इस संसाधन को ठीक से काम करने के लिए NAI OS के नए संस्करण की आवश्यकता है।
+  coming_soon: जल्द आ रहा है
+  corrupted_wallpaper: थंबनेल निकालने में विफल - दूषित या असमर्थित वीडियो प्रारूप
+  delete: संसाधन हटाएं
+  discover: अधिक संसाधनों की खोज करें
+  has_update: एक अपडेट उपलब्ध है
+  high_impact: प्रदर्शन पर उच्च प्रभाव
+  import_wallpapers: स्थानीय वॉलपेपर आयात करें
+  included_plugins: प्लगइन्स शामिल हैं
+  modified: संशोधित
+  open_folder: संसाधन फ़ोल्डर खोलें
+  outdated: >-
+    यह संसाधन NAI OS के पुराने संस्करण के लिए डिज़ाइन किया गया था और हो सकता है
+    कि यह ठीक से काम न करे।
+  see_on_website: वेबसाइट पर देखें
+  update_now: अद्यतन
+  updates_available: अद्यतन उपलब्ध
+  updates_available_description: निम्नलिखित संसाधनों में अपडेट उपलब्ध हैं।
+review_request:
+  not_now: अभी नहीं
+  sure: ज़रूर!
+  title: एनएआई ओएस का आनंद ले रहे हैं?
+save: बचाना
+save_and_restart: सहेजें और पुनरारंभ करें
+search: खोज
+see_more: और देखें
+session:
+  logout: साइन आउट
+  plan: योजना
+  sign_in: दाखिल करना
+  sign_in_hint: आपका ब्राउज़र खुल जाएगा ताकि आप सुरक्षित रूप से साइन इन कर सकें।
+  upgrade_to: में अपग्रेड
+shortcuts:
+  disabled_tooltip: विजेट और उसके शॉर्टकट अक्षम हैं
+  duplicate_error: परस्पर विरोधी शॉर्टकट का पता चला
+  duplicate_error_hint: >-
+    कुछ शॉर्टकट एकाधिक क्रियाओं के लिए निर्दिष्ट किए गए हैं। परस्पर विरोधी
+    विजेट्स में से किसी एक को अक्षम करें या समाधान के लिए डुप्लिकेट कुंजी
+    बाइंडिंग को पुन: असाइन करें।
+  enable: अंतर्निहित शॉर्टकट सिस्टम सक्षम करें
+  enable_tooltip: >-
+    यदि आप एनएआई ओएस क्लाइंट का उपयोग करके अपना स्वयं का शॉर्टकट सिस्टम लागू
+    करेंगे तो अक्षम करें
+  labels:
+    create_new_workspace: नया कार्यक्षेत्र बनाएं
+    create_new_workspace_row: नई कार्यस्थान पंक्ति बनाएँ
+    destroy_current_workspace: वर्तमान कार्यक्षेत्र को नष्ट करें
+    misc_force_quit: जबरन छोड़ना
+    misc_force_restart: बल फिर से शुरू करना
+    move_to_workspace: कार्यक्षेत्र {{0}} पर जाएं
+    pause_toggle: शॉर्टकट रोकें/फिर से शुरू करें
+    send_to_next_workspace: विंडो को अगले कार्यस्थान पर भेजें
+    send_to_previous_workspace: पिछले कार्यस्थान पर विंडो भेजें
+    send_to_workspace: कार्यक्षेत्र {{0}} को भेजें
+    send_to_workspace_down: नीचे कार्यस्थान पर विंडो भेजें
+    send_to_workspace_up: उपरोक्त कार्यस्थान पर विंडो भेजें
+    switch_to_next_workspace: अगले कार्यक्षेत्र पर स्विच करें
+    switch_to_previous_workspace: पिछले कार्यक्षेत्र पर स्विच करें
+    switch_to_workspace_down: नीचे कार्यस्थान पर स्विच करें
+    switch_to_workspace_up: ऊपर कार्यस्थान पर स्विच करें
+    switch_workspace: कार्यक्षेत्र {{0}} पर स्विच करें
+  readonly_tooltip: यह केवल एक रीड-शॉर्टकट है
+  reset: डिफ़ॉल्ट पर पुनः सेट करें
+sides:
+  bottom: तल
+  left: बाएं
+  right: सही
+  top: शीर्ष
+system_tray:
+  drag_reorder: ड्रैग पुनः क्रम सक्षम करें
+  icon_size: चिह्न का आकार
+  icon_spacing: चिह्न रिक्ति
+  label: सिस्टम ट्रे
+  offline_pinned: ऑफ़लाइन पिन किए गए चिह्न
+  offline_pinned.disabled: अक्षम दिखाएँ
+  offline_pinned.hide: छिपाना
+  overflow_arrow: अतिप्रवाह तीर
+  pinned_position: पिन किए गए चिह्न स्थिति
+  pinned_position.after: अतिप्रवाह तीर के बाद
+  pinned_position.before: अतिप्रवाह तीर से पहले
+  show_tooltips: टूलटिप्स दिखाएं
+toolbar:
+  auto_hide: खुद से छिपना
+  auto_hide_touch_disabled: टच स्क्रीन डिवाइस पर ऑटो हाइड उपलब्ध नहीं है
+  delay_to_hide: छिपाने में देरी
+  delay_to_show: दिखाने में देरी
+  dock_side: पद
+  enable: फैंसी टूलबार सक्षम करें
+  hide_mode:
+    always: हमेशा
+    never: कभी नहीं
+    on_overlap: ओवरलैप पर
+  item_size: आइटम का आकार
+  label: उपकरण पट्टी
+  margin: मार्जिन आकार
+  padding: गद्दी का आकार
+  placeholder: {}
+update:
+  available: उपलब्ध अद्यतन!
+  downloading: डाउनलोड करना ...
+  channel: अद्यतन चैनल
+wall:
+  blur: कलंक
+  cancel: रद्द करना
+  close: बंद करना
+  collection_name: संग्रह का नाम
+  collections: संग्रह
+  contrast: अंतर
+  corrupted_wallpapers_message: 'दूषित वॉलपेपर, इन्हें हटाने पर विचार करें:'
+  coverage_pause_threshold: सीमा रोकें (विंडो कवरेज)
+  create: बनाएं
+  create_collection: संग्रह बनाएँ
+  default_collection: डिफ़ॉल्ट वॉलपेपर या संग्रह
+  default_collection_description: >-
+    यह उन सभी मॉनिटरों और कार्यस्थानों पर लागू होता है जिनमें कोई विशिष्ट
+    ओवरराइड सेट नहीं होता है।
+  delete_collection: संग्रह हटाएँ
+  edit_collection: संग्रह संपादित करें
+  extend: प्राथमिक बढ़ाएँ
+  fit:
+    contain: रोकना
+    cover: ढकना
+    fill: भरना
+  flipHorizontal: क्षैतिज
+  flipVertical: तलवाड़ा
+  generating_thumbnails: वॉलपेपर थंबनेल उत्पन्न करना
+  hours: घंटे
+  interval: वॉलपेपर हर बदलें
+  minutes: मिनट
+  monitor_collection: मॉनिटर संग्रह
+  multimonitor_behaviour: मल्टीमॉनिटर व्यवहार
+  muted: वीडियो ऑडियो म्यूट करें
+  no_background: खाली स्लाइड शो, इसके बजाय थीम की पृष्ठभूमि का उपयोग करके।
+  no_collections: अभी तक कोई संग्रह नहीं बनाया गया. एक बनाने के लिए + बटन पर क्लिक करें।
+  objectFit: पृष्ठभूमि फिट
+  objectPosition: पृष्ठभूमि स्थिति
+  overlayColor: ओवरले रंग
+  overlayMixBlendMode: ओवरले मिश्रण मिश्रण मोड
+  per_monitor: प्रति मॉनिटर
+  per_monitor_config: प्रति-मॉनिटर कॉन्फ़िगरेशन
+  playback: प्लेबैक गति
+  position:
+    bottom: तल
+    center: केंद्र
+    left: बाएं
+    right: सही
+    top: शीर्ष
+  processing_video: वीडियो संसाधित किया जा रहा है
+  random: यादृच्छिक स्लाइड शो
+  saturation: परिपूर्णता
+  seconds: सेकंड
+  select_collection: संग्रह का चयन करें
+  thumbnail_generation_complete: थंबनेल जनरेशन पूर्ण
+  thumbnail_generation_finished: थंबनेल पीढ़ी सफलतापूर्वक समाप्त हो गई है
+  use_accent_color: वॉलपेपर एक्सेंट रंग का प्रयोग करें
+  wallpaper_collection: वॉलपेपर संग्रह
+  wallpaper_settings: वॉलपेपर सेटिंग्स
+  wallpapers: वॉलपेपर
+  wallpapers_and_collections: वॉलपेपर और संग्रह
+  withOverlay: ओवरले के साथ
+  workspace_collections: कार्यक्षेत्र संग्रह
+weg:
+  auto_hide: खुद से छिपना
+  auto_hide_touch_disabled: टच स्क्रीन डिवाइस पर ऑटो हाइड उपलब्ध नहीं है
+  automation:
+    enabled: नियंत्रण विमानों को सक्षम करें
+    flight_recorder: फ्लाइट रिकॉर्डर
+    label: स्वचालन (एमसीपी/आरईएसटी/सीएलआई)
+    mcp_enabled: एमसीपी सर्वर
+    rest_enabled: बाकी अनुकूलक
+    rest_port: बाकी पोर्ट (0 = ऑटो)
+  delay_to_hide: छिपाने में देरी
+  delay_to_show: दिखाने में देरी
+  dock_side: पद
+  filtering: आइटम फ़िल्टरिंग
+  gap: अंतर
+  hide_mode:
+    always: हमेशा
+    never: कभी नहीं
+    on_overlap: ओवरलैप पर
+  import_error: टास्कबार आइटम आयात करने में विफल
+  import_from_taskbar:
+    button: विंडोज़ टास्कबार से आयात करें
+    label: पिन किए गए आइटम आयात करें
+  import_no_items: विंडोज़ टास्कबार में कोई पिन किया हुआ आइटम नहीं मिला
+  import_success: विंडोज़ टास्कबार से {{गिनती}} आइटम सफलतापूर्वक आयात किया गया
+  items:
+    gap: वस्तुओं के बीच का स्थान
+    label: सामान
+    middle_click_action:
+      close_app: ऐप बंद करें
+      label: मध्य क्लिक क्रिया
+      open_new_instance: नया उदाहरण खोलें
+    pinned_visibility:
+      always: हमेशा
+      label: पिन किए गए आइटम दृश्यता
+      when_primary: जब मॉनिटर प्राइमरी हो
+    show_instance_counter: ओपन विंडोज काउंटर दिखाएं
+    show_window_title: ओपन विंडो शीर्षक दिखाएं (केवल क्षैतिज)
+    size: आइटम आकार
+    split_windows: विभाजित विंडोज़ (प्रति विंडो एक आइटम)
+    temporal_visibility:
+      all: सभी
+      label: अनपिन किए गए आइटम दृश्यता
+      on_monitor: मॉनिटर पर
+  label: डॉक/टास्टरबार
+  margin: अंतर
+  mode:
+    full_width: पूर्ण स्क्रीन चौड़ाई
+    min_content: जितना छोटा हो सकता है
+  padding: गद्दी
+  predictiveDock:
+    browser_title_change_features: ब्राउज़र टैब का भी पूर्वानुमान लगाएं
+    browser_title_change_features_desc: >-
+      सक्रिय ब्राउज़र टैब शीर्षक को पूर्वानुमान लक्ष्य (क्रोम/फ़ायरफ़ॉक्स/एज) के
+      रूप में उपयोग करता है। डिफ़ॉल्ट रूप से बंद: प्रत्येक टैब स्विच पर ब्राउज़र
+      टैब शीर्षक बदलते हैं, इसलिए इसे सक्षम करने से विंडोज़ के बजाय टैब की
+      भविष्यवाणी होती है, जो बेहतर लेकिन शोर वाले मेट्रिक्स देता है। विंडो-स्तरीय
+      पूर्वानुमान चालू होना आवश्यक है.
+    clipboard_change_feature: क्लिपबोर्ड-परिवर्तन सुविधा
+    clipboard_change_feature_desc: >-
+      भविष्यवाणी संकेत के रूप में "क्लिपबोर्ड परिवर्तित" संकेत जोड़ता है। केवल इस
+      तथ्य का उपयोग किया जाता है कि क्लिपबोर्ड बदल गया है - इसकी सामग्री को कभी भी
+      पढ़ा या संग्रहीत नहीं किया जाता है।
+    debug_overlay: डिबग ओवरले
+    debug_overlay_desc: >-
+      शीर्ष भविष्यवाणियों और उनके अंकों को दर्शाने वाला एक ओवरले बनाता है ताकि आप
+      निरीक्षण कर सकें कि भविष्यवक्ता क्या कर रहा है।
+    enabled: पूर्वानुमानित डॉक सक्षम करें
+    enabled_desc: >-
+      फ़ोकस कलेक्टर चलाता है और आपकी अगली विंडो की भविष्यवाणी करता है। जब तक
+      भविष्यवक्ता गर्म न हो जाए और न्यूनतम बदलाव न हो जाए, तब तक कोई दृश्य नहीं
+      दिखाया जाता है।
+    keyboard_rate_features: कीबोर्ड गतिविधि दर सुविधाएँ
+    keyboard_rate_features_desc: >-
+      भविष्यवाणी संकेत के रूप में आप कितनी तेजी से टाइप करते हैं इसका उपयोग करता
+      है। केवल समग्र दरों का उपयोग किया जाता है - मुख्य पहचान कभी नहीं ली जाती है।
+    label: पूर्वानुमानित गोदी
+    neural_lusi: तंत्रिका भविष्यवाणी (LUSI इंजन NPU)
+    neural_lusi_desc: >-
+      न्यूरल नेक्स्ट-फोकस स्कोरिंग साझा LUSI इंजन (Qwen3-Reranker rerank लेन,
+      NPU-फर्स्ट) के क्लाइंट के रूप में चलता है। एनएआई ओएस प्रक्रिया में कभी भी
+      मॉडल लोड नहीं करता है - मॉडल एजेंट एनपीयू का मालिक है। स्थानीय गेटवे चलने के
+      बाद LUSI रीरैंक स्कोर को प्राथमिक भविष्यवाणी में मिश्रित करने के लिए उपरोक्त
+      "न्यूरल को बढ़ावा दें" सक्षम करें; अन्यथा सीपीयू मार्कोव बेसलाइन प्राथमिक
+      बनी रहती है।
+    neural_lusi_status: >-
+      LUSI इंजन रीरैंक लेन (NPU → GPU → CPU) पर चलता है। कोई अलग डिवाइस चयनकर्ता
+      नहीं: साझा गेटवे डिवाइस रूटिंग का स्वामी है।
+    min_transitions_for_visuals: दृश्यों से पहले न्यूनतम बदलाव
+    min_transitions_for_visuals_desc: >-
+      दृश्य भविष्यवाणियां दिखाना शुरू करने से पहले भविष्यवक्ता को कितने फोकस
+      परिवर्तनों का निरीक्षण करने की आवश्यकता है। उच्च मूल्य इसे और अधिक रूढ़िवादी
+      बनाते हैं।
+    neural_primary: तंत्रिका को बढ़ावा देना (LUSI NPU का उपयोग करें)
+    neural_primary_desc: >-
+      LUSI इंजन के (एनपीयू रीरैंक) अगले-लक्ष्य स्कोर को प्राथमिक भविष्यवाणी में
+      मिश्रित करता है। जब स्थानीय गेटवे नहीं चल रहा होता है, तो विश्वसनीय सीपीयू
+      मार्कोव बेसलाइन प्राथमिक बनी रहती है और इसका कोई प्रभाव नहीं पड़ता है।
+    pointer_features: सूचक प्रक्षेपवक्र विशेषताएँ
+    pointer_features_desc: >-
+      जब आप माउस घुमाते हैं तो पूर्वानुमानों को परिष्कृत करने के लिए सूचक
+      प्रक्षेपवक्र और दूरी-से-डॉक संकेतों का उपयोग करता है।
+    shadow_only: छाया मोड (भविष्यवाणी, कोई दृश्य नहीं)
+    shadow_only_desc: >-
+      कोई भी दृश्य दिखाए बिना डेटा संग्रह के लिए पृष्ठभूमि में पूर्वानुमान चलाता
+      है। भविष्यवक्ता को चुपचाप गर्म होने देने के लिए इसे चालू करें।
+    surface_predicted_window: डॉक में अनुमानित विंडो दिखाएँ
+    surface_predicted_window_desc: >-
+      पूर्वानुमानित विंडो को उसके समूह आइकन के बगल में एक अस्थायी क्लिक करने योग्य
+      चिप के रूप में प्रदर्शित करता है (इसे क्लिक करने से वह सटीक विंडो केंद्रित
+      हो जाती है)। विशुद्ध रूप से दृश्य सुराग के लिए बंद करें: ऐप-आइकन
+      प्रभामंडल/बाहरी चमक अभी भी भविष्यवाणी दिखाती है, लेकिन गोदी में कुछ भी
+      अतिरिक्त इंजेक्ट नहीं किया जाता है या केंद्रित नहीं किया जाता है।
+    strength_band_breath: श्वास बैंड न्यूनतम (0-1)
+    strength_band_breath_desc: >-
+      न्यूनतम हाइलाइट शक्ति जो पहला (श्वास) दृश्य बैंड उत्पन्न करती है। निचला =
+      गोदी कमजोर भविष्यवाणियों पर प्रतिक्रिया करती है।
+    strength_band_halo: हेलो बैंड न्यूनतम (0-1)
+    strength_band_halo_desc: >-
+      हेलो बैंड के लिए न्यूनतम हाइलाइट शक्ति। श्वास पट्टी से कम से कम ऊपर रहना
+      चाहिए।
+    strength_band_strong: सशक्त बैंड न्यूनतम (0-1)
+    strength_band_strong_desc: >-
+      मजबूत बैंड के लिए न्यूनतम हाइलाइट ताकत। हेलो बैंड से कम से कम ऊपर रहना
+      चाहिए।
+    strength_band_pulse: पल्स बैंड न्यूनतम (0-1)
+    strength_band_pulse_desc: >-
+      सबसे मजबूत (पल्स) बैंड के लिए न्यूनतम हाइलाइट ताकत। न्यूनतम मजबूत बैंड से
+      ऊपर रहना चाहिए।
+    activation_threshold: हाइलाइट सक्रियण सीमा (0-1)
+    activation_threshold_desc: >-
+      पूर्वानुमानित विंडो को हाइलाइट करना शुरू करने के लिए पूर्वानुमान आत्मविश्वास
+      (0-1, उदाहरण के लिए 0.38 = 38%) की आवश्यकता होती है। जब डॉक तुरंत
+      प्रतिक्रिया करता है तो बार को ऊपर/नीचे करता है। प्रत्येक पुनर्गणना पर लाइव
+      लागू किया गया।
+    deactivation_threshold: हाइलाइट निष्क्रियकरण सीमा (0-1)
+    deactivation_threshold_desc: >-
+      पूर्वानुमान आत्मविश्वास जिसके नीचे एक सक्रिय हाइलाइट हटा दिया गया है
+      (डिफ़ॉल्ट 0.18)। स्थिर हिस्टैरिसीस के लिए इसे सक्रियण सीमा से स्पष्ट रूप से
+      नीचे रखें।
+    window_level: विंडो-स्तरीय भविष्यवाणी
+    window_level_desc: >-
+      केवल ऐप की भविष्यवाणी करने के बजाय ऐप्स के अंदर ठोस विंडो की भविष्यवाणी करता
+      है।
+    profiles: भविष्यवाणी प्रोफाइल
+    active_profile: सक्रिय प्रोफ़ाइल
+    active_profile_desc: >-
+      प्रोफ़ाइल टेम्पलेट हैं. किसी एक को चुनने से इसकी सीमाएँ, लक्ष्य विवरण, मॉडल
+      चयन और स्वचालित-फ़ोकस नीति लाइव कॉन्फ़िगरेशन पर लागू होती है।
+    profile_actions: प्रोफ़ाइल प्रबंधित करें
+    profile_edit: प्रोफ़ाइल संपादित करें
+    profile_duplicate: डुप्लिकेट
+    profile_delete: मिटाना
+    profile_delete_confirm: यह कस्टम प्रोफ़ाइल हटाएं? सक्रिय प्रोफ़ाइल को हटाया नहीं जा सकता.
+    profile_saved: प्रोफ़ाइल सहेजी गई.
+    profile_duplicated: प्रोफ़ाइल डुप्लिकेट की गई.
+    profile_applied: प्रोफ़ाइल लागू की गई.
+    profile_builtin: >-
+      अंतर्निर्मित प्रोफ़ाइलें केवल-पढ़ने के लिए हैं। कस्टम प्रोफ़ाइल बनाने के लिए
+      एक डुप्लिकेट बनाएं।
+    profile_modified_hint: >-
+      प्रोफ़ाइल-नियंत्रित मानों को मैन्युअल रूप से बदलने से एक कस्टम प्रोफ़ाइल
+      बनती/अपडेट होती है ताकि आपका कॉन्फ़िगरेशन कभी भी चुपचाप अधिलेखित न हो।
+    profile_export: निर्यात
+    profile_import: आयात
+    profile_import_hint: >-
+      किसी अन्य NAI OS इंस्टालेशन से निर्यात किया गया प्रोफ़ाइल बंडल चिपकाएँ।
+      अंतर्निहित आईडी अस्वीकार कर दी जाती हैं; इसके बजाय उन्हें कस्टम प्रोफ़ाइल के
+      रूप में आयात करें।
+    profile_imported: प्रोफ़ाइल आयात की गईं.
+    profile_export_hint: >-
+      अपनी कस्टम प्रोफ़ाइल का बैकअप लेने या स्थानांतरित करने के लिए इस बंडल को
+      कॉपी करें।
+    profile_copy: प्रतिलिपि
+    profile_reset: नए यंत्र जैसी सेटिंग
+    profile_reset_confirm: >-
+      अंतर्निहित प्रोफाइल को पुनर्स्थापित करें और बैलेंस्ड लागू करें? कस्टम
+      प्रोफ़ाइल हटा दी जाएंगी.
+    profile_reset_done: प्रोफ़ाइल फ़ैक्टरी डिफ़ॉल्ट पर रीसेट हो गईं।
+    profile_name: प्रोफ़ाइल नाम
+    profile_save: बचाना
+    profile_cancel: रद्द करना
+    target_label: भविष्यवाणी लक्ष्य
+    browser_tab_granularity: लक्ष्य ग्रैन्युलैरिटी
+    browser_tab_granularity_desc: >-
+      एप्लिकेशन सभी विंडोज़ को ध्वस्त कर देता है; विंडो कार्यस्थानों और
+      गैर-ब्राउज़र विंडो की भविष्यवाणी करती है; टैब अतिरिक्त रूप से सक्रिय
+      ब्राउज़र टैब के स्थिर साइट टोकन की भविष्यवाणी करता है। निजी/गुप्त विंडो को
+      हमेशा बाहर रखा जाता है।
+    browser_tab_granularity_app: आवेदन
+    browser_tab_granularity_window: खिड़की/कार्यस्थान
+    browser_tab_granularity_tab: ब्राउज़र टैब/साइट
+    shadow_models: NAI Multi-Hop एवं मूल्यांकन
+    shadow_model_enabled: छाया मूल्यांकन चलाएँ
+    shadow_model_enabled_desc: >-
+      उत्पादन मॉडल से स्वतंत्र रूप से प्रत्येक परिवर्तन पर एक चुनौतीपूर्ण मॉडल का
+      मूल्यांकन करता है। मेट्रिक्स इंस्पेक्टर में दिखाई देते हैं.
+    shadow_model: छाया चुनौती देनेवाला
+    shadow_model_desc: >-
+      NAI Multi-Hop इंजन (Multi-Hop-1) को उत्पादन पूर्वानुमानक के समानांतर
+      चलाता है। यह कभी भी अपने आप फोकस नहीं बदलता।
+    shadow_model_none: कोई नहीं
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + आधार रेखाएँ
+    multi_hop_enabled: NAI Multi-Hop सक्षम करें (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      NAI Multi-Hop इंजन (मॉडल Multi-Hop-1, Multi-Hop मल्टी-हॉप इंटेंट ग्राफ़,
+      arXiv 2603.21653) को छाया और/या प्राथमिक के रूप में चलाता है। बंडल चेकपॉइंट
+      बिना प्रावधान के काम करता है।
+    multi_hop_hops: Multi-Hop हॉप्स (1-3)
+    multi_hop_hops_desc: >-
+      अनुमान के समय प्रयुक्त मल्टी-हॉप सत्र ग्राफ़ की संख्या। 3 पूर्ण Multi-Hop-1
+      आर्किटेक्चर है; 1 हॉप एब्लेशन बेसलाइन है।
+    multi_hop_eta: सीखा ईटीए हेड (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      टाइम-टू-स्विच के लिए Multi-Hop-1 के अलग से प्रशिक्षित टेम्पोरल हेड का उपयोग
+      करता है। इसके बिना कोई ईटीए नहीं दिखाया जाता है - कभी भी स्थिर प्लेसहोल्डर
+      नहीं।
+    multi_hop_device: Multi-Hop निष्पादन उपकरण (LUSI)
+    multi_hop_device_desc: >-
+      सीपीयू प्रक्रिया के दौरान सटीक Multi-Hop-1 ग्राफ़ चलाता है (LUSI लेन अभी तक रूट
+      नहीं किया गया है)। उपलब्ध होने पर साझा LUSI/OpenVINO लेन के माध्यम से
+      NPU/GPU चयन मार्ग; अन्यथा रनटाइम सीपीयू फ़ॉलबैक कारण की रिपोर्ट करता है।
+    multi_hop_device_cpu: सीपीयू (प्रक्रिया में जंग)
+    multi_hop_device_xe: इंटेल जीपीयू (LUSI/OpenVINO)
+    multi_hop_device_dgpu: असतत GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: इंटेल एनपीयू (LUSI/OpenVINO)
+    multi_hop_primary: प्राथमिक मॉडल के रूप में NAI Multi-Hop (Multi-Hop-1) का उपयोग करें
+    multi_hop_primary_desc: >-
+      डिफ़ॉल्ट रूप से बंद. इंस्पेक्टर द्वारा वास्तविक डेटा पर पिछली-विंडो/मार्कोव
+      बेसलाइन को हराते हुए Multi-Hop-1 दिखाने के बाद ही सक्षम करें। अंशांकन गेट
+      स्वचालित फोकस स्वतंत्र रूप से।
+    multi_hop_tagline: आपसे तीन हॉप आगे। 🐇
+    model_status: मॉडल स्थिति
+    model_checkpoint: जांच की चौकी
+    model_train: स्थानीय मॉडल को प्रशिक्षित करें
+    model_promote: चेकपॉइंट सक्रिय करें
+    model_rollback: रोलबैक
+    model_training_started: प्रशिक्षण पृष्ठभूमि में शुरू हुआ; इंस्पेक्टर में प्रगति दिखाई देती है.
+    model_promoted: चेकप्वाइंट सक्रिय।
+    model_rolled_back: पिछला चेकपॉइंट बहाल किया गया.
+    training_ready: स्थानीय PyTorch ट्रेनर और Multi-Hop-आर्किटेक्चर प्रशिक्षण उपकरण उपलब्ध हैं।
+    training_unavailable: 'प्रशिक्षण अनुपलब्ध: {{reason}}'
+    offline_metrics: >-
+      ऑफ़लाइन रीप्ले · परीक्षण acc@1 {{acc1}}% · acc@3 {{acc3}}% · वॉक-एफडब्ल्यूडी
+      {{walk}}% · n={{n}}
+    calibration_label: अंशांकन एवं परहेज
+    abstain_threshold: आत्मविश्वास से नीचे रहें
+    abstain_threshold_desc: >-
+      इस कच्ची संभावना के नीचे रनटाइम कोई भविष्यवाणी नहीं दिखाता (कवरेज गिरता है,
+      परहेज़ बढ़ता है)। रैंकिंग अभी भी पूर्ण उम्मीदवार सूची का उपयोग करती है।
+    min_calibration_samples: प्रति अंशांकन बिन न्यूनतम नमूने
+    min_calibration_samples_desc: >-
+      एक कैलिब्रेटेड संभाव्यता केवल तभी उत्सर्जित होती है जब इसकी संभाव्यता बिन
+      में इतने सारे देखे गए परिणाम होते हैं। तब तक रॉ रैंकिंग स्कोर को
+      अनकैलिब्रेटेड के रूप में दिखाया जाता है।
+    activation_requires_calibration: स्वचालित फोकस के लिए अंशांकन की आवश्यकता है
+    activation_requires_calibration_desc: >-
+      जब तक संभावना बिन को कैलिब्रेट नहीं किया जाता है, तब तक स्वचालित फोकस से
+      इनकार कर दिया जाता है, भले ही सीमा कम हो।
+    auto_focus_label: स्वचालित फोकस सुरक्षा उपाय
+    automatic_focus_enabled: स्वचालित फोकस की अनुमति दें
+    automatic_focus_enabled_desc: >-
+      डिफ़ॉल्ट रूप से अक्षम. WM ऑटोफोकस मोड की भी आवश्यकता है। टाइपिंग/खींचते समय,
+      फ़ुलस्क्रीन/मोडल/लॉक संदर्भ के दौरान, कूलडाउन के दौरान, या निलंबित होने पर
+      कभी भी सक्रिय नहीं होता।
+    automatic_focus_min_confidence: न्यूनतम अंशांकित आत्मविश्वास
+    automatic_focus_min_confidence_desc: >-
+      स्वचालित फोकस के लिए कम से कम इस अंशांकित आत्मविश्वास की आवश्यकता होती है।
+      इसे ऊंचा रखें.
+    automatic_focus_cooldown_ms: सक्रियणों के बीच कूलडाउन (एमएस)
+    automatic_focus_cooldown_ms_desc: दो प्रोग्रामेटिक फोकस क्रियाओं के बीच न्यूनतम समय।
+    automatic_focus_max_false_streak: एन गलत सक्रियण के बाद निलंबित करें
+    automatic_focus_max_false_streak_desc: >-
+      उपयोगकर्ता द्वारा लगातार सक्रियणों को तुरंत रद्द कर दिया गया। इस तक पहुंचने
+      से स्वचालित फोकस निलंबित हो जाता है।
+    automatic_focus_suspend_ms: निलंबन अवधि (एमएस)
+    automatic_focus_suspend_ms_desc: झूठी स्ट्रीक पहुंचने के बाद स्वचालित फोकस कितने समय तक बंद रहता है।
+    prediction_horizon_ms: पूर्वानुमान क्षितिज (एमएस)
+    prediction_horizon_ms_desc: >-
+      आसन्न भार और ईटीए प्रस्तुति के लिए समय विंडो का उपयोग किया जाता है। मार्कोव
+      स्विच-भीतर संभावनाएं अलग-अलग अनुभवजन्य संकेत बनी हुई हैं।
+    legacy_neural_label: विरासत तंत्रिका पुनर्रैंक
+  preview:
+    animated: एनिमेटेड
+    animation_duration: एनिमेशन अवधि (एमएस)
+    app_aware_titles: अनुप्रयोग-जागरूक शीर्षक
+    aspect_fixed: तय
+    aspect_mode: पहलू अनुपात मोड
+    aspect_ratio: निश्चित अनुपात (अंशांक)
+    aspect_source: स्रोत विंडो
+    auto_grid: ऑटो ग्रिड
+    cache_enabled: कैश का पूर्वावलोकन करें
+    card_height: कार्ड की ऊंचाई (पीएक्स, 0 = ऑटो)
+    card_width: कार्ड की चौड़ाई (पीएक्स)
+    columns: कॉलम
+    compact_titles: संक्षिप्त शीर्षक
+    gap: कार्डों के बीच अंतर (पीएक्स)
+    grouped_click_label: समूहीकृत आइकन क्लिक करें
+    grouped_click_last_used: अंतिम बार उपयोग सक्रिय करें
+    grouped_click_minimize_restore: समूह को छोटा/पुनर्स्थापित करें
+    grouped_click_preview: पूर्वावलोकन खोलें
+    hover_open_delay: होवर ओपन विलंब (एमएस)
+    label: विंडो पूर्वावलोकन
+    max_columns: अधिकतम कॉलम
+    max_height: अधिकतम पॉपअप ऊँचाई (px)
+    max_rows: स्क्रॉल करने से पहले अधिकतम पंक्तियाँ
+    max_width: अधिकतम पॉपअप चौड़ाई (px)
+    min_columns: न्यूनतम कॉलम
+    nearest_first: निकटतम-प्रथम प्रक्षेपण
+    ordering: आदेश
+    ordering_alphabetical: वर्णमाला
+    ordering_application_defined: अनुप्रयोग परिभाषित
+    ordering_hybrid: हाइब्रिड (मैनुअल पहले)
+    ordering_manual: नियमावली
+    ordering_mru: एमआरयू
+    ordering_stable: स्थिर
+    padding: पॉपअप पैडिंग (पीएक्स)
+    prepared_entries: मेमोरी बजट (KiB)
+    prewarm: प्रीवार्म दृश्य
+    radius: सीमा त्रिज्या (पीएक्स)
+    stale_while_refresh: बासी-जबकि-ताज़ा
+    titles: टाइटल
+    titles_hidden: छिपा हुआ
+    titles_one_line: एक लकीर
+    titles_two_lines: दो पंक्तियाँ
+    trigger: पूर्वावलोकन ट्रिगर
+    trigger_click: क्लिक
+    trigger_hover: मंडराना
+    trigger_hover_and_click: होवर + क्लिक करें
+  show_end_task: टास्कबार में अंतिम कार्य दिखाएं
+  width: चौड़ाई
+welcome:
+  give_a_review: एक समीक्षा दें
+  message: >-
+    एनएआई ओएस विंडोज़ के लिए एक मुफ़्त और खुला स्रोत डेस्कटॉप वातावरण है। यहां
+    आपका डेस्कटॉप कैसा दिखता है और कैसे व्यवहार करता है, इस पर आपका पूरा
+    नियंत्रण होता है, जिससे आप अपने वर्कफ़्लो और शैली से मेल खाने के लिए हर
+    विवरण को अनुकूलित कर सकते हैं।
+  ok: चलो शुरू करो!
+  review: >-
+    यदि आप एनएआई ओएस का उपयोग करना पसंद करते हैं, तो स्टोर पर एक समीक्षा छोड़ने
+    पर विचार करें - आपकी प्रतिक्रिया परियोजना को बढ़ने और बेहतर बनाने में मदद
+    करती है।
+  title: एनएआई ओएस में आपका स्वागत है!
+widget:
+  default_instance: डिफ़ॉल्ट उदाहरण
+  default_instance_hint: हमेशा सक्रिय, रूट विजेट कॉन्फ़िगरेशन का उपयोग करता है
+  enable: इस विजेट को सक्षम करें
+  enable_for_monitor: इस मॉनिटर पर सक्षम करें
+  extra_instances: अतिरिक्त उदाहरण
+  instance: उदाहरण
+  instances: उदाहरण
+wm:
+  animations:
+    duration: एनीमेशन अवधि (एमएस)
+    ease_function: एनीमेशन सहजता समारोह
+    enable: विंडो के एनिमेशन सक्षम करें
+  author: लेखक
+  auto_stack: ऐप श्रेणी के अनुसार ऑटो स्टैक
+  border:
+    enable: विंडो की सीमा सक्षम करें
+    offset: सीमावर्ती ऑफसेट
+    width: सीमा चौड़ाई
+  description: विवरण
+  drag_behavior: खींचें व्यवहार
+  drag_behavior_options:
+    sort: क्रमबद्ध करें (खींचते समय विंडोज़ को पुनः व्यवस्थित करें)
+    swap: स्वैप (ड्रैग एंड पर विंडोज़ स्वैप करें)
+  floating:
+    height: फ्लोटिंग विंडोज़ ऊँचाई
+    title: फ़्लोटिंग विंडोज़ आकार
+    width: फ़्लोटिंग विंडोज़ चौड़ाई
+  layout: लेआउट
+  resize_delta: डेल्टा का आकार बदलें (%)
+  space_between_containers: कंटेनरों के बीच की जगह
+  stack_bar_visibility: स्टैक बार दृश्यता
+  stack_bar_visibility_options:
+    always: हमेशा
+    as_needed: जरुरत के अनुसार
+  workspace_offset: कार्यक्षेत्र ऑफसेट (मार्जिन)
+  workspace_padding: कार्यक्षेत्र पैडिंग
+'yes': हाँ

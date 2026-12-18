@@ -1,0 +1,796 @@
+action:
+  confirm: 确定？
+  confirm_body: 此操作无法撤销。
+apps_configurations:
+  app:
+    bindings: 绑定（注意两个选项均为必填项）
+    category: 类别
+    category_placeholder: 无
+    monitor: 显示器
+    monitor_placeholder: 无
+    name: 名称
+    ok_create: 创建
+    ok_edit: 更新
+    ok_readonly: 另存为新配置
+    options:
+      NoInteractive: 非交互式
+      VdPinned: 在所有工作区中显示
+      WmFloat: 浮动
+      WmForce: 强制纳入管理
+      WmUnmanage: 取消管理
+    options_label: 额外选项
+    title_create: 创建 {{name}}
+    title_edit: 编辑 {{name}}
+    title_readonly: 查看 {{name}}
+    weg_options_label: 停靠栏/任务栏选项
+    wm_options_label: 窗口管理器选项
+    workspace: 工作区
+    workspace_placeholder: 无
+  bundled_msg: 这些内置配置不可编辑，旨在让您无需自定义即可获得最佳体验。它们会自动为您配置最常用的应用。
+  bundled_title: NAI OS 内置的应用配置
+  confirm_delete: 确定要删除所选的配置吗？
+  confirm_delete_title: 确认删除
+  delete: 删除
+  export: 导出
+  export_full: 按应用导出设置
+  extra_info: NAI OS 对每个应用只使用一个标识符（第一个匹配到的），因此指定顺序很重要：最后添加的优先。请注意，表格默认按从新到旧排序。
+  identifier:
+    add_block: 添加块
+    and: 与
+    id: 标识符
+    kind: 识别方式
+    matching_strategy: 匹配策略
+    matching_strategy_option:
+      contains: 包含
+      ends_with: 结尾为
+      equals: 等于
+      regex: 正则表达式
+      starts_with: 开头为
+    negation: 否定匹配
+    or: 或
+    remove: 删除块
+    type:
+      class: 类
+      exe: 可执行文件
+      path: 路径
+      title: 标题
+  import: 导入
+  import_full: 按应用导入设置
+  new: 新建
+  search: 搜索
+  swap: 交换
+cancel: 取消
+close: 关闭
+delete: 删除
+devtools:
+  app_folders: 应用文件夹
+  color_palette: 调色板
+  color_palette_note: 这些颜色会自动适应浅色/深色模式——每种色阶都是相对当前背景的对比度，而非固定值。用它们代替硬编码颜色，即可自动适配主题。
+  custom_config_file: 加载自定义配置文件
+  data_folder: 数据文件夹
+  enable: 启用开发者工具
+  enable_description: 解锁用于检查和调试 NAI OS 内部的高级工具。不适合日常使用。
+  icons: 缓存图标
+  install_folder: 安装文件夹
+  load: 加载
+  settings_file: 设置文件
+  shared_components: SLU 标准组件
+  simulate_dialog:
+    label: 模拟对话框
+    trigger: 触发
+  simulate_perm:
+    label: 模拟部件权限请求
+    result_allowed: ✓ 已授予权限
+    result_denied: ✗ 已拒绝权限
+    trigger: 模拟
+    widget_id_placeholder: '@作者/部件名称'
+  tools: 工具
+  unlock_shortcuts: 解锁只读快捷键
+  unlock_shortcuts_description: 允许编辑通常只读的快捷键（例如系统覆盖项）。
+  unstable_optimizations: 不稳定优化
+  unstable_optimizations_description: |-
+    启用可减少 RAM 使用的实验性 Chromium 标志。
+    警告：如果某个部件崩溃，共享同一加载器的所有部件都会一起崩溃。
+  widgets_debug:
+    actions: 操作
+    empty: 未加载任何部件。点击刷新。
+    instance_id: 实例 ID
+    monitor_id: 显示器 ID
+    open_devtools: 开发者工具
+    refresh: 刷新
+    status: 状态
+    tab: 部件
+    widget_id: 部件 ID
+discord_banner:
+  message: 与其他 NAI OS 用户联系、获取帮助、分享主题并了解最新消息。
+  title: 加入我们的社区
+extras:
+  backup_group: 云备份
+  backup_last_sync: 上次同步
+  backup_never_synced: 从未同步过
+  backup_sync: 将设置同步到云端
+  backup_sync_description: 通过云端自动备份和恢复您的设置。
+  clear_icons: 清除系统图标缓存
+  clear_icons_tooltip: 可能需要重启才能在所有部件上完全生效
+  discord_rpc: Discord 活动状态
+  discord_rpc_description: 向大家展示您的风格
+  exit: 退出
+  relaunch: 重启应用
+  streaming_mode: 直播模式
+  streaming_mode_description: 在录制或截图期间用占位文本替换敏感信息（例如邮箱），以保护隐私。
+  version: 版本
+  version_fixed: 应用和 WebView2 运行时版本已固定。这意味着应用不会接收更新，WebView2 运行时也不会随 Windows 更新自动更新。
+  backup_export: 导出 NAI 启动器备份
+  backup_import: 导入 NAI 启动器备份
+general:
+  accent_color: 强调色
+  date_format: 日期格式
+  date_format_how_to: 日期格式怎么写？
+  hardware_acceleration: 硬件加速
+  hardware_acceleration_description: 禁用硬件加速可减少内存占用。如果您没有使用大量动画，禁用是安全的，但个别部件仍可能无视此设置强制使用 GPU。
+  icon_pack:
+    available: 可用图标包
+    selected: 当前图标包
+  language: 语言
+  monday: 星期一
+  performance_mode:
+    label: 优化
+    on_battery: 使用电池时
+    on_energy_saver: 节电模式下
+    options:
+      disabled: 禁用
+      extreme: 极致
+      minimal: 最小
+    plugged: 插电或充电时
+  polling_interval: 系统轮询间隔
+  polling_interval_description: NAI OS 检查 CPU、RAM、网络和磁盘活动等系统资源的频率（单位为秒）。数值越小更新越频繁，但资源占用会稍高。
+  saturday: 星期六
+  start_of_week: 每周起始日
+  startup: 开机自启
+  sunday: 星期日
+  suspend_on_game_mode: 在游戏模式下暂停部件
+  suspend_on_game_mode_description: 当 Windows 游戏模式启用时，所有部件 Web 视图都会被销毁，为游戏释放 CPU 和内存。游戏模式结束后，部件会自动恢复。
+  theme:
+    available: 可用主题
+    selected: 当前主题
+  nai_group: NAI 启动器与媒体
+  youtube_key: YouTube Data API 密钥
+  youtube_key_description: 可选。默认使用共享的 NAI OS 密钥，所有用户均可使用。粘贴您自己的 YouTube Data API v3 密钥可在运行时覆盖它。已存储的密钥不会显示；留空可清除覆盖并回退到共享密钥。
+  youtube_key_placeholder: 粘贴您自己的密钥（留空 = 共享 NAI OS 密钥）
+  youtube_client_id: YouTube OAuth 客户端 ID
+  youtube_client_id_description: 可选。留空则保留已存储的值，或回退到内置 NAI OS 客户端。
+  youtube_client_id_placeholder: 粘贴您的 OAuth 客户端 ID
+  youtube_client_secret: YouTube OAuth 客户端密钥
+  youtube_client_secret_description: 登录所必需。留空则保留已存储的值。存储在 Windows 凭据管理器中，绝不写入 prefs.json。
+  youtube_client_secret_placeholder: 粘贴您的 OAuth 客户端密钥
+  youtube_signin: 登录 YouTube
+  youtube_signed_in: YouTube 已登录
+  telemetry_opt_in: 共享匿名硬件遥测
+  telemetry_opt_in_description: 默认关闭。启用后，NAI OS 可能会采样 CPU/RAM/NPU 占用用于本地诊断。
+  launcher_placement: 启动器位置
+  launcher_centered: 显示器居中
+  launcher_cursor: 鼠标光标附近
+  launcher_density: 启动器密度
+  launcher_accent: 强调色
+  launcher_accents:
+    lavender: 薰衣草
+    teal: 青绿
+    cyan: 青色
+    magenta: 洋红
+    emerald: 翡翠绿
+    gold: 金色
+    mono: 单色
+  launcher_background: 启动器背景
+  launcher_backgrounds:
+    solaris: 索拉里斯香槟（默认）
+    solaris_neutral: 索拉里斯中性高级
+    solaris_sunset: 索拉里斯日落
+    classic: 经典 NAI
+  scoop_enabled: 允许 Scoop 安装
+  scoop_enabled_hint: 允许智能体安装在可用时使用 Scoop 包管理器。
+  choco_enabled: 允许 Chocolatey 安装
+  choco_enabled_hint: 允许智能体安装在可用时使用 Chocolatey 包管理器。
+  labs: 实验室（实验性）
+  labs_hint: 实验性功能。推荐默认值为开启；如果某功能异常，请关闭。
+  labs_status_chips: 状态标签
+  labs_scratchpad: 便签板
+  labs_clipboard_shelf: 剪贴板架
+  labs_batch_install: 批量安装
+  labs_performance_overlay: 性能叠加层
+  labs_pip_from_media: 媒体画中画
+  pip_corner: 媒体画中画角落
+  pip_corner_hint: 浮动视频播放器弹出时停靠的屏幕角落。
+  pip_corners:
+    top_left: 左上
+    top_right: 右上
+    bottom_left: 左下
+    bottom_right: 右下
+  reduce_motion: 减少动效
+  high_contrast: 高对比度
+  quiet_hours: 免打扰时段
+  autoplay_media: 自动播放媒体
+global: 全局
+header:
+  labels:
+    config: 配置
+    developer: 开发者选项
+    extras: 附加功能
+    general: 通用设置
+    home: 首页
+    iconpack: 图标包
+    monitors: 显示器
+    plugin: 插件
+    resources: 资源
+    session: 账户
+    shortcuts: 快捷键
+    soundpack: 音效包
+    specific_apps: 按应用设置
+    theme: 主题
+    virtual_desk: 虚拟桌面
+    wallpaper: 壁纸
+    widget: 部件
+    agent: 智能体运行时
+    connections: 连接
+    platform: 开发者平台
+    provisioning: 配置
+    store: AI 应用商店
+home:
+  new_resources: 新资源
+inherit: 继承
+inProgress: 进行中…
+insert: 插入
+join_us: 加入我们
+loading: 加载中…
+miscellaneous: 杂项
+monitors_configurations:
+  label: 显示器 {{index}}
+more: 更多
+'no': 否
+open: 打开
+quit: 退出
+remove: 移除
+reset_all_to_default: 全部重置为默认值
+reset_configurations: 重置配置
+reset_to_default: 重置为默认值
+resources:
+  affected_widgets: 受影响的部件
+  app_outdated: 该资源需要较新版本的 NAI OS 才能正常使用。
+  coming_soon: 即将推出
+  corrupted_wallpaper: 无法提取缩略图：视频格式已损坏或不受支持
+  delete: 删除资源
+  discover: 发现更多资源
+  has_update: 有更新可用
+  high_impact: 对性能影响很大
+  import_wallpapers: 导入本地壁纸
+  included_plugins: 包含的插件
+  modified: 已修改
+  open_folder: 打开资源文件夹
+  outdated: 此资源是为旧版本的 NAI OS 设计的，可能无法正常使用。
+  see_on_website: 在网站上查看
+  update_now: 更新
+  updates_available: 可用更新
+  updates_available_description: 以下资源有可用更新。
+review_request:
+  not_now: 暂不
+  sure: 当然
+  title: 喜欢 NAI OS 吗？
+save: 保存
+save_and_restart: 保存并重启
+search: 搜索
+see_more: 查看更多
+session:
+  logout: 退出登录
+  plan: 计划
+  sign_in: 登录
+  sign_in_hint: 浏览器将打开，以便您安全登录。
+  upgrade_to: 升级至
+shortcuts:
+  disabled_tooltip: 部件及其快捷键已被禁用
+  duplicate_error: 检测到冲突的快捷键
+  duplicate_error_hint: 部分快捷键被分配给了多个操作。禁用其中一个冲突的部件，或重新分配重复的按键绑定即可解决。
+  enable: 启用内置快捷键系统
+  enable_tooltip: 如果您要用 NAI OS 客户端实现自己的快捷键系统，请禁用此项。
+  labels:
+    create_new_workspace: 创建工作区
+    create_new_workspace_row: 新建工作区行
+    destroy_current_workspace: 销毁当前工作区
+    misc_force_quit: 强制退出
+    misc_force_restart: 强制重启
+    move_to_workspace: 移动到工作区 {{0}}
+    pause_toggle: 暂停/恢复快捷键
+    send_to_next_workspace: 将窗口发送到下一个工作区
+    send_to_previous_workspace: 将窗口发送到上一个工作区
+    send_to_workspace: 发送到工作区 {{0}}
+    send_to_workspace_down: 将窗口发送到下面的工作区
+    send_to_workspace_up: 将窗口发送到上面的工作区
+    switch_to_next_workspace: 切换到下一个工作区
+    switch_to_previous_workspace: 切换到上一个工作区
+    switch_to_workspace_down: 切换到下面的工作区
+    switch_to_workspace_up: 切换到上面的工作区
+    switch_workspace: 切换到工作区 {{0}}
+  readonly_tooltip: 这是只读快捷键
+  reset: 重置为默认值
+sides:
+  bottom: 下方
+  left: 左侧
+  right: 右侧
+  top: 顶部
+toolbar:
+  auto_hide: 自动隐藏
+  auto_hide_touch_disabled: 触摸屏设备不支持自动隐藏
+  delay_to_hide: 隐藏延迟
+  delay_to_show: 显示延迟
+  dock_side: 位置
+  enable: 启用精美工具栏
+  hide_mode:
+    always: 总是
+    never: 从不
+    on_overlap: 重叠时
+  item_size: 项目大小
+  label: 工具栏
+  margin: 边距大小
+  padding: 内边距大小
+  placeholder: {}
+update:
+  available: 有可用更新
+  channel: 更新通道
+  downloading: 下载中…
+wall:
+  blur: 模糊度
+  cancel: 取消
+  close: 关闭
+  collection_name: 集合名称
+  collections: 集合
+  contrast: 对比度
+  corrupted_wallpapers_message: 以下壁纸已损坏，建议删除：
+  coverage_pause_threshold: 暂停阈值（窗口覆盖率）
+  create: 创建
+  create_collection: 创建集合
+  default_collection: 默认壁纸或集合
+  default_collection_description: 应用于所有未单独指定集合的显示器与工作区。
+  delete_collection: 删除集合
+  edit_collection: 编辑集合
+  extend: 跨屏扩展
+  fit:
+    contain: 适应
+    cover: 覆盖
+    fill: 填充
+  flipHorizontal: 水平翻转
+  flipVertical: 垂直翻转
+  generating_thumbnails: 生成壁纸缩略图
+  hours: 小时
+  interval: 更换壁纸间隔
+  minutes: 分钟
+  monitor_collection: 显示器集合
+  multimonitor_behaviour: 多显示器行为
+  muted: 静音视频声音
+  no_background: 幻灯片为空，将改用主题背景。
+  no_collections: 尚未创建任何集合。点击「+」按钮创建一个。
+  objectFit: 背景适应方式
+  objectPosition: 背景位置
+  overlayColor: 叠加层颜色
+  overlayMixBlendMode: 叠加层混合模式
+  per_monitor: 每台显示器
+  per_monitor_config: 每个显示器的配置
+  playback: 播放速度
+  position:
+    bottom: 底部
+    center: 居中
+    left: 左侧
+    right: 右侧
+    top: 顶部
+  processing_video: 处理视频
+  random: 随机播放幻灯片
+  saturation: 饱和度
+  seconds: 秒
+  select_collection: 选择集合
+  thumbnail_generation_complete: 缩略图生成完成
+  thumbnail_generation_finished: 缩略图已成功生成
+  use_accent_color: 使用壁纸强调色
+  wallpaper_collection: 壁纸集合
+  wallpaper_settings: 壁纸设置
+  wallpapers: 壁纸
+  wallpapers_and_collections: 壁纸和集合
+  withOverlay: 启用叠加层
+  workspace_collections: 工作区集合
+  ambientPresetOff: 关闭
+weg:
+  auto_hide: 自动隐藏
+  auto_hide_touch_disabled: 触摸屏设备不支持自动隐藏
+  delay_to_hide: 隐藏延迟
+  delay_to_show: 显示延迟
+  dock_side: 位置
+  filtering: 项目过滤
+  gap: 间距
+  hide_mode:
+    always: 总是
+    never: 从不
+    on_overlap: 重叠时
+  import_error: 无法导入任务栏项目
+  import_from_taskbar:
+    button: 从 Windows 任务栏导入
+    label: 导入固定项目
+  import_no_items: 在 Windows 任务栏中找不到固定项目
+  import_success: 已成功从 Windows 任务栏导入 {{count}} 项
+  items:
+    gap: 项目间间距
+    label: 项目
+    middle_click_action:
+      close_app: 关闭应用
+      label: 中键操作
+      open_new_instance: 打开新实例
+    pinned_visibility:
+      always: 总是
+      label: 固定项目可见性
+      when_primary: 当显示器为主显示器时
+    show_instance_counter: 显示打开窗口计数
+    show_window_title: 显示打开窗口标题（仅水平方向）
+    size: 项目大小
+    split_windows: 拆分窗口（每个窗口一项）
+    temporal_visibility:
+      all: 全部
+      label: 未固定项目的可见性
+      on_monitor: 在显示器上
+  label: 停靠栏/任务栏
+  margin: 边距
+  mode:
+    full_width: 全屏宽度
+    min_content: 尽可能小
+  padding: 内边距
+  show_end_task: 在任务栏中显示结束任务
+  width: 宽度
+  predictiveDock:
+    browser_title_change_features: 也预测浏览器选项卡
+    browser_title_change_features_desc: >-
+      使用活动浏览器选项卡标题作为预测目标（Chrome / Firefox / Edge）。 默认关闭：浏览器选项卡标题在每次选项卡切换时都会发生变化，因此启用此选项会预测选项卡而不是窗口，从而提供更精细但更嘈杂的指标。 需要开启窗口级预测。
+    clipboard_change_feature: 剪贴板更改功能
+    clipboard_change_feature_desc: 添加“剪贴板已更改”信号作为预测提示。 仅使用剪贴板更改的事实 - 其内容永远不会被读取或存储。
+    debug_overlay: 调试覆盖
+    debug_overlay_desc: 绘制一个叠加层，显示最重要的预测及其分数，以便您可以检查预测器正在做什么。
+    enabled: 启用预测停靠
+    enabled_desc: 运行焦点收集器并预测下一个窗口。 在预测器预热并达到最小转换之前，不会显示任何视觉效果。
+    keyboard_rate_features: 键盘活动率特征
+    keyboard_rate_features_desc: 使用您键入的速度作为预测提示。 仅使用聚合费率 - 永远不会捕获关键身份。
+    label: 预测码头
+    neural_lusi: 神经预测（LUSI引擎NPU）
+    neural_lusi_desc: >-
+      神经下一个焦点评分作为共享 LUSI 引擎的客户端运行（Qwen3-Reranker 重新排序通道，NPU 优先）。 NAI OS 绝不会在进程中加载​​模型——模型代理拥有 NPU。 一旦本地网关运行，启用上面的“促进神经”即可将 LUSI 重新排序分数混合到主要预测中； 否则，CPU 马尔可夫基线保持主要状态。
+    neural_lusi_status: 在 LUSI 引擎重新排序通道上运行（NPU → GPU → CPU）。 没有单独的设备选择器：共享网关拥有设备路由。
+    min_transitions_for_visuals: 视觉效果之前的最少过渡
+    min_transitions_for_visuals_desc: 在开始显示可见的预测之前，预测器需要观察多少焦点变化。 值越高则越保守。
+    neural_primary: 促进神经（使用LUSI NPU）
+    neural_primary_desc: >-
+      将 LUSI 引擎（NPU 重新排序）的下一个目标分数混合到主要预测中。当本地网关未运行时，可靠的 CPU 马尔可夫基线保持主要状态，这不会产生任何影响。
+    pointer_features: 指针轨迹特征
+    pointer_features_desc: 当您移动鼠标时，使用指针轨迹和到停靠点的距离信号来完善预测。
+    shadow_only: 阴影模式（预测，无视觉效果）
+    shadow_only_desc: 在后台运行预测以收集数据，而不显示任何视觉效果。 打开此选项可以让预测器安静地预热。
+    surface_predicted_window: 在扩展坞中显示预测窗口
+    surface_predicted_window_desc: >-
+      将预测的窗口显示为其组图标旁边的临时可点击芯片（单击它会聚焦到该窗口）。 关闭以获得纯粹的视觉线索：应用程序图标光环/外部发光仍然显示预测，但没有任何额外的内容被注入到扩展坞或聚焦。
+    strength_band_breath: 呼吸带最小值 (0-1)
+    strength_band_breath_desc: 产生第一个（呼吸）视觉带的最小高光强度。 较低 = 码头对较弱的预测做出反应。
+    strength_band_halo: 光环带最小值 (0-1)
+    strength_band_halo_desc: 光晕带的最小高光强度。 必须保持在最低呼吸带以上。
+    strength_band_strong: 强带最小值 (0-1)
+    strength_band_strong_desc: 强带的最小突出强度。 必须保持在晕环带最小值以上。
+    strength_band_pulse: 脉冲带最小值 (0-1)
+    strength_band_pulse_desc: 最强（脉冲）频带的最小高光强度。 必须保持在强带最小值之上。
+    activation_threshold: 高亮激活阈值（0-1）
+    activation_threshold_desc: 开始突出显示预测窗口所需的预测置信度（0-1，例如 0.38 = 38%）。 提高/降低坞站立即反应的标准。 每次重新计算时都会实时应用。
+    deactivation_threshold: 突出显示停用阈值 (0-1)
+    deactivation_threshold_desc: 预测置信度，低于该置信度，活动高亮部分将被删除（默认 0.18）。 使其明显低于稳定滞后的激活阈值。
+    window_level: 窗口级预测
+    window_level_desc: 预测应用程序内的具体窗口，而不仅仅是预测应用程序本身。
+    profiles: 预测概况
+    active_profile: 活动档案
+    active_profile_desc: 配置文件是模板。选择其中之一会将其阈值、目标粒度、模型选择和自动聚焦策略应用于实时配置。
+    profile_actions: 管理个人资料
+    profile_edit: 编辑个人资料
+    profile_duplicate: 复制
+    profile_delete: 删除
+    profile_delete_confirm: 删除此自定义配置文件吗？无法删除活动的配置文件。
+    profile_saved: 个人资料已保存。
+    profile_duplicated: 个人资料重复。
+    profile_applied: 应用配置文件。
+    profile_builtin: 内置配置文件是只读的。复制一份以创建自定义配置文件。
+    profile_modified_hint: 更改配置文件控制的值会手动创建/更新自定义配置文件，因此您的配置永远不会被静默覆盖。
+    profile_export: 出口
+    profile_import: 进口
+    profile_import_hint: 粘贴从另一个 NAI OS 安装导出的配置文件包。内置id被拒绝；相反，将它们导入为自定义配置文件。
+    profile_imported: 导入配置文件。
+    profile_export_hint: 复制此捆绑包以备份或移动您的自定义配置文件。
+    profile_copy: 复制
+    profile_reset: 恢复出厂设置
+    profile_reset_confirm: 恢复内置配置文件并应用平衡？自定义配置文件将被删除。
+    profile_reset_done: 配置文件重置为出厂默认值。
+    profile_name: 个人资料名称
+    profile_save: 节省
+    profile_cancel: 取消
+    target_label: 预测目标
+    browser_tab_granularity: 目标粒度
+    browser_tab_granularity_desc: 应用程序折叠所有窗口；窗口预测工作区和非浏览器窗口； Tab 还预测活动浏览器选项卡的稳定站点令牌。私人/隐身窗口始终被排除在外。
+    browser_tab_granularity_app: 应用
+    browser_tab_granularity_window: 窗口/工作区
+    browser_tab_granularity_tab: 浏览器选项卡/站点
+    shadow_models: NAI Multi-Hop 和评估
+    shadow_model_enabled: 运行影子评估
+    shadow_model_enabled_desc: 独立于生产模型，在每次转换时评估挑战者模型。指标出现在检查器中。
+    shadow_model: 影子挑战者
+    shadow_model_desc: 与生产预测器并行运行 NAI Multi-Hop 引擎 (Multi-Hop-1)。它永远不会自行改变焦点。
+    shadow_model_none: 没有任何
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + 基线
+    multi_hop_enabled: 启用 NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      作为影子和/或主要运行 NAI Multi-Hop 引擎（模型 Multi-Hop-1、Multi-Hop 多跳意图图、arXiv 2603.21653）。捆绑检查点无需配置即可工作。
+    multi_hop_hops: Multi-Hop 跳数 (1-3)
+    multi_hop_hops_desc: 推理时使用的多跳会话图的数量。 3是完整的Multi-Hop-1架构； 1 是跳跃消融基线。
+    multi_hop_eta: 了解的预计到达时间 (Multi-Hop-1)
+    multi_hop_eta_desc: 使用 Multi-Hop-1 单独训练的颞头进行时间切换。如果没有它，就不会显示预计到达时间——永远不会是一个恒定的占位符。
+    multi_hop_device: Multi-Hop 执行设备 (LUSI)
+    multi_hop_device_desc: >-
+      CPU 在进程中运行精确的 Multi-Hop-1 图（LUSI 通道尚未路由）。 NPU/GPU 选择通过共享 LUSI/OpenVINO 通道（如果可用）；否则，运行时会报告 CPU 回退原因。
+    multi_hop_device_cpu: CPU（进程内 Rust）
+    multi_hop_device_xe: 英特尔 GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: 独立 GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: 英特尔 NPU (LUSI/OpenVINO)
+    multi_hop_primary: 使用 NAI Multi-Hop (Multi-Hop-1) 作为主要模型
+    multi_hop_primary_desc: 默认关闭。仅在 Inspector 显示 Multi-Hop-1 在实际数据上击败前一个窗口/马尔可夫基线后启用。校准门独立自动对焦。
+    multi_hop_tagline: 领先你三跳。 🐇
+    model_status: 型号状态
+    model_checkpoint: 检查站
+    model_train: 训练本地模型
+    model_promote: 激活检查点
+    model_rollback: 回滚
+    model_training_started: 训练在后台开始；进度显示在检查器中。
+    model_promoted: 检查点已激活。
+    model_rolled_back: 之前的检查点已恢复。
+    training_ready: 提供本地 PyTorch 培训器和 Multi-Hop 架构培训工具。
+    training_unavailable: 无法培训：{{reason}}
+    offline_metrics: 离线回放 · 测试 acc@1 {{acc1}}% · acc@3 {{acc3}}% · 步行前进 {{walk}}% · n={{n}}
+    calibration_label: 校准和弃权
+    abstain_threshold: 放弃信心以下
+    abstain_threshold_desc: 低于这个原始概率，运行时间不会显示任何预测（覆盖率下降，弃权率上升）。排名仍采用完整候选名单。
+    min_calibration_samples: 每个校准箱的最小样品数
+    min_calibration_samples_desc: 仅当其概率箱具有这么多观察到的结果时，才会发出校准概率。在此之前，原始排名分数显示为未校准。
+    activation_requires_calibration: 自动对焦需要校准
+    activation_requires_calibration_desc: 即使阈值降低，在校准概率箱之前，自动聚焦都会被拒绝。
+    auto_focus_label: 自动对焦保障
+    automatic_focus_enabled: 允许自动对焦
+    automatic_focus_enabled_desc: 默认禁用。也需要 WM 自动对焦模式。在打字/拖动、全屏/模式/锁定上下文期间、冷却期间或暂停时不会触发。
+    automatic_focus_min_confidence: 最小校准置信度
+    automatic_focus_min_confidence_desc: 自动对焦至少需要这种校准置信度。保持高水平。
+    automatic_focus_cooldown_ms: 激活之间的冷却时间（毫秒）
+    automatic_focus_cooldown_ms_desc: 两次程序化焦点操作之间的最短时间。
+    automatic_focus_max_false_streak: N次错误激活后暂停
+    automatic_focus_max_false_streak_desc: 用户立即取消连续激活。达到此值会暂停自动对焦。
+    automatic_focus_suspend_ms: 暂停时间（毫秒）
+    automatic_focus_suspend_ms_desc: 达到假条纹后自动对焦保持关闭状态的时间有多长。
+    prediction_horizon_ms: 预测范围（毫秒）
+    prediction_horizon_ms_desc: 用于即时加权和 ETA 表示的时间窗口。马尔可夫内切换概率仍然是单独的经验信号。
+    legacy_neural_label: 遗留神经重新排序
+  reveal_on_attention:
+    never: 从不
+  automation:
+    mcp_enabled: MCP 服务器
+  preview:
+    ordering_manual: 手动
+welcome:
+  give_a_review: 写评价
+  message: >-
+    NAI OS 是一款面向 Windows 的免费开源桌面环境。 您可以完全掌控桌面的外观与行为，自定义每一处细节，以契合您的工作流程与风格。
+  ok: 开始使用
+  review: 如果您喜欢使用 NAI OS，欢迎在商店留下评价——您的反馈有助于项目成长和改进。
+  title: 欢迎使用 NAI OS
+  back: 返回
+  step_done: 完成
+  step_ready: 就绪
+  step_skipped: 已跳过
+  step_attention: 需要处理
+  retry: 重新检查
+  configure_later: 稍后配置
+widget:
+  default_instance: 默认实例
+  default_instance_hint: 始终处于活动状态，使用根部件配置
+  enable: 启用此部件
+  enable_for_monitor: 在此显示器上启用
+  extra_instances: 额外实例
+  instance: 实例
+  instances: 实例
+wm:
+  animations:
+    duration: 动画时长（毫秒）
+    ease_function: 动画缓动函数
+    enable: 启用窗口动画
+  author: 作者
+  auto_stack: 按应用类别自动堆叠
+  border:
+    enable: 启用窗口边框
+    offset: 边框偏移
+    width: 边框宽度
+  description: 描述
+  drag_behavior: 拖动行为
+  drag_behavior_options:
+    sort: 排序（拖动时重新排序窗口）
+    swap: 交换（拖动结束时交换窗口）
+  floating:
+    height: 浮动窗口高度
+    title: 浮动窗口大小
+    width: 浮动窗口宽度
+  layout: 布局
+  resize_delta: 调整大小增量（%）
+  space_between_containers: 容器间间距
+  stack_bar_visibility: 堆叠栏可见性
+  stack_bar_visibility_options:
+    always: 总是
+    as_needed: 根据需要
+  workspace_offset: 工作区偏移（边距）
+  workspace_padding: 工作区内边距
+'yes': 是
+install: 安装
+nai:
+  npilot_preferred_alliance: 首选盟友 (Alliance)
+  npilot_preferred_alliance_placeholder: 选择首选盟友
+  npilot_preferred_alliance_hint: 从 NAI Setup Center 持久化保存。当 N-Pilot 悬浮窗切换到 Cloud 模式时使用（CLI 或 API）。
+  lusi_bootstrap_models: LUSI 引导模型
+  lusi_model_active: 当前启用
+  lusi_model_installed: 已安装
+  lusi_model_download: 通过 LUSI 下载
+  lusi_model_download_size: 通过 LUSI 下载 (~{{size}} MiB)
+  lusi_activating_model: 正在通过 LUSI 启用 {{model}}…
+  lusi_downloading_model: 正在通过 LUSI 下载并配置 {{model}}…
+  lusi_model_provisioned: '{{model}} 已通过 LUSI 完成配置并启用。'
+  lusi_provision_label: LUSI 运行时配置
+  lusi_provision_button: 使用 LUSI 修复配置
+  lusi_provisioning_runtime: 正在配置 LUSI OpenVINO、视觉、语音与 OCR…
+  lusi_provisioning_runtime_done: LUSI 配置已完成并刷新就绪状态。
+  npilot_side_center: 居中
+  npilot_side_right: 右侧
+  npilot_proactive_debug_refresh: 刷新
+  refresh: 刷新
+  yes: 是
+  no: 否
+  npilot_frequency_off: 关闭
+  ready_unknown: 未知
+  npilot_capable_off: 关闭
+  unknown: 未知
+  update: 更新
+  toolbar_remove: 移除
+  toolbar_presentation_status: 状态
+  activities: 活动
+  apps: NAI 应用
+  capabilities: 能力注册表
+  capsules: 上下文胶囊
+  control_planes: 控制平面
+  npilot: 询问 N-Pilot
+  npilot_desc: Dock 中的任务栏输入框。提问、搜索应用，并从内置 LUSI 引擎（OpenVINO NPU → GPU → CPU）获取本地答案。Kelvin 和 Experimental Cast 是可选的第三方集成。
+  npilot_enabled: 在 Dock 中显示
+  npilot_side: Dock 位置
+  npilot_side_left: 左侧（启动器图标之后）
+  npilot_width: 字段宽度（像素）
+  npilot_placeholder: 占位文本
+  npilot_voice: 语音按钮
+  npilot_voice_hint: 在本地 LUSI 引擎上运行（Whisper，优先 NPU）；Experimental Cast 仅作为回退。
+  npilot_vision: 视觉按钮（粘贴图像）
+  npilot_vision_hint: 在本地 LUSI 引擎上运行（Florence-2 / Qwen3-VL）；Kelvin/云端为可选。
+  npilot_proactive: N-Pilot 主动本地观察器
+  npilot_proactive_hint: 定期使用本地视觉 + OCR 理解您的活动应用。Judge 和 Joker 可在不抢占键盘焦点的情况下打开 N-Pilot。仅设备端处理；不会将屏幕上传到网络搜索。可随时禁用。
+  npilot_proactive_force: 强制主动循环
+  npilot_proactive_force_hint: 强制覆盖——即使严格的本地/环回模型门控通常会退避，也会调度“观察 → 判断 → 执行”循环。适用于已启用主动功能但从未触发的情况。它绝不会创建第二个 sidecar，也绝不上传屏幕内容。
+  npilot_proactive_debug_title: 主动观察器——调试
+  npilot_proactive_debug_desc: 实时网关归属、Hero 调度门控、节奏以及最近的原生观察/发布决策。无需查看日志即可回答“为什么没有触发？”。
+  npilot_proactive_debug_owned: 网关所有者（本主机）
+  npilot_proactive_debug_hero: Hero 调度器
+  npilot_proactive_debug_gate: 门控
+  npilot_proactive_debug_force: 强制
+  npilot_proactive_debug_local: 本地
+  npilot_proactive_debug_gated: 已门控（严格通过）
+  npilot_proactive_debug_ungated: 已门控（将跳过）
+  npilot_proactive_debug_cadence: 节奏 / 模型
+  npilot_proactive_debug_empty: 尚未记录主动观察。清除上方的门控阻塞后，主动活动将显示在此处。
+  enabled: 已启用
+  disabled: 已禁用
+  off: 关闭
+  npilot_verbosity: 回复详细程度
+  npilot_verbosity_hint: 与 N-Pilot 发起对话的频率无关。同时应用于 Mastra 和直接聊天。
+  npilot_verbosity_signal: 信号 · 一行
+  npilot_verbosity_brief: 简短 · 精炼
+  npilot_verbosity_balanced: 均衡
+  npilot_verbosity_detailed: 详细 · 工程深度
+  npilot_verbosity_narrative: 叙事 · 上下文与呼应
+  npilot_personality: 个性
+  npilot_personality_professional: 专业
+  npilot_personality_dry: 冷幽默
+  npilot_personality_playful: 俏皮
+  npilot_personality_gossip: 八卦女孩 · 关系感知
+  npilot_proactive_frequency: 主动频率
+  npilot_frequency_important: 仅重要事项
+  npilot_frequency_adaptive: 自适应
+  npilot_frequency_frequent: 频繁
+  npilot_context_scope: 上下文理解
+  npilot_context_apps: 仅应用
+  npilot_context_windows: 窗口与浏览器标签页
+  npilot_context_semantic: 完整语义 M:N 任务图
+  npilot_context_hint: 结构化浏览器/VS Code 信号需要其本地适配器。不会将浏览器内容或截图发送到云端。
+  npilot_model: 聊天模型
+  npilot_model_auto: 自动（最佳本地模型）
+  npilot_local_models: 本地（LUSI 引擎）
+  npilot_kelvin_models: Kelvin（第三方）
+  npilot_local_ready: LUSI 引擎 — {{count}} 个本地聊天模型 · 视觉：{{vision}} · 语音：{{stt}}
+  npilot_local_unavailable: LUSI 未运行。它是可选的——请安装或启动 LUSI，或配置兼容 OpenAI 的网关。没有 NPU 时，本地 AI 可使用 CPU/GPU。
+  npilot_none: 不可用
+  npilot_vision_local: 设备端
+  npilot_voice_local: Whisper（{{device}}）
+  npilot_kelvin_optional_on: Kelvin 可选 — {{count}} 个额外聊天模型通过第三方网关路由。
+  npilot_kelvin_optional_off: Kelvin 可选 — 未配对。没有它，N-Pilot 也能在 LUSI 引擎上完全本地运行。
+  ready_engine: LUSI 引擎（共享运行时）
+  ready_model_store_ok: 模型存储就绪
+  ready_model_store_missing: 模型存储缺失
+  ready_chat: 聊天（Aion / 本地模型）
+  ready_vision: 视觉（Florence-2）
+  ready_voice: 语音（Whisper）
+  ready_embeddings: 嵌入（Qwen3）
+  ready_rerank: 重排（Qwen3）
+  ready_ocr: OCR
+  ready_ok: 就绪
+  engine_start: 启动 LUSI 引擎
+  engine_starting: 正在启动…
+  npilot_backend: AI 后端
+  npilot_backend_auto: 自动
+  npilot_backend_kelvin: Kelvin
+  npilot_cloud_boost: 允许标记的云端加速
+  save: 保存
+  npilot_capable_starting: 正在启动…
+  lusi_keep_ready_title: 登录后启用 AI（可选）
+  lusi_keep_ready_done: 就绪
+  lusi_keep_ready_unavailable: 未安装
+  ai_setup_title: 登录后启用 AI（可选）
+  ai_setup_state_attention: 需要处理
+  ai_setup_check_again: 重新检查
+  ai_setup_later: 稍后配置
+  npilot_starting: 正在启动…
+  installed: 已安装
+  nai_apps: NAI 应用
+  not_installed: 未安装
+  open_cast_experimental: Experimental Cast
+  pinned: 已固定
+  recent: 最近
+  running: 运行中
+  store: AI 应用商店
+  queue_history_error: 错误
+  toolbar_available: 可用
+  toolbar_presentation_auto: 自动
+  toolbar_presentation_ticker: 滚动条
+  toolbar_mode_adaptive: 自适应
+  toolbar_mode_ticker: 滚动条
+connections:
+  connected: 已连接
+  youtube:
+    account: 账户
+    title: YouTube
+    api_key: API 密钥
+    reconnect: 重新连接
+  club:
+    connect: 连接
+    disconnect: 断开
+  not_connected: 未连接
+  present: 存在
+  sign_out: 退出登录
+  cast:
+    title: Experimental Cast 投屏
+    start: 启动 Experimental Cast
+    reconnect: 重新连接
+provisioning:
+  refresh: 刷新
+  cancel: 取消
+  install: 安装
+  repair: 修复
+  open: 打开
+  logs: 日志
+  endpoint: 端点
+  model: 模型
+  api_key: API 密钥
+  save: 保存
+system_tray:
+  label: 系统托盘

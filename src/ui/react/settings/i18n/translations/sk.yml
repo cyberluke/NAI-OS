@@ -1,0 +1,1030 @@
+action:
+  confirm: Si si istý?
+  confirm_body: Táto akcia sa nedá vrátiť späť.
+apps_configurations:
+  app:
+    bindings: Viazanie (POZNÁMKA sú potrebné obe možnosti)
+    category: Kategória
+    category_placeholder: Žiadny
+    monitor: Monitor
+    monitor_placeholder: Žiadny
+    name: názov
+    ok_create: Vytvárať
+    ok_edit: Aktualizácia
+    ok_readonly: Upravovať ako nové
+    options:
+      NoInteractive: Žiadna interaktívna
+      VdPinned: Zobraziť vo všetkých pracovných priestoroch
+      WmFloat: Twm - Začať plávať
+      WmForce: Twm - Force Manage
+      WmUnmanage: Twm - Unmanage
+    options_label: Ďalšie možnosti
+    title_create: Vytváranie {{name}}
+    title_edit: Úpravy {{name}}
+    title_readonly: Prezeranie {{name}}
+    weg_options_label: Možnosti doku/panela úloh
+    wm_options_label: Možnosti správcu okien
+    workspace: Pracovný priestor
+    workspace_placeholder: Žiadny
+  bundled_msg: >-
+    Tieto zviazané konfigurácie nie sú upraviteľné a sú navrhnuté tak, aby vám
+    poskytli najlepší zážitok bez prispôsobenia. Automaticky nakonfigurujú pre
+    vás najbežnejšie aplikácie.
+  bundled_title: Aplikácia konfigurácia zviazaná s NAI OS
+  confirm_delete: Ste si istí, že chcete túto konfiguráciu vymazať?
+  confirm_delete_title: Potvrďte odstránenie
+  delete: Vymazať
+  export: Export
+  export_full: Export nastavení podľa aplikácie
+  extra_info: >-
+    Používateľské rozhranie NAI OS používa iba jeden identifikátor na aplikáciu
+    (prvá nájdená zhoda), takže poradie, v akom sú špecifikované, je dôležité.
+    Najnovšie pridané budú mať prioritu, pretože tabuľka je predvolene zoradená
+    od najnovšieho po staré.
+  identifier:
+    add_block: Pridať blok
+    and: A
+    id: Identifikátor
+    kind: Určiť
+    matching_strategy: Stratégia
+    matching_strategy_option:
+      contains: Obsahuje
+      ends_with: Končí s
+      equals: Rovná sa
+      regex: Regulárny výraz
+      starts_with: Začína s
+    negation: Negovať zladenie
+    or: Alebo
+    remove: Vymazať blok
+    type:
+      class: triedy
+      exe: Exe
+      path: Cesta
+      title: Názov
+  import: Dovoz
+  import_full: Import nastavení podľa aplikácie
+  new: Nový
+  search: Vyhľadávanie
+  swap: Vymeniť
+cancel: Zrušiť
+close: Zatvoriť
+delete: Vymazať
+devtools:
+  app_folders: Priečinky
+  color_palette: Paleta farieb
+  color_palette_note: >-
+    Tieto farby sa automaticky prispôsobujú svetlému/tmavému režimu – každý
+    odtieň je kontrastný vzhľadom k aktuálnemu pozadiu, nie je pevnou hodnotou.
+    Použite ich namiesto pevne zakódovaných farieb, aby ste získali automatickú
+    podporu tém.
+  custom_config_file: Načítať vlastný konfiguračný súbor
+  data_folder: Priečinok
+  enable: Povoľte vývojárskym nástrojom
+  enable_description: >-
+    Odomkne pokročilé nástroje na kontrolu a ladenie vnútorných častí
+    používateľského rozhrania NAI OS. Nie je určené na pravidelné používanie.
+  icons: Ikony vo vyrovnávacej pamäti
+  install_folder: Inštalačný priečinok
+  load: Naložiť
+  settings_file: Nastavovací súbor
+  shared_components: Štandardné komponenty SLU
+  simulate_dialog:
+    label: Simulovať dialóg
+    trigger: Spúšťač
+  simulate_perm:
+    label: Simulovať žiadosť o povolenie miniaplikácie
+    result_allowed: ✓ Povolenie udelené
+    result_denied: ✗ Povolenie zamietnuté
+    trigger: Simulovať
+    widget_id_placeholder: '@autor/názov-widgetu'
+  tools: Nástroje
+  unlock_shortcuts: Odomknite skratky iba na čítanie
+  unlock_shortcuts_description: Povoliť úpravy skratiek, ktoré sú bežne len na
+    čítanie (napr. systémové prepísania).
+  unstable_optimizations: Nestabilné optimalizácie
+  unstable_optimizations_description: |-
+    Povoliť experimentálne príznaky prehliadača Chromium, ktoré znižujú využitie pamäte RAM.
+    Upozornenie: Ak miniaplikácia zlyhá, všetky miniaplikácie, ktoré zdieľajú rovnaký načítač, zlyhajú spoločne.
+  widgets_debug:
+    actions: Akcie
+    empty: Žiadne načítané widgety. Kliknite na položku Obnoviť.
+    instance_id: ID inštancie
+    monitor_id: ID monitora
+    open_devtools: DevTools
+    refresh: Obnoviť
+    status: Stav
+    tab: Widgety
+    widget_id: ID miniaplikácie
+discord_banner:
+  message: >-
+    Spojte sa s ostatnými používateľmi používateľského rozhrania NAI OS,
+    získajte pomoc, zdieľajte témy a buďte informovaní o najnovších správach.
+  title: Pripojte sa k našej komunite
+extras:
+  backup_group: Cloudové zálohovanie
+  backup_last_sync: Posledná synchronizácia
+  backup_never_synced: Nikdy nesynchronizované
+  backup_sync: Synchronizujte nastavenia do cloudu
+  backup_sync_description: Automaticky zálohujte a obnovujte svoje nastavenia prostredníctvom cloudu.
+  clear_icons: Vymazanie vyrovnávacej pamäte systémových ikon
+  clear_icons_tooltip: Aby sa všetky widgety plne prejavili, môže byť potrebný reštart.
+  discord_rpc: Rozpor bohatá prítomnosť
+  discord_rpc_description: Ukážte všetkým, že máte štýl!
+  exit: Prestať
+  relaunch: Reštart
+  streaming_mode: Režim streamovania
+  streaming_mode_description: >-
+    Nahrádza citlivé informácie (napr. e-maily) zástupnými symbolmi na ochranu
+    súkromia počas nahrávok alebo snímok obrazovky.
+  version: Verzia
+  version_fixed: >-
+    Verzie aplikácie a WebView2 Runtime sú opravené. To znamená, že aplikácia
+    nebude dostávať aktualizácie a WebView2 Runtime sa nebude automaticky
+    aktualizovať aktualizáciami systému Windows.
+  backup_export: Exportovať zálohu launcheru NAI
+  backup_import: Importovať zálohu launcheru NAI
+general:
+  accent_color: Prízvuk
+  date_format: Formát
+  date_format_how_to: Ako napísať formát dátumu?
+  hardware_acceleration: Hardvérová akcelerácia
+  hardware_acceleration_description: >-
+    Vypnutím hardvérovej akcelerácie sa zníži využitie pamäte. Ak nepoužívate
+    ťažké animácie, môžete ho bezpečne zakázať, hoci jednotlivé miniaplikácie
+    môžu stále vynútiť použitie GPU bez ohľadu na toto nastavenie.
+  icon_pack:
+    available: Dostupné balíčky ikon
+    selected: Balíky aktívnych ikon
+  language: Jazyk
+  monday: pondelok
+  performance_mode:
+    label: Optimalizácie
+    on_battery: Batéria
+    on_energy_saver: Na šetrič energie
+    options:
+      disabled: Postihnutý
+      extreme: Extrémny
+      minimal: Minimálny
+    plugged: Zapojené alebo nabíjanie
+  polling_interval: Interval dotazovania systému
+  polling_interval_description: >-
+    Ako často (v sekundách) používateľské rozhranie NAI OS kontroluje systémové
+    zdroje, ako je CPU, RAM, sieť a aktivita disku. Menší počet znamená
+    častejšie aktualizácie, ale o niečo vyššie využitie zdrojov.
+  saturday: sobota
+  start_of_week: Začiatok týždňa
+  startup: Spustiť pri štarte?
+  sunday: nedeľa
+  suspend_on_game_mode: Pozastavte miniaplikácie v hernom režime
+  suspend_on_game_mode_description: >-
+    Keď je aktívny herný režim Windows, všetky webové zobrazenia miniaplikácií
+    sa zničia, aby sa uvoľnil procesor a pamäť pre hru. Widgety sa automaticky
+    obnovia po skončení herného režimu.
+  theme:
+    available: Dostupné témy
+    selected: Aktívne témy
+  nai_group: NAI launcher a médiá
+  youtube_key: Kľúč YouTube Data API
+  youtube_key_description: >-
+    Voliteľné. Štandardne sa používa zdieľaný kľúč NAI OS dostupný všetkým
+    používateľom. Vlastný kľúč YouTube Data API v3 vložíte na prepísanie za
+    behu. Uložený kľúč sa nikdy nezobrazuje; prázdne pole vymaže vaše prepísanie
+    a vráti sa k zdieľanému kľúču.
+  youtube_key_placeholder: Vložte svoj kľúč (prázdne = zdieľaný kľúč NAI OS)
+  youtube_client_id: YouTube OAuth client ID
+  youtube_client_id_description: Voliteľné. Prázdne pole zachová uloženú hodnotu
+    alebo sa vráti k vstavanému klientovi NAI OS.
+  youtube_client_id_placeholder: Vložte svoje OAuth client ID
+  youtube_client_secret: YouTube OAuth client secret
+  youtube_client_secret_description: >-
+    Vyžadované na prihlásenie. Prázdne pole zachová uloženú hodnotu. Ukladá sa
+    do Windows Credential Manager, nikdy do prefs.json.
+  youtube_client_secret_placeholder: Vložte svoj OAuth client secret
+  youtube_signin: Prihlásiť sa k YouTube
+  youtube_signed_in: YouTube prihlásený
+  telemetry_opt_in: Zdieľať anonymnú telemetriu hardvéru
+  telemetry_opt_in_description: Štandardne vypnuté. Po zapnutí môže NAI OS
+    vzorkovať vyťaženie CPU/RAM/NPU na lokálnu diagnostiku.
+  launcher_placement: Umiestnenie launcheru
+  launcher_centered: Na stred monitora
+  launcher_cursor: Pri kurzore myši
+  launcher_density: Hustota launcheru
+  launcher_accent: Zvýraznenie
+  launcher_background: Pozadie launcheru
+  launcher_backgrounds:
+    solaris: Solaris Champagne (Predvolené)
+    solaris_neutral: Solaris Neutral Premium
+    solaris_sunset: Solaris Sunset
+    classic: Klasické NAI
+  reduce_motion: Obmedziť pohyb
+  high_contrast: Vysoký kontrast
+  quiet_hours: Tiché hodiny
+  autoplay_media: Automatické prehrávanie médií
+  labs_scratchpad: Poznámkový blok
+  labs_clipboard_shelf: Schránka
+global: globálne
+header:
+  labels:
+    config: Konfigurácie
+    developer: Pre vývojárov
+    extras: Dodatky
+    general: Všeobecný
+    home: Domov
+    iconpack: Balíky ikon
+    monitors: Monitorovať
+    plugin: Zásuvné moduly
+    resources: Zdroje
+    session: účtu
+    shortcuts: Skratky
+    soundpack: Zvukové balíky
+    specific_apps: Nastavenia podľa aplikácie
+    theme: Témy
+    virtual_desk: Virtuálne pracovné plochy
+    wallpaper: Tapety na plochu
+    widget: Widgety
+    agent: Runtime agentov
+    connections: Pripojenia
+    platform: Vývojárska platforma
+    store: Obchod AI aplikácií
+home:
+  new_resources: Nové zdroje
+inherit: Zdediť
+inProgress: Prebieha ...
+insert: Vložiť
+join_us: Pridajte sa k nám!
+loading: Načítava...
+miscellaneous: Rôznorodý
+monitors_configurations:
+  label: Monitor {{index}}
+more: Viac
+'no': Nie
+open: OTVORENÉ
+quit: Prestať
+remove: Odložiť
+reset_all_to_default: Obnovenie všetkých predvolených hodnôt
+reset_configurations: Obnoviť konfigurácie
+reset_to_default: Obnovenie predvolenej hodnoty
+resources:
+  affected_widgets: Ovplyvnené widgety
+  app_outdated: Tento zdroj si na správne fungovanie vyžaduje novšiu verziu
+    používateľského rozhrania NAI OS.
+  coming_soon: Už čoskoro
+  corrupted_wallpaper: Nepodarilo sa extrahovať miniatúru – poškodený alebo
+    nepodporovaný formát videa
+  delete: Vymazať zdroj
+  discover: Objavte ďalšie zdroje
+  has_update: K dispozícii je aktualizácia
+  high_impact: Vysoký vplyv na výkon
+  import_wallpapers: Import miestnych tapiet
+  included_plugins: Zahrnuté pluginy
+  modified: Zmenené
+  open_folder: Otvorenie priečinka so zdrojmi
+  outdated: Tento zdroj bol navrhnutý pre staršiu verziu používateľského rozhrania
+    NAI OS a nemusí fungovať správne.
+  see_on_website: Pozri na webovej stránke
+  update_now: Aktualizovať
+  updates_available: Dostupné aktualizácie
+  updates_available_description: Nasledujúce zdroje majú k dispozícii aktualizácie.
+review_request:
+  not_now: Teraz nie
+  sure: Jasné!
+  title: Páči sa vám používateľské rozhranie NAI OS?
+save: Uložiť
+save_and_restart: Uložiť a reštartovať
+search: Hľadať
+see_more: Pozri viac
+session:
+  logout: Odhlásiť sa
+  plan: Plán
+  sign_in: Prihlásiť sa
+  sign_in_hint: Otvorí sa váš prehliadač, aby ste sa mohli bezpečne prihlásiť.
+  upgrade_to: Inovovať na
+shortcuts:
+  disabled_tooltip: Miniaplikácia a jej skratky sú vypnuté
+  duplicate_error: Boli zistené konfliktné skratky
+  duplicate_error_hint: >-
+    Niektoré skratky sú priradené k viacerým akciám. Zakážte jeden z
+    konfliktných miniaplikácií alebo znova priraďte duplicitné viazanie kľúčov,
+    ktoré chcete vyriešiť.
+  enable: Povoliť vstavaný systém skratiek
+  enable_tooltip: Zakážte, ak budete implementovať svoj vlastný systém skratiek
+    pomocou klienta NAI OS klienta
+  labels:
+    create_new_workspace: Vytvorte nový pracovný priestor
+    create_new_workspace_row: Vytvorte nový riadok pracovného priestoru
+    destroy_current_workspace: Zničiť súčasný pracovný priestor
+    misc_force_quit: Vynútiť prestať
+    misc_force_restart: Vynútiť reštart
+    move_to_workspace: Presunúť do pracovného priestoru {{0}}
+    pause_toggle: Pozastaviť/Obnoviť skratky
+    send_to_next_workspace: Odoslať okno do ďalšieho pracovného priestoru
+    send_to_previous_workspace: Odoslať okno do predchádzajúceho pracovného priestoru
+    send_to_workspace: Odoslať do Workspace {{0}}
+    send_to_workspace_down: Odoslať okno do pracovného priestoru nižšie
+    send_to_workspace_up: Odoslať okno do pracovného priestoru vyššie
+    switch_to_next_workspace: Prepnite na ďalší pracovný priestor
+    switch_to_previous_workspace: Prepnite na predchádzajúci pracovný priestor
+    switch_to_workspace_down: Nižšie prepnite na pracovný priestor
+    switch_to_workspace_up: Prepnúť na pracovný priestor vyššie
+    switch_workspace: Prepnite na pracovný priestor {{0}}
+  readonly_tooltip: Toto je skratka iba na čítanie
+  reset: Reset na predvolené hodnoty
+sides:
+  bottom: Spodná časť
+  left: Vľavo
+  right: Správny
+  top: Vrchol
+toolbar:
+  auto_hide: Automaticky skryť
+  auto_hide_touch_disabled: Automatické skrytie nie je dostupné na zariadeniach s dotykovou obrazovkou
+  delay_to_hide: Odložiť skryť
+  delay_to_show: Oneskorenie zobrazenia
+  dock_side: Pozícia
+  enable: Povoliť ozdobný panel s nástrojmi
+  hide_mode:
+    always: Vždy
+    never: Nikdy
+    on_overlap: Na prekrytí
+  item_size: Veľkosť položky
+  label: Panel s nástrojmi
+  margin: Veľkosť okraja
+  padding: Veľkosť výplne
+  placeholder: {}
+update:
+  available: Aktualizácia k dispozícii!
+  channel: Kanál
+  downloading: Sťahovanie ...
+wall:
+  blur: Rozmazanie
+  cancel: Zrušiť
+  close: Zavrieť
+  collection_name: Názov zbierky
+  collections: zbierky
+  contrast: Kontrast
+  corrupted_wallpapers_message: 'Poškodené tapety, zvážte ich odstránenie:'
+  coverage_pause_threshold: Hranica pozastavenia (pokrytie okna)
+  create: Vytvorte
+  create_collection: Vytvoriť zbierku
+  default_collection: Predvolená tapeta alebo kolekcia
+  default_collection_description: Aplikuje sa na všetky monitory a pracovné
+    priestory, ktoré nemajú nastavené špecifické prepísanie.
+  delete_collection: Odstrániť zbierku
+  edit_collection: Upraviť kolekciu
+  extend: Predĺžte primárne
+  fit:
+    contain: Obsahuje
+    cover: Obal
+    fill: Naplňte stránku
+  flipHorizontal: Flip Horizontálne
+  flipVertical: Flip Vertical
+  generating_thumbnails: Generovanie miniatúr tapety
+  hours: hodiny
+  interval: Vymeňte tapetu každý
+  minutes: minúta
+  monitor_collection: Zbierka monitorov
+  multimonitor_behaviour: Multimonitorové správanie
+  muted: Stlmiť zvuk videa
+  no_background: Empty SlideShow, namiesto toho pomocou pozadia témy.
+  no_collections: Zatiaľ nie sú vytvorené žiadne zbierky. Kliknutím na tlačidlo + ho vytvoríte.
+  objectFit: Pozadie Fit
+  objectPosition: Pozadie Pozícia
+  overlayColor: Farba prekrytia
+  overlayMixBlendMode: Režim prekrývania Mix
+  per_monitor: Na jeden monitor
+  per_monitor_config: Konfigurácia podľa monitora
+  playback: Rýchlosť prehrávania
+  position:
+    bottom: Spodná časť
+    center: Stredisko
+    left: Vľavo
+    right: Vpravo
+    top: Top
+  processing_video: Spracovanie videa
+  random: Randomizovať prezentáciu
+  saturation: Nasýtenie
+  seconds: sekundy
+  select_collection: Vyberte položku Zbierka
+  thumbnail_generation_complete: Generovanie miniatúr je dokončené
+  thumbnail_generation_finished: Generovanie miniatúr bolo úspešne ukončené
+  use_accent_color: Použite akcentovú farbu tapety
+  wallpaper_collection: Kolekcia tapiet
+  wallpaper_settings: Nastavenia tapety
+  wallpapers: Tapety
+  wallpapers_and_collections: Tapety a kolekcie
+  withOverlay: S prekrytím
+  workspace_collections: Kolekcie pracovného priestoru
+  ambientPresetOff: Vypnuté
+weg:
+  auto_hide: Automaticky skryť
+  auto_hide_touch_disabled: Automatické skrytie nie je dostupné na zariadeniach s dotykovou obrazovkou
+  delay_to_hide: Odložiť skryť
+  delay_to_show: Oneskorenie zobrazenia
+  dock_side: Pozícia
+  filtering: Filtrovanie položiek
+  gap: Priepasť
+  hide_mode:
+    always: Vždy
+    never: Nikdy
+    on_overlap: Na prekrytí
+  import_error: Nepodarilo sa importovať položky panela úloh
+  import_from_taskbar:
+    button: Importovať z panela úloh systému Windows
+    label: Importujte pripnuté položky
+  import_no_items: Na paneli úloh systému Windows sa nenašli žiadne pripnuté položky
+  import_success: Úspešne importované položky ({{count}}) z panela úloh systému Windows
+  items:
+    gap: Priestor medzi položkami
+    label: Predmety
+    middle_click_action:
+      close_app: Zavrieť aplikáciu
+      label: Akcia stredného kliknutia
+      open_new_instance: Otvorte novú inštanciu
+    pinned_visibility:
+      always: Vždy
+      label: Viditeľnosť pripnutých položiek
+      when_primary: Keď je monitor primárny
+    show_instance_counter: Zobrazenie počítadla otvorených okien
+    show_window_title: Zobrazenie názvu otvoreného okna (len horizontálne)
+    size: Veľkosť položky
+    split_windows: Rozdeliť okná (jedna položka na okno)
+    temporal_visibility:
+      all: Všetky
+      label: Viditeľnosť nepripnutých položiek
+      on_monitor: Na monitore
+  label: Prístavný panel
+  margin: Okraj
+  mode:
+    full_width: Celá šírka obrazovky
+    min_content: Malý ako len môže byť
+  padding: Vypchávka
+  show_end_task: Zobrazenie koncovej úlohy na paneli úloh
+  width: Šírka
+  automation:
+    enabled: Povoliť riadiace roviny
+    flight_recorder: Letový zapisovač
+    label: Automatizácia (MCP / REST / CLI)
+    mcp_enabled: MCP server
+    rest_enabled: Adaptér REST
+    rest_port: REST port (0 = auto)
+  predictiveDock:
+    browser_title_change_features: Predvídať aj karty prehliadača
+    browser_title_change_features_desc: >-
+      Používa názov aktívnej karty prehliadača ako cieľ predpovede (Chrome /
+      Firefox / Edge). V predvolenom nastavení VYPNUTÉ: Názvy kariet prehliadača
+      sa menia pri každom prepnutí kariet, takže aktivácia predpovedá skôr karty
+      ako okná, čo poskytuje jemnejšie, ale hlučnejšie metriky. Vyžaduje, aby
+      bola zapnutá predpoveď na úrovni okna.
+    clipboard_change_feature: Funkcia zmeny schránky
+    clipboard_change_feature_desc: >-
+      Pridáva signál „zmena schránky“ ako vodítko pre predikciu. Používa sa iba
+      skutočnosť, že sa schránka zmenila — jej obsah sa nikdy nečíta ani
+      neukladá.
+    debug_overlay: Ladiaci prekryv
+    debug_overlay_desc: >-
+      Vykreslí prekryv s najlepšími predikciami a ich skóre, aby ste videli, čo
+      prediktor robí.
+    enabled: Povoliť prediktívny dock
+    enabled_desc: >-
+      Spúšťa kolektor fokusu a predpovedá vaše ďalšie okno. Žiadne vizuálne
+      prvky sa nezobrazia, kým sa prediktor nezahreje a nedosiahne minimálny
+      počet prechodov.
+    keyboard_rate_features: Funkcie rýchlosti písania
+    keyboard_rate_features_desc: >-
+      Rýchlosť písania sa používa ako vodítko pre predikciu. Používajú sa iba
+      agregované rýchlosti — identita kláves sa nikdy nezaznamenáva.
+    label: Prediktívny dock
+    neural_lusi: Neurónová predpoveď (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Skóre neurálneho ďalšieho zamerania prebieha ako KLIENT zdieľaného LUSI
+      Engine (pruh zmeny poradia Qwen3-Reranker, prvý NPU). NAI OS nikdy
+      nenačítava modely v procese – agent Models vlastní NPU. Povoľte vyššie
+      „Promote neural“, aby sa skóre prehodnotenia LUSI spojilo s primárnou
+      predikciou po spustení lokálnej brány; inak základná línia CPU Markov
+      zostane primárna.
+    neural_lusi_status: >-
+      Beží na dráhe zmeny hodnotenia LUSI Engine (NPU → GPU → CPU). Žiadny
+      samostatný volič zariadení: zdieľaná brána vlastní smerovanie zariadení.
+    min_transitions_for_visuals: Minimálny počet prechodov pred vizualizáciou
+    min_transitions_for_visuals_desc: >-
+      Koľko zmien fokusu musí prediktor pozorovať, kým začne zobrazovať
+      viditeľné predikcie. Vyššie hodnoty sú konzervatívnejšie.
+    neural_primary: Propagovať neurálne (použite LUSI NPU)
+    neural_primary_desc: >-
+      Spája skóre ďalšieho cieľa LUSI Engine (NPU rerank) do primárnej
+      predpovede. Keď lokálna brána nie je spustená, spoľahlivá základná línia
+      CPU Markov zostáva primárna a nemá to žiadny vplyv.
+    pointer_features: Funkcie trajektórie ukazovateľa
+    pointer_features_desc: >-
+      Používa trajektóriu ukazovateľa a vzdialenosť k docku na spresnenie
+      predikcií pri pohybe myši.
+    shadow_only: Tieňový režim (predvídať, bez vizuálov)
+    shadow_only_desc: >-
+      Spúšťa predikciu na pozadí na zber údajov bez zobrazovania vizuálnych
+      prvkov. Zapnite, aby sa prediktor ticho zahrial.
+    surface_predicted_window: Zobraziť predpovedané okno v doku
+    surface_predicted_window_desc: >-
+      Zobrazí predpovedané OKNO ako dočasný žetón, na ktorý sa dá kliknúť, vedľa
+      ikony skupiny (kliknutím naň sa zameria presne toto okno). Vypnite, aby
+      ste získali čisto vizuálnu stopu: ikona aplikácie Halo / vonkajšia žiara
+      stále zobrazuje predpoveď, ale do doku sa nevstrekne nič navyše ani sa
+      nezaostruje.
+    strength_band_breath: Minimálny dychový pás (0-1)
+    strength_band_breath_desc: >-
+      Minimálna sila zvýraznenia, ktorá vytvára prvý (dýchací) vizuálny pás.
+      Nižšie = dok reaguje na slabšie predpovede.
+    strength_band_halo: Minimálne pásmo Halo (0-1)
+    strength_band_halo_desc: >-
+      Minimálna sila zvýraznenia pre halo pás. Musí zostať nad minimom dychového
+      pásma.
+    strength_band_strong: Minimálne silné pásmo (0-1)
+    strength_band_strong_desc: >-
+      Minimálna sila zvýraznenia pre silný pás. Musí zostať nad minimom halo
+      pásma.
+    strength_band_pulse: Minimálne pulzné pásmo (0-1)
+    strength_band_pulse_desc: >-
+      Minimálna sila zvýraznenia pre najsilnejší (pulzný) pás. Musí zostať nad
+      minimom silného pásma.
+    activation_threshold: Zvýrazniť prah aktivácie (0-1)
+    activation_threshold_desc: >-
+      Spoľahlivosť predpovede (0 – 1, napr. 0,38 = 38 %) potrebná na ZAČATIE
+      zvýraznenia predpokladaného okna. Zdvihne/spustí lištu, keď dok okamžite
+      zareaguje. Aplikované naživo pri každom prepočítaní.
+    deactivation_threshold: Zvýrazniť prah deaktivácie (0-1)
+    deactivation_threshold_desc: >-
+      Spoľahlivosť predpovede, pod ktorou klesne aktívne zvýraznenie (predvolená
+      hodnota 0,18). Udržujte ho jasne pod aktivačným prahom pre stabilnú
+      hysterézu.
+    window_level: Predikcia na úrovni okien
+    window_level_desc: Predpovedá konkrétne okná v aplikáciách namiesto iba aplikácie.
+    profiles: Predikčné profily
+    active_profile: Aktívny profil
+    active_profile_desc: >-
+      Profily sú šablóny. Výberom jedného použijete jeho prahové hodnoty,
+      cieľovú granularitu, výber modelu a politiku automatického zamerania na
+      živú konfiguráciu.
+    profile_actions: Spravovať profily
+    profile_edit: Upraviť profil
+    profile_duplicate: Duplicitné
+    profile_delete: Odstrániť
+    profile_delete_confirm: Odstrániť tento vlastný profil? Aktívny profil nie je možné vymazať.
+    profile_saved: Profil bol uložený.
+    profile_duplicated: Profil je duplikovaný.
+    profile_applied: Profil bol použitý.
+    profile_builtin: >-
+      Vstavané profily sú len na čítanie. Duplikujte jeden na vytvorenie
+      vlastného profilu.
+    profile_modified_hint: >-
+      Manuálna zmena hodnôt riadených profilom vytvorí/aktualizuje vlastný
+      profil, takže vaša konfigurácia nebude nikdy ticho prepísaná.
+    profile_export: Exportovať
+    profile_import: Importovať
+    profile_import_hint: >-
+      Prilepte balík profilov exportovaný z inej inštalácie OS NAI. Vstavané
+      identifikátory sú odmietnuté; namiesto toho ich importujte ako vlastné
+      profily.
+    profile_imported: Importované profily.
+    profile_export_hint: >-
+      Ak chcete zálohovať alebo presunúť svoje vlastné profily, skopírujte tento
+      balík.
+    profile_copy: Kopírovať
+    profile_reset: Obnovenie továrenských nastavení
+    profile_reset_confirm: Obnoviť vstavané profily a použiť Balanced? Vlastné
+      profily budú odstránené.
+    profile_reset_done: Profily sa obnovia na predvolené výrobné nastavenia.
+    profile_name: Názov profilu
+    profile_save: Uložiť
+    profile_cancel: Zrušiť
+    target_label: Cieľ predpovede
+    browser_tab_granularity: Cieľová podrobnosť
+    browser_tab_granularity_desc: >-
+      Aplikácia zbalí všetky okná; Okno predpovedá pracovné priestory a okná
+      mimo prehliadača; Tab navyše predpovedá stabilný token stránky aktívnej
+      karty prehliadača. Súkromné ​​okná alebo okná inkognito sú vždy vylúčené.
+    browser_tab_granularity_app: Aplikácia
+    browser_tab_granularity_window: Okno / pracovný priestor
+    browser_tab_granularity_tab: Karta/stránka prehliadača
+    shadow_models: NAI Multi-Hop a hodnotenie
+    shadow_model_enabled: Spustite vyhodnotenie tieňov
+    shadow_model_enabled_desc: >-
+      Vyhodnocuje model vyzývateľa pri každom prechode nezávisle od výrobného
+      modelu. Metriky sa zobrazia v Inšpektorovi.
+    shadow_model: Tieňový vyzývateľ
+    shadow_model_desc: >-
+      Spustí motor NAI Multi-Hop (Multi-Hop-1) paralelne s prediktorom
+      produkcie. Nikdy nezmení zameranie sám od seba.
+    shadow_model_none: žiadne
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + základné línie
+    multi_hop_enabled: Povoliť NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Spúšťa motor NAI Multi-Hop (model Multi-Hop-1, Multi-Hop viacskokové
+      grafy zámerov, arXiv 2603.21653) ako tieňový a/alebo primárny. Zbalený
+      kontrolný bod funguje bez poskytovania.
+    multi_hop_hops: Multi-Hop chmeľ (1-3)
+    multi_hop_hops_desc: >-
+      Počet grafov viacskokových relácií použitých pri odvodzovaní. 3 je úplná
+      architektúra Multi-Hop-1; 1 je základná línia ablácie skoku.
+    multi_hop_eta: Naučená hlava ETA (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Používa samostatne trénovanú dočasnú hlavu Multi-Hop-1 na prepínanie času.
+      Bez neho sa nezobrazuje odhadovaný čas príchodu – nikdy nie je konštantný
+      zástupný symbol.
+    multi_hop_device: Multi-Hop spúšťacie zariadenie (LUSI)
+    multi_hop_device_desc: >-
+      Procesor spúšťa presný Multi-Hop-1 graf v procese (pruh LUSI ešte nie je
+      nasmerovaný). trasy výberu NPU/GPU cez zdieľaný pruh LUSI/OpenVINO, ak je
+      k dispozícii; v opačnom prípade runtime hlási dôvod núdzovej situácie CPU.
+    multi_hop_device_cpu: CPU (hrdza počas procesu)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Diskrétny GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Ako primárny model použite NAI Multi-Hop (Multi-Hop-1).
+    multi_hop_primary_desc: >-
+      Predvolene vypnuté. Povoliť len vtedy, keď inšpektor ukáže, že Multi-Hop-1
+      prekoná predchádzajúce okno/Markovov základ na skutočných údajoch.
+      Kalibračné brány automatické zaostrovanie nezávisle.
+    multi_hop_tagline: Tri skoky pred vami. 🐇
+    model_status: Stav modelu
+    model_checkpoint: Kontrolný bod
+    model_train: Trénujte miestny model
+    model_promote: Aktivujte kontrolný bod
+    model_rollback: Vrátenie späť
+    model_training_started: Školenie začalo na pozadí; pokrok sa zobrazí v Inšpektorovi.
+    model_promoted: Kontrolný bod aktivovaný.
+    model_rolled_back: Predchádzajúci kontrolný bod bol obnovený.
+    training_ready: >-
+      K dispozícii je lokálny tréner PyTorch a školiace nástroje architektúry
+      Multi-Hop-.
+    training_unavailable: 'Školenie nie je k dispozícii: {{reason}}'
+    offline_metrics: >-
+      Offline prehrávanie · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · chôdza
+      dopredu {{walk}}% · n={{n}}
+    calibration_label: Kalibrácia a zdržanie sa hlasovania
+    abstain_threshold: Zdržať sa pod dôverou
+    abstain_threshold_desc: >-
+      Pod touto hrubou pravdepodobnosťou runtime neukazuje žiadnu predpoveď
+      (pokrytie klesá, neprítomnosť stúpa). Poradie stále používa úplný zoznam
+      kandidátov.
+    min_calibration_samples: Minimálny počet vzoriek na kalibračnú nádobu
+    min_calibration_samples_desc: >-
+      Kalibrovaná pravdepodobnosť sa vygeneruje len vtedy, keď jej zásobník
+      pravdepodobnosti má toľko pozorovaných výsledkov. Dovtedy sa hrubé skóre
+      hodnotenia zobrazuje ako nekalibrované.
+    activation_requires_calibration: Na automatické zaostrenie je potrebná kalibrácia
+    activation_requires_calibration_desc: >-
+      Automatické zaostrovanie sa odmietne, kým sa nakalibruje zásobník
+      pravdepodobnosti, aj keď sa prah zníži.
+    auto_focus_label: Automatické zabezpečenie zaostrenia
+    automatic_focus_enabled: Povoliť automatické zaostrovanie
+    automatic_focus_enabled_desc: >-
+      Predvolene vypnuté. Vyžaduje tiež režim automatického zaostrovania WM.
+      Nikdy sa nespustí počas písania/presúvania, počas celej
+      obrazovky/modálneho/uzamknutého kontextu, počas chladenia alebo počas
+      pozastavenia.
+    automatic_focus_min_confidence: Minimálna kalibrovaná spoľahlivosť
+    automatic_focus_min_confidence_desc: >-
+      Automatické zaostrovanie vyžaduje aspoň túto kalibrovanú istotu. Udržujte
+      to vysoko.
+    automatic_focus_cooldown_ms: Ochladenie medzi aktiváciami (ms)
+    automatic_focus_cooldown_ms_desc: Minimálny čas medzi dvoma akciami programového zamerania.
+    automatic_focus_max_false_streak: Pozastaviť po N nesprávnych aktiváciách
+    automatic_focus_max_false_streak_desc: >-
+      Po sebe idúce aktivácie používateľ okamžite zrušil. Dosiahnutím tejto
+      hodnoty sa pozastaví automatické zaostrovanie.
+    automatic_focus_suspend_ms: Trvanie pozastavenia (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Ako dlho zostane automatické zaostrovanie vypnuté po dosiahnutí falošného
+      pruhu.
+    prediction_horizon_ms: horizont predpovede (ms)
+    prediction_horizon_ms_desc: >-
+      Časové okno používané na váženie bezprostrednej blízkosti a prezentáciu
+      odhadovaného času príchodu. Markovovo prepnutie v rámci pravdepodobností
+      zostáva samostatnými empirickými signálmi.
+    legacy_neural_label: Starý neurálny rerank
+  preview:
+    animation_duration: Trvanie animácie (ms)
+    animated: Animované
+    app_aware_titles: Názvy podľa aplikácie
+    aspect_fixed: Pevné
+    aspect_mode: Režim pomeru strán
+    aspect_ratio: Pevný pomer (čitateľ)
+    aspect_source: Zdrojové okno
+    auto_grid: Automatická mriežka
+    cache_enabled: Vyrovnávacia pamäť náhľadov
+    card_height: Výška karty (px, 0 = auto)
+    card_width: Šírka karty (px)
+    columns: Stĺpce
+    compact_titles: Kompaktné názvy
+    gap: Medzera medzi kartami (px)
+    grouped_click_last_used: Aktivovať naposledy použité
+    grouped_click_label: Kliknutie na zoskupenú ikonu
+    grouped_click_minimize_restore: Minimalizovať/obnoviť skupinu
+    grouped_click_preview: Otvoriť náhľad
+    hover_open_delay: Oneskorenie otvorenia kurzorom (ms)
+    label: Náhľad okna
+    max_columns: Max. stĺpcov
+    max_height: Maximálna výška vyskakovacieho okna (px)
+    max_rows: Max riadkov pred posúvaním
+    max_width: Maximálna šírka vyskakovacieho okna (px)
+    min_columns: Min stĺpcov
+    nearest_first: Projekcia najbližší-prvý
+    ordering: Poradie
+    ordering_alphabetical: Abecedné
+    ordering_alphabetical_desc: Okná sú zoradené podľa názvu. Poradie sa aktualizuje
+      pri zmene názvu, nie pri kliknutí alebo fokuse.
+    ordering_application_defined: Definované aplikáciou
+    ordering_application_defined_desc: >-
+      Okná nasledujú poradie, ktoré hlási samotná aplikácia (natívne poradie
+      okien). Málokedy sa líši od poradia vytvorenia.
+    ordering_hybrid: Hybridné (najprv manuálne)
+    ordering_hybrid_desc: Vaše poradie ťahaním zostáva zachované; okná, ktoré ste
+      neťahali, sa zoradia podľa posledného použitia.
+    ordering_manual: Manuálne
+    ordering_manual_desc: >-
+      Okná si usporiadate ťahaním. Uložené poradie zostáva a nové okná sa
+      pridajú za ne; kliknutie a fokus ich nepresúva.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      Najprv je najnovšie použité okno. Poradie sa mení s každým kliknutím alebo
+      zmenou fokusu, takže sa karty stále presúvajú.
+    ordering_stable: Stabilné
+    ordering_stable_desc: >-
+      Okná si zachovajú poradie podľa vytvorenia. Pozícia sa nikdy nemení pri
+      kliknutí na okno ani pri zmene fokusu — posunie ich len zatvorenie alebo
+      znovaotvorenie okien.
+    padding: Odsadenie vyskakovacích okien (px)
+    prepared_entries: Rozpočet pamäte (KiB)
+    prewarm: Predhriaty pohľad
+    radius: Polomer zaoblenia (px)
+    single_row: Jeden riadok/stĺpec podľa orientácie doku
+    stale_while_refresh: Stale-while-refresh
+    titles: Názvy
+    titles_hidden: Skryté
+    titles_one_line: Jeden riadok
+    titles_two_lines: Dva riadky
+    trigger: Spúšťač náhľadu
+    trigger_click: Kliknutie
+    trigger_hover: Prejdenie kurzorom
+    trigger_hover_and_click: Prejdenie + kliknutie
+    anchor_to_icon: Zarovnať náhľady k ikone v docku
+  reveal_on_attention:
+    label: Zobraziť, keď aplikácia žiada o pozornosť
+    never: Nikdy
+    until_activated: Kým sa aplikácia neotvorí
+    while_flashing: Kým bliká
+welcome:
+  give_a_review: Dajte recenziu
+  message: >-
+    NAI OS je bezplatné a open source desktopové prostredie pre Windows. Tu máte
+    plnú kontrolu nad tým, ako vaša pracovná plocha vyzerá a ako sa správa, čo
+    vám umožňuje prispôsobiť každý detail tak, aby zodpovedal vášmu pracovnému
+    postupu a štýlu.
+  ok: Začnime!
+  review: >-
+    Ak radi používate používateľské rozhranie NAI OS, zvážte zanechanie recenzie
+    v obchode – vaša spätná väzba pomáha projektu rásť a zlepšovať sa.
+  title: Vitajte v používateľskom rozhraní NAI OS!
+  back: Späť
+  step_ready: Pripravené
+widget:
+  default_instance: Predvolená inštancia
+  default_instance_hint: Vždy aktívny, používa koreňovú konfiguráciu widgetu
+  enable: Povolenie tohto widgetu
+  enable_for_monitor: Povolenie na tomto monitore
+  extra_instances: Extra inštancie
+  instance: Inštancia
+  instances: Inštancie
+wm:
+  animations:
+    duration: Trvanie animácie (MS)
+    ease_function: Animačná uvoľňovanie funkcie
+    enable: Povoľte animácie okien
+  author: Autor
+  auto_stack: Automatické ukladanie podľa kategórie aplikácie
+  border:
+    enable: Povoľte hranicu okna
+    offset: Vyrovnanie
+    width: Šírka hranice
+  description: Opis
+  drag_behavior: Správanie ťahania
+  drag_behavior_options:
+    sort: Triediť (zmeniť poradie okien počas ťahania)
+    swap: Vymeniť (vymeniť okná na konci ťahania)
+  floating:
+    height: Plávajúca výška okna
+    title: Veľkosť pohyblivého okna
+    width: Plávajúca šírka okna
+  layout: Usporiadanie
+  resize_delta: Zmeňte veľkosť delty (%)
+  space_between_containers: Priestor medzi nádobami
+  stack_bar_visibility: Viditeľnosť zásobníka
+  stack_bar_visibility_options:
+    always: Vždy
+    as_needed: Podľa potreby
+  workspace_offset: Offsety Workspaces (marže)
+  workspace_padding: Čalúnenie pracovných priestorov
+  keep_stack_bar_when_unfocused: Ponechať lištu zásobníka pri strate fokusu
+'yes': Áno
+install: Inštalovať
+nai:
+  npilot_preferred_alliance: Preferovaný spojenec (Alliance)
+  npilot_preferred_alliance_placeholder: Vyberte preferovaného spojenca
+  npilot_preferred_alliance_hint: Uložené z NAI Setup Center. Použije sa pri prepnutí N-Pilot do režimu Cloud (CLI alebo API).
+  lusi_bootstrap_models: LUSI Bootstrap modely
+  lusi_model_active: Aktívny
+  lusi_model_installed: Nainštalované
+  lusi_model_download: Stiahnuť cez LUSI
+  lusi_model_download_size: Stiahnuť cez LUSI (~{{size}} MiB)
+  lusi_activating_model: Aktivujem {{model}} cez LUSI…
+  lusi_downloading_model: Sťahujem a nastavujem {{model}} cez LUSI…
+  lusi_model_provisioned: '{{model}} bol stiahnutý a aktivovaný cez LUSI.'
+  lusi_provision_label: Poskytovanie runtime LUSI
+  lusi_provision_button: Opraviť cez LUSI
+  lusi_provisioning_runtime: Nastavujem LUSI OpenVINO, Vision, Voice a OCR…
+  lusi_provisioning_runtime_done: LUSI provisioning dokončený a stav aktualizovaný.
+  activities: Aktivity
+  apps: Aplikácie NAI
+  capabilities: Registr schopností
+  capsules: Kontextové kapsuly
+  control_planes: Riadiace roviny
+  npilot: Opýtajte sa N-Pilota
+  npilot_desc: >-
+    Skladateľ na paneli v Docku. Pýtajte sa, hľadajte svoje aplikácie a získajte
+    lokálne odpovede zo svojej Kelvin AI Workstation.
+  npilot_enabled: Zobraziť v Docku
+  npilot_side: Pozícia v Docku
+  npilot_side_center: V strede
+  npilot_side_left: Vľavo (za ikonou launcheru)
+  npilot_side_right: Vpravo
+  npilot_width: Šírka poľa (px)
+  npilot_placeholder: Text na mieste
+  npilot_voice: Tlačidlo hlasu (Experimental Cast)
+  npilot_vision: Tlačidlo videnia (vložiť obrázok)
+  npilot_model: Model chatu
+  npilot_model_auto: Automaticky
+  npilot_kelvin_paired: Kelvin spárovaný — k dispozícii {{count}} modelov chatu
+  npilot_kelvin_unpaired: Pre odpovede spárujte Kelvin v časti Pripojenia
+  files_dialogs: Dialógy súborov
+  files_dialogs_desc: >-
+    Systémové výbery súborov obslúži priložená aplikácia Files. Prepínače sa
+    prejavia okamžite (na používateľa, bez zvýšenia oprávnení).
+  files_dialogs_folder: Výber priečinka
+  files_dialogs_folder_desc: Rešpektovať požiadavky iba na priečinky (FOS_PICKFOLDERS) ako výber priečinka
+  files_dialogs_legacy: Staršie dialógy
+  files_dialogs_legacy_desc: >-
+    Zachytávať staršie výbery GetOpenFileName / GetSaveFileName /
+    SHBrowseForFolder pomocou háčika do importnej tabuľky. Voliteľné: háčik sa
+    načítava do procesov so správovou slučkou (64-bitové aj 32-bitové).
+  files_dialogs_open: Otvoriť dialóg
+  files_dialogs_open_desc: Nahradiť výber Otvoriť / nahrať — vrátane prehliadačov
+  files_dialogs_save: Uložiť dialóg
+  files_dialogs_save_desc: Nahradiť výbery Uložiť / Uložiť ako
+  gateway: Modelová brána
+  installed: Nainštalované
+  nai_apps: Aplikácie NAI
+  no_results: V sémantickom grafe zatiaľ nie sú žiadne objekty
+  not_installed: Nenainštalované
+  open_cast_experimental: Experimental Cast
+  pinned: Pripnuté
+  recent: Nedávne
+  restart: Reštartovať NAI OS
+  running: Spustené
+  semantic_graph: Sémantický graf plochy
+  store: Obchod AI aplikácií
+  system: Systémové skratky
+  tagline: AI-natívna pracovná stanica pre Windows
+  queue_history: História agentických inštalácií
+  queue_history_desc: Dokončené úlohy inštalačnej fronty pretrvávajú medzi
+    reštartmi — aplikácia, rozsah, výsledok a časy.
+  queue_history_empty: >-
+    Zatiaľ žiadne dokončené inštalačné úlohy. Spustite sprievodcu Vylepšiť alebo
+    úlohu inštalačnej fronty a výsledok sa objaví tu.
+  queue_history_clear: Vymazať históriu
+  queue_history_scope: Rozsah
+  queue_history_outcome: Výsledok
+  queue_history_finished: Dokončené
+  queue_history_error: Chyba
+  undo: Vrátiť poslednú akciu
+  unknown: Neznáme
+  update: Aktualizovať
+  toolbar_widgets: Widgety panela nástrojov
+  toolbar_widgets_desc: Vyberte živé telemetrické čipy vedľa ikony NAI Lattice.
+    Profil je miestny pre tento počítač; dashboard Lattice zostáva dátovou
+    rovinou.
+  toolbar_lattice_online: Lattice online
+  toolbar_lattice_offline: Lattice offline
+  toolbar_native_fallback: natívny hardvérový fallback
+  toolbar_saved: uložené
+  toolbar_saving: ukladanie…
+  toolbar_preview: Náhľad
+  toolbar_no_widgets: Nie sú vybrané žiadne widgety — ikona Lattice zostáva.
+  toolbar_selected: Vybrané
+  toolbar_available: Dostupné
+  toolbar_add: Pridať
+  toolbar_remove: Odstrániť
+  toolbar_up: Posunúť nahor
+  toolbar_down: Posunúť nadol
+  toolbar_visible: Viditeľné
+  toolbar_presentation_auto: Auto
+  toolbar_presentation_metric: Metrika
+  toolbar_presentation_status: Stav
+  toolbar_presentation_ticker: Ticker
+  toolbar_presentation_sparkline: Sparkline
+  toolbar_presentation_counter: Počítadlo
+  toolbar_auto: auto
+  toolbar_unavailable: nedostupné
+  toolbar_all_selected: Všetky dostupné widgety sú už vybrané.
+  toolbar_ticker_mode: Režim tickeru
+  toolbar_ticker_speed: Rýchlosť tickeru
+  toolbar_mode_adaptive: Adaptívny
+  toolbar_mode_static: Statický
+  toolbar_mode_ticker: Ticker
+  toolbar_mode_rotate: Rotácia
+  toolbar_speed_slow: Pomalá
+  toolbar_speed_normal: Normálna
+  toolbar_speed_fast: Rýchla
+  toolbar_import: Importovať profil
+  toolbar_import_placeholder: Vložte prenosný profil nai.widgets.profile.v1 z dashboardu Lattice…
+  toolbar_import_apply: Použiť profil
+  toolbar_import_invalid: Profil nie je platný dokument nai.widgets.profile.v1.
+  toolbar_kind_info: Info
+  toolbar_kind_cta: CTA
+  toolbar_density_full: Plné
+  toolbar_density_tickered: Tickered
+  npilot_proactive_debug_refresh: Obnoviť
+  refresh: Obnoviť
+  yes: Áno
+  no: Nie
+  npilot_frequency_off: Vypnuté
+  npilot_frequency_adaptive: Adaptívny
+  ready_ok: Pripravené
+  engine_start: Spustiť LUSI Engine
+  npilot_backend: AI backend
+  npilot_backend_kelvin: Kelvin
+  npilot_cloud_boost: Povoliť označený cloud boost
+  save: Uložiť
+  npilot_capable_off: Vypnuté
+  lusi_keep_ready_done: Pripravené
+  lusi_keep_ready_unavailable: Nenainštalované
+settings_search: Hľadať v nastaveniach
+system_tray:
+  label: Systémová lišta
+  pinned_position: Pozícia pripnutých ikon
+  pinned_position.before: Pred šípkou pretečenia
+  pinned_position.after: Za šípkou pretečenia
+  offline_pinned: Offline pripnuté ikony
+  offline_pinned.hide: Skryť
+  offline_pinned.disabled: Zobraziť zakázané
+  icon_spacing: Medzery ikon
+  icon_size: Veľkosť ikony
+  show_tooltips: Zobraziť popisy
+  drag_reorder: Povoliť zmenu poradia ťahaním
+  overflow_arrow: Šípka pretečenia
+connections:
+  kelvin:
+    title: Kelvin AI Workstation
+    description: >-
+      Spárujte NAI OS a smerujte chat, embeddingy, preradenie výsledkov, AI
+      Vision, prepis Whisper, reč Supertonic a sémantické vyhľadávanie aplikácií
+      cez Kelvin.
+    privacy: >-
+      Prihlasovacie údaje zostávajú vo Windows Credential Vault. Kelvin riadi
+      lokálne/cloudové smerovanie. Ak Kelvin nie je dostupný, AI požiadavky
+      zlyhajú explicitne; bežné lokálne vyhľadávanie zostáva dostupné. Odpojenie
+      tu nezruší identitu v Kelvin.
+    unavailable: Spárované, ale neoverené
+    pair: Spárovať / opraviť párovanie
+    verify: Overiť spojenie
+    unpair: Odpojiť od NAI
+  connected: Pripojené
+  not_connected: Nepripojené
+  present: Prítomné
+  missing: Chýba
+  sign_out: Odhlásiť sa
+  youtube:
+    title: YouTube
+    account: Účet
+    oauth_status: Stav OAuth
+    scopes: Rozsahy oprávnení
+    credentials: Prihlasovacie údaje
+    api_key: API kľúč
+    client_secret: Client secret
+    reconnect: Znova pripojiť
+  cast:
+    title: Experimental Cast Cast
+    service: Služba
+    start: Spustiť Experimental Cast
+    reconnect: Znova pripojiť
+  club:
+    title: Sociálna sieť (club.v271.cz)
+    connect: Pripojiť
+    disconnect: Odpojiť
+provisioning:
+  refresh: Obnoviť
+  cancel: Zrušiť
+  repair: Opraviť
+  logs: Protokoly
+  endpoint: Koncový bod
+  model: Model
+  api_key: API kľúč
+  save: Uložiť

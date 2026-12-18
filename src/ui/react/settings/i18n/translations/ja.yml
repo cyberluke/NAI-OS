@@ -1,0 +1,664 @@
+action:
+  confirm: 操作を続行しますか？
+  confirm_body: このアクションを元に戻すことはできません。
+apps_configurations:
+  app:
+    bindings: バインディング（両方のオプションが必要です）
+    category: カテゴリー
+    category_placeholder: なし
+    monitor: モニター
+    monitor_placeholder: なし
+    name: 名前
+    ok_create: 作成
+    ok_edit: 適用
+    ok_readonly: 新規設定を作成
+    options:
+      NoInteractive: インタラクティブなし
+      VdPinned: すべてのワークスペースに表示
+      WmFloat: Twm - フローティングを開始
+      WmForce: Twm - 強制管理
+      WmUnmanage: Twm - 管理解除
+    options_label: 追加の設定
+    title_create: '{{name}}を作成する'
+    title_edit: 編集{{name}}
+    title_readonly: 「{{name}}」を表示しています
+    weg_options_label: ドック/タスクバーの設定
+    wm_options_label: ウィンドウマネージャーの設定
+    workspace: ワークスペース
+    workspace_placeholder: なし
+  bundled_msg: >-
+    これらのバンドルされた構成は編集可能ではなく、カスタマイズなしで最高の体験を提供するように設計されています。
+    最も一般的なアプリケーションを自動的に構成します。
+  bundled_title: NAIにバンドルされたアプリの構成
+  confirm_delete: この構成を削除しますか？
+  confirm_delete_title: 削除の確認
+  delete: 消去
+  export: エクスポート
+  export_full: アプリケーションごとに設定をエクスポート
+  extra_info: >-
+    NAI OSは、アプリごとに1つの識別子のみを使用します（最初に一致したものが使用されます）。そのため、識別方法の順序が重要であり、最新の追加が優先されます。
+  identifier:
+    add_block: ブロックを追加
+    and: かつ
+    id: 識別子
+    kind: 識別方法
+    matching_strategy: マッチングの方法
+    matching_strategy_option:
+      contains: 含む
+      ends_with: で終わる
+      equals: 等しい
+      regex: 正規表現
+      starts_with: で始まる
+    negation: 否定
+    or: または
+    remove: 削除
+    type:
+      class: クラス
+      exe: EXE
+      path: パス
+      title: タイトル
+  import: インポート
+  import_full: アプリケーション別設定のインポート
+  new: 新規
+  search: 検索
+  swap: 入れ替え
+cancel: キャンセル
+close: 閉じる
+delete: 消去
+devtools:
+  app_folders: アプリのフォルダー
+  color_palette: カラーパレット
+  color_palette_note: >-
+    これらの色は明/暗モードに自動的に適応します。各色合いは固定値ではなく、現在の背景とのコントラストに関係します。テーマの自動サポートを取得するには、ハードコードされた色の代わりにこれらを使用します。
+  custom_config_file: カスタム構成ファイルをロードする
+  data_folder: データのフォルダー
+  enable: 開発者ツールを有効にする
+  enable_description: NAI OS の内部を検査およびデバッグするための高度なツールのロックを解除します。 通常の使用を目的としていません。
+  icons: キャッシュされたアイコン
+  install_folder: アプリのフォルダー
+  load: ロード
+  settings_file: 設定ファイル
+  shared_components: SLU標準コンポーネント
+  simulate_dialog:
+    label: シミュレーションダイアログ
+    trigger: トリガー
+  simulate_perm:
+    label: ウィジェットの許可リクエストをシミュレートする
+    result_allowed: ✓ 許可の付与
+    result_denied: ✗ 許可が拒否されました
+    trigger: シミュレートする
+    widget_id_placeholder: '@作成者/ウィジェット名'
+  tools: ツール
+  unlock_shortcuts: 読み取り専用ショートカットのロックを解除する
+  unlock_shortcuts_description: 通常は読み取り専用であるショートカットの編集を許可します (システム オーバーライドなど)。
+  unstable_optimizations: 不安定な最適化
+  unstable_optimizations_description: |-
+    RAM の使用量を削減する実験的な Chromium フラグを有効にします。
+    警告: ウィジェットがクラッシュすると、同じローダーを共有するすべてのウィジェットが一緒にクラッシュします。
+  widgets_debug:
+    actions: アクション
+    empty: ウィジェットがロードされていません。 「更新」をクリックします。
+    instance_id: インスタンスID
+    monitor_id: モニターID
+    open_devtools: 開発ツール
+    refresh: リフレッシュ
+    status: 状態
+    tab: ウィジェット
+    widget_id: ウィジェットID
+discord_banner:
+  message: 他の NAI OS ユーザーとつながり、ヘルプを得たり、テーマを共有したり、最新ニュースを入手したりできます。
+  title: コミュニティに参加してください
+extras:
+  backup_group: クラウドバックアップ
+  backup_last_sync: 最終同期
+  backup_never_synced: 決して同期しない
+  backup_sync: 設定をクラウドに同期する
+  backup_sync_description: クラウド経由で設定を自動的にバックアップおよび復元します。
+  clear_icons: システムアイコンキャッシュをクリアする
+  clear_icons_tooltip: すべてのウィジェットに完全に反映させるには、再起動が必要な場合があります。
+  discord_rpc: Discordの豊かな存在感
+  discord_rpc_description: あなたのスタイルをみんなに見せましょう！
+  exit: NAI OSを終了
+  relaunch: NAI OSを再起動
+  streaming_mode: ストリーミングモード
+  streaming_mode_description: 機密情報 (電子メールなど) をプレースホルダーに置き換えて、録画またはスクリーンショット中のプライバシーを保護します。
+  version: バージョン
+  version_fixed: >-
+    アプリケーションとWebView2 Runtimeのバージョンは固定されています。これは、アプリケーションが更新を受信せず、WebView2
+    ランタイムが Windows 更新で自動的に更新されないことを意味します。
+general:
+  accent_color: アクセントカラー
+  date_format: 日付形式
+  date_format_how_to: 日付の形式はどうやって書くのでしょうか？
+  hardware_acceleration: ハードウェアアクセラレーション
+  hardware_acceleration_description: >-
+    ハードウェア アクセラレーションを無効にすると、メモリの使用量が削減されます。
+    負荷の高いアニメーションを使用していない場合は無効にしても安全ですが、この設定に関係なく、個々のウィジェットによって GPU
+    の使用が強制される可能性があります。
+  icon_pack:
+    available: 利用可能なアイコンパック
+    selected: アクティブなアイコンパック
+  language: 言語
+  monday: 月曜日
+  performance_mode:
+    label: 最適化
+    on_battery: バッテリー駆動時
+    on_energy_saver: 省電力モード時
+    options:
+      disabled: 無効
+      extreme: 極限
+      minimal: 最小限
+    plugged: 電源接続時
+  polling_interval: システムのポーリング間隔
+  polling_interval_description: >-
+    NAI OS が CPU、RAM、ネットワーク、ディスク アクティビティなどのシステム リソースをチェックする頻度 (秒単位)。
+    数値が小さいほど、更新頻度は高くなりますが、リソース使用量がわずかに高くなります。
+  saturday: 土曜日
+  start_of_week: 週の始まり
+  startup: 起動時に実行する
+  sunday: 日曜日
+  suspend_on_game_mode: ゲームモードでウィジェットを一時停止する
+  suspend_on_game_mode_description: >-
+    Windows ゲーム モードがアクティブな場合、ゲーム用に CPU とメモリを解放するためにすべてのウィジェット Web
+    ビューが破棄されます。ゲームモードが終了すると、ウィジェットは自動的に復元されます。
+  theme:
+    available: 利用可能なテーマ
+    selected: アクティブなテーマ
+global: グローバル
+header:
+  labels:
+    config: 設定
+    developer: 開発者向け
+    extras: エクストラ
+    general: 全般
+    home: ホーム
+    iconpack: アイコンパック
+    monitors: モニター
+    plugin: プラグイン
+    resources: リソース
+    session: アカウント
+    shortcuts: ショートカットキー
+    soundpack: サウンドパック
+    specific_apps: アプリケーション別設定
+    theme: テーマ
+    virtual_desk: 仮想デスクトップ
+    wallpaper: 壁紙
+    widget: ウィジェット
+home:
+  new_resources: 新しいリソース
+inherit: 継承
+inProgress: 近日実装予定...
+insert: 挿入
+join_us: 参加しませんか！
+loading: 読み込み中...
+miscellaneous: その他
+monitors_configurations:
+  label: モニター{{index}}
+more: さらに表示
+'no': いいえ
+open: 開く
+quit: 終了
+remove: 取り除く
+reset_all_to_default: すべての設定をデフォルトに戻す
+reset_configurations: 設定のリセット
+reset_to_default: デフォルトに戻す
+resources:
+  affected_widgets: 影響を受けるウィジェット
+  app_outdated: このリソースが正しく動作するためには、新しいバージョンのNAI OSが必要です。
+  coming_soon: 近日公開
+  corrupted_wallpaper: サムネイルの抽出に失敗しました - 破損したビデオ形式またはサポートされていないビデオ形式です
+  delete: リソースを削除します
+  discover: その他のリソース
+  has_update: アップデートが利用可能です
+  high_impact: パフォーマンスへの大きな影響
+  import_wallpapers: ローカル壁紙のインポート
+  included_plugins: 付属のプラグイン
+  modified: 変更済み
+  open_folder: リソースフォルダを開く
+  outdated: このリソースは古いバージョンのNAI OS用に設計されており、正しく動作しない可能性があります。
+  see_on_website: ウェブサイトで見る
+  update_now: アップデート
+  updates_available: 利用可能なアップデート
+  updates_available_description: 次のリソースには利用可能な更新があります。
+review_request:
+  not_now: また今度
+  sure: もちろん！
+  title: NAI OS をお楽しみですか？
+save: 保存
+save_and_restart: 保存して再起動
+search: 検索
+see_more: もっと見る
+session:
+  logout: サインアウト
+  plan: プラン
+  sign_in: サインイン
+  sign_in_hint: ブラウザが開くので、安全にサインインできます。
+  upgrade_to: にアップグレード
+shortcuts:
+  disabled_tooltip: ウィジェットとそのショートカットが無効になっています
+  duplicate_error: 競合するショートカットが検出されました
+  duplicate_error_hint: >-
+    一部のショートカットは複数のアクションに割り当てられています。競合するウィジェットの 1 つを無効にするか、重複したキー
+    バインドを再割り当てして解決します。
+  enable: ビルトインショートカットシステムを有効にします
+  enable_tooltip: NAI OSクライアントを使用して独自のショートカットシステムを実装する場合は無効にします
+  labels:
+    create_new_workspace: 新しいワークスペースを作成
+    create_new_workspace_row: 新しいワークスペース行の作成
+    destroy_current_workspace: 現在のワークスペースを破棄
+    misc_force_quit: 強制終了する
+    misc_force_restart: 強制再起動する
+    move_to_workspace: ワークスペースに移動{{0}}
+    pause_toggle: 一時停止/再開のショートカット
+    send_to_next_workspace: ウィンドウを次のワークスペースに送信
+    send_to_previous_workspace: ウィンドウを前のワークスペースに送信
+    send_to_workspace: ワークスペース {{0}} に送信
+    send_to_workspace_down: ウィンドウを下のワークスペースに送信
+    send_to_workspace_up: ウィンドウを上のワークスペースに送信
+    switch_to_next_workspace: 次のワークスペースに切り替え
+    switch_to_previous_workspace: 前のワークスペースに切り替え
+    switch_to_workspace_down: 以下のワークスペースに切り替えます
+    switch_to_workspace_up: 上のワークスペースに切り替える
+    switch_workspace: ワークスペースに切り替え{{0}}
+  readonly_tooltip: 読み取り専用
+  reset: デフォルトにリセット
+sides:
+  bottom: 下
+  left: 左
+  right: 右
+  top: 上
+toolbar:
+  auto_hide: 自動的に隠す
+  auto_hide_touch_disabled: 自動非表示はタッチ スクリーン デバイスでは利用できません
+  delay_to_hide: 隠れるまでの時間
+  delay_to_show: 表示されるまでの時間
+  dock_side: ポジション
+  enable: ツールバーを有効にする
+  hide_mode:
+    always: 常に
+    never: 無効
+    on_overlap: 重なり時
+  item_size: 商品サイズ
+  label: ツールバーの設定
+  margin: 余白サイズ
+  padding: パディングサイズ
+  placeholder: {}
+update:
+  available: 更新が利用可能です！
+  downloading: ダウンロード中...
+  channel: 更新チャンネル
+wall:
+  blur: ブラー
+  cancel: キャンセル
+  close: 閉じる
+  collection_name: コレクション名
+  collections: コレクション
+  contrast: コントラスト
+  corrupted_wallpapers_message: 壁紙が破損している場合は、削除することを検討してください。
+  coverage_pause_threshold: 一時停止しきい値 (ウィンドウ カバレッジ)
+  create: 作成する
+  create_collection: コレクションを作成
+  default_collection: デフォルトの壁紙またはコレクション
+  default_collection_description: 特定のオーバーライド セットを持たないすべてのモニターとワークスペースに適用されます。
+  delete_collection: コレクションの削除
+  edit_collection: コレクションの編集
+  extend: 拡張
+  fit:
+    contain: コンテイン
+    cover: カバー
+    fill: フィル
+  flipHorizontal: 水平反転
+  flipVertical: 垂直反転
+  generating_thumbnails: 壁紙のサムネイルの生成
+  hours: 時間
+  interval: 壁紙変更の間隔
+  minutes: 分
+  monitor_collection: モニターコレクション
+  multimonitor_behaviour: マルチモニターの動作
+  muted: ビデオの音声をミュート
+  no_background: 壁紙に使用するファイルを選択
+  no_collections: まだコレクションは作成されていません。 + ボタンをクリックして作成します。
+  objectFit: 背景のフィット
+  objectPosition: 背景の位置
+  overlayColor: オーバーレイカラー
+  overlayMixBlendMode: オーバーレイミックスブレンドモード
+  per_monitor: モニターごと
+  per_monitor_config: モニターごとの構成
+  playback: 再生速度
+  position:
+    bottom: 下
+    center: 中央
+    left: 左
+    right: 右
+    top: 上
+  processing_video: ビデオの処理
+  random: スライドショーをランダム化
+  saturation: 彩度
+  seconds: 秒
+  select_collection: コレクションの選択
+  thumbnail_generation_complete: サムネイルの生成が完了しました
+  thumbnail_generation_finished: サムネイルの生成が正常に終了しました
+  use_accent_color: 壁紙のアクセントカラーを使用する
+  wallpaper_collection: 壁紙コレクション
+  wallpaper_settings: 壁紙の設定
+  wallpapers: 壁紙
+  wallpapers_and_collections: 壁紙とコレクション
+  withOverlay: オーバーレイ付き
+  workspace_collections: ワークスペースコレクション
+weg:
+  auto_hide: 自動的に隠す
+  auto_hide_touch_disabled: 自動非表示はタッチ スクリーン デバイスでは利用できません
+  automation:
+    enabled: コントロールプレーンを有効にする
+    flight_recorder: フライトレコーダー
+    label: 自動化 (MCP / REST / CLI)
+    mcp_enabled: MCPサーバー
+    rest_enabled: RESTアダプター
+    rest_port: REST ポート (0 = 自動)
+  delay_to_hide: 隠れるまでの時間
+  delay_to_show: 表示されるまでの時間
+  dock_side: 位置
+  filtering: アイテムのフィルタリング
+  gap: アイテム間のスペース
+  hide_mode:
+    always: 常に
+    never: 無効
+    on_overlap: 重なり時
+  import_error: タスクバー項目のインポートに失敗しました
+  import_from_taskbar:
+    button: Windows タスクバーからインポート
+    label: ピン留めされたアイテムをインポートする
+  import_no_items: Windows タスクバーに固定された項目が見つかりません
+  import_success: Windows タスクバーから {{count}} 個のアイテムを正常にインポートしました
+  items:
+    gap: アイテム間のスペース
+    label: ドック上のアイテム
+    middle_click_action:
+      close_app: アプリを閉じる
+      label: 中クリックアクション
+      open_new_instance: 新しいインスタンスを開く
+    pinned_visibility:
+      always: 常に
+      label: ピン留めされたアイテムの表示設定
+      when_primary: モニターがプライマリの場合
+    show_instance_counter: 開いているウィンドウのカウンターを表示する
+    show_window_title: 開いているウィンドウのタイトルを表示する（水平方向のみ）
+    size: アイテムのサイズ
+    split_windows: ウィンドウの分割 (ウィンドウごとに 1 つのアイテム)
+    temporal_visibility:
+      all: 全て
+      label: 固定されていないアイテムの表示設定
+      on_monitor: モニター上
+  label: ドック（タスクバー）
+  margin: ドックの隙間
+  mode:
+    full_width: 全画面幅
+    min_content: できるだけ小さく
+  padding: 余白
+  predictiveDock:
+    browser_title_change_features: ブラウザのタブも予測します
+    browser_title_change_features_desc: >-
+      アクティブなブラウザのタブタイトルを予測対象として使用します（Chrome / Firefox / Edge）。 デフォルトではオフ: ブラウザーのタブ
+      タイトルはタブが切り替わるたびに変更されるため、これを有効にするとウィンドウではなくタブが予測され、より詳細ではありますがノイズの多いメトリクスが得られます。
+      ウィンドウレベルの予測をオンにする必要があります。
+    clipboard_change_feature: クリップボード変更機能
+    clipboard_change_feature_desc: >-
+      「クリップボードが変更されました」シグナルを予測ヒントとして追加します。
+      クリップボードが変更されたという事実のみが使用され、その内容は読み取られたり保存されたりしません。
+    debug_overlay: デバッグオーバーレイ
+    debug_overlay_desc: 上位の予測とそのスコアを示すオーバーレイを描画して、予測子の動作を検査できるようにします。
+    enabled: 予測ドックを有効にする
+    enabled_desc: フォーカス コレクターを実行し、次のウィンドウを予測します。 プレディクターがウォームアップし、最小遷移に達するまで、ビジュアルは表示されません。
+    keyboard_rate_features: キーボードアクティビティレート機能
+    keyboard_rate_features_desc: 入力速度を予測のヒントとして使用します。 集計レートのみが使用され、キーの ID は取得されません。
+    label: 予測ドック
+    neural_lusi: ニューラル予測 (LUSI エンジン NPU)
+    neural_lusi_desc: >-
+      ニューラル ネクスト フォーカス スコアリングは、共有 LUSI エンジン (Qwen3-Reranker リランク レーン、NPU ファースト)
+      のクライアントとして実行されます。 NAI OS はプロセス中にモデルをロードすることはありません。モデル エージェントが NPU を所有します。
+      ローカル ゲートウェイが実行されたら、上記の「ニューラルのプロモート」を有効にして、LUSI 再ランク スコアを主要な予測にブレンドします。
+      それ以外の場合は、CPU マルコフ ベースラインがプライマリのままになります。
+    neural_lusi_status: >-
+      LUSI エンジンのリランク レーン (NPU → GPU → CPU) で実行されます。 個別のデバイス
+      セレクターはありません。共有ゲートウェイがデバイス ルーティングを所有します。
+    min_transitions_for_visuals: ビジュアル前の最小限のトランジション
+    min_transitions_for_visuals_desc: 目に見える予測を表示し始める前に、予測器が観察する必要がある焦点の変化の数。 値が大きいほど、より保守的になります。
+    neural_primary: ニューラルを促進する (LUSI NPU を使用)
+    neural_primary_desc: >-
+      LUSI エンジン (NPU リランク) の次のターゲット スコアを主な予測にブレンドします。ローカル ゲートウェイが実行されていない場合、信頼性の高い
+      CPU マルコフ ベースラインはプライマリのままであり、これは効果がありません。
+    pointer_features: ポインタの軌跡の特徴
+    pointer_features_desc: ポインタの軌道とドックまでの距離の信号を使用して、マウスを動かしながら予測を調整します。
+    shadow_only: シャドウ モード (予測、ビジュアルなし)
+    shadow_only_desc: ビジュアルを表示せずに、データ収集のためにバックグラウンドで予測を実行します。 これをオンにすると、予測器が静かにウォームアップします。
+    surface_predicted_window: ドックに予測ウィンドウを表示
+    surface_predicted_window_desc: >-
+      予測された WINDOW を、そのグループ アイコンの隣に一時的にクリック可能なチップとして表示します
+      (クリックすると、その正確なウィンドウに焦点が当てられます)。
+      純粋に視覚的な手がかりを得るにはオフにします。アプリアイコンのハロー/外部グローは引き続き予測を表示しますが、余分なものはドックに挿入されたりフォーカスされたりしません。
+    strength_band_breath: ブレスバンドの最小値 (0-1)
+    strength_band_breath_desc: 最初の (呼吸する) ビジュアル バンドを生成する最小ハイライト強度。 低い = ドックはより弱い予測に反応します。
+    strength_band_halo: ハローバンドの最小値 (0-1)
+    strength_band_halo_desc: ハローバンドの最小ハイライト強度。 ブレスバンドの最小値を超えていなければなりません。
+    strength_band_strong: 強いバンドの最小値 (0-1)
+    strength_band_strong_desc: 強いバンドの最小ハイライト強度。 ハローバンドの最小値を超えていなければなりません。
+    strength_band_pulse: パルス帯域最小値(0～1)
+    strength_band_pulse_desc: 最も強い（パルス）バンドの最小ハイライト強度。 強いバンドの最小値を超えていなければなりません。
+    activation_threshold: ハイライトのアクティブ化しきい値 (0 ～ 1)
+    activation_threshold_desc: >-
+      予測ウィンドウの強調表示を開始するために必要な予測信頼度 (0 ～ 1、例: 0.38 = 38%)。
+      ドックがすぐに反応するときのバーを上げたり下げたりします。 再計算のたびにライブで適用されます。
+    deactivation_threshold: ハイライト非アクティブ化のしきい値 (0 ～ 1)
+    deactivation_threshold_desc: >-
+      それを下回るとアクティブなハイライトが削除される予測信頼度 (デフォルトは 0.18)。
+      ヒステリシスを安定させるには、アクティブ化しきい値を明らかに下回るようにしてください。
+    window_level: ウィンドウレベルの予測
+    window_level_desc: アプリ自体を予測するだけでなく、アプリ内の具体的なウィンドウを予測します。
+    profiles: 予測プロファイル
+    active_profile: アクティブなプロファイル
+    active_profile_desc: >-
+      プロフィールはテンプレートです。 1 つを選択すると、そのしきい値、ターゲットの粒度、モデルの選択、および自動フォーカス
+      ポリシーがライブ構成に適用されます。
+    profile_actions: プロファイルの管理
+    profile_edit: プロフィールの編集
+    profile_duplicate: 重複
+    profile_delete: 消去
+    profile_delete_confirm: このカスタム プロファイルを削除しますか?アクティブなプロファイルは削除できません。
+    profile_saved: プロフィールが保存されました。
+    profile_duplicated: プロファイルが複製されました。
+    profile_applied: プロファイルが適用されました。
+    profile_builtin: 組み込みプロファイルは読み取り専用です。カスタム プロファイルを作成するには、1 つを複製します。
+    profile_modified_hint: プロファイルで制御される値を変更すると、カスタム プロファイルが手動で作成/更新されるため、構成がサイレントに上書きされることはありません。
+    profile_export: 輸出
+    profile_import: 輸入
+    profile_import_hint: >-
+      別の NAI OS インストールからエクスポートされたプロファイル バンドルを貼り付けます。組み込み ID は拒否されます。代わりにカスタム
+      プロファイルとしてインポートしてください。
+    profile_imported: プロファイルがインポートされました。
+    profile_export_hint: カスタム プロファイルをバックアップまたは移動するには、このバンドルをコピーします。
+    profile_copy: コピー
+    profile_reset: 工場出荷時設定にリセット
+    profile_reset_confirm: 組み込みプロファイルを復元し、バランスを適用しますか?カスタム プロファイルは削除されます。
+    profile_reset_done: プロファイルが工場出荷時のデフォルトにリセットされます。
+    profile_name: プロファイル名
+    profile_save: 保存
+    profile_cancel: キャンセル
+    target_label: 予測対象
+    browser_tab_granularity: ターゲットの粒度
+    browser_tab_granularity_desc: >-
+      アプリケーションはすべてのウィンドウを折りたたむ。ウィンドウはワークスペースとブラウザ以外のウィンドウを予測します。 Tab
+      はさらに、アクティブなブラウザー タブの安定したサイト トークンを予測します。プライベート/シークレット ウィンドウは常に除外されます。
+    browser_tab_granularity_app: 応用
+    browser_tab_granularity_window: ウィンドウ/ワークスペース
+    browser_tab_granularity_tab: ブラウザのタブ/サイト
+    shadow_models: NAI Multi-Hopと評価
+    shadow_model_enabled: シャドウ評価を実行する
+    shadow_model_enabled_desc: 本番モデルとは独立して、移行ごとにチャレンジャー モデルを評価します。メトリクスはインスペクターに表示されます。
+    shadow_model: 影の挑戦者
+    shadow_model_desc: >-
+      NAI Multi-Hop エンジン (Multi-Hop-1)
+      を生産予測と並行して実行します。フォーカスが自動的に変更されることはありません。
+    shadow_model_none: なし
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + ベースライン
+    multi_hop_enabled: NAI Multi-Hop (Multi-Hop-1) を有効にする
+    multi_hop_enabled_desc: >-
+      NAI Multi-Hop エンジン (モデル Multi-Hop-1、Multi-Hop マルチホップ インテント グラフ、arXiv
+      2603.21653) をシャドウおよび/またはプライマリとして実行します。バンドルされたチェックポイントは、プロビジョニングなしで機能します。
+    multi_hop_hops: Multi-Hop ホップ (1-3)
+    multi_hop_hops_desc: >-
+      推論時に使用されるマルチホップ セッション グラフの数。 3 は完全な Multi-Hop-1 アーキテクチャです。 1
+      はホップアブレーションのベースラインです。
+    multi_hop_eta: ETA ヘッドを学習しました (Multi-Hop-1)
+    multi_hop_eta_desc: Multi-Hop-1 の個別にトレーニングされた側頭頭を切り替え時間に使用します。これがないとETAは表示されず、定数のプレースホルダーにはなりません。
+    multi_hop_device: Multi-Hop 実行デバイス (LUSI)
+    multi_hop_device_desc: >-
+      CPU は正確な Multi-Hop-1 グラフをインプロセスで実行します (LUSI レーンはまだ配線されていません)。 NPU/GPU 選択は、共有
+      LUSI/OpenVINO レーンが利用可能な場合、それを介してルーティングされます。それ以外の場合、ランタイムは CPU
+      フォールバックの理由を報告します。
+    multi_hop_device_cpu: CPU (インプロセス Rust)
+    multi_hop_device_xe: インテル GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: ディスクリート GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: インテル NPU (LUSI/OpenVINO)
+    multi_hop_primary: NAI Multi-Hop (Multi-Hop-1) をプライマリ モデルとして使用する
+    multi_hop_primary_desc: >-
+      デフォルトではオフです。インスペクターが Multi-Hop-1 が実際のデータの前のウィンドウ/マルコフ
+      ベースラインを上回っていることを示した後にのみ有効にします。キャリブレーションゲートは独立して自動フォーカスします。
+    multi_hop_tagline: 3 ホップ先です。 🐇
+    model_status: モデルステータス
+    model_checkpoint: チェックポイント
+    model_train: ローカル モデルをトレーニングする
+    model_promote: チェックポイントをアクティブにする
+    model_rollback: ロールバック
+    model_training_started: トレーニングはバックグラウンドで開始されました。進行状況がインスペクターに表示されます。
+    model_promoted: チェックポイントが有効になりました。
+    model_rolled_back: 以前のチェックポイントが復元されました。
+    training_ready: ローカルの PyTorch トレーナーと Multi-Hop アーキテクチャ トレーニング ツールが利用可能です。
+    training_unavailable: 'トレーニングは利用できません: {{reason}}'
+    offline_metrics: >-
+      オフライン リプレイ · テスト acc@1 {{acc1}}% · acc@3 {{acc3}}% · ウォークフォワード {{walk}}% ·
+      n={{n}}
+    calibration_label: 校正と棄権
+    abstain_threshold: 自信を持っていない場合は棄権する
+    abstain_threshold_desc: >-
+      この生の確率を下回ると、ランタイムでは予測が示されません
+      (カバレッジが低下し、棄権が増加します)。ランキングでは引き続き完全な候補リストが使用されます。
+    min_calibration_samples: キャリブレーションビンあたりの最小サンプル数
+    min_calibration_samples_desc: >-
+      校正された確率は、その確率ビンにこれほど多くの観測結果がある場合にのみ出力されます。それまでは、生のランキング
+      スコアは調整されていないものとして表示されます。
+    activation_requires_calibration: 自動フォーカスにはキャリブレーションが必要です
+    activation_requires_calibration_desc: しきい値が低くなった場合でも、確率ビンが校正されるまで自動フォーカスは拒否されます。
+    auto_focus_label: 自動フォーカス保護機能
+    automatic_focus_enabled: 自動フォーカスを許可する
+    automatic_focus_enabled_desc: >-
+      デフォルトでは無効になっています。 WM AutoFocus モードも必要です。入力/ドラッグ中、全画面/モーダル/ロック
+      コンテキスト中、クールダウン中、またはサスペンド中は決して起動しません。
+    automatic_focus_min_confidence: 最小校正信頼度
+    automatic_focus_min_confidence_desc: 自動フォーカスには、少なくともこの校正された信頼性が必要です。高く保ちます。
+    automatic_focus_cooldown_ms: アクティベーション間のクールダウン (ミリ秒)
+    automatic_focus_cooldown_ms_desc: 2 つのプログラムによるフォーカス操作の間の最小時間。
+    automatic_focus_max_false_streak: N 回間違ったアクティベーション後に一時停止する
+    automatic_focus_max_false_streak_desc: 連続したアクティベーションは、ユーザーがすぐに元に戻しました。これに達すると自動フォーカスが一時停止されます。
+    automatic_focus_suspend_ms: 一時停止期間 (ms)
+    automatic_focus_suspend_ms_desc: 偽のストリークに達した後、自動フォーカスがオフのままになる時間。
+    prediction_horizon_ms: 予測期間 (ミリ秒)
+    prediction_horizon_ms_desc: 差し迫った重み付けと ETA プレゼンテーションに使用される時間ウィンドウ。マルコフ スイッチ内確率は、別個の経験的信号のままです。
+    legacy_neural_label: レガシーニューラルリランク
+  preview:
+    animated: アニメーション
+    animation_duration: アニメーションの長さ (ミリ秒)
+    app_aware_titles: アプリケーションを意識したタイトル
+    aspect_fixed: 修理済み
+    aspect_mode: アスペクト比モード
+    aspect_ratio: 固定比率（分子）
+    aspect_source: ソースウィンドウ
+    auto_grid: オートグリッド
+    cache_enabled: プレビューキャッシュ
+    card_height: カードの高さ (px、0 = 自動)
+    card_width: カード幅 (px)
+    columns: コラム
+    compact_titles: コンパクトタイトル
+    gap: カード間の間隔 (px)
+    grouped_click_label: グループ化されたアイコンのクリック
+    grouped_click_last_used: 最後に使用したものをアクティブ化する
+    grouped_click_minimize_restore: グループの最小化/復元
+    grouped_click_preview: プレビューを開く
+    hover_open_delay: ホバーオープン遅延 (ミリ秒)
+    label: ウィンドウプレビュー
+    max_columns: 最大列数
+    max_height: ポップアップの最大高さ (px)
+    max_rows: スクロール前の最大行数
+    max_width: ポップアップの最大幅 (px)
+    min_columns: 最小列
+    nearest_first: 最近接優先投影
+    ordering: 注文
+    ordering_alphabetical: アルファベット順
+    ordering_application_defined: アプリケーション定義
+    ordering_hybrid: ハイブリッド（マニュアル優先）
+    ordering_manual: マニュアル
+    ordering_mru: MRU
+    ordering_stable: 安定した
+    padding: ポップアップのパディング (px)
+    prepared_entries: メモリバジェット (KiB)
+    prewarm: 温暖化前の眺め
+    radius: 境界線の半径 (ピクセル)
+    stale_while_refresh: リフレッシュ中に失効する
+    titles: タイトル
+    titles_hidden: 隠れた
+    titles_one_line: 一行
+    titles_two_lines: 2行
+    trigger: プレビュートリガー
+    trigger_click: クリック
+    trigger_hover: ホバー
+    trigger_hover_and_click: ホバー + クリック
+  show_end_task: タスクバーに終了ボタンを表示する
+  width: ドックの幅
+welcome:
+  give_a_review: レビューを投稿する
+  message: >-
+    NAI OS は、Windows 用の無料のオープンソース
+    デスクトップ環境です。ここでは、デスクトップの外観や動作を完全に制御でき、ワークフローやスタイルに合わせてあらゆる詳細をカスタマイズできます。
+  ok: 始めましょう！
+  review: >-
+    NAI OS
+    の使用を楽しんでいる場合は、ストアにレビューを残すことを検討してください。あなたのフィードバックはプロジェクトの成長と改善に役立ちます。
+  title: NAI OS へようこそ!
+widget:
+  default_instance: デフォルトのインスタンス
+  default_instance_hint: 常にアクティブで、ルート ウィジェット構成を使用します
+  enable: このウィジェットを有効にする
+  enable_for_monitor: このモニターで有効にする
+  extra_instances: 追加のインスタンス
+  instance: 実例
+  instances: インスタンス
+wm:
+  animations:
+    duration: アニメーション期間（MS）
+    ease_function: アニメーション緩和機能
+    enable: ウィンドウのアニメーションを有効にします
+  author: 製作者
+  auto_stack: アプリカテゴリごとの自動スタック
+  border:
+    enable: ウィンドウの境界線を描画する
+    offset: 境界線の余白
+    width: 線幅
+  description: 説明
+  drag_behavior: ドラッグ動作
+  drag_behavior_options:
+    sort: 並べ替え (ドラッグしながらウィンドウの順序を変更)
+    swap: スワップ (ドラッグ終了時にウィンドウをスワップ)
+  floating:
+    height: フローティング ウィンドウの高さ
+    title: フローティング ウィンドウのサイズ
+    width: フローティング ウィンドウの幅
+  layout: レイアウト
+  resize_delta: リサイズ時の変化率（％）
+  space_between_containers: ウィンドウ間の間隔
+  stack_bar_visibility: スタックバーの表示設定
+  stack_bar_visibility_options:
+    always: いつも
+    as_needed: 必要に応じて
+  workspace_offset: ワークスペース全体の間隔（マージン）
+  workspace_padding: ワークスペースの全体の間隔
+'yes': はい

@@ -1,0 +1,14 @@
+[package]
+name = "nai-desk-abi"
+version = "2.8.309"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Canonical permissive Workstation ABI types and traits for NAI OS multi-OS/multi-node workstation planes"
+
+[lints]
+workspace = true
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

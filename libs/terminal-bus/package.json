@@ -1,0 +1,18 @@
+{
+  "name": "@nai/terminal-bus",
+  "version": "0.1.0",
+  "description": "Canonical TypeScript FDC3 3.0 & NAF/1 workstation bus SDK (MIT OR Apache-2.0)",
+  "type": "module",
+  "license": "MIT OR Apache-2.0",
+  "sideEffects": [
+    "./styles/reset.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./kit": "./src/kit.ts",
+    "./svelte": "./src/svelte.svelte.ts",
+    "./NaiIcon.svelte": "./src/NaiIcon.svelte",
+    "./styles/reset.css": "./styles/reset.css"
+  }
+}

@@ -1,0 +1,721 @@
+action:
+  confirm: Jesteś pewien?
+  confirm_body: Tego działania nie można cofnąć.
+apps_configurations:
+  app:
+    bindings: Skrót klawiszowy (wymagane są obie opcje)
+    category: Kategoria
+    category_placeholder: Nic
+    monitor: Ekran
+    monitor_placeholder: Nic
+    name: Nazwa
+    ok_create: Utwórz
+    ok_edit: Edytuj
+    ok_readonly: Edytuj jako nowy
+    options:
+      NoInteractive: Brak interaktywnego
+      VdPinned: Pokaż we wszystkich obszarach roboczych
+      WmFloat: Twm - Zacznij pływać
+      WmForce: Twm – Zarządzanie siłami
+      WmUnmanage: Twm — nie zarządzaj
+    options_label: Dodatkowe opcje
+    title_create: Tworzenie {{nazwa}}
+    title_edit: Edycja {{nazwa}}
+    title_readonly: Przeglądanie {{Nazwa}}
+    weg_options_label: Ustawienia docka/paska zadań
+    wm_options_label: Ustawienia menadżera okien
+    workspace: Obszar roboczy
+    workspace_placeholder: Nic
+  bundled_msg: >-
+    Te konfiguracje pakietowe nie są edytowalne i mają na celu zapewnienie
+    najlepszych wrażeń bez dostosowywania. Automatycznie konfigurują dla Ciebie
+    najczęściej używane aplikacje.
+  bundled_title: App Config w pakiecie z NAI OS
+  confirm_delete: Czy na pewno chcesz usunąć tę konfigurację?
+  confirm_delete_title: Potwierdź usunięcie
+  delete: Usuń
+  export: Eksportuj
+  export_full: Eksport ustawień według aplikacji
+  extra_info: >-
+    Interfejs użytkownika NAI OS używa tylko jednego identyfikatora na aplikację
+    (znaleziono pierwsze dopasowanie), dlatego ważna jest kolejność dodawania.
+    Priorytet będzie mieć najnowszy dodany, ponieważ tabela jest domyślnie
+    sortowana od najnowszego do najstarszego.
+  identifier:
+    add_block: Dodaj blok
+    and: I
+    id: Identyfikator
+    kind: Identyfikuj poprzez
+    matching_strategy: Sposób dopasowania
+    matching_strategy_option:
+      contains: Zawiera
+      ends_with: Kończy się na
+      equals: Równe
+      regex: Wyrażenie regularne
+      starts_with: Zaczyna się od
+    negation: Negate dopasowanie
+    or: LUB
+    remove: Usuń blok
+    type:
+      class: Klasa
+      exe: Ex
+      path: Ścieżka
+      title: Tytuł
+  import: Importuj
+  import_full: Importowanie ustawień według aplikacji
+  new: Nowy
+  search: Szukaj
+  swap: Zamień
+cancel: Anuluj
+close: Zamknij
+delete: Usuń
+devtools:
+  app_folders: Foldery aplikacji
+  color_palette: Paleta kolorów
+  color_palette_note: >-
+    Kolory te automatycznie dostosowują się do trybu jasny/ciemny — każdy odcień
+    zależy od kontrastu bieżącego tła, a nie od stałej wartości. Używaj ich
+    zamiast zakodowanych na stałe kolorów, aby uzyskać automatyczną obsługę
+    motywów.
+  custom_config_file: Załaduj niestandardowy plik konfiguracyjny
+  data_folder: Folder danych
+  enable: Włącz narzędzia programistów
+  enable_description: >-
+    Odblokowuje zaawansowane narzędzia do sprawdzania i debugowania wewnętrznych
+    elementów interfejsu użytkownika NAI OS. Nie jest przeznaczony do
+    regularnego użytku.
+  icons: Ikony w pamięci podręcznej
+  install_folder: Folder instalacyjny
+  load: Obciążenie
+  settings_file: Plik ustawień
+  shared_components: Standardowe komponenty SLU
+  simulate_dialog:
+    label: Symuluj okno dialogowe
+    trigger: Spust
+  simulate_perm:
+    label: Symuluj żądanie pozwolenia na widget
+    result_allowed: ✓ Zezwolenie udzielone
+    result_denied: ✗ Odmowa pozwolenia
+    trigger: Symulować
+    widget_id_placeholder: '@autor/nazwa-widgetu'
+  tools: Narzędzia
+  unlock_shortcuts: Odblokuj skróty tylko do odczytu
+  unlock_shortcuts_description: >-
+    Zezwalaj na edytowanie skrótów, które zwykle są tylko do odczytu (np.
+    zastąpienia systemowe).
+  unstable_optimizations: Niestabilne optymalizacje
+  unstable_optimizations_description: >-
+    Włącz eksperymentalne flagi Chromium, które zmniejszają użycie pamięci RAM.
+
+    Ostrzeżenie: jeśli widżet ulegnie awarii, wszystkie widżety korzystające z
+    tego samego modułu ładującego ulegną awarii razem.
+  widgets_debug:
+    actions: Działania
+    empty: Nie załadowano żadnych widżetów. Kliknij Odśwież.
+    instance_id: Identyfikator instancji
+    monitor_id: Identyfikator monitora
+    open_devtools: Narzędzia deweloperskie
+    refresh: Odświeżać
+    status: Status
+    tab: Widżety
+    widget_id: Identyfikator widgetu
+discord_banner:
+  message: >-
+    Połącz się z innymi użytkownikami interfejsu NAI OS, uzyskaj pomoc,
+    udostępniaj motywy i bądź na bieżąco z najnowszymi wiadomościami.
+  title: Dołącz do naszej społeczności
+extras:
+  backup_group: Kopia zapasowa w chmurze
+  backup_last_sync: Ostatnia synchronizacja
+  backup_never_synced: Nigdy nie synchronizowane
+  backup_sync: Synchronizuj ustawienia z chmurą
+  backup_sync_description: >-
+    Automatycznie twórz kopie zapasowe i przywracaj ustawienia za pośrednictwem
+    chmury.
+  clear_icons: Wyczyść pamięć podręczną ikon systemowych
+  clear_icons_tooltip: >-
+    Do poprawnego uruchomienia wszystkich widżetów może być wymagane ponowne
+    uruchomienie systemu
+  discord_rpc: Bogata obecność w Discord
+  discord_rpc_description: Pokaż wszystkim, że masz styl!
+  exit: Wyjdź
+  relaunch: Wznów
+  streaming_mode: Tryb przesyłania strumieniowego
+  streaming_mode_description: >-
+    Zastępuje poufne informacje (np. e-maile) symbolami zastępczymi, aby chronić
+    prywatność podczas nagrań lub zrzutów ekranu.
+  version: Wersja
+  version_fixed: >-
+    Wersje aplikacji i środowiska wykonawczego WebView2 zostały naprawione.
+    Oznacza to, że aplikacja nie będzie otrzymywać aktualizacji, a środowisko
+    wykonawcze WebView2 nie będzie automatycznie aktualizowane aktualizacjami
+    systemu Windows.
+general:
+  accent_color: Kolor akcentu
+  date_format: Format daty
+  date_format_how_to: Jak napisać format daty?
+  hardware_acceleration: Przyspieszenie sprzętowe
+  hardware_acceleration_description: >-
+    Wyłączenie przyspieszania sprzętowego zmniejszy zużycie pamięci. Można
+    bezpiecznie wyłączyć tę funkcję, jeśli nie używasz ciężkich animacji,
+    chociaż poszczególne widżety mogą nadal wymuszać użycie procesora
+    graficznego niezależnie od tego ustawienia.
+  icon_pack:
+    available: Dostępne pakiety ikon
+    selected: Aktywne pakiety ikon
+  language: Język
+  monday: Poniedziałek
+  performance_mode:
+    label: Optymalizacje
+    on_battery: Na baterii
+    on_energy_saver: Na oszczędności energii
+    options:
+      disabled: Wyłączony
+      extreme: Skrajny
+      minimal: Minimalny
+    plugged: Podłączone lub ładowanie
+  polling_interval: Interwał odpytywania systemu
+  polling_interval_description: >-
+    Jak często (w sekundach) interfejs użytkownika NAI OS sprawdza zasoby
+    systemowe, takie jak procesor, pamięć RAM, sieć i aktywność dysku. Mniejsza
+    liczba oznacza częstsze aktualizacje, ale nieco większe zużycie zasobów.
+  saturday: Sobota
+  start_of_week: Początek tygodnia
+  startup: Uruchomić przy starcie systemu?
+  sunday: Niedziela
+  suspend_on_game_mode: Zawieszanie widżetów w trybie gry
+  suspend_on_game_mode_description: >-
+    Gdy tryb gry systemu Windows jest aktywny, wszystkie wyświetlenia widżetów
+    są niszczone, aby zwolnić procesor i pamięć dla gry. Widżety są
+    automatycznie przywracane po zakończeniu trybu gry.
+  theme:
+    available: Dostępne motywy
+    selected: Aktywne motywy
+global: Światowy
+header:
+  labels:
+    config: Konfiguracje
+    developer: Dla deweloperów
+    extras: Dodatki
+    general: Ogólne
+    home: Strona główna
+    iconpack: Pakiety ikon
+    monitors: Ekrany
+    plugin: Wtyczki
+    resources: Zasoby
+    session: Konto
+    shortcuts: Skróty klawiszowe
+    soundpack: Pakiety dźwiękowe
+    specific_apps: Ustawienia według aplikacji
+    theme: Tematy
+    virtual_desk: Wirtualne komputery stacjonarne
+    wallpaper: Tapety
+    widget: Widżety
+home:
+  new_resources: Nowe zasoby
+inherit: Dziedziczyć
+inProgress: W trakcie...
+insert: Wstawić
+join_us: Dołącz do nas!
+loading: Ładowanie...
+miscellaneous: Różnorodny
+monitors_configurations:
+  label: Monitor {{indeks}}
+more: Więcej
+'no': NIE
+open: otwarty
+quit: Zrezygnować
+remove: Usunąć
+reset_all_to_default: Przywróć wartości domyślne
+reset_configurations: Zresetuj konfiguracje
+reset_to_default: Przywróć wartość domyślną
+resources:
+  affected_widgets: Dotknięte widżety
+  app_outdated: Ten zasób wymaga nowszej wersji NAI OS do poprawnego działania.
+  coming_soon: Już wkrótce
+  corrupted_wallpaper: >-
+    Nie udało się wyodrębnić miniatury — uszkodzony lub nieobsługiwany format
+    wideo
+  delete: Usuń zasób
+  discover: Odkryj więcej zasobów
+  has_update: Aktualizacja jest dostępna
+  high_impact: Duży wpływ na wydajność
+  import_wallpapers: Import lokalnych tapet
+  included_plugins: Dołączone wtyczki
+  modified: Zmodyfikowano
+  open_folder: Otwórz folder zasobów
+  outdated: >-
+    Ten zasób został zaprojektowany dla starszej wersji NAI OS i może nie
+    działać poprawnie.
+  see_on_website: Zobacz na stronie internetowej
+  update_now: Aktualizacja
+  updates_available: Dostępne aktualizacje
+  updates_available_description: W poniższych zasobach dostępne są aktualizacje.
+review_request:
+  not_now: Nie teraz
+  sure: Jasne!
+  title: Podoba Ci się interfejs użytkownika NAI OS?
+save: Zastosuj
+save_and_restart: Zastosuj i uruchom ponownie
+search: Szukaj
+see_more: Zobacz więcej
+session:
+  logout: Wyloguj się
+  plan: Plan
+  sign_in: Zalogować się
+  sign_in_hint: Twoja przeglądarka otworzy się, abyś mógł bezpiecznie się zalogować.
+  upgrade_to: Uaktualnij do
+shortcuts:
+  disabled_tooltip: Widżet i jego skróty są wyłączone
+  duplicate_error: Wykryto sprzeczne skróty
+  duplicate_error_hint: >-
+    Niektóre skróty są przypisane do wielu akcji. Wyłącz jeden z widżetów
+    powodujących konflikt lub ponownie przypisz zduplikowane powiązanie
+    klawiszy, aby rozwiązać problem.
+  enable: Włącz wbudowany system skrótów
+  enable_tooltip: >-
+    Wyłącz, jeśli zaimplementujesz własny system skrótów za pomocą klienta
+    NAI OS
+  labels:
+    create_new_workspace: Utwórz nowy obszar roboczy
+    create_new_workspace_row: Utwórz nowy wiersz obszaru roboczego
+    destroy_current_workspace: Zniszcz obecny obszar roboczy
+    misc_force_quit: Force zrezygnować
+    misc_force_restart: Wymuś restart
+    move_to_workspace: Przenieś się do przestrzeni roboczej {{0}}
+    pause_toggle: Wstrzymaj/Wznów skróty
+    send_to_next_workspace: Wyślij okno do następnego obszaru roboczego
+    send_to_previous_workspace: Wyślij okno do poprzedniego obszaru roboczego
+    send_to_workspace: Wyślij do przestrzeni roboczej {{0}}
+    send_to_workspace_down: Wyślij okno do obszaru roboczego poniżej
+    send_to_workspace_up: Wyślij okno do obszaru roboczego powyżej
+    switch_to_next_workspace: Przejdź na następny obszar roboczy
+    switch_to_previous_workspace: Przejdź na poprzedni obszar roboczy
+    switch_to_workspace_down: Przejdź do obszaru roboczego poniżej
+    switch_to_workspace_up: Przełącz na obszar roboczy powyżej
+    switch_workspace: Przełącz na przestrzeń roboczą {{0}}
+  readonly_tooltip: To jest skrót tylko do odczytu
+  reset: Zresetuj do domyślnych
+sides:
+  bottom: Dół
+  left: Lewo
+  right: Prawo
+  top: Góra
+toolbar:
+  auto_hide: Automatyczne ukrywanie
+  auto_hide_touch_disabled: >-
+    Funkcja automatycznego ukrywania nie jest dostępna na urządzeniach z ekranem
+    dotykowym
+  delay_to_hide: Opóźnienie ukrycia
+  delay_to_show: Opóźnienie wysunięcia
+  dock_side: Pozycja
+  enable: Włącz pasek narzędzi
+  hide_mode:
+    always: Zawsze
+    never: Nigdy
+    on_overlap: Kiedy zasłania
+  item_size: Rozmiar przedmiotu
+  label: Pasek narzędzi
+  margin: Rozmiar marginesu
+  padding: Rozmiar wyściółki
+  placeholder: {}
+update:
+  available: Dostępna aktualizacja!
+  channel: Kanał aktualizacji
+  downloading: Pobieranie...
+wall:
+  blur: Rozmycie
+  cancel: Anulować
+  close: Zamknąć
+  collection_name: Nazwa kolekcji
+  collections: Kolekcje
+  contrast: Kontrast
+  corrupted_wallpapers_message: 'Uszkodzone tapety. Rozważ ich usunięcie:'
+  coverage_pause_threshold: Próg pauzy (zasłonięcie okna)
+  create: Tworzyć
+  create_collection: Utwórz kolekcję
+  default_collection: Domyślna tapeta lub kolekcja
+  default_collection_description: >-
+    Stosowane do wszystkich monitorów i obszarów roboczych, które nie mają
+    określonego zestawu zastąpień.
+  delete_collection: Usuń kolekcję
+  edit_collection: Edytuj kolekcję
+  extend: Rozszerz podstawowy
+  fit:
+    contain: Zawierać
+    cover: Okładka
+    fill: Wypełnienie
+  flipHorizontal: Odwróć w poziomie
+  flipVertical: Flip Vertical
+  generating_thumbnails: Generowanie miniatur tapet
+  hours: godzin
+  interval: Zmień tapetę co
+  minutes: minut
+  monitor_collection: Kolekcja monitorów
+  multimonitor_behaviour: Zachowanie wielu monitorów
+  muted: Wycisz dźwięk wideo
+  no_background: Brak tapet, używane są tapety motywu systemu Windows.
+  no_collections: Nie utworzono jeszcze żadnych kolekcji. Kliknij przycisk +, aby go utworzyć.
+  objectFit: Dopasowanie tła
+  objectPosition: Pozycja w tle
+  overlayColor: Kolor nakładki
+  overlayMixBlendMode: Tryb mieszania nakładki
+  per_monitor: Na monitor
+  per_monitor_config: Konfiguracja na monitor
+  playback: Prędkość odtwarzania
+  position:
+    bottom: Dół
+    center: Centrum
+    left: Lewa
+    right: Prawo
+    top: Top
+  processing_video: Przetwarzanie wideo
+  random: Losowa kolejność
+  saturation: Nasycenie
+  seconds: sekund
+  select_collection: Wybierz opcję Kolekcja
+  thumbnail_generation_complete: Generowanie miniatur zostało ukończone
+  thumbnail_generation_finished: Generowanie miniatury zakończyło się pomyślnie
+  use_accent_color: Użyj koloru akcentującego tapetę
+  wallpaper_collection: Kolekcja tapet
+  wallpaper_settings: Ustawienia tapety
+  wallpapers: Tapety
+  wallpapers_and_collections: Tapety i kolekcje
+  withOverlay: Z nakładką
+  workspace_collections: Kolekcje obszaru roboczego
+weg:
+  auto_hide: Automatyczne ukrywanie
+  auto_hide_touch_disabled: >-
+    Funkcja automatycznego ukrywania nie jest dostępna na urządzeniach z ekranem
+    dotykowym
+  delay_to_hide: Opóźnienie ukrycia
+  delay_to_show: Opóźnienie wysunięcia
+  dock_side: Pozycja
+  filtering: Filtrowanie pozycji
+  gap: Przerwa
+  hide_mode:
+    always: Zawsze
+    never: Nigdy
+    on_overlap: Kiedy zasłania
+  import_error: Nie udało się zaimportować elementów paska zadań
+  import_from_taskbar:
+    button: Importuj z paska zadań systemu Windows
+    label: Importuj przypięte elementy
+  import_no_items: Nie znaleziono przypiętych elementów na pasku zadań systemu Windows
+  import_success: Pomyślnie zaimportowano elementy ({{count}}) z paska zadań systemu Windows
+  items:
+    gap: Przerwa między elementami
+    label: Elementy
+    middle_click_action:
+      close_app: Zamknij aplikację
+      label: Akcja środkowego kliknięcia
+      open_new_instance: Otwórz nową instancję
+    pinned_visibility:
+      always: Zawsze
+      label: Widoczność przypiętych elementów
+      when_primary: Główny ekran
+    show_instance_counter: Wyświetl liczbę otwartych okien
+    show_window_title: Wyświetl tytuł otwartego okna (tylko poziomo)
+    size: Rozmiar elementów
+    split_windows: Podziel okna (jeden element na okno)
+    temporal_visibility:
+      all: Wszystkie ekrany
+      label: Widoczność uruchomionych aplikacji
+      on_monitor: Jeden ekran
+  label: Dock/Pasek zadań
+  margin: Margines
+  mode:
+    full_width: Pełna szerokość ekranu
+    min_content: Jak najmniejszy
+  padding: Wysokość tła
+  show_end_task: Pokaż zadanie końcowe na pasku zadań
+  width: Szerokość
+  predictiveDock:
+    browser_title_change_features: Przewiduj także karty przeglądarki
+    browser_title_change_features_desc: >-
+      Używa tytułu aktywnej karty przeglądarki jako celu przewidywania (Chrome /
+      Firefox / Edge). Domyślnie WYŁĄCZONE: tytuły kart przeglądarki zmieniają się
+      przy każdym przełączeniu karty, więc włączenie tej opcji przewiduje
+      przewidywanie kart, a nie okien, co zapewnia dokładniejsze, ale głośniejsze
+      dane. Wymaga włączenia przewidywania na poziomie okna.
+    clipboard_change_feature: Funkcja zmiany schowka
+    clipboard_change_feature_desc: >-
+      Dodaje sygnał „zmieniony schowek” jako wskazówkę przewidywania.
+      Wykorzystywany jest jedynie fakt zmiany schowka - jego zawartość nigdy nie
+      jest odczytywana ani zapisywana.
+    debug_overlay: Nakładka debugowania
+    debug_overlay_desc: >-
+      Rysuje nakładkę pokazującą najlepsze prognozy i ich wyniki, dzięki czemu
+      można sprawdzić, co robi predyktor.
+    enabled: Włącz dok predykcyjny
+    enabled_desc: >-
+      Uruchamia moduł zbierający fokus i przewiduje następne okno. Żadne elementy
+      wizualne nie są wyświetlane, dopóki predykator nie rozgrzeje się i nie
+      zostaną osiągnięte minimalne przejścia.
+    keyboard_rate_features: Funkcje wskaźnika aktywności klawiatury
+    keyboard_rate_features_desc: >-
+      Używa szybkości pisania jako podpowiedzi. Używane są tylko stawki
+      zagregowane — tożsamość klucza nigdy nie jest przechwytywana.
+    label: Przewidywalna stacja dokująca
+    neural_lusi: Przewidywanie neuronowe (NPU silnika LUSI)
+    neural_lusi_desc: >-
+      Punktacja neuronowego następnego skupienia działa jako KLIENT
+      współdzielonego silnika LUSI (pas rerankingu Qwen3-Reranker, najpierw NPU).
+      NAI OS nigdy nie ładuje modeli w procesie — agent Models jest właścicielem
+      NPU. Włącz opcję „Promuj sieć neuronową” powyżej, aby po uruchomieniu bramy
+      lokalnej połączyć wynik zmiany rankingu LUSI z podstawową prognozą; w
+      przeciwnym razie linia bazowa procesora Markowa pozostaje podstawowa.
+    neural_lusi_status: >-
+      Działa na linii rerankingu silnika LUSI (NPU → GPU → CPU). Brak oddzielnego
+      selektora urządzeń: współdzielona brama jest właścicielem routingu urządzeń.
+    min_transitions_for_visuals: Minimalne przejścia przed wizualizacjami
+    min_transitions_for_visuals_desc: >-
+      Ile zmian ostrości musi zaobserwować predyktor, zanim zacznie wyświetlać
+      widoczne prognozy. Wyższe wartości czynią go bardziej konserwatywnym.
+    neural_primary: Promuj neuronowe (użyj LUSI NPU)
+    neural_primary_desc: >-
+      Łączy wynik następnego celu silnika LUSI (zmiana rankingu NPU) z podstawową
+      prognozą. Gdy brama lokalna nie działa, niezawodny bazowy procesor Markowa
+      pozostaje podstawowym i nie ma to żadnego wpływu.
+    pointer_features: Funkcje trajektorii wskaźnika
+    pointer_features_desc: >-
+      Wykorzystuje trajektorię wskaźnika i sygnały odległości do dokowania, aby
+      udoskonalić przewidywania podczas poruszania myszą.
+    shadow_only: Tryb cienia (przewidywanie, brak wizualizacji)
+    shadow_only_desc: >-
+      Uruchamia prognozę w tle w celu gromadzenia danych, bez wyświetlania żadnych
+      elementów wizualnych. Włącz tę opcję, aby predyktor cicho się rozgrzał.
+    surface_predicted_window: Pokaż przewidywane okno w stacji dokującej
+    surface_predicted_window_desc: >-
+      Wyświetla przewidywane OKNO jako tymczasowy, klikalny element obok ikony
+      grupy (kliknięcie powoduje skupienie dokładnie tego okna). WYŁĄCZ, aby
+      uzyskać czysto wizualną wskazówkę: aureola aplikacji/zewnętrzny blask nadal
+      pokazuje prognozę, ale nic dodatkowego nie jest wstrzykiwane do stacji
+      dokującej ani skupiane.
+    strength_band_breath: Minimalne pasmo oddechowe (0-1)
+    strength_band_breath_desc: >-
+      Minimalna siła podświetlenia generująca pierwsze (oddychające) pasmo
+      wizualne. Niższy = dok reaguje na słabsze przewidywania.
+    strength_band_halo: Minimalne pasmo halo (0-1)
+    strength_band_halo_desc: >-
+      Minimalna siła podświetlenia dla pasma halo. Musi pozostać powyżej
+      minimalnego zakresu oddechu.
+    strength_band_strong: Minimum silnego pasma (0-1)
+    strength_band_strong_desc: >-
+      Minimalna siła podświetlenia dla mocnego pasma. Musi pozostać powyżej
+      minimum pasma halo.
+    strength_band_pulse: Minimalne pasmo impulsów (0-1)
+    strength_band_pulse_desc: >-
+      Minimalna siła podświetlenia dla najsilniejszego pasma (impulsowego). Musi
+      pozostać powyżej minimum silnego pasma.
+    activation_threshold: Podświetl próg aktywacji (0-1)
+    activation_threshold_desc: >-
+      Pewność przewidywania (0-1, np. 0,38 = 38%) potrzebna do ROZPOCZĘCIA
+      podświetlania przewidywanego okna. Podnosi/obniża poprzeczkę, gdy stacja
+      dokująca reaguje natychmiast. Stosowane na bieżąco przy każdym ponownym
+      obliczeniu.
+    deactivation_threshold: Podświetl próg dezaktywacji (0-1)
+    deactivation_threshold_desc: >-
+      Pewność przewidywania, poniżej której aktywne podświetlenie jest pomijane
+      (domyślnie 0,18). Utrzymuj go wyraźnie poniżej progu aktywacji, aby zapewnić
+      stabilną histerezę.
+    window_level: Przewidywanie na poziomie okna
+    window_level_desc: >-
+      Przewiduje konkretne okna wewnątrz aplikacji, zamiast przewidywać tylko samą
+      aplikację.
+    profiles: Profile prognostyczne
+    active_profile: Aktywny profil
+    active_profile_desc: >-
+      Profile są szablonami. Wybranie jednego powoduje zastosowanie jego progów,
+      docelowej szczegółowości, wyboru modelu i zasad automatycznego ustawiania
+      ostrości do konfiguracji na żywo.
+    profile_actions: Zarządzaj profilami
+    profile_edit: Edytuj profil
+    profile_duplicate: Duplikat
+    profile_delete: Usuwać
+    profile_delete_confirm: Usunąć ten profil niestandardowy? Nie można usunąć aktywnego profilu.
+    profile_saved: Profil został zapisany.
+    profile_duplicated: Profil zduplikowany.
+    profile_applied: Zastosowano profil.
+    profile_builtin: >-
+      Wbudowane profile są tylko do odczytu. Zduplikuj go, aby utworzyć profil
+      niestandardowy.
+    profile_modified_hint: >-
+      Ręczna zmiana wartości kontrolowanych przez profil powoduje
+      utworzenie/aktualizację profilu niestandardowego, dzięki czemu konfiguracja
+      nigdy nie zostanie po cichu nadpisana.
+    profile_export: Eksport
+    profile_import: Import
+    profile_import_hint: >-
+      Wklej pakiet profili wyeksportowany z innej instalacji NAI OS. Wbudowane
+      identyfikatory są odrzucane; zamiast tego zaimportuj je jako profile
+      niestandardowe.
+    profile_imported: Profile zaimportowane.
+    profile_export_hint: >-
+      Skopiuj ten pakiet, aby utworzyć kopię zapasową lub przenieść niestandardowe
+      profile.
+    profile_copy: Kopia
+    profile_reset: Reset do ustawień fabrycznych
+    profile_reset_confirm: >-
+      Przywrócić wbudowane profile i zastosować Zrównoważony? Profile
+      niestandardowe zostaną usunięte.
+    profile_reset_done: Profile zresetowane do ustawień fabrycznych.
+    profile_name: Nazwa profilu
+    profile_save: Ratować
+    profile_cancel: Anulować
+    target_label: Cel przewidywania
+    browser_tab_granularity: Docelowa szczegółowość
+    browser_tab_granularity_desc: >-
+      Aplikacja zwija wszystkie okna; Okno przewiduje obszary robocze i okna inne
+      niż przeglądarka; Tab dodatkowo przewiduje stabilny token witryny aktywnej
+      karty przeglądarki. Okna prywatne/incognito są zawsze wykluczane.
+    browser_tab_granularity_app: Aplikacja
+    browser_tab_granularity_window: Okno/przestrzeń robocza
+    browser_tab_granularity_tab: Karta/strona przeglądarki
+    shadow_models: NAI Multi-Hop i ocena
+    shadow_model_enabled: Uruchom ocenę cienia
+    shadow_model_enabled_desc: >-
+      Ocenia model pretendenta przy każdym przejściu, niezależnie od modelu
+      produkcyjnego. Metryki pojawią się w Inspektorze.
+    shadow_model: Wyzwanie cieni
+    shadow_model_desc: >-
+      Uruchamia silnik NAI Multi-Hop (Multi-Hop-1) równolegle z predyktorem
+      produkcji. Nigdy nie zmienia ostrości samoistnie.
+    shadow_model_none: Nic
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + wartości bazowe
+    multi_hop_enabled: Włącz NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Uruchamia silnik NAI Multi-Hop (model Multi-Hop-1, Multi-Hop wykresy
+      intencji z wieloma przeskokami, arXiv 2603.21653) jako cień i/lub
+      podstawowy. Dołączony punkt kontrolny działa bez obsługi administracyjnej.
+    multi_hop_hops: Multi-Hop przeskoki (1-3)
+    multi_hop_hops_desc: >-
+      Liczba wykresów sesji z wieloma przeskokami używanych przy wnioskowaniu. 3
+      to pełna architektura Multi-Hop-1; 1 to linia bazowa ablacji chmielowej.
+    multi_hop_eta: Nauczona głowa ETA (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Wykorzystuje oddzielnie trenowaną głowę temporalną Multi-Hop-1 do pomiaru czasu
+      do przełączenia. Bez tego nie jest wyświetlany ETA — nigdy nie jest to stały
+      symbol zastępczy.
+    multi_hop_device: Multi-Hop urządzenie wykonawcze (LUSI)
+    multi_hop_device_desc: >-
+      Procesor wykonuje w procesie dokładny wykres Multi-Hop-1 (ścieżka LUSI nie jest
+      jeszcze trasowana). Wybór NPU/GPU odbywa się poprzez współdzielony pas
+      LUSI/OpenVINO, jeśli jest dostępny; w przeciwnym razie środowisko wykonawcze
+      zgłosi przyczynę awarii procesora.
+    multi_hop_device_cpu: Procesor (rdza w procesie)
+    multi_hop_device_xe: Karta graficzna Intel (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Dyskretny procesor graficzny (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Użyj NAI Multi-Hop (Multi-Hop-1) jako modelu podstawowego
+    multi_hop_primary_desc: >-
+      Domyślnie wyłączone. Włącz tylko wtedy, gdy Inspektor pokaże, że Multi-Hop-1
+      przewyższa wartości bazowe z poprzedniego okna/Markowa na rzeczywistych
+      danych. Bramki kalibracyjne automatycznie ustawiają ostrość niezależnie.
+    multi_hop_tagline: Trzy przeskoki przed tobą. 🐇
+    model_status: Stan modelu
+    model_checkpoint: Punkt kontrolny
+    model_train: Trenuj model lokalny
+    model_promote: Aktywuj punkt kontrolny
+    model_rollback: Wycofanie
+    model_training_started: Trening rozpoczął się w tle; postęp pojawia się w Inspektorze.
+    model_promoted: Punkt kontrolny aktywowany.
+    model_rolled_back: Przywrócono poprzedni punkt kontrolny.
+    training_ready: >-
+      Dostępny jest lokalny trener PyTorch i narzędzia szkoleniowe dotyczące
+      architektury Multi-Hop.
+    training_unavailable: 'Szkolenie niedostępne: {{reason}}'
+    offline_metrics: >-
+      Powtórka offline · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · przejście do
+      przodu {{walk}}% · n={{n}}
+    calibration_label: Kalibracja i wstrzymanie się od głosu
+    abstain_threshold: Powstrzymuj się od poziomu zaufania
+    abstain_threshold_desc: >-
+      Poniżej tego surowego prawdopodobieństwa czas wykonania nie wykazuje żadnych
+      przewidywań (spadek zasięgu, wzrost absencji). W rankingu nadal wykorzystuje
+      się pełną listę kandydatów.
+    min_calibration_samples: Minimalna liczba próbek na pojemnik kalibracyjny
+    min_calibration_samples_desc: >-
+      Skalibrowane prawdopodobieństwo jest emitowane tylko wtedy, gdy jego
+      przedział prawdopodobieństwa ma tyle zaobserwowanych wyników. Do tego czasu
+      surowy wynik rankingu jest wyświetlany jako nieskalibrowany.
+    activation_requires_calibration: Wymagaj kalibracji w celu automatycznego ustawiania ostrości
+    activation_requires_calibration_desc: >-
+      Automatyczne ustawianie ostrości jest odrzucane do czasu skalibrowania
+      przedziału prawdopodobieństwa, nawet jeśli próg jest obniżony.
+    auto_focus_label: Automatyczne zabezpieczenie ostrości
+    automatic_focus_enabled: Zezwalaj na automatyczne ustawianie ostrości
+    automatic_focus_enabled_desc: >-
+      Domyślnie wyłączone. Wymaga również trybu WM AutoFocus. Nigdy nie uruchamia
+      się podczas pisania/przeciągania, w kontekście
+      pełnoekranowym/modalnym/blokady, podczas odnowienia lub zawieszenia.
+    automatic_focus_min_confidence: Minimalna skalibrowana pewność
+    automatic_focus_min_confidence_desc: >-
+      Automatyczne ustawianie ostrości wymaga przynajmniej tej skalibrowanej
+      pewności. Trzymaj go wysoko.
+    automatic_focus_cooldown_ms: Czas odnowienia pomiędzy aktywacjami (ms)
+    automatic_focus_cooldown_ms_desc: Minimalny czas między dwoma programowymi działaniami fokusowymi.
+    automatic_focus_max_false_streak: Wstrzymaj po N błędnych aktywacji
+    automatic_focus_max_false_streak_desc: >-
+      Kolejne aktywacje użytkownik natychmiast cofał. Osiągnięcie tego powoduje
+      zawieszenie automatycznego ustawiania ostrości.
+    automatic_focus_suspend_ms: Czas zawieszenia (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Jak długo automatyczna ostrość pozostaje wyłączona po osiągnięciu fałszywej
+      passy.
+    prediction_horizon_ms: Horyzont prognozy (ms)
+    prediction_horizon_ms_desc: >-
+      Okno czasowe wykorzystywane do ważenia nieuchronności i prezentacji ETA.
+      Przełączenie Markowa w obrębie prawdopodobieństw pozostaje odrębnymi
+      sygnałami empirycznymi.
+    legacy_neural_label: Starsza zmiana rangi neuronowej
+welcome:
+  give_a_review: Wystaw recenzję
+  message: >-
+    NAI OS to bezpłatne środowisko graficzne typu open source dla systemu
+    Windows. Tutaj masz pełną kontrolę nad wyglądem i zachowaniem pulpitu, co
+    pozwala dostosować każdy szczegół do Twojego przepływu pracy i stylu.
+  ok: Zacznijmy!
+  review: >-
+    Jeśli lubisz korzystać z interfejsu użytkownika NAI OS, rozważ pozostawienie
+    recenzji w sklepie — Twoja opinia pomoże rozwijać i ulepszać projekt.
+  title: Witamy w interfejsie NAI OS!
+widget:
+  default_instance: Domyślna instancja
+  default_instance_hint: Zawsze aktywny, korzysta z konfiguracji widgetu głównego
+  enable: Włącz ten widżet
+  enable_for_monitor: Włącz na tym monitorze
+  extra_instances: Dodatkowe instancje
+  instance: Przykład
+  instances: Wystąpienia
+wm:
+  animations:
+    duration: Czas trwania animacji (MS)
+    ease_function: Funkcja łagodzenia animacji
+    enable: Włącz animacje okna
+  author: Autor
+  auto_stack: Automatyczne układanie według kategorii aplikacji
+  border:
+    enable: Włącz granicę okna
+    offset: Przesunięcie granic
+    width: Szerokość granicy
+  description: Opis
+  drag_behavior: Przeciągnij zachowanie
+  drag_behavior_options:
+    sort: Sortuj (zmieniaj kolejność okien podczas przeciągania)
+    swap: Zamień (zamień okna po przeciągnięciu)
+  floating:
+    height: Wysokość ruchomego okna
+    title: Pływający rozmiar systemu Windows
+    width: Zmienna szerokość okna
+  layout: Układ
+  resize_delta: Delta rozmiaru (%)
+  space_between_containers: Przestrzeń między oknami
+  stack_bar_visibility: Widoczność paska stosu
+  stack_bar_visibility_options:
+    always: Zawsze
+    as_needed: W razie potrzeby
+  workspace_offset: Marginesy przestrzeni roboczych
+  workspace_padding: Wysokość tła przestrzeni roboczych
+'yes': Tak

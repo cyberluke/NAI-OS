@@ -1,0 +1,114 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "NAI OS",
+  "identifier": "com.naios.nai-os",
+  "version": "../package.json",
+  "app": {
+    "security": {
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "$RESOURCE/**/*",
+          "$TEMP/**/*",
+          "$APPDATA/**/*",
+          "$LOCALDATA/**/*",
+          "$HOME/.agents/**/*",
+          "$HOME/.claude/**/*",
+          "$HOME/.kilocode/**/*",
+          "**/*.jpg",
+          "**/*.jpeg",
+          "**/*.png",
+          "**/*.webp",
+          "**/*.gif",
+          "**/*.svg"
+        ]
+      }
+    },
+    "withGlobalTauri": false
+  },
+  "build": {
+    "beforeDevCommand": "npm run build:ui -- --serve",
+    "beforeBuildCommand": "npm run build:prepare",
+    "devUrl": "http://localhost:3579/",
+    "frontendDist": "../dist",
+    "features": ["custom-protocol"]
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "publisher": "NAI",
+    "category": "Utility",
+    "copyright": "Copyright © 2024",
+    "shortDescription": "NAI OS",
+    "longDescription": "NAI OS — semantic desktop environment for Windows",
+    "licenseFile": "../LICENSE",
+    "homepage": "https://nai-os.app",
+    "resources": {
+      "static": "static"
+    },
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "static/icons/icon.ico"
+    ],
+    "windows": {
+      "certificateThumbprint": "1FA3E6A536352A37342742CEBED4CA546944F5F7",
+      "digestAlgorithm": "sha256",
+      "webviewInstallMode": {
+        "type": "offlineInstaller",
+        "silent": true
+      },
+      "nsis": {
+        "installerIcon": "static/icons/icon.ico",
+        "sidebarImage": "static/icons/banner.bmp",
+        "template": "templates/installer.nsi",
+        "installerHooks": "templates/installer-hooks.nsh",
+        "installMode": "perMachine",
+        "startMenuFolder": "NAI",
+        "displayLanguageSelector": true,
+        "languages": [
+          "arabic",
+          "bulgarian",
+          "dutch",
+          "english",
+          "french",
+          "german",
+          "japanese",
+          "korean",
+          "portuguesebr",
+          "russian",
+          "simpchinese",
+          "spanish",
+          "swedish",
+          "tradchinese",
+          "turkish"
+        ]
+      }
+    },
+    "fileAssociations": [
+      {
+        "ext": [
+          ".slu"
+        ],
+        "name": "nai-os.file",
+        "description": "NAI OS File",
+        "mimeType": "text/plain",
+        "role": "Viewer"
+      }
+    ]
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDg4MzVGNkMyOTdDMzhBMDYKUldRR2lzT1h3dlkxaUcrWGlaSFU5b0xOaGRCSGFlZDJzbmpCcy9Hd3E3MENTWVBPeDQ3NVVRWDUK"
+    },
+    "deep-link": {
+      "mobile": [],
+      "desktop": {
+        "schemes": [
+          "nai-os"
+        ]
+      }
+    }
+  }
+}

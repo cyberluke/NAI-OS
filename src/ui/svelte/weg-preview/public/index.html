@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+    <link rel="stylesheet" href="./index.css" />
+    <script src="/vanilla/entry-point/index.js" type="module"></script>
+    <style>
+    /* The autosize pipeline measures `#root` (scrollWidth/Height) to size the
+       native window to the popup content. Without an explicit constraint,
+       `#root` is a block-level box that fills the whole window, so the
+       measurement equals the full monitor and the window inflates to it.
+       fit-content makes `#root` wrap the actual popup container instead. */
+    html,
+    body,
+    #root {
+      width: fit-content;
+      height: fit-content;
+    }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

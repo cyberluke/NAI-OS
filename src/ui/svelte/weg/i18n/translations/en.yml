@@ -1,0 +1,174 @@
+app_menu:
+  close: Close
+  close_multiple: Close All
+  copy_handles: Copy Handles
+  edit_app_icon: Edit App Icon
+  kill: End Task
+  kill_multiple: End All Tasks
+  open_file_location: Open File Location
+  pin: Pin
+  pin_to_center: Pin to Center
+  pin_to_left: Pin to Left
+  pin_to_right: Pin to Right
+  run_as: Run as Administrator
+  unpin: Unpin
+context_menu:
+  edit_icon: Edit Icon
+  remove_module: Remove Module
+  remove_separator: Remove Separator
+  reorder_disable: Lock taskbar
+  reorder_enable: Unlock taskbar
+npilot:
+  label: Ask N-Pilot
+  placeholder_label: Ask N-Pilot anything
+  clear: Clear the search box
+  thinking: Thinking…
+  ask_timed_out: N-Pilot is taking too long to answer. The first on-device reply can take a while as the model loads on the NPU — if it keeps timing out, check the LUSI Engine state in Settings.
+  transcribing: Listening…
+  vision_title: Ask about your screen (share a window or screen, or paste an image)
+  voice_title: Talk to N-Pilot (record locally, transcribed on the LUSI Engine NPU)
+  # G09 / Phase C1 — explicit Vision share picker, source-named HUD + Stop.
+  vision_picker_title: Share what N-Pilot can see
+  vision_picker_sub: You always choose the source — N-Pilot never watches the foreground app implicitly
+  vision_picker_apps: Apps
+  vision_picker_screens: Screens
+  vision_picker_foreground: In front
+  vision_share: Share
+  vision_share_screen: Share screen
+  vision_stop: Stop Vision
+  vision_stop_title: Stop sharing the current source and clear the attached frame
+  vision_hud_app: Vision • {{title}}
+  vision_hud_screen: Vision • Screen
+  vision_shared: Sharing “{{title}}” — ask about what it shows
+  vision_shared_screen: Sharing your screen — ask about what it shows
+  vision_picker_empty: No shareable windows right now
+  vision_attach_hint: Frame attached — ask about it or remove it
+  # G10 / Phase C2 — voice state machine labels (explicit stop, live indicator).
+  voice_listening: Listening…
+  voice_stop: Stop recording
+  voice_status_listening: Listening… click again to stop
+  voice_status_transcribing: Transcribing…
+  voice_persistent: Voice in progress
+  suggestion: N-Pilot suggestion
+  ask_about: Ask N-Pilot
+  ask_sub: Get an answer from N-Pilot
+  empty_hint: Ask anything or search your apps
+  answered_by: Answered locally via {{model}}
+  new_question: New question
+  try_again: Try again
+  action_failed: That action could not be run
+  agent_focus_failed: Could not focus that agent
+  agent_lane: Agents
+  agent_lane_hint: Focus a registered NAI agent
+  action_mute: Mute audio
+  action_mute_hint: Toggle system mute
+  action_muted: Muted
+  action_volume: Volume
+  action_brightness: Brightness
+  action_night_light: Night light
+  action_night_on: On
+  action_night_off: Off
+  action_open_settings: Open Settings
+  error_title: N-Pilot could not answer
+  remove_image: Remove image
+  close: Close conversation
+  captured: Screen captured — “{{title}}”
+  captured_screen: Screen captured
+  vision_describe_only: describe-only on this device — ask about it after pairing Kelvin or enabling a cloud vision model
+  listening: Listening… click again to stop
+  recording_live: Recording in progress
+  on_kelvin: Running on your Kelvin AI Workstation
+  kelvin_hint: Pair Kelvin in NAI settings to enable N-Pilot answers
+  vision_hint: Paste a screenshot (Ctrl+V) to ask about it
+  vision_focus_target: Focus the window you want to capture first — the camera won't screenshot N-Pilot itself
+  open_launcher: Open in NAI Apps launcher
+  launcher_sub: Deterministic app search — no AI needed
+  pair_kelvin: Pair Kelvin in Settings
+  setup_kelvin: Set up Kelvin
+  provider_kelvin: Kelvin
+  provider_cloud: cloud
+  provider_local: bundled
+  provider_local_device: bundled {{device}}
+  provider_aion: Aion
+  provider_aion_device: Aion · {{device}}
+  degraded: degraded
+  on_local: Running on bundled local models
+  on_aion: Running on Aion · on-device NPU
+  on_cloud: cloud boost on
+  local_offline: Bundled models offline — start the local AI service or pair Kelvin
+  local_reachable: Bundled models online · {{baseUrl}}
+  kelvin_paired: Kelvin paired
+  kelvin_unpaired: Kelvin not paired
+  probe: Re-check
+  backend: AI backend
+  backend_auto: Auto
+  backend_local: Bundled
+  backend_kelvin: Kelvin
+  cloud_boost: Allow labeled cloud boost
+  no_vision_local: The bundled engine has no vision lane yet — the vision model is not installed
+  no_stt_local: The bundled engine's voice lane is offline — Whisper and the OpenVINO runtime are not installed
+  lusi_starting: Starting the LUSI Engine…
+  lusi_starting_sub: Loading local AI models on NPU / GPU / CPU
+  lusi_starting_footer: Starting the LUSI Engine…
+media:
+  label: Media Player
+  not_playing: Nothing is playing
+show_desktop:
+  label: Show Desktop
+start:
+  label: Start Menu
+taskbar_menu:
+  add_file: Pin Custom File
+  add_separator: Add Separator
+  media: Media Player
+  modules: Modules
+  settings: Settings
+  task_manager: Task Manager
+trash_bin:
+  empty_bin: Empty Recycle Bin
+  item_count: '{{0}} items'
+  label: Recycle Bin
+prediction_overlay:
+  title: Predictive Dock
+  close: Close
+  tab_overview: Overview
+  tab_diagnostics: Diagnostics
+  status_active: ACTIVE
+  status_learning: LEARNING
+  status_ready: READY
+  next_up: NEXT UP
+  col_rank: "#"
+  col_target: TARGET
+  col_src: SRC
+  col_prob: PROB
+  moves_to_screen: Moves to this screen
+  reason_default: Routine pattern
+  ai_mode_title: MODE
+  ai_mode_adaptive_title: Auto
+  ai_mode_pattern_title: Fast
+  ai_mode_neural_title: Deep
+  ai_mode_lusi_title: Boost
+  strategy_active: ACTIVE
+  strategy_auto: AUTO
+  strategy_manual: MODE
+  strategy_alloc: STRATEGY ALLOCATION
+  arm_return: RETURN
+  arm_pattern: PATTERN
+  arm_multihop: MULTI-HOP
+  arm_recent: MRU
+  stat_top1: TOP-1
+  stat_top3: TOP-3
+  stat_xmon: X-MON
+  stat_eval: EVAL
+  scroll_more: SCROLL ▼
+  rolling_top1: Top-1
+  shadow_top1: Shadow top-1
+  lead_median: Lead (median)
+  transitions: Transitions
+  empty: No predictions yet
+  empty_overview: Switch between a few apps so Predictive Dock can learn your flow.
+weg:
+  empty: No items to show
+  prediction:
+    predicted_window_default: Predicted window
+    move_here: Move here from another monitor

@@ -1,0 +1,142 @@
+app_menu:
+  close: Zavrieť
+  close_multiple: Zavrieť
+  copy_handles: Kopírovanie rukovätí
+  edit_app_icon: Upraviť ikonu aplikácie
+  kill: Proces zabíjania
+  kill_multiple: Zabi všetky procesy
+  open_file_location: Otvorte umiestnenie súboru
+  pin: Pin
+  pin_to_center: Špendlík
+  pin_to_left: Špendlík doľava
+  pin_to_right: Špendlík
+  run_as: Spustiť ako správca
+  unpin: Zaniknúť
+context_menu:
+  edit_icon: Ikona Upraviť
+  remove_module: Odstráňte modul
+  remove_separator: Odstráňte separátor
+  reorder_disable: Uzamknutie panela úloh
+  reorder_enable: Odomknutie panela úloh
+media:
+  label: Prehrávač médií
+  not_playing: Nič nehrá
+show_desktop:
+  label: Zobraziť pracovnú plochu
+start:
+  label: Ponuka Štart
+taskbar_menu:
+  add_file: Vlastný súbor
+  add_separator: Pridať oddeľovač
+  media: Prehrávač médií
+  modules: Moduly
+  settings: Nastavenia
+  task_manager: Správca úloh
+trash_bin:
+  empty_bin: Vyprázdniť kôš
+  item_count: 'Počet položiek: {{0}}'
+  label: Kôš
+weg:
+  empty: Žiadne položky na zobrazenie
+npilot:
+  label: Opýtajte sa N-Pilota
+  placeholder_label: Opýtajte sa N-Pilota na čokoľvek
+  thinking: Premýšľam…
+  vision_title: Opýtajte sa na obrazovku (zachytiť alebo vložiť obrázok)
+  voice_title: Hovorte s N-Pilotom (miestny záznam a prepis na NPU LUSI Engine)
+  vision_picker_title: Zdieľajte, čo N-Pilot môže vidieť
+  vision_picker_sub: Zdroj si vždy vyberiete sami — N-Pilot nikdy nesleduje popredie bez vášho súhlasu
+  vision_picker_apps: Aplikácie
+  vision_picker_screens: Obrazovky
+  vision_picker_foreground: V popredí
+  vision_share: Zdieľať
+  vision_share_screen: Zdieľať obrazovku
+  vision_stop: Zastaviť víziu
+  vision_stop_title: Zastaviť zdieľanie aktuálneho zdroja a odstrániť pripojený snímok
+  vision_hud_app: Vízia • {{title}}
+  vision_hud_screen: Vízia • Obrazovka
+  vision_shared: Zdieľate „{{title}}“ — pýtajte sa, čo ukazuje
+  vision_shared_screen: Zdieľate svoju obrazovku — pýtajte sa, čo ukazuje
+  vision_picker_empty: Žiadne zdieľateľné okná
+  vision_hud_local: lokálne
+  vision_describing: Čítam obrazovku… (Florence-2, na zariadení)
+  vision_desc_unavailable: Tento záber sa nepodarilo popísať lokálne — model videnia možno nie je nainštalovaný
+  vision_desc_none: Zatiaľ žiadny popis
+  vision_redescribe: Popísať znova
+  vision_mode_auto: Automaticky
+  vision_mode_detailed: Podrobne
+  vision_mode_more_detailed: Viac podrobností
+  vision_mode_ocr: Prečítať text
+  voice_listening: Počúvam…
+  voice_stop: Zastaviť nahrávanie
+  voice_status_listening: Počúvam… kliknutím zastavíte
+  voice_status_transcribing: Prepisujem…
+  suggestion: Návrh N-Pilota
+  ask_about: Opýtajte sa N-Pilota
+  ask_sub: Získajte odpoveď od N-Pilota
+  empty_hint: Opýtajte sa na čokoľvek alebo hľadajte svoje aplikácie
+  answered_by: Odpovedané lokálne cez {{model}}
+  new_question: Nová otázka
+  try_again: Skúsiť znova
+  action_failed: Túto akciu sa nepodarilo spustiť
+  agent_focus_failed: Nepodarilo sa zamerať agenta
+  agent_lane: Agenti
+  agent_lane_hint: Zamerať registrovaného agenta NAI
+  action_mute: Stíšiť zvuk
+  action_mute_hint: Prepnúť systémové stíšenie
+  action_muted: Stíšené
+  action_volume: Hlasitosť
+  action_brightness: Jas
+  action_night_light: Nočné svetlo
+  action_night_on: Zapnuté
+  action_night_off: Vypnuté
+  action_open_settings: Otvoriť Nastavenia
+  error_title: N-Pilot nedokázal odpovedať
+  remove_image: Odstrániť obrázok
+  close: Zavrieť konverzáciu
+  captured: Obrazovka zachytená — „{{title}}“
+  captured_screen: Obrazovka zachytená
+  vision_describe_only: na tomto zariadení len popis — opýtajte sa po spárovaní Kelvinu alebo povolení cloudového vision modelu
+  listening: Počúvam… pre zastavenie kliknite znova
+  recording_live: Nahrávanie prebieha
+  on_kelvin: Beží na vašej Kelvin AI Workstation
+  kelvin_hint: Pre odpovede N-Pilota spárujte Kelvin v nastaveniach NAI
+  vision_hint: Vložte snímku obrazovky (Ctrl+V) a opýtajte sa na ňu
+  vision_focus_target: Najprv zaostrite okno, ktoré chcete zachytiť – kamera nezachytí samotný N-Pilot
+  open_launcher: Otvoriť v launcheri NAI Apps
+  launcher_sub: Deterministické vyhľadávanie aplikácií — AI nie je potrebná
+  pair_kelvin: Spárovať Kelvin v Nastaveniach
+  setup_kelvin: Nastaviť Kelvin
+  provider_kelvin: Kelvin
+  provider_cloud: cloud
+  provider_local: integrované
+  provider_local_device: integrované {{device}}
+  degraded: obmedzené
+  on_local: Beží na integrovaných lokálnych modeloch
+  on_cloud: cloud boost zapnutý
+  local_offline: Integrované modely sú offline — spustite lokálnu AI službu alebo spárujte Kelvin
+  local_reachable: Integrované modely online · {{baseUrl}}
+  kelvin_paired: Kelvin spárovaný
+  kelvin_unpaired: Kelvin nespárovaný
+  probe: Znova skontrolovať
+  backend: AI backend
+  backend_auto: Automaticky
+  backend_local: Integrované
+  backend_kelvin: Kelvin
+  cloud_boost: Povoliť označený cloud boost
+  no_vision_local: Integrované modely nemajú videnie — povoľte cloud boost alebo spárujte Kelvin
+  no_stt_local: Hlasová linka integrovaného enginu je offline — Whisper a OpenVINO runtime nie sú nainštalované
+  transcribing: Počúvam…
+  provider_aion: Aion
+  provider_aion_device: Aion · {{device}}
+  on_aion: Beží na Aione · lokálna NPU
+  lusi_starting: Spúšťam LUSI Engine…
+  lusi_starting_sub: Načítavam lokálne AI modely na NPU / GPU / CPU
+  lusi_starting_footer: Spúšťam LUSI Engine…
+  ask_timed_out: N-Pilot odpovedá príliš dlho. Prvá odpoveď z lokálneho modelu môže trvať, kým sa model načíta na NPU — ak sa opakuje, skontrolujte stav LUSI Engine v Nastaveniach.
+prediction_overlay:
+  title: Prediktívny dock
+  rolling_top1: Top-1
+  lead_median: Náskok (medián)
+  transitions: Prechody
+  empty: Zatiaľ žiadne predikcie

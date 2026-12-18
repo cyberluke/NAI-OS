@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="candyPredictor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#34e5b8" />
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="17" fill="none" stroke="url(#candyPredictor)" stroke-width="3.6" />
+  <path
+    d="M24 3v7M24 38v7M3 24h7M38 24h7"
+    stroke="url(#candyPredictor)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <circle cx="24" cy="24" r="5" fill="url(#candyPredictor)" />
+</svg>

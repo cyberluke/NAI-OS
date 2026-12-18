@@ -1,0 +1,109 @@
+# Stages the NAI-owned OpenVINO runtime (CPU/GPU/NPU plugins) as a bundled
+# resource so the predictive-dock neural path ships its own runtime and
+# discovery never depends on a machine-level OpenVINO install. Mirrors
+# ensure-cast-runtime.ps1: the staged folder lives under
+# src/static/openvino-runtime and ships via the Tauri `resources` map
+# (`static` -> `static`); the app then points OPENVINO_INSTALL_DIR /
+# INTEL_OPENVINO_DIR at the resource dir at launch (openvino-finder honors
+# both, see docs/on-device-ai/bundled-openvino-integration.md).
+#
+#   pwsh ./scripts/ensure-openvino-runtime.ps1
+#   pwsh ./scripts/ensure-openvino-runtime.ps1 -Wheel "D:\...\openvino-2026.5.0-399-cp313-cp313-win_amd64.whl"
+#   pwsh ./scripts/ensure-openvino-runtime.ps1 -Venv "<workspace>"
+#
+# Source precedence: -Wheel > -Venv > $env:OPENVINO_WHEEL > $env:OPENVINO_VENV.
+# No machine-specific fallback paths are baked in: pass a source explicitly or
+# set one of the env variables above.
+#
+# NEVER use a developer build/install dir as the source for distribution:
+# only the pip binary-release wheel or a venv's site-packages carry the
+# redistributable DLL set (see bundled-openvino-integration.md).
+
+param(
+    [Parameter(Mandatory = $false)]
+    [string]$Wheel = "",
+    [Parameter(Mandatory = $false)]
+    [string]$Venv = ""
+)
+
+$ErrorActionPreference = "Stop"
+
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$repoRoot = Split-Path -Parent $scriptDir
+$targetDir = Join-Path $repoRoot "src\static\openvino-runtime"
+
+function Resolve-Source {
+    param([string]$Wheel = $script:Wheel, [string]$Venv = $script:Venv)
+    if ($Wheel) {
+        if (-not (Test-Path -LiteralPath $Wheel)) { throw "Wheel not found: $Wheel" }
+        if ($Wheel -notlike "*.whl") { throw "-Wheel must point at a .whl file: $Wheel" }
+        return @{ Kind = "wheel"; Path = (Get-Item -LiteralPath $Wheel).FullName }
+    }
+    if ($Venv) {
+        $libs = Join-Path $Venv "Lib\site-packages\openvino\libs"
+        if (-not (Test-Path -LiteralPath $libs)) { throw "No openvino\libs in venv: $libs" }
+        return @{ Kind = "venv"; Path = $libs }
+    }
+    if ($env:OPENVINO_WHEEL) { return Resolve-Source -Wheel $env:OPENVINO_WHEEL }
+    if ($env:OPENVINO_VENV) { return Resolve-Source -Venv $env:OPENVINO_VENV }
+    throw "No OpenVINO source found. Pass -Wheel <pip wheel> or -Venv <venv>, or set OPENVINO_WHEEL / OPENVINO_VENV."
+}
+
+$source = Resolve-Source
+Write-Host "OpenVINO source: $($source.Kind) at $($source.Path)"
+
+# Always rebuild clean so the staged bundle can never drift from the pinned
+# runtime (a stale/corrupt copy would otherwise silently ship).
+Remove-Item -Recurse -Force -ErrorAction SilentlyContinue $targetDir
+New-Item -ItemType Directory -Path $targetDir -Force | Out-Null
+
+if ($source.Kind -eq "wheel") {
+    # A pip wheel is a zip; the redistributable runtime lives under
+    # openvino/libs (all DLLs + the plugins subfolder, incl.
+    # openvino_intel_npu_plugin.dll / openvino_intel_gpu_plugin.dll).
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    $zip = [System.IO.Compression.ZipFile]::OpenRead($source.Path)
+    try {
+        $payloadPattern = '^(?:[^/]+\.data/(?:platlib|purelib)/)?openvino/libs/(?<relative>.+)$'
+        $libsEntries = $zip.Entries | Where-Object {
+            $_.FullName.Replace('\', '/') -match $payloadPattern -and -not $_.FullName.EndsWith("/")
+        }
+        if (-not $libsEntries) { throw "Wheel has no openvino/libs payload (wrong wheel?)" }
+        foreach ($entry in $libsEntries) {
+            $name = $entry.FullName.Replace('\', '/')
+            $rel = [regex]::Match($name, $payloadPattern, [Text.RegularExpressions.RegexOptions]::IgnoreCase).Groups['relative'].Value
+            if ([IO.Path]::IsPathRooted($rel) -or $rel.Contains(':') -or ($rel.Split('/') -contains '..')) {
+                throw "Unsafe wheel entry: $name"
+            }
+            $root = [IO.Path]::GetFullPath($targetDir).TrimEnd('\') + '\'
+            $dest = [IO.Path]::GetFullPath((Join-Path $targetDir $rel.Replace('/', '\')))
+            if (-not $dest.StartsWith($root, [StringComparison]::OrdinalIgnoreCase)) {
+                throw "Wheel entry escapes runtime staging: $name"
+            }
+            New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force | Out-Null
+            [System.IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $dest, $true)
+        }
+    }
+    finally {
+        $zip.Dispose()
+    }
+}
+else {
+    Copy-Item -Path (Join-Path $source.Path "*") -Destination $targetDir -Recurse -Force
+}
+
+# Persist the exact source used to build the bundle.
+Set-Content -LiteralPath (Join-Path $targetDir "BUILDING.txt") -Value @"
+NAI OpenVINO runtime (bundled)
+Built by scripts/ensure-openvino-runtime.ps1
+Source             : $($source.Kind) $($source.Path)
+Generated          : $(Get-Date -Format o)
+DO NOT COMMIT THIS DIRECTORY. It is regenerated by the release build.
+"@
+
+$files = (Get-ChildItem -Recurse -File $targetDir).Count
+$size = (Get-ChildItem -Recurse -File $targetDir | Measure-Object Length -Sum).Sum
+Write-Host "OK: staged openvino-runtime ($files files, $([math]::Round($size/1MB,1)) MB) at $targetDir"
+Write-Host "Next: point INTEL_OPENVINO_DIR (or OPENVINO_INSTALL_DIR) at the resource dir at"
+Write-Host "      launch, then build with --features predictive-npu - see"
+Write-Host "      docs/on-device-ai/bundled-openvino-integration.md."

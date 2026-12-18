@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5"
+  xmlns:uap7="http://schemas.microsoft.com/appx/manifest/uap/windows10/7"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
+  xmlns:desktop7="http://schemas.microsoft.com/appx/manifest/desktop/windows10/7"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  xmlns:virtualization="http://schemas.microsoft.com/appx/manifest/virtualization/windows10"
+  IgnorableNamespaces="uap uap3 uap5 uap7 uap10 desktop desktop6 desktop7 rescap virtualization"
+>
+  <Identity
+    Name="NAI.NAIOS"
+    Publisher="CN=&quot;Borpas, s.r.o.&quot;, O=&quot;Borpas, s.r.o.&quot;, L=Ostrava, S=Moravia-Silesia, C=CZ"
+    Version="{{version}}"
+    ProcessorArchitecture="{{architecture}}"
+  />
+
+  <Properties>
+    <DisplayName>NAI OS</DisplayName>
+    <PublisherDisplayName>NAI OS by NANOTRIK.AI</PublisherDisplayName>
+    <Description>Ambient desktop environment for Windows with the on-device N-Pilot assistant and the NAI application suite.</Description>
+    <Logo>static\icons\256x256.png</Logo>
+
+    <uap10:PackageIntegrity>
+      <uap10:Content Enforcement="on" />
+    </uap10:PackageIntegrity>
+    <!-- will be used on versions older than 21H1 -->
+    <desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>
+    <!-- will be used on versions 21H1 and newer -->
+    <virtualization:FileSystemWriteVirtualization>
+      <virtualization:ExcludedDirectories>
+        <virtualization:ExcludedDirectory>$(KnownFolder:LocalAppData)\com.naios.nai-os\logs</virtualization:ExcludedDirectory>
+        <virtualization:ExcludedDirectory>$(KnownFolder:RoamingAppData)\com.naios.nai-os</virtualization:ExcludedDirectory>
+      </virtualization:ExcludedDirectories>
+    </virtualization:FileSystemWriteVirtualization>
+
+    <!-- will be used on versions older than 21H1 -->
+    <desktop6:RegistryWriteVirtualization>disabled</desktop6:RegistryWriteVirtualization>
+    <!-- will be used on versions 21H1 and newer -->
+    <virtualization:RegistryWriteVirtualization>
+      <virtualization:ExcludedKeys>
+        <virtualization:ExcludedKey>HKEY_CURRENT_USER\Control Panel\NotifyIconSettings</virtualization:ExcludedKey>
+        <virtualization:ExcludedKey>HKEY_CURRENT_USER\Software\Classes\CLSID\{DC1C5A9C-E88A-4DDE-A5A1-60F82A20AEF7}</virtualization:ExcludedKey>
+        <virtualization:ExcludedKey>HKEY_CURRENT_USER\Software\Classes\CLSID\{C0B4E2F3-BA21-4773-8DBA-335EC946EB8B}</virtualization:ExcludedKey>
+        <virtualization:ExcludedKey>HKEY_CURRENT_USER\Software\NAI OS\Files</virtualization:ExcludedKey>
+      </virtualization:ExcludedKeys>
+    </virtualization:RegistryWriteVirtualization>
+  </Properties>
+
+  <Resources>
+    <Resource Language="en-us" />
+    <!-- Declare the full set of locales the NSIS bundle already ships, so the
+         package is selectable in those languages too. -->
+    <Resource Language="ar-sa" />
+    <Resource Language="bg-bg" />
+    <Resource Language="de-de" />
+    <Resource Language="en-gb" />
+    <Resource Language="es-es" />
+    <Resource Language="fr-fr" />
+    <Resource Language="ja-jp" />
+    <Resource Language="ko-kr" />
+    <Resource Language="pt-br" />
+    <Resource Language="ru-ru" />
+    <Resource Language="zh-cn" />
+    <Resource Language="zh-tw" />
+  </Resources>
+
+  <Dependencies>
+    <TargetDeviceFamily
+      Name="Windows.Desktop"
+      MinVersion="10.0.17763.0"
+      MaxVersionTested="10.0.22000.1"
+    />
+    <!-- WEBVIEW2 BOOT PREREQUISITE:
+         The shell renders inside WebView2. Windows 11 ships the Evergreen
+         runtime; clean Windows 10 may not. The elevated product installer must
+         run scripts/provision/Ensure-WebView2.ps1 before the first launch, OR a
+         pinned WebView2 framework <PackageDependency> must be added here at
+         build time. Do not rely on a lazy provisioning step for this one. -->
+  </Dependencies>
+
+  <Applications>
+    <Application
+      Id="App"
+      Executable="NAI-OS.exe"
+      EntryPoint="Windows.FullTrustApplication"
+    >
+      <uap3:VisualElements
+        DisplayName="NAI OS"
+        Description="Ambient desktop environment for Windows."
+        Square150x150Logo="static\icons\128x128.png"
+        Square44x44Logo="static\icons\48x48.png"
+        BackgroundColor="transparent"
+        AppListEntry="default"
+        VisualGroup="NAI"
+      ></uap3:VisualElements>
+
+      <Extensions>
+        <!-- Declarative per-user logon activation. The shell is the desktop:
+             it must start at sign-in without a first-run consent dialog. The
+             task survives package updates and is removed with the package. -->
+        <desktop:Extension
+          Category="windows.startupTask"
+          Executable="NAI-OS.exe"
+          EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask
+            TaskId="NaiOsShell"
+            Enabled="true"
+            DisplayName="NAI OS" />
+        </desktop:Extension>
+
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="nai-os.file">
+            <uap:Logo>static\icons\128x128.png</uap:Logo>
+            <uap:DisplayName>NAI OS</uap:DisplayName>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.slu</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+
+        <uap10:Extension Category="windows.protocol">
+          <uap10:Protocol Name="nai-os">
+            <uap10:Logo>static\icons\128x128.png</uap10:Logo>
+            <uap10:DisplayName>NAI OS</uap10:DisplayName>
+          </uap10:Protocol>
+        </uap10:Extension>
+      </Extensions>
+    </Application>
+
+    <Application
+      Id="CLI"
+      Executable="nai-os-cli.exe"
+      EntryPoint="Windows.FullTrustApplication"
+    >
+      <uap3:VisualElements
+        DisplayName="NAI OS CLI"
+        Description="Command-line client for NAI OS"
+        Square150x150Logo="static\icons\128x128.png"
+        Square44x44Logo="static\icons\48x48.png"
+        BackgroundColor="transparent"
+        AppListEntry="default"
+        VisualGroup="NAI"
+      ></uap3:VisualElements>
+
+      <Extensions>
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias>
+            <uap5:ExecutionAlias Alias="nai-os-cli.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+      </Extensions>
+    </Application>
+
+    <Application
+      Id="Service"
+      Executable="nai-os-service.exe"
+      EntryPoint="Windows.FullTrustApplication"
+    >
+      <uap3:VisualElements
+        DisplayName="NAI OS Service"
+        Description="Service Helper for NAI OS"
+        Square150x150Logo="static\icons\128x128.png"
+        Square44x44Logo="static\icons\48x48.png"
+        BackgroundColor="transparent"
+        AppListEntry="default"
+        VisualGroup="NAI"
+      ></uap3:VisualElements>
+
+      <Extensions>
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias>
+            <uap5:ExecutionAlias Alias="nai-os-service.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <uap3:Capability Name="userNotificationListener" />
+    <uap7:Capability Name="globalMediaControl" />
+    <rescap:Capability Name="runFullTrust" />
+    <rescap:Capability Name="unvirtualizedResources" />
+    <DeviceCapability Name="radios" />
+    <DeviceCapability Name="bluetooth" />
+    <DeviceCapability Name="wiFiControl" />
+    <DeviceCapability Name="microphone" />
+  </Capabilities>
+</Package>

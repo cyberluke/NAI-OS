@@ -1,0 +1,350 @@
+[
+  {
+    "alias": "cs-desktop",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "desktop",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "folder_color_default_downloads",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder_color_default_music",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "folder_color_default_pictures",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder_color_default_videos",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "folder_download",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder_downloads",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder_home",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "folder_images",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder_pictures",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-camera",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-documents-symbolic",
+    "asset": "folders/folder-documents.svg"
+  },
+  {
+    "alias": "folder-download-symbolic",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder-downloads",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder-downloads-symbolic",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folder-home",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "folder-home-symbolic",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "folder-image",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-images",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-music",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "folder-music-symbolic",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "folder-photo",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-photos",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-picture",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-picture-symbolic",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-pictures-symbolic",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "folder-publicshare-symbolic",
+    "asset": "folders/folder-publicshare.svg"
+  },
+  {
+    "alias": "folder-remote-symbolic",
+    "asset": "folders/globe.svg"
+  },
+  {
+    "alias": "folder-symbolic",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "folder-templates-symbolic",
+    "asset": "folders/folder-templates.svg"
+  },
+  {
+    "alias": "folder-video",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "folder-video-symbolic",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "folder-videocamera",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "folder-videos-symbolic",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "folders-documents",
+    "asset": "folders/folder-documents.svg"
+  },
+  {
+    "alias": "folders-downloads",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "folders-music",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "folders-videos",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "gnome-ccdesktop",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "gnome-desktop-config",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "gnome-dev-trash-empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "gnome-dev-trash-full",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "gnome-folder",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "gnome-fs-desktop",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "gnome-fs-directory",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "gnome-fs-home",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "gnome-fs-trash-empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "gnome-fs-trash-full",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "gnome-home",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "gnome-stock-trash",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "gnome-stock-trash-empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "gnome-stock-trash-full",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "gtk-directory",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "home",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "inode-directory",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "library-music",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "network-server",
+    "asset": "folders/network-workgroup.svg"
+  },
+  {
+    "alias": "network-server-symbolic",
+    "asset": "folders/network-workgroup.svg"
+  },
+  {
+    "alias": "network-workgroup-symbolic",
+    "asset": "folders/network-workgroup.svg"
+  },
+  {
+    "alias": "other-desktop",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "start-here-kde",
+    "asset": "folders/folder-activities.svg"
+  },
+  {
+    "alias": "stock_folder",
+    "asset": "folders/folder.svg"
+  },
+  {
+    "alias": "stock_music-library",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "stock_trash_empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "stock_trash_full",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "trashcan_empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "trashcan_full",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "user-bookmarks-symbolic",
+    "asset": "folders/folder-favorites.svg"
+  },
+  {
+    "alias": "user-desktop-symbolic",
+    "asset": "folders/user-desktop.svg"
+  },
+  {
+    "alias": "user-documents",
+    "asset": "folders/folder-documents.svg"
+  },
+  {
+    "alias": "user-documents-symbolic",
+    "asset": "folders/folder-documents.svg"
+  },
+  {
+    "alias": "user-download",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "user-download-symbolic",
+    "asset": "folders/folder-download.svg"
+  },
+  {
+    "alias": "user-home-symbolic",
+    "asset": "folders/user-home.svg"
+  },
+  {
+    "alias": "user-images",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "user-music",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "user-music-symbolic",
+    "asset": "folders/folder-sound.svg"
+  },
+  {
+    "alias": "user-picture",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "user-pictures",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "user-pictures-symbolic",
+    "asset": "folders/folder-pictures.svg"
+  },
+  {
+    "alias": "user-trash-full-symbolic",
+    "asset": "folders/user-trash-full.svg"
+  },
+  {
+    "alias": "user-trash-symbolic",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "user-videos",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "user-videos-symbolic",
+    "asset": "folders/folder-videos.svg"
+  },
+  {
+    "alias": "xfce-trash_empty",
+    "asset": "folders/user-trash.svg"
+  },
+  {
+    "alias": "xfce-trash_full",
+    "asset": "folders/user-trash-full.svg"
+  }
+]

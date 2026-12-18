@@ -1,0 +1,128 @@
+app_menu:
+  close: 关闭
+  close_multiple: 关闭全部
+  copy_handles: 复制句柄
+  edit_app_icon: 编辑应用图标
+  kill: 结束进程
+  kill_multiple: 结束所有进程
+  open_file_location: 打开文件所在位置
+  pin: 固定
+  pin_to_center: 固定到中心
+  pin_to_left: 固定到左侧
+  pin_to_right: 固定到右侧
+  run_as: 以管理员身份运行
+  unpin: 取消固定
+context_menu:
+  edit_icon: 编辑图标
+  remove_module: 移除模块
+  remove_separator: 移除分隔符
+  reorder_disable: 锁定任务栏
+  reorder_enable: 解锁任务栏
+media:
+  label: 媒体播放器
+  not_playing: 当前无播放内容
+show_desktop:
+  label: 显示桌面
+start:
+  label: 开始菜单
+taskbar_menu:
+  add_file: 固定自定义文件
+  add_separator: 添加分隔符
+  media: 媒体播放器
+  modules: 模块
+  settings: 设置
+  task_manager: 任务管理器
+trash_bin:
+  empty_bin: 清空回收站
+  item_count: '{{0}} 项'
+  label: 回收站
+weg:
+  empty: 暂无内容显示
+npilot:
+  vision_picker_apps: 应用
+  action_volume: 音量
+  action_brightness: 亮度
+  action_night_on: 开启
+  action_night_off: 关闭
+  label: 询问 N-Pilot
+  placeholder_label: 向 N-Pilot 提问
+  thinking: 思考中…
+  ask_timed_out: N-Pilot 响应时间过长。首次设备端回复可能较慢，因为模型正在 NPU 上加载——如果持续超时，请在设置中检查 LUSI 引擎状态。
+  transcribing: 正在聆听…
+  vision_title: 询问您的屏幕内容（共享窗口或屏幕，或粘贴图像）
+  voice_title: 与 N-Pilot 对话（本地录音，由 LUSI 引擎 NPU 转写）
+  vision_picker_title: 共享 N-Pilot 可见的内容
+  vision_picker_sub: 来源始终由您选择——N-Pilot 绝不会隐式监视前台应用
+  vision_picker_screens: 屏幕
+  vision_picker_foreground: 前台
+  vision_share: 共享
+  vision_share_screen: 共享屏幕
+  vision_stop: 停止视觉
+  vision_hud_app: 视觉 • {{title}}
+  vision_hud_screen: 视觉 • 屏幕
+  vision_shared: 正在共享“{{title}}”——可就其内容提问
+  vision_shared_screen: 正在共享您的屏幕——可就其内容提问
+  vision_picker_empty: 当前没有可共享的窗口
+  voice_listening: 正在聆听…
+  voice_status_listening: 正在聆听… 再次点击以停止
+  voice_status_transcribing: 正在转写…
+  suggestion: N-Pilot 建议
+  ask_about: 询问 N-Pilot
+  ask_sub: 从 N-Pilot 获取答案
+  empty_hint: 提问或搜索您的应用
+  new_question: 新问题
+  try_again: 重试
+  action_failed: 无法执行该操作
+  agent_focus_failed: 无法聚焦该智能体
+  agent_lane: 智能体
+  agent_lane_hint: 聚焦已注册的 NAI 智能体
+  action_mute: 静音
+  action_mute_hint: 切换系统静音
+  action_muted: 已静音
+  action_night_light: 夜间模式
+  action_open_settings: 打开设置
+  error_title: N-Pilot 无法回答
+  remove_image: 移除图像
+  close: 关闭对话
+  vision_describe_only: 此设备仅支持描述——请配对 Kelvin 或启用云端视觉模型后再提问
+  listening: 正在聆听… 再次点击以停止
+  on_kelvin: 正在您的 Kelvin AI 工作站上运行
+  kelvin_hint: 在 NAI 设置中配对 Kelvin 以启用 N-Pilot 回答
+  vision_hint: 粘贴截图（Ctrl+V）以提问
+  vision_focus_target: 请先聚焦要截取的窗口——相机不会截取 N-Pilot 本身
+  open_launcher: 在 NAI 应用启动器中打开
+  launcher_sub: 确定性应用搜索——无需 AI
+  pair_kelvin: 在设置中配对 Kelvin
+  setup_kelvin: 设置 Kelvin
+  provider_kelvin: Kelvin
+  provider_cloud: 云端
+  provider_local: 内置
+  provider_local_device: 内置 {{device}}
+  provider_aion: Aion
+  provider_aion_device: Aion · {{device}}
+  degraded: 降级
+  on_local: 正在运行内置本地模型
+  on_aion: 正在 Aion · 设备端 NPU 上运行
+  on_cloud: 云端加速已开启
+  local_offline: 内置模型离线——请启动本地 AI 服务或配对 Kelvin
+  local_reachable: 内置模型在线 · {{baseUrl}}
+  kelvin_paired: Kelvin 已配对
+  kelvin_unpaired: Kelvin 未配对
+  probe: 重新检查
+  backend: AI 后端
+  backend_auto: 自动
+  backend_local: 内置
+  backend_kelvin: Kelvin
+  cloud_boost: 允许标记的云端加速
+  no_vision_local: 内置引擎尚无视觉通道——视觉模型未安装
+  no_stt_local: 内置引擎的语音通道离线——Whisper 和 OpenVINO 运行时未安装
+  lusi_starting: 正在启动 LUSI 引擎…
+  lusi_starting_sub: 正在 NPU / GPU / CPU 上加载本地 AI 模型
+  lusi_starting_footer: 正在启动 LUSI 引擎…
+prediction_overlay:
+  title: 预测码头
+  rolling_top1: 首选
+  shadow_top1: 神经影子首选
+  lead_median: 领先（中位数）
+  transitions: 切换次数
+  empty: 暂无预测

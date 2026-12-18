@@ -1,0 +1,22 @@
+.entry {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 30px 1fr auto;
+  padding: var(--spacing-xs) 0;
+  gap: var(--spacing-xs);
+
+  .label {
+    white-space: nowrap;
+    overflow: visible;
+  }
+
+  .activeBadge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background-color: var(--color-blue-100);
+    color: var(--color-blue-700);
+    border: 1px solid var(--color-blue-300);
+  }
+}

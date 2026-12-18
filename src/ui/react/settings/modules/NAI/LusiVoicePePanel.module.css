@@ -1,0 +1,193 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-block: 1rem;
+  padding: 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--color-gray-300);
+  background:
+    linear-gradient(180deg, rgba(223, 197, 140, 0.08), transparent 45%),
+    var(--color-gray-100);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+
+  h2 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.subSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-gray-300);
+  background: var(--color-background, transparent);
+
+  h3 {
+    margin: 0;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.78;
+  }
+}
+
+.subHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.45rem;
+
+  @media (max-width: 820px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.swatchCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-gray-300);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 120ms ease, background-color 120ms ease;
+
+  &:hover {
+    border-color: #dfc58c;
+    background: rgba(223, 197, 140, 0.08);
+  }
+}
+
+.swatchCardSelected {
+  border-color: #d4a63a;
+  background: rgba(223, 197, 140, 0.16);
+  font-weight: 600;
+}
+
+.swatchOrb {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.swatchLabel {
+  font-size: 0.72rem;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.dialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+
+  @media (max-width: 720px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.dialBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-gray-300);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+
+  &:hover {
+    border-color: #dfc58c;
+  }
+
+  strong {
+    font-size: 0.78rem;
+  }
+
+  span {
+    font-size: 0.7rem;
+    opacity: 0.72;
+  }
+}
+
+.dialBtnActive {
+  border-color: #d4a63a;
+  background: rgba(223, 197, 140, 0.16);
+}
+
+.presetGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 0.45rem;
+}
+
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.colorInput {
+  width: 34px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid var(--color-gray-300);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sliderRow {
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+}
+
+.sliderValue {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
+.diagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}

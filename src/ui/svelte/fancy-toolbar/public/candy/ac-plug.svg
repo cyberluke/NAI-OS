@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="candyPlug" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#37ec13" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M17 6a2 2 0 0 1 2 2v6h-4V8a2 2 0 0 1 2-2zm14 0a2 2 0 0 1 2 2v6h-4V8a2 2 0 0 1 2-2zM11 16h26a2 2 0 0 1 2 2v5c0 7.1-4.8 13.1-11.4 14.9V42a2 2 0 0 1-4 0v-4.1C16.8 36.1 12 30.1 12 23v-5a2 2 0 0 1 2-2zm4 4v3c0 5.5 4 10 9 10s9-4.5 9-10v-3H15z"
+    fill="url(#candyPlug)"
+  />
+</svg>

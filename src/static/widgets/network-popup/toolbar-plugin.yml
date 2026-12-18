@@ -1,0 +1,24 @@
+id: "@seelen/tb-network-popup"
+metadata:
+  displayName: !extend i18n/display_name.yml
+  description: !extend i18n/description.yml
+icon: FaWifi
+target: "@seelen/fancy-toolbar"
+plugin:
+  scopes:
+    - Network
+  tooltip: >-
+    return online ? t("placeholder.ethernet_connected") : t("placeholder.ethernet_disconnected")
+  template: >-
+    if (!online) return candy("network-wireless-disconnected");
+    if (usingInterface?.type === "IEEE80211") {
+      const s = Number(usingInterface?.signalQuality ?? 100);
+      if (s >= 80) return candy("network-wireless-100");
+      if (s >= 60) return candy("network-wireless-80");
+      if (s >= 40) return candy("network-wireless-60");
+      if (s >= 20) return candy("network-wireless-40");
+      return candy("network-wireless-20");
+    }
+    return candy("preferences-system-network-ethernet");
+  onClickV2: |-
+    trigger("@seelen/network-popup");

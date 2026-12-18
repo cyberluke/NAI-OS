@@ -1,0 +1,17 @@
+id: "@seelen/tb-notifications"
+metadata:
+  displayName: !extend i18n/display_name.yml
+  description: !extend i18n/description.yml
+icon: IoNotificationsOutline
+target: "@seelen/fancy-toolbar"
+plugin:
+  scopes:
+    - Notifications
+  template: >-
+    return [
+      dndActive ? candy("notifications-disabled") : (count > 0 ? candy("notification-active") : candy("notifications")),
+    ]
+  badge: "return count > 0 ? count : null"
+  tooltip: 'return [t("placeholder.notifications"), ": ", count]'
+  onClickV2: |-
+    trigger("@seelen/notifications");

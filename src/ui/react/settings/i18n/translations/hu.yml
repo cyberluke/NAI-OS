@@ -1,0 +1,787 @@
+action:
+  confirm: Biztos vagy benne?
+  confirm_body: Ezt a műveletet nem lehet visszavonni.
+apps_configurations:
+  app:
+    bindings: Kötés (vegye figyelembe, hogy mindkét lehetőség szükséges)
+    category: Kategória
+    category_placeholder: Egyik sem
+    monitor: Monitor
+    monitor_placeholder: Egyik sem
+    name: Név
+    ok_create: Teremt
+    ok_edit: Frissít
+    ok_readonly: Szerkesztés újként
+    options:
+      NoInteractive: Nincs interaktív
+      VdPinned: Megjelenítés minden munkaterületen
+      WmFloat: Twm – Indítsa el a lebegést
+      WmForce: Twm – Kényszerkezelés
+      WmUnmanage: Twm – Kezelés megszüntetése
+    options_label: Extra lehetőségek
+    title_create: '{{Név}} létrehozása'
+    title_edit: Szerkesztés {{név}}
+    title_readonly: '{{Név}} megtekintés'
+    weg_options_label: Dokk/tálcás lehetőségek
+    wm_options_label: Ablakkezelő opciók
+    workspace: Munkaterület
+    workspace_placeholder: Egyik sem
+  bundled_msg: >-
+    Ezek a csomagolt konfigurációk nem szerkeszthetők, és úgy tervezték, hogy
+    testreszabás nélkül biztosítsa a legjobb élményt. Automatikusan
+    konfigurálják a leggyakoribb alkalmazásokat az Ön számára.
+  bundled_title: A NAI OS -vel csomagolt alkalmazás konfigurációja
+  confirm_delete: Biztos benne, hogy törölni akarja ezt a konfigurációt/S -t?
+  confirm_delete_title: Törlés jóváhagyása
+  delete: Töröl
+  export: Export
+  export_full: Beállítások exportálása alkalmazásonként
+  extra_info: >-
+    A NAI OS alkalmazásonként csak egy azonosítót használ (az első egyezés
+    található), ezért fontos a specifikáció sorrendje, a legutóbb hozzáadott
+    lesz prioritás, mivel a táblázat alapértelmezés szerint a legújabbtól a
+    régiig van rendezve.
+  identifier:
+    add_block: Blokk hozzáadása
+    and: ÉS
+    id: Azonosító
+    kind: Azonosít
+    matching_strategy: Megfelelő stratégia
+    matching_strategy_option:
+      contains: Tartalmaz
+      ends_with: Ezzel végződik
+      equals: Egyenlő
+      regex: Reguláris kifejezés
+      starts_with: Ezzel kezdődik
+    negation: Tagadás egyeztetés
+    or: VAGY
+    remove: Blokk törlése
+    type:
+      class: Osztály
+      exe: Exe
+      path: Útvonal
+      title: Cím
+  import: Behozatal
+  import_full: Beállítások importálása alkalmazásonként
+  new: Új
+  search: Keresés
+  swap: Csere
+cancel: Megszünteti
+close: Közeli
+delete: Töröl
+devtools:
+  app_folders: App mappák
+  color_palette: Színpaletta
+  color_palette_note: >-
+    Ezek a színek automatikusan alkalmazkodnak a világos/sötét módhoz – minden
+    árnyalat az aktuális háttérhez képest kontrasztos, nem rögzített érték.
+    Használja ezeket a kódolt színek helyett az automatikus tématámogatás
+    eléréséhez.
+  custom_config_file: Töltse be az egyéni konfigurációs fájlt
+  data_folder: Adatmappa
+  enable: Engedélyezze a fejlesztői eszközöket
+  enable_description: >-
+    Feloldja a fejlett eszközöket a NAI OS belső elemeinek vizsgálatához és
+    hibakereséséhez. Nem rendszeres használatra készült.
+  icons: Gyorsítótárazott ikonok
+  install_folder: Telepítési mappa
+  load: Betöltés
+  settings_file: Beállítási fájl
+  shared_components: SLU szabványos komponensek
+  simulate_dialog:
+    label: Szimulációs párbeszédpanel
+    trigger: Kioldó
+  simulate_perm:
+    label: Szimulálja a Widget engedélykérését
+    result_allowed: ✓ Engedély megadva
+    result_denied: ✗ Engedély megtagadva
+    trigger: Szimulál
+    widget_id_placeholder: '@author/widget-name'
+  tools: Eszközök
+  unlock_shortcuts: Oldja fel a csak olvasható parancsikonokat
+  unlock_shortcuts_description: >-
+    Engedélyezze az általában csak olvasható parancsikonok szerkesztését (pl.
+    rendszerfelülbírálások).
+  unstable_optimizations: Instabil optimalizálás
+  unstable_optimizations_description: >-
+    Engedélyezze a kísérleti Chromium-jelzőket, amelyek csökkentik a
+    RAM-használatot.
+
+    Figyelmeztetés: ha egy widget összeomlik, az ugyanazt a betöltőt használó
+    összes widget együtt fog összeomlani.
+  widgets_debug:
+    actions: Akciók
+    empty: Nincsenek widgetek betöltve. Kattintson a Frissítés gombra.
+    instance_id: Példányazonosító
+    monitor_id: Monitor azonosító
+    open_devtools: DevTools
+    refresh: Frissítés
+    status: Állapot
+    tab: Widgetek
+    widget_id: Widget azonosító
+discord_banner:
+  message: >-
+    Lépjen kapcsolatba más NAI OS-felhasználókkal, kérjen segítséget, osszon meg
+    témákat, és maradjon naprakész a legfrissebb hírekről.
+  title: Csatlakozz közösségünkhöz
+extras:
+  backup_group: Biztonsági mentés a felhőből
+  backup_last_sync: Utolsó szinkronizálás
+  backup_never_synced: Soha nem szinkronizált
+  backup_sync: Szinkronizálja a beállításokat a felhőbe
+  backup_sync_description: >-
+    A beállítások automatikus biztonsági mentése és visszaállítása a felhőn
+    keresztül.
+  clear_icons: Rendszerikonok gyorsítótárának törlése
+  clear_icons_tooltip: >-
+    Újraindítás szükséges lehet ahhoz, hogy az összes widget teljes mértékben
+    érvénybe lépjen.
+  discord_rpc: Discord gazdag jelenlét
+  discord_rpc_description: Mutasd meg mindenkinek, hogy van stílusod!
+  exit: Kilépés/kilépés
+  relaunch: Újraindít
+  streaming_mode: Streaming mód
+  streaming_mode_description: >-
+    Helyőrzőkkel helyettesíti az érzékeny információkat (pl. e-maileket), hogy
+    megvédje a magánéletet a felvételek vagy képernyőképek közben.
+  version: Változat
+  version_fixed: >-
+    Az alkalmazás és a WebView2 Runtime verziója rögzített. Ez azt jelenti, hogy
+    az alkalmazás nem kap frissítéseket, és a WebView2 Runtime nem frissül
+    automatikusan Windows-frissítésekkel.
+general:
+  accent_color: Akcentus szín
+  date_format: Dátum formátum
+  date_format_how_to: Hogyan írjunk dátumformátumot?
+  hardware_acceleration: Hardveres gyorsítás
+  hardware_acceleration_description: >-
+    A hardveres gyorsítás letiltása csökkenti a memóriahasználatot. Ha nem
+    használ nehéz animációkat, biztonságos a letiltása, bár az egyes widgetek
+    ettől a beállítástól függetlenül továbbra is kényszeríthetik a
+    GPU-használatot.
+  icon_pack:
+    available: Elérhető ikoncsomagok
+    selected: Aktív ikoncsomagok
+  language: Nyelv
+  monday: hétfő
+  performance_mode:
+    label: Optimalizálások
+    on_battery: Akkumulátorra
+    on_energy_saver: Az energiatakarékosról
+    options:
+      disabled: Fogyatékkal élők
+      extreme: Szélső
+      minimal: Minimális
+    plugged: Bedugva vagy töltés
+  polling_interval: Rendszerlekérdezési intervallum
+  polling_interval_description: >-
+    Milyen gyakran (másodpercek alatt) ellenőrzi a NAI OS a
+    rendszererőforrásokat, például a CPU-t, a RAM-ot, a hálózatot és a
+    lemeztevékenységet. A kisebb szám gyakoribb frissítéseket jelent, de
+    valamivel nagyobb erőforrás-felhasználást.
+  saturday: szombat
+  start_of_week: Hét kezdete
+  startup: Futtatni indításkor?
+  sunday: vasárnap
+  suspend_on_game_mode: A widgetek felfüggesztése Játék módban
+  suspend_on_game_mode_description: >-
+    Ha a Windows játékmód aktív, az összes widget webnézet megsemmisül, hogy
+    felszabadítsa a CPU-t és a memóriát a játék számára. A widgetek
+    automatikusan visszaállnak, amikor a Játék mód véget ér.
+  theme:
+    available: Elérhető témák
+    selected: Aktív témák
+global: Globális
+header:
+  labels:
+    config: Konfigurációk
+    developer: Fejlesztők számára
+    extras: Extrák
+    general: Tábornok
+    home: Otthon
+    iconpack: Ikon csomagok
+    monitors: Monitorok
+    plugin: Plugins
+    resources: Források
+    session: fiók
+    shortcuts: Parancsikonok
+    soundpack: Hang csomagok
+    specific_apps: Alkalmazásonkénti beállítások
+    theme: Témák
+    virtual_desk: Virtuális asztalok
+    wallpaper: Háttérképek
+    widget: Widgetek
+home:
+  new_resources: Új források
+inherit: Örököl
+inProgress: Folyamatban...
+insert: Beilleszt
+join_us: Csatlakozz hozzánk!
+loading: Betöltés...
+miscellaneous: Különféle
+monitors_configurations:
+  label: Monitor {{index}}
+more: Több
+'no': Nem
+open: Nyisd ki
+quit: Kilépés
+remove: Eltávolítás
+reset_all_to_default: Mindent visszaállít az alapértelmezett értékekre
+reset_configurations: Állítsa vissza a konfigurációkat
+reset_to_default: Alapértelmezett értékre visszaállítása
+resources:
+  affected_widgets: Érintett widgetek
+  app_outdated: >-
+    Ennek az erőforrásnak a megfelelő működéséhez a NAI OS újabb verziója
+    szükséges.
+  coming_soon: Hamarosan
+  corrupted_wallpaper: Nem sikerült a miniatűr kibontása – sérült vagy nem támogatott videóformátum
+  delete: Az erőforrás törlése
+  discover: További források felfedezése
+  has_update: Frissítés érhető el
+  high_impact: Nagy hatás a teljesítményre
+  import_wallpapers: Helyi háttérképek importálása
+  included_plugins: Tartalmazott bővítmények
+  modified: Módosítva
+  open_folder: Nyissa meg az erőforrás mappát
+  outdated: >-
+    Ezt az erőforrást a NAI OS régebbi verziójához tervezték, és előfordulhat,
+    hogy nem működik megfelelően.
+  see_on_website: Lásd a weboldalon
+  update_now: Frissítés
+  updates_available: Frissítések érhetők el
+  updates_available_description: A következő forrásokhoz érhetők el frissítések.
+review_request:
+  not_now: Most nem
+  sure: Persze!
+  title: Élvezed a NAI OS-t?
+save: Megment
+save_and_restart: Mentés és újraindítás
+search: Keresés
+see_more: Lásd még
+session:
+  logout: Jelentkezzen ki
+  plan: Terv
+  sign_in: Jelentkezzen be
+  sign_in_hint: Megnyílik a böngészője, így biztonságosan bejelentkezhet.
+  upgrade_to: Frissítés erre
+shortcuts:
+  disabled_tooltip: A widget és parancsikonjai le vannak tiltva
+  duplicate_error: Ütköző parancsikonok észlelve
+  duplicate_error_hint: >-
+    Néhány parancsikon több művelethez van hozzárendelve. Tiltsa le az ütköző
+    eszközprimitívek egyikét, vagy rendelje hozzá újra az ismétlődő
+    kulcs-összerendelést a megoldáshoz.
+  enable: Engedélyezze a beépített parancsikonok rendszerét
+  enable_tooltip: >-
+    Tiltsa le, ha saját parancsikonrendszerét fogja megvalósítani a NAI OS
+    Client segítségével
+  labels:
+    create_new_workspace: Hozzon létre új munkaterületet
+    create_new_workspace_row: Új munkaterület-sor létrehozása
+    destroy_current_workspace: Pusztítsd el az aktuális munkaterületet
+    misc_force_quit: Erőt hagy
+    misc_force_restart: Újraindítás kikényszerítése
+    move_to_workspace: Költözni a munkaterületre {{0}}
+    pause_toggle: Parancsikonok szüneteltetése/folytatása
+    send_to_next_workspace: Ablak küldése a következő munkaterületre
+    send_to_previous_workspace: Ablak küldése az előző munkaterületre
+    send_to_workspace: Küldje el a munkaterületre {{0}}
+    send_to_workspace_down: Küldje el az ablakot az alábbi munkaterületre
+    send_to_workspace_up: Küldje el az ablakot a fenti munkaterületre
+    switch_to_next_workspace: Váltás a következő munkaterületre
+    switch_to_previous_workspace: Váltás az előző munkaterületre
+    switch_to_workspace_down: Váltson az alábbi munkaterületre
+    switch_to_workspace_up: Váltson a fenti munkaterületre
+    switch_workspace: Váltás a munkaterületre {{0}}
+  readonly_tooltip: Ez egy csak olvasható parancsikon
+  reset: Alapértelmezés visszaállítása az alapértelmezésekre
+sides:
+  bottom: Alsó
+  left: Bal
+  right: Jobb
+  top: Felső
+system_tray:
+  drag_reorder: Húzás átrendezés engedélyezése
+  icon_size: Ikon mérete
+  icon_spacing: Ikon távolság
+  label: Rendszertálca
+  offline_pinned: Offline rögzített ikonok
+  offline_pinned.disabled: Megjelenítés letiltva
+  offline_pinned.hide: Elrejt
+  overflow_arrow: Túlcsordulás nyíl
+  pinned_position: Rögzített ikonok helyzete
+  pinned_position.after: Túlfolyó nyíl után
+  pinned_position.before: Túlcsordulás előtti nyíl
+  show_tooltips: Eszköztippek megjelenítése
+toolbar:
+  auto_hide: Autóbizalom
+  auto_hide_touch_disabled: Az automatikus elrejtés nem érhető el érintőképernyős eszközökön
+  delay_to_hide: Késleltesse az elrejtést
+  delay_to_show: Megjelenítés késleltetése
+  dock_side: Pozíció
+  enable: Engedélyezze a divatos eszköztárat
+  hide_mode:
+    always: Mindig
+    never: Soha
+    on_overlap: Az átfedésben
+  item_size: Elem mérete
+  label: Eszköztár
+  margin: Margó mérete
+  padding: Padding Méret
+  placeholder: {}
+update:
+  available: A frissítés elérhető!
+  downloading: Letöltés ...
+  channel: Frissítési csatorna
+wall:
+  blur: Elmosódás
+  cancel: Mégsem
+  close: Közeli
+  collection_name: Gyűjtemény neve
+  collections: Gyűjtemények
+  contrast: Kontraszt
+  corrupted_wallpapers_message: 'Sérült háttérképek, fontolja meg ezek törlését:'
+  coverage_pause_threshold: Szünet küszöbértéke (ablak lefedettsége)
+  create: Teremt
+  create_collection: Gyűjtemény létrehozása
+  default_collection: Alapértelmezett háttérkép vagy gyűjtemény
+  default_collection_description: >-
+    Minden olyan monitorra és munkaterületre vonatkozik, amely nem rendelkezik
+    meghatározott felülírással.
+  delete_collection: Gyűjtemény törlése
+  edit_collection: Gyűjtemény szerkesztése
+  extend: Hosszabbítsa meg az elsődleges
+  fit:
+    contain: Tartalmazza a  címet.
+    cover: Borító
+    fill: Töltse ki a  címet.
+  flipHorizontal: Flip vízszintes
+  flipVertical: Flip függőleges
+  generating_thumbnails: Háttérkép miniatűrök generálása
+  hours: órák
+  interval: Változtasd meg minden háttérképet
+  minutes: jegyzőkönyv
+  monitor_collection: Monitor gyűjtemény
+  multimonitor_behaviour: Többmonitoros viselkedés
+  muted: Videó hang némítása
+  no_background: Üres diavetítés, inkább a téma hátterének felhasználásával.
+  no_collections: >-
+    Még nem jött létre gyűjtemény. Kattintson a + gombra, hogy létrehozzon
+    egyet.
+  objectFit: Háttér illeszkedés
+  objectPosition: Háttér Pozíció
+  overlayColor: Overlay szín
+  overlayMixBlendMode: Overlay Mix keverési mód
+  per_monitor: Monitoronként
+  per_monitor_config: Monitoronkénti konfiguráció
+  playback: Lejátszási sebesség
+  position:
+    bottom: Alul
+    center: Központ
+    left: Balra
+    right: Jobbra
+    top: Top
+  processing_video: Videó feldolgozása
+  random: Véletlenszerűsítse a diavetítést
+  saturation: Telítettség
+  seconds: másodpercek
+  select_collection: Válassza a Gyűjtemény lehetőséget
+  thumbnail_generation_complete: A miniatűrök generálása kész
+  thumbnail_generation_finished: A miniatűrök generálása sikeresen befejeződött
+  use_accent_color: Használjon tapéta kiemelő színt
+  wallpaper_collection: Háttérkép gyűjtemény
+  wallpaper_settings: Háttérkép beállításai
+  wallpapers: Háttérképek
+  wallpapers_and_collections: Háttérképek és gyűjtemények
+  withOverlay: Overlay-vel
+  workspace_collections: Munkaterület-gyűjtemények
+weg:
+  auto_hide: Automatikus elrejtés
+  auto_hide_touch_disabled: Az automatikus elrejtés nem érhető el érintőképernyős eszközökön
+  automation:
+    enabled: Vezérlősíkok engedélyezése
+    flight_recorder: Fedélzeti adatrögzítő
+    label: Automatizálás (MCP / REST / CLI)
+    mcp_enabled: MCP szerver
+    rest_enabled: REST adapter
+    rest_port: REST port (0 = automatikus)
+  delay_to_hide: Késleltesse az elrejtést
+  delay_to_show: Megjelenítés késleltetése
+  dock_side: Pozíció
+  filtering: Elemszűrés
+  gap: Rés
+  hide_mode:
+    always: Mindig
+    never: Soha
+    on_overlap: Az átfedésben
+  import_error: Nem sikerült importálni a tálca elemeit
+  import_from_taskbar:
+    button: Importálás a Windows tálcáról
+    label: Rögzített elemek importálása
+  import_no_items: Nem található rögzített elem a Windows tálcán
+  import_success: Sikeresen importált {{count}} elemet a Windows tálcájáról
+  items:
+    gap: Hely az elemek között
+    label: Tárgyak
+    middle_click_action:
+      close_app: Zárja be az alkalmazást
+      label: Középső kattintás művelet
+      open_new_instance: Nyissa meg az Új példányt
+    pinned_visibility:
+      always: Mindig
+      label: Rögzített elemek láthatósága
+      when_primary: Amikor a monitor az elsődleges
+    show_instance_counter: Megnyílt ablakok számlálójának megjelenítése
+    show_window_title: Megnyílt ablak címének megjelenítése (csak vízszintes)
+    size: Elemméret
+    split_windows: Osztott ablakok (ablakonként egy elem)
+    temporal_visibility:
+      all: Minden
+      label: Rögzített elemek láthatósága
+      on_monitor: Monitoron
+  label: Dokk/tálca
+  margin: Árrés
+  mode:
+    full_width: Teljes képernyő szélesség
+    min_content: Amennyire csak lehet
+  padding: Párnázás
+  predictiveDock:
+    browser_title_change_features: A böngészőlapok előrejelzése is
+    browser_title_change_features_desc: >-
+      Az aktív böngészőlap címét használja előrejelzési célként (Chrome / Firefox
+      / Edge). Alapértelmezés szerint KI: a böngésző lapcímei minden lapváltáskor
+      változnak, így ennek engedélyezése a lapokat jósolja, nem pedig az
+      ablakokat, ami finomabb, de zajosabb mutatókat ad. Az ablakszintű
+      előrejelzés bekapcsolása szükséges.
+    clipboard_change_feature: Vágólap-módosítás funkció
+    clipboard_change_feature_desc: >-
+      Előrejelzési tippként hozzáad egy „vágólap megváltozott” jelet. Csak az a
+      tény, hogy a vágólap megváltozott, használatban van - a tartalmát soha nem
+      olvassa el vagy tárolja.
+    debug_overlay: Hibakeresési fedvény
+    debug_overlay_desc: >-
+      Rajzol egy fedvényt, amely a legjobb előrejelzéseket és azok pontszámait
+      mutatja, így ellenőrizheti, mit csinál a jósló.
+    enabled: Prediktív dokkoló engedélyezése
+    enabled_desc: >-
+      Futtatja a fókuszgyűjtőt, és megjósolja a következő ablakot. Addig nem
+      jelennek meg vizuális elemek, amíg a prediktor fel nem melegedett, és el nem
+      éri a minimális átmeneteket.
+    keyboard_rate_features: A billentyűzet aktivitási arányának jellemzői
+    keyboard_rate_features_desc: >-
+      A gépelés sebességét előrejelzési tippként használja. Csak összesített
+      árfolyamok kerülnek felhasználásra – a kulcsazonosító soha nem kerül
+      rögzítésre.
+    label: Prediktív dokk
+    neural_lusi: Neurális előrejelzés (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      A neurális következő fókuszpontozás a megosztott LUSI Engine CLIENT-jeként
+      fut (Qwen3-Reranker rerank lane, NPU-first). A NAI OS soha nem tölt be
+      modelleket folyamat közben – a Models ügynök birtokolja az NPU-t.
+      Engedélyezze a fenti „Neurális előmozdítása” lehetőséget, ha a LUSI
+      átsorolási pontszámát az elsődleges előrejelzésbe kívánja keverni, miután a
+      helyi átjáró fut; ellenkező esetben a CPU Markov alapvonala marad
+      elsődleges.
+    neural_lusi_status: >-
+      A LUSI Engine újrarangsorolási sávján fut (NPU → GPU → CPU). Nincs külön
+      eszközválasztó: a megosztott átjáró rendelkezik eszközútválasztással.
+    min_transitions_for_visuals: Minimális átmenetek a látványelemek előtt
+    min_transitions_for_visuals_desc: >-
+      Hány fókuszváltozást kell megfigyelnie a prediktornak, mielőtt elkezdené a
+      látható előrejelzéseket. A magasabb értékek konzervatívabbá teszik.
+    neural_primary: Neurális előmozdítása (LUSI NPU használata)
+    neural_primary_desc: >-
+      A LUSI Engine (NPU újrarangsorolása) következő célpontszámát belekeveri az
+      elsődleges előrejelzésbe. Amikor a helyi átjáró nem fut, a megbízható CPU
+      Markov alapvonal marad elsődleges, és ennek nincs hatása.
+    pointer_features: Mutatópálya jellemzői
+    pointer_features_desc: >-
+      A mutató pályáját és a dokkoló távolság jeleit használja az előrejelzések
+      finomításához, miközben mozgatja az egeret.
+    shadow_only: Árnyék mód (előrejelzés, nincs látvány)
+    shadow_only_desc: >-
+      Előrejelzést futtat a háttérben az adatgyűjtéshez anélkül, hogy bármilyen
+      látványt megjelenítene. Kapcsolja be, hogy az előrejelző csendesen
+      felmelegedjen.
+    surface_predicted_window: Megjósolt ablak megjelenítése a dokkban
+    surface_predicted_window_desc: >-
+      Ideiglenes kattintható chipként jeleníti meg a megjósolt ABLAKOT a csoport
+      ikonja mellett (a rákattintással pontosan az ablak élesíthető). Kapcsolja KI
+      a pusztán vizuális támpontért: az alkalmazásikon halo / külső fénye továbbra
+      is mutatja a jóslatot, de semmi extra nem kerül a dokkolóba vagy fókuszba.
+    strength_band_breath: Légzőszalag minimum (0-1)
+    strength_band_breath_desc: >-
+      Minimális kiemelési erősség, amely létrehozza az első (lélegző) vizuális
+      sávot. Alsó = a dokk gyengébb előrejelzésekre reagál.
+    strength_band_halo: Halo zenekar minimum (0-1)
+    strength_band_halo_desc: >-
+      A halo zenekar minimális kiemelési erőssége. A minimális légzőszalag felett
+      kell maradnia.
+    strength_band_strong: Erős sáv minimum (0-1)
+    strength_band_strong_desc: >-
+      Minimális kiemelési erősség az erős sávhoz. A halosáv minimum felett kell
+      maradnia.
+    strength_band_pulse: Impulzussáv minimum (0-1)
+    strength_band_pulse_desc: >-
+      Minimális kiemelési erősség a legerősebb (pulzus) sávhoz. Az erős sáv
+      minimum felett kell maradnia.
+    activation_threshold: Aktiválási küszöb kiemelése (0-1)
+    activation_threshold_desc: >-
+      Az előrejelzési megbízhatóság (0-1, például 0,38 = 38%) szükséges egy
+      előrejelzett ablak kiemeléséhez. Felemeli/leengedi a lécet, ha a dokkoló
+      azonnal reagál. Élőben alkalmazva minden újraszámításkor.
+    deactivation_threshold: A deaktiválási küszöb kiemelése (0-1)
+    deactivation_threshold_desc: >-
+      Előrejelzési megbízhatóság, amely alá csökken az aktív kiemelés
+      (alapértelmezett 0,18). Tartsa egyértelműen az aktiválási küszöb alatt a
+      stabil hiszterézis érdekében.
+    window_level: Ablakszintű előrejelzés
+    window_level_desc: >-
+      Megjósolja az alkalmazásokon belüli konkrét ablakokat, ahelyett, hogy magát
+      az alkalmazást előrejelezné.
+    profiles: Előrejelzési profilok
+    active_profile: Aktív profil
+    active_profile_desc: >-
+      A profilok sablonok. Ha kiválaszt egyet, akkor a küszöbértékeket, a cél
+      részletességét, a modellválasztást és az automatikus fókuszálási
+      szabályzatot alkalmazza az élő konfigurációra.
+    profile_actions: Profilok kezelése
+    profile_edit: Profil szerkesztése
+    profile_duplicate: Másolat
+    profile_delete: Töröl
+    profile_delete_confirm: Törli ezt az egyéni profilt? Az aktív profil nem törölhető.
+    profile_saved: Profil mentve.
+    profile_duplicated: A profil duplikálva.
+    profile_applied: Profil alkalmazva.
+    profile_builtin: >-
+      A beépített profilok csak olvashatók. Egyéni profil létrehozásához
+      duplikáljon egyet.
+    profile_modified_hint: >-
+      A profilvezérelt értékek manuális módosítása egyéni profilt hoz
+      létre/frissít, így a konfiguráció soha nem írja felül csendben.
+    profile_export: Export
+    profile_import: Importálás
+    profile_import_hint: >-
+      Illesszen be egy másik NAI OS-telepítésből exportált profilcsomagot. A
+      beépített azonosítók elutasítva; importálja őket egyéni profilként.
+    profile_imported: Profilok importálva.
+    profile_export_hint: >-
+      Másolja ezt a csomagot egyéni profiljai biztonsági mentéséhez vagy
+      áthelyezéséhez.
+    profile_copy: Másolat
+    profile_reset: Gyári visszaállítás
+    profile_reset_confirm: >-
+      Állítsa vissza a beépített profilokat, és alkalmazza a Balanced? Az egyéni
+      profilok eltávolításra kerülnek.
+    profile_reset_done: A profilok visszaállnak a gyári alapértékekre.
+    profile_name: Profil neve
+    profile_save: Megtakarítás
+    profile_cancel: Mégsem
+    target_label: Előrejelzési cél
+    browser_tab_granularity: Cél részletesség
+    browser_tab_granularity_desc: >-
+      Az alkalmazás összecsukja az összes ablakot; Az ablak előrejelzi a
+      munkaterületeket és a nem böngésző ablakokat; A Tab emellett előrejelzi az
+      aktív böngészőlap stabil webhely-tokenjét. A privát/inkognitóablakok mindig
+      ki vannak zárva.
+    browser_tab_granularity_app: Alkalmazás
+    browser_tab_granularity_window: Ablak / munkaterület
+    browser_tab_granularity_tab: Böngésző lap / webhely
+    shadow_models: NAI Multi-Hop és értékelés
+    shadow_model_enabled: Futtassa az árnyékértékelést
+    shadow_model_enabled_desc: >-
+      Minden átmenetnél kiértékeli a kihívó modellt, függetlenül a termelési
+      modelltől. A mutatók az Inspectorban jelennek meg.
+    shadow_model: Árnykihívó
+    shadow_model_desc: >-
+      A NAI Multi-Hop motort (Multi-Hop-1) párhuzamosan futtatja a termelési
+      előrejelzővel. Soha nem változtatja meg magától a fókuszt.
+    shadow_model_none: Egyik sem
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + alapvonalak
+    multi_hop_enabled: NAI Multi-Hop (Multi-Hop-1) engedélyezése
+    multi_hop_enabled_desc: >-
+      Futtatja a NAI Multi-Hop motort (Multi-Hop-1 modell, Multi-Hop többugrásos
+      szándékgrafikonok, arXiv 2603.21653) árnyékként és/vagy elsődlegesként. A
+      csomagban lévő ellenőrzőpont kiépítés nélkül működik.
+    multi_hop_hops: Multi-Hop ugrás (1-3)
+    multi_hop_hops_desc: >-
+      A következtetéshez használt többugrásos munkamenet grafikonok száma. 3 a
+      teljes Multi-Hop-1 architektúra; 1 a komló abláció alapvonala.
+    multi_hop_eta: Tanult ETA fej (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Multi-Hop-1 külön kiképzett temporális fejét használja a váltás idejére.
+      Enélkül nem jelenik meg az ETA – soha nem állandó helyőrző.
+    multi_hop_device: Multi-Hop végrehajtó eszköz (LUSI)
+    multi_hop_device_desc: >-
+      A CPU pontosan a Multi-Hop-1 grafikont futtatja folyamat közben (a LUSI sáv még
+      nincs irányítva). NPU/GPU kiválasztási útvonalak a megosztott LUSI/OpenVINO
+      sávon keresztül, ha az elérhető; ellenkező esetben a futási környezet
+      jelenti a CPU tartalék okát.
+    multi_hop_device_cpu: CPU (folyamat közbeni rozsda)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Diszkrét GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: A NAI Multi-Hop (Multi-Hop-1) használata elsődleges modellként
+    multi_hop_primary_desc: >-
+      Alapértelmezés szerint ki. Csak akkor engedélyezze, ha az Inspector azt
+      mutatja, hogy a Multi-Hop-1 felülmúlja az előző ablak/Markov alapvonalakat a
+      valós adatokon. A kalibrációs kapuk automatikusan fókuszálnak egymástól
+      függetlenül.
+    multi_hop_tagline: Három ugrással előtted. 🐇
+    model_status: Modell állapota
+    model_checkpoint: Ellenőrző pont
+    model_train: Vonat helyi modell
+    model_promote: Ellenőrzőpont aktiválása
+    model_rollback: Visszagörgetés
+    model_training_started: A háttérben megkezdődött az edzés; a haladás az Inspectorban jelenik meg.
+    model_promoted: Ellenőrzőpont aktiválva.
+    model_rolled_back: Az előző ellenőrzőpont visszaállítva.
+    training_ready: >-
+      A helyi PyTorch tréner és a Multi-Hop-architektúra oktatóeszközök állnak
+      rendelkezésre.
+    training_unavailable: 'A képzés nem elérhető: {{reason}}'
+    offline_metrics: >-
+      Offline lejátszás · teszt acc@1 {{acc1}}% · acc@3 {{acc3}}% · séta-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Kalibrálás és tartózkodás
+    abstain_threshold: Önbizalom alatt tartózkodjon
+    abstain_threshold_desc: >-
+      E nyers valószínűség alatt a futási idő nem mutat előrejelzést (lefedettség
+      csökken, absztinencia nő). A rangsorolás továbbra is a teljes jelöltlistát
+      használja.
+    min_calibration_samples: Minimális mintamennyiség kalibrációs tálcánként
+    min_calibration_samples_desc: >-
+      A kalibrált valószínűség csak akkor kerül kiadásra, ha a valószínűségi
+      tálcája ennyi megfigyelt eredményt tartalmaz. Addig a nyers rangsorolási
+      pontszám kalibrálatlanként jelenik meg.
+    activation_requires_calibration: Az automatikus élességállításhoz kalibrálás szükséges
+    activation_requires_calibration_desc: >-
+      Az automatikus élességállítást a rendszer elutasítja, amíg a valószínűségi
+      tálcát nem kalibrálják, még akkor is, ha a küszöbértéket csökkentik.
+    auto_focus_label: Automatikus fókuszvédelem
+    automatic_focus_enabled: Automatikus fókusz engedélyezése
+    automatic_focus_enabled_desc: >-
+      Alapértelmezés szerint letiltva. WM AutoFocus módot is igényel. Soha nem
+      aktiválódik gépelés/húzás közben, teljes képernyős/modális/zárolt
+      környezetben, lehűlés közben vagy felfüggesztett állapotban.
+    automatic_focus_min_confidence: Minimális kalibrált bizalom
+    automatic_focus_min_confidence_desc: >-
+      Az automatikus élességállításhoz legalább ez a kalibrált magabiztosság
+      szükséges. Tartsa magasan.
+    automatic_focus_cooldown_ms: Lehűlés az aktiválások között (ms)
+    automatic_focus_cooldown_ms_desc: Minimális idő két programozott fókuszművelet között.
+    automatic_focus_max_false_streak: Felfüggesztés N helytelen aktiválás után
+    automatic_focus_max_false_streak_desc: >-
+      Az egymást követő aktiválásokat a felhasználó azonnal visszavonta. Ennek
+      elérése felfüggeszti az automatikus fókuszt.
+    automatic_focus_suspend_ms: Felfüggesztés időtartama (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Mennyi ideig marad kikapcsolva az automatikus fókusz a hamis sorozat elérése
+      után.
+    prediction_horizon_ms: Előrejelzési horizont (ms)
+    prediction_horizon_ms_desc: >-
+      A küszöbön álló súlyozáshoz és az ETA bemutatásához használt időablak. A
+      Markov-on belüli kapcsolási valószínűségek különálló empirikus jelek
+      maradnak.
+    legacy_neural_label: Örökös neurális átsorolás
+  preview:
+    animated: Élénk
+    animation_duration: Animáció időtartama (ms)
+    app_aware_titles: Alkalmazás-tudatos címek
+    aspect_fixed: Rögzített
+    aspect_mode: Képarány mód
+    aspect_ratio: Rögzített arány (számláló)
+    aspect_source: Forrás ablak
+    auto_grid: Automatikus rács
+    cache_enabled: Előnézet gyorsítótár
+    card_height: Kártya magassága (px, 0 = automatikus)
+    card_width: Kártya szélessége (px)
+    columns: Oszlopok
+    compact_titles: Kompakt címek
+    gap: Hézag a kártyák között (px)
+    grouped_click_label: Csoportosított ikonkattintás
+    grouped_click_last_used: Aktiválja az utolsó használatot
+    grouped_click_minimize_restore: Csoport kicsinyítése/visszaállítása
+    grouped_click_preview: Előnézet megnyitása
+    hover_open_delay: Mutató nyitási késleltetése (ms)
+    label: Ablak előnézete
+    max_columns: Max oszlopok
+    max_height: Maximális felugró magasság (px)
+    max_rows: Max sorok száma görgetés előtt
+    max_width: Maximális előugró ablak szélessége (px)
+    min_columns: Min. oszlopok
+    nearest_first: Legközelebbi-első vetítés
+    ordering: Rendelés
+    ordering_alphabetical: Betűrendes
+    ordering_application_defined: Alkalmazás meghatározva
+    ordering_hybrid: Hibrid (először kézi)
+    ordering_manual: Kézikönyv
+    ordering_mru: MRU
+    ordering_stable: Stabil
+    padding: Felugró kitöltés (px)
+    prepared_entries: Memória költségkeret (KiB)
+    prewarm: Előmelegített kilátás
+    radius: Szegély sugara (px)
+    stale_while_refresh: Állott-frissítés közben
+    titles: Címek
+    titles_hidden: Rejtett
+    titles_one_line: Egy sor
+    titles_two_lines: Két sor
+    trigger: Előnézeti trigger
+    trigger_click: Kattintson
+    trigger_hover: Lebeg
+    trigger_hover_and_click: Mutasd az egérmutatót + kattintás
+  show_end_task: A feladat befejezésének megjelenítése a feladatsorban
+  width: Szélesség
+welcome:
+  give_a_review: Adj véleményt
+  message: >-
+    A NAI OS egy ingyenes és nyílt forráskódú asztali környezet a Windows
+    számára. Itt teljes mértékben irányíthatja az asztali számítógép
+    megjelenését és viselkedését, így minden részletet személyre szabhat a
+    munkafolyamatnak és a stílusnak megfelelően.
+  ok: Kezdjük!
+  review: >-
+    Ha szívesen használja a NAI OS-t, fontolja meg, hogy véleményt írjon az
+    áruházban – visszajelzése segíti a projekt növekedését és fejlődését.
+  title: Üdvözöljük a NAI OS-ben!
+widget:
+  default_instance: Alapértelmezett példány
+  default_instance_hint: Mindig aktív, a root widget konfigurációját használja
+  enable: Engedélyezze ezt a widgetet
+  enable_for_monitor: Engedélyezés ezen a monitoron
+  extra_instances: Extra példányok
+  instance: Példa
+  instances: Instances
+wm:
+  animations:
+    duration: Animációs időtartam (MS)
+    ease_function: Animáció enyhítő funkciója
+    enable: Engedélyezze az ablak animációit
+  author: Szerző
+  auto_stack: Automatikus halmozás alkalmazáskategória szerint
+  border:
+    enable: Engedélyezze az ablak szegélyét
+    offset: Határ eltolás
+    width: Határszélesség
+  description: Leírás
+  drag_behavior: Húzási viselkedés
+  drag_behavior_options:
+    sort: Rendezés (ablakok átrendezése húzás közben)
+    swap: Csere (ablak cseréje a húzás végén)
+  floating:
+    height: Lebegő ablakmagasság
+    title: Lebegő Windows-méret
+    width: Lebegő ablakszélesség
+  layout: Elrendezés
+  resize_delta: Átméretezze a DELTA -t (%)
+  space_between_containers: Hely a konténerek között
+  stack_bar_visibility: Stack Bar láthatósága
+  stack_bar_visibility_options:
+    always: Mindig
+    as_needed: Szükség szerint
+  workspace_offset: A munkaterületek eltolása (margók)
+  workspace_padding: Munkaterületek párnázása
+'yes': Igen

@@ -1,0 +1,306 @@
+{
+  "id": "@seelen/sweet-rainbow-folders",
+  "metadata": {
+    "displayName": "Sweet Rainbow Folders",
+    "description": "Sweet Rainbow folder icons for NAI OS, ported from the Sweet folders icon theme. Includes semantic folder glyphs and deterministic color variants for generic folders.",
+    "tags": [
+      "icons",
+      "folders"
+    ],
+    "premium": false
+  },
+  "missing": {
+    "base": "folders/folder.svg"
+  },
+  "entries": [
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder",
+      "icon": {
+        "base": "folders/folder.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-home",
+      "icon": {
+        "base": "folders/user-home.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-desktop",
+      "icon": {
+        "base": "folders/user-desktop.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-downloads",
+      "icon": {
+        "base": "folders/folder-download.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-documents",
+      "icon": {
+        "base": "folders/folder-documents.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-music",
+      "icon": {
+        "base": "folders/folder-music.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-pictures",
+      "icon": {
+        "base": "folders/folder-pictures.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-videos",
+      "icon": {
+        "base": "folders/folder-videos.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-templates",
+      "icon": {
+        "base": "folders/folder-templates.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-publicshare",
+      "icon": {
+        "base": "folders/folder-publicshare.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-github",
+      "icon": {
+        "base": "folders/folder-github.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-development",
+      "icon": {
+        "base": "folders/folder-development.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-cloud",
+      "icon": {
+        "base": "folders/folder-cloud.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-network",
+      "icon": {
+        "base": "folders/folder-network.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-mail",
+      "icon": {
+        "base": "folders/folder-mail.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-locked",
+      "icon": {
+        "base": "folders/folder-locked.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-favorites",
+      "icon": {
+        "base": "folders/folder-favorites.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-gdrive",
+      "icon": {
+        "base": "folders/folder-gdrive.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-activities",
+      "icon": {
+        "base": "folders/folder-activities.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-add",
+      "icon": {
+        "base": "folders/folder-add.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-open",
+      "icon": {
+        "base": "folders/folder-open.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-important",
+      "icon": {
+        "base": "folders/folder-important.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-print",
+      "icon": {
+        "base": "folders/folder-print.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-script",
+      "icon": {
+        "base": "folders/folder-script.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-sound",
+      "icon": {
+        "base": "folders/folder-sound.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-tar",
+      "icon": {
+        "base": "folders/folder-tar.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-temp",
+      "icon": {
+        "base": "folders/folder-temp.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-text",
+      "icon": {
+        "base": "folders/folder-text.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "bin::empty",
+      "icon": {
+        "base": "folders/user-trash.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "bin::full",
+      "icon": {
+        "base": "folders/user-trash-full.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-blue",
+      "icon": {
+        "base": "folders/folder-blue.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-cyan",
+      "icon": {
+        "base": "folders/folder-cyan.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-green",
+      "icon": {
+        "base": "folders/folder-green.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-magenta",
+      "icon": {
+        "base": "folders/folder-magenta.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-orange",
+      "icon": {
+        "base": "folders/folder-orange.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-red",
+      "icon": {
+        "base": "folders/folder-red.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-violet",
+      "icon": {
+        "base": "folders/folder-violet.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-yellow",
+      "icon": {
+        "base": "folders/folder-yellow.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-black",
+      "icon": {
+        "base": "folders/folder-black.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-brown",
+      "icon": {
+        "base": "folders/folder-brown.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-variant-grey",
+      "icon": {
+        "base": "folders/folder-grey.svg"
+      }
+    }
+  ],
+  "remoteEntries": [],
+  "downloaded": false
+}

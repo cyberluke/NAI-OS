@@ -1,0 +1,914 @@
+action:
+  confirm: هل أنت متأكد؟
+  confirm_body: لا يمكن التراجع عن هذا الإجراء.
+apps_configurations:
+  app:
+    bindings: الزامي (لاحظ أن كلا الخيارين مطلوبه)
+    category: الفئة
+    category_placeholder: لا يوجد
+    monitor: الشاشة
+    monitor_placeholder: لا يوجد
+    name: الاسم
+    ok_create: إنشاء
+    ok_edit: تعديل
+    ok_readonly: عرض قرائه فقط
+    options:
+      NoInteractive: لا التفاعلية
+      VdPinned: إظهار في كافة مساحات العمل
+      WmFloat: Twm - ابدأ بالطفو
+      WmForce: Twm - إدارة القوة
+      WmUnmanage: Twm - عدم الإدارة
+    options_label: خيارات إضافية
+    title_create: إنشاء {{الأسم}}
+    title_edit: تعديل {{العنوان}}
+    title_readonly: عرض {{الأسم}}
+    weg_options_label: خيارات دائرة المهام/شريط المهام
+    wm_options_label: خيارات مدير النوافذ
+    workspace: مساحة العمل
+    workspace_placeholder: لا يوجد
+  bundled_msg: >-
+    هذه الأضافات المجمعة غير قابلة للتحرير وهي مصممة لتوفر لك أفضل تجربة من دون
+    تخصيص. يقومون تلقائيًا بإضافة التطبيقات الأكثر شهره لك.
+  bundled_title: تكوين التطبيق المجمعة مع نظام التشغيل NAI
+  confirm_delete: هل أنت متأكد أنك تريد حذف هذه الأضافات/التجميعات؟
+  confirm_delete_title: تأكيد الحذف
+  delete: حذف
+  export: صدر
+  export_full: إعدادات التصدير حسب التطبيق
+  extra_info: >-
+    يستخدم NAI OS معرفًا واحدًا فقط لكل تطبيق (تم العثور على أول تطابق) لذا فإن
+    الترتيب في كيفية التحديد مهم، وسيتم إعطاء الأولوية لآخر إضافة، كما لاحظ أنه
+    يتم فرز الجدول افتراضيًا من الأحدث إلى الأقدم.
+  identifier:
+    add_block: أضف بلوك
+    and: و
+    id: المعرف
+    kind: تحديد بواسطة
+    matching_strategy: استراتيجية المطابقة
+    matching_strategy_option:
+      contains: يتضمن
+      ends_with: ينتهي ب
+      equals: يساوي
+      regex: التعبير العادي
+      starts_with: يبدأ ب
+    negation: نفي المطابقة
+    or: أو
+    remove: حذف الحظر
+    type:
+      class: فصل
+      exe: إملف تنفيذى
+      path: طريق
+      title: عنوان
+  import: استيراد
+  import_full: استيراد الإعدادات حسب التطبيق
+  new: جديد
+  search: البحث
+  swap: تبديل
+cancel: إلغاء
+close: يغلق
+connections:
+  cast:
+    reconnect: أعد الاتصال
+    service: خدمة
+    start: ابدأ توستوفاتش
+    title: فريق توستوفاتش
+  club:
+    connect: يتصل
+    disconnect: قطع الاتصال
+    title: الاجتماعية (club.v271.cz)
+  connected: متصل
+  kelvin:
+    description: >-
+      قم بإقران نظام التشغيل NAI لتوجيه الدردشة والتضمين وإعادة الترتيب ورؤية
+      الذكاء الاصطناعي ونسخ Whisper والكلام Supertonic والبحث الدلالي للمشغل من
+      خلال Kelvin.
+    pair: إقران / إصلاح الاقتران
+    privacy: >-
+      تبقى بيانات الاعتماد في Windows Credential Vault. يتحكم كلفن في التوجيه
+      المحلي/السحابي. إذا لم يكن كلفن متاحًا، فستفشل طلبات الذكاء الاصطناعي بشكل
+      واضح؛ يظل البحث المحلي العادي متاحًا. لا يؤدي إلغاء الارتباط هنا إلى إلغاء
+      الهوية بالكلفن.
+    title: محطة عمل كلفن للذكاء الاصطناعي
+    unavailable: مقترن، ولكن لم يتم التحقق منه
+    unpair: إلغاء الارتباط من NAI
+    verify: التحقق من الاتصال
+  missing: مفتقد
+  not_connected: غير متصل
+  present: حاضر
+  sign_out: تسجيل الخروج
+  youtube:
+    account: حساب
+    api_key: مفتاح واجهة برمجة التطبيقات
+    client_secret: سر العميل
+    credentials: أوراق اعتماد
+    oauth_status: حالة OAuth
+    reconnect: أعد الاتصال
+    scopes: النطاقات
+    title: يوتيوب
+delete: حذف
+devtools:
+  app_folders: مجلدات التطبيق
+  color_palette: لوحة الألوان
+  color_palette_note: >-
+    تتكيف هذه الألوان تلقائيًا مع الوضع الفاتح/الداكن — كل ظل يكون متباينًا
+    بالنسبة للخلفية الحالية، وليس قيمة ثابتة. استخدمها بدلاً من الألوان المضمنة
+    للحصول على دعم تلقائي للموضوع.
+  custom_config_file: تحميل ملف الأعدادات المخصص
+  data_folder: مجلد البيانات
+  enable: تفعيل أدوات المطور
+  enable_description: >-
+    يفتح الأدوات المتقدمة لفحص وتصحيح الأخطاء الداخلية لنظام التشغيل NAI. غير
+    مخصص للاستخدام المنتظم.
+  icons: الرموز المخزنة مؤقتا
+  install_folder: مجلد التثبيت
+  load: تحميل
+  settings_file: ملف الإعدادات
+  shared_components: المكونات القياسية SLU
+  simulate_dialog:
+    label: محاكاة الحوار
+    trigger: مشغل
+  simulate_perm:
+    label: محاكاة طلب إذن القطعة
+    result_allowed: ✓ تم منح الإذن
+    result_denied: ✗ تم رفض الإذن
+    trigger: محاكاة
+    widget_id_placeholder: '@author/اسم القطعة'
+  tools: أدوات
+  unlock_shortcuts: فتح اختصارات القراءة فقط
+  unlock_shortcuts_description: السماح بتحرير الاختصارات التي تكون عادةً للقراءة فقط (مثل تجاوزات النظام).
+  unstable_optimizations: تحسينات غير مستقرة
+  unstable_optimizations_description: >-
+    تمكين علامات Chromium التجريبية التي تقلل من استخدام ذاكرة الوصول العشوائي.
+
+    تحذير: إذا تعطلت إحدى الأدوات، فسوف تتعطل جميع الأدوات التي تشترك في نفس
+    المُحمل معًا.
+  widgets_debug:
+    actions: الإجراءات
+    empty: لم يتم تحميل أية أدوات. انقر فوق تحديث.
+    instance_id: معرف المثيل
+    monitor_id: معرف المراقبة
+    open_devtools: أدوات التطوير
+    refresh: ينعش
+    status: حالة
+    tab: الحاجيات
+    widget_id: معرف القطعة
+discord_banner:
+  message: >-
+    تواصل مع مستخدمي NAI OS الآخرين، واحصل على المساعدة، وشارك السمات، وابق على
+    اطلاع على آخر الأخبار.
+  title: انضم إلى مجتمعنا
+extras:
+  backup_export: تصدير النسخة الاحتياطية لمشغل NAI
+  backup_group: النسخ الاحتياطي السحابي
+  backup_import: استيراد نسخة احتياطية لمشغل NAI
+  backup_last_sync: آخر مزامنة
+  backup_never_synced: لم تتم مزامنتها مطلقًا
+  backup_sync: إعدادات المزامنة مع السحابة
+  backup_sync_description: النسخ الاحتياطي واستعادة إعداداتك تلقائيًا عبر السحابة.
+  clear_icons: مسح ذاكرة التخزين المؤقت لأيقونات النظام
+  clear_icons_tooltip: قد تكون إعادة التشغيل مطلوبة لتدخل جميع الأدوات حيز التنفيذ بالكامل
+  discord_rpc: حضور غني بالخلاف
+  discord_rpc_description: أظهر للجميع أن لديك أسلوبًا!
+  exit: إنهاء/خروج
+  relaunch: إعادة التشغيل
+  streaming_mode: وضع الدفق
+  streaming_mode_description: >-
+    يستبدل المعلومات الحساسة (مثل رسائل البريد الإلكتروني) بعناصر نائبة لحماية
+    الخصوصية أثناء التسجيلات أو لقطات الشاشة.
+  version: الإصدار
+  version_fixed: >-
+    تم إصلاح إصدارات التطبيق وWebView2 Runtime. وهذا يعني أن التطبيق لن يتلقى
+    التحديثات ولن يتم تحديث WebView2 Runtime تلقائيًا بتحديثات Windows.
+general:
+  accent_color: اللون الثانوي
+  autoplay_media: تشغيل الوسائط تلقائيًا
+  date_format: تنسيق التاريخ
+  date_format_how_to: كيفية كتابة تنسيق التاريخ؟
+  hardware_acceleration: تسريع الأجهزة
+  hardware_acceleration_description: >-
+    سيؤدي تعطيل تسريع الأجهزة إلى تقليل استخدام الذاكرة. يعد التعطيل آمنًا إذا
+    كنت لا تستخدم رسومًا متحركة ثقيلة، على الرغم من أن الأدوات الفردية قد تستمر
+    في فرض استخدام وحدة معالجة الرسومات بغض النظر عن هذا الإعداد.
+  high_contrast: التباين العالي
+  icon_pack:
+    available: حزم الأيقونات المتوفرة
+    selected: حزم الأيقونات النشطة
+  language: اللغات
+  launcher_accent: لهجة
+  launcher_centered: تتمحور حول الشاشة
+  launcher_cursor: بالقرب من مؤشر الماوس
+  launcher_density: كثافة قاذفة
+  launcher_placement: وضع قاذفة
+  monday: الاثنين
+  nai_group: قاذفة NAI والوسائط
+  performance_mode:
+    label: التحسينات
+    on_battery: على البطارية
+    on_energy_saver: على توفير الطاقة
+    options:
+      disabled: عاجز
+      extreme: أقصى
+      minimal: الحد الأدنى
+    plugged: توصيل أو شحن
+  polling_interval: الفاصل الزمني لاستقصاء النظام
+  polling_interval_description: >-
+    كم مرة (بالثواني) يقوم NAI OS بفحص موارد النظام مثل وحدة المعالجة المركزية
+    وذاكرة الوصول العشوائي والشبكة ونشاط القرص. الرقم الأصغر يعني تحديثات أكثر
+    تكرارًا، ولكن استخدامًا أعلى قليلاً للموارد.
+  quiet_hours: ساعات هادئة
+  reduce_motion: تقليل الحركة
+  saturday: السبت
+  start_of_week: بداية الأسبوع
+  startup: تفعيل عند تشغيل الكمبيوتر؟
+  sunday: الأحد
+  suspend_on_game_mode: تعليق الأدوات في وضع اللعبة
+  suspend_on_game_mode_description: >-
+    عندما يكون Windows Game Mode نشطًا، يتم تدمير جميع عروض الويب لعناصر واجهة
+    المستخدم لتحرير وحدة المعالجة المركزية والذاكرة للعبة. تتم استعادة الأدوات
+    تلقائيًا عند انتهاء وضع اللعبة.
+  telemetry_opt_in: مشاركة القياس عن بعد للأجهزة المجهولة
+  telemetry_opt_in_description: >-
+    إيقاف بشكل افتراضي. عند التمكين، قد يقوم نظام التشغيل NAI بتجربة إقامة وحدة
+    المعالجة المركزية/ذاكرة الوصول العشوائي/وحدة المعالجة العصبية للتشخيصات
+    المحلية.
+  theme:
+    available: السمات المتاحة
+    selected: المواضيع النشطة
+  youtube_client_id: معرف عميل OAuth على YouTube
+  youtube_client_id_description: خياري. فارغ يحتفظ بالقيمة المخزنة أو يعود إلى عميل NAI OS المدمج.
+  youtube_client_id_placeholder: الصق معرف عميل OAuth الخاص بك
+  youtube_client_secret: سر عميل YouTube OAuth
+  youtube_client_secret_description: >-
+    مطلوب لتسجيل الدخول. فارغ يحافظ على القيمة المخزنة. يتم تخزينه في Windows
+    Credential Manager، وليس في prefs.json أبدًا.
+  youtube_client_secret_placeholder: الصق سر عميل OAuth الخاص بك
+  youtube_key: مفتاح واجهة برمجة تطبيقات بيانات YouTube
+  youtube_key_description: >-
+    خياري. يتم استخدام مفتاح NAI OS المشترك بشكل افتراضي وهو متاح لكل مستخدم.
+    الصق مفتاح YouTube Data API v3 الخاص بك لتجاوزه في وقت التشغيل. لا يتم عرض
+    المفتاح المخزن أبدًا؛ اترك الحقل فارغًا لمسح التجاوز والعودة إلى المفتاح
+    المشترك.
+  youtube_key_placeholder: الصق المفتاح الخاص بك (فارغ = مفتاح NAI OS المشترك)
+  youtube_signed_in: تم تسجيل الدخول إلى YouTube
+  youtube_signin: تسجيل الدخول إلى يوتيوب
+global: عالمي
+header:
+  labels:
+    agent: وقت تشغيل الوكيل
+    config: التكوينات
+    connections: اتصالات
+    developer: للمطورين
+    extras: الإضافات
+    general: عام
+    home: ناي OS قاذفة
+    iconpack: حزم الأيقونات
+    monitors: الشاشات
+    platform: منصة المطور
+    plugin: المكونات الإضافية
+    resources: الموارد
+    session: حساب
+    shortcuts: الاختصارات
+    soundpack: حزم الصوت
+    specific_apps: الإعدادات حسب التطبيق
+    store: متجر تطبيقات الذكاء الاصطناعي
+    theme: الموضوعات
+    virtual_desk: أجهزة الكمبيوتر المكتبية الافتراضية
+    wallpaper: خلفيات
+    widget: الأدوات
+home:
+  new_resources: الموارد الجديدة
+inherit: ورث
+inProgress: قيد التنفيذ...
+insert: أدخل
+install: ثَبَّتَ
+join_us: انضم إلينا!
+loading: جاري التحميل...
+miscellaneous: متنوع
+monitors_configurations:
+  label: شاشة {{index}}
+more: أكثر
+nai:
+  activities: أنشطة
+  apps: تطبيقات ناي
+  capabilities: سجل القدرة
+  capsules: كبسولات السياق
+  control_planes: طائرات التحكم
+  files_dialogs: مربعات حوار الملفات
+  files_dialogs_desc: >-
+    اسمح لتطبيق الملفات المجمعة بالإجابة على منتقي ملفات النظام. يتم تطبيق
+    التبديل على الفور (لكل مستخدم، بدون ارتفاع).
+  files_dialogs_folder: منتقي المجلدات
+  files_dialogs_folder_desc: قم بتكريم طلبات المجلد فقط (FOS_PICKFOLDERS) كمنتقي المجلدات
+  files_dialogs_legacy: الحوارات القديمة
+  files_dialogs_legacy_desc: >-
+    اعتراض منتقيات GetOpenFileName / GetSaveFileName / SHBrowseForFolder القديمة
+    عبر خطاف جدول الاستيراد. الاشتراك: يتم تحميل الخطاف في عمليات ضخ الرسائل (64
+    بت و32 بت).
+  files_dialogs_open: فتح الحوار
+  files_dialogs_open_desc: استبدل منتقي الفتح/التحميل — بما في ذلك المتصفحات
+  files_dialogs_save: حفظ الحوار
+  files_dialogs_save_desc: استبدال حفظ / حفظ باسم المنتقى
+  gateway: البوابة النموذجية
+  installed: تم التثبيت
+  nai_apps: تطبيقات ناي
+  no_results: لا توجد كائنات في الرسم البياني الدلالي حتى الآن
+  not_installed: غير مثبت
+  npilot: اسأل N-Pilot
+  npilot_desc: >-
+    مؤلف شريط المهام في Dock. اسأل وابحث في تطبيقاتك واحصل على إجابات محلية من
+    محطة عمل Kelvin AI.
+  npilot_enabled: عرض في قفص الاتهام
+  npilot_kelvin_paired: تم إقران كلفن — يتوفر {{count}} من نماذج الدردشة
+  npilot_kelvin_unpaired: قم بإقران Kelvin في Connections لتمكين الإجابات
+  npilot_model: نموذج الدردشة
+  npilot_model_auto: آلي
+  npilot_placeholder: نص العنصر النائب
+  npilot_side: موقف قفص الاتهام
+  npilot_side_center: مركز
+  npilot_side_left: اليسار (بعد أيقونة المشغل)
+  npilot_side_right: يمين
+  npilot_vision: زر الرؤية (لصق الصورة)
+  npilot_voice: زر الصوت (توستوفاتش)
+  npilot_width: عرض الحقل (بكسل)
+  open_cast_experimental: توستوفاتش
+  pinned: مثبت
+  queue_history: سجل تثبيت الوكيل
+  queue_history_clear: مسح التاريخ
+  queue_history_desc: >-
+    تستمر مهام قائمة انتظار التثبيت المنتهية عبر عمليات إعادة التشغيل - التطبيق
+    والنطاق والنتيجة والطوابع الزمنية.
+  queue_history_empty: >-
+    لم يتم الانتهاء من مهام التثبيت حتى الآن. قم بتشغيل معالج المُحسّن أو مهمة
+    قائمة انتظار التثبيت وتصل النتيجة هنا.
+  queue_history_error: خطأ
+  queue_history_finished: انتهى
+  queue_history_outcome: حصيلة
+  queue_history_scope: نِطَاق
+  recent: مؤخرًا
+  restart: أعد تشغيل نظام التشغيل NAI
+  running: جري
+  semantic_graph: الرسم البياني الدلالي لسطح المكتب
+  store: متجر تطبيقات الذكاء الاصطناعي
+  system: اختصارات النظام
+  tagline: محطة عمل Windows الأصلية بالذكاء الاصطناعي
+  undo: التراجع عن الإجراء الأخير
+  unknown: مجهول
+  update: تحديث
+'no': لا
+open: فتح
+quit: الخروج
+remove: الحذف
+reset_all_to_default: إعادة تعيين الكل إلى القيم الافتراضية
+reset_configurations: إعادة ضبط التكوينات
+reset_to_default: إعادة التعيين إلى القيمة الافتراضية
+resources:
+  affected_widgets: الحاجيات المتضررة
+  app_outdated: يتطلب هذا المورد إصدارًا أحدث من نظام التشغيل NAI ليعمل بشكل صحيح.
+  coming_soon: قريباً
+  corrupted_wallpaper: فشل استخراج الصورة المصغرة - تنسيق الفيديو تالف أو غير مدعوم
+  delete: حذف المورد
+  discover: اكتشف المزيد من الموارد
+  has_update: تحديث متاح
+  high_impact: تأثير كبير على الأداء
+  import_wallpapers: استيراد الخلفيات المحلية
+  included_plugins: وشملت الإضافات
+  modified: معدل
+  open_folder: فتح مجلد الموارد
+  outdated: تم تصميم هذا المورد لإصدار أقدم من نظام التشغيل NAI وقد لا يعمل بشكل صحيح.
+  see_on_website: انظر على الموقع
+  update_now: تحديث
+  updates_available: التحديثات متاحة
+  updates_available_description: الموارد التالية لديها تحديثات متاحة.
+review_request:
+  not_now: ليس الآن
+  sure: بالتأكيد!
+  title: هل تستمتع بنظام التشغيل NAI؟
+save: حفظ
+save_and_restart: حفظ وإعد التشغيل
+search: يبحث
+see_more: شاهد المزيد
+session:
+  logout: تسجيل الخروج
+  plan: يخطط
+  sign_in: تسجيل الدخول
+  sign_in_hint: سيتم فتح المتصفح الخاص بك حتى تتمكن من تسجيل الدخول بشكل آمن.
+  upgrade_to: الترقية إلى
+settings_search: إعدادات البحث
+shortcuts:
+  disabled_tooltip: تم تعطيل الأداة واختصاراتها
+  duplicate_error: تم اكتشاف اختصارات متعارضة
+  duplicate_error_hint: >-
+    يتم تعيين بعض الاختصارات لإجراءات متعددة. قم بتعطيل إحدى الأدوات المتعارضة
+    أو قم بإعادة تعيين ربط المفتاح المكرر لحلها.
+  enable: تمكين نظام الاختصارات المدمجة
+  enable_tooltip: >-
+    قم بالتعطيل إذا كنت ستقوم بتنفيذ نظام الاختصارات الخاص بك باستخدام NAI OS
+    Client
+  labels:
+    create_new_workspace: إنشاء مساحة عمل جديدة
+    create_new_workspace_row: إنشاء صف مساحة عمل جديد
+    destroy_current_workspace: تدمير مساحة العمل الحالية
+    misc_force_quit: استقال
+    misc_force_restart: فرض إعادة التشغيل
+    move_to_workspace: انتقل إلى مساحة العمل {{0}}
+    pause_toggle: إيقاف مؤقت/استئناف الاختصارات
+    send_to_next_workspace: إرسال نافذة إلى مساحة العمل التالية
+    send_to_previous_workspace: إرسال النافذة إلى مساحة العمل السابقة
+    send_to_workspace: أرسل إلى مساحة العمل {{0}}
+    send_to_workspace_down: إرسال نافذة إلى مساحة العمل أدناه
+    send_to_workspace_up: إرسال نافذة إلى مساحة العمل أعلاه
+    switch_to_next_workspace: التبديل إلى مساحة العمل التالية
+    switch_to_previous_workspace: التبديل إلى مساحة العمل السابقة
+    switch_to_workspace_down: قم بالتبديل إلى مساحة العمل أدناه
+    switch_to_workspace_up: قم بالتبديل إلى مساحة العمل أعلاه
+    switch_workspace: التبديل إلى مساحة العمل {{0}}
+  readonly_tooltip: هذا اختصار للقراءة فقط
+  reset: إعادة ضبط على الافتراضات
+sides:
+  bottom: تحت
+  left: يسار
+  right: يمين
+  top: فوق
+system_tray:
+  drag_reorder: تمكين إعادة ترتيب السحب
+  icon_size: حجم الأيقونة
+  icon_spacing: تباعد الأيقونة
+  label: علبة النظام
+  offline_pinned: الرموز المثبتة دون اتصال
+  offline_pinned.disabled: عرض معطل
+  offline_pinned.hide: يخفي
+  overflow_arrow: سهم الفائض
+  pinned_position: موضع الأيقونات المثبتة
+  pinned_position.after: بعد تجاوز السهم
+  pinned_position.before: قبل تجاوز السهم
+  show_tooltips: إظهار تلميحات الأدوات
+toolbar:
+  auto_hide: الأخفاء التلقائي
+  auto_hide_touch_disabled: الإخفاء التلقائي غير متاح على الأجهزة التي تعمل باللمس
+  delay_to_hide: تأخير الأخفاء
+  delay_to_show: تأخير الظهور
+  dock_side: المنصب
+  enable: فعل شريط الأدوات الفاخر
+  hide_mode:
+    always: دائماً
+    never: أبداً
+    on_overlap: على التداخل
+  item_size: حجم السلعة
+  label: شريط الأدوات
+  margin: حجم الهامش
+  padding: حجم الحشو
+  placeholder: {}
+update:
+  available: تحديث متاح!
+  downloading: تنزيل ...
+  channel: تحديث قناة
+wall:
+  blur: الضبابية
+  cancel: يلغي
+  close: يغلق
+  collection_name: اسم المجموعة
+  collections: المجموعات
+  contrast: التباين
+  corrupted_wallpapers_message: 'الخلفيات التالفة، فكر في حذفها:'
+  coverage_pause_threshold: عتبة الإيقاف المؤقت (تغطية النافذة)
+  create: يخلق
+  create_collection: إنشاء مجموعة
+  default_collection: الخلفية الافتراضية أو المجموعة
+  default_collection_description: >-
+    يتم تطبيقه على كافة الشاشات ومساحات العمل التي لا تحتوي على مجموعة تجاوز
+    محددة.
+  delete_collection: حذف المجموعة
+  edit_collection: تحرير المجموعة
+  extend: تمديد الابتدائية
+  fit:
+    contain: احتواء
+    cover: الغلاف
+    fill: تعبئة
+  flipHorizontal: قلب أفقي
+  flipVertical: قلب عمودي
+  generating_thumbnails: توليد الصور المصغرة للجدران
+  hours: ساعات
+  interval: تغيير الخلفية كل
+  minutes: دقائق
+  monitor_collection: مجموعة المراقبة
+  multimonitor_behaviour: سلوك الشاشات المتعددة
+  muted: كتم صوت الفيديو
+  no_background: بدون خلفية
+  no_collections: لم يتم إنشاء أي مجموعات حتى الآن. انقر فوق الزر + لإنشاء واحدة.
+  objectFit: الخلفية الملائمة
+  objectPosition: موقف الخلفية
+  overlayColor: لون التراكب
+  overlayMixBlendMode: وضع مزج مزيج التراكب
+  per_monitor: لكل شاشة
+  per_monitor_config: التكوين لكل شاشة
+  playback: سرعة التشغيل
+  position:
+    bottom: القاع
+    center: المركز
+    left: يسار
+    right: صحيح
+    top: أعلى
+  processing_video: معالجة الفيديو
+  random: عرض عشوائي للشرائح
+  saturation: التشبع
+  seconds: ثوان
+  select_collection: حدد المجموعة
+  thumbnail_generation_complete: اكتمل إنشاء الصورة المصغرة
+  thumbnail_generation_finished: تم الانتهاء من إنشاء الصور المصغرة بنجاح
+  use_accent_color: استخدام لون لهجة ورق الحائط
+  wallpaper_collection: مجموعة خلفيات
+  wallpaper_settings: إعدادات ورق الحائط
+  wallpapers: خلفيات
+  wallpapers_and_collections: خلفيات ومجموعات
+  withOverlay: مع تراكب
+  workspace_collections: مجموعات مساحة العمل
+weg:
+  auto_hide: الأخفاء التلقائي
+  auto_hide_touch_disabled: الإخفاء التلقائي غير متاح على الأجهزة التي تعمل باللمس
+  automation:
+    enabled: تمكين طائرات التحكم
+    flight_recorder: مسجل الرحلة
+    label: الأتمتة (MCP / REST / CLI)
+    mcp_enabled: خادم MCP
+    rest_enabled: محول الراحة
+    rest_port: منفذ REST (0 = تلقائي)
+  delay_to_hide: تأخير الأخفاء
+  delay_to_show: تأخير الظهور
+  dock_side: المكان
+  filtering: تصفية العناصر
+  gap: الفراغ
+  hide_mode:
+    always: دائماً
+    never: أبداً
+    on_overlap: على التداخل
+  import_error: فشل استيراد عناصر شريط المهام
+  import_from_taskbar:
+    button: الاستيراد من شريط مهام Windows
+    label: استيراد العناصر المثبتة
+  import_no_items: لم يتم العثور على أي عناصر مثبتة في شريط مهام Windows
+  import_success: تم بنجاح استيراد {{count}} عنصر (عناصر) من شريط مهام Windows
+  items:
+    gap: الفراغ بين العناصر
+    label: العناصر
+    middle_click_action:
+      close_app: إغلاق التطبيق
+      label: إجراء النقر الأوسط
+      open_new_instance: افتح مثيلًا جديدًا
+    pinned_visibility:
+      always: دائماً
+      label: رؤية العناصر المثبتة
+      when_primary: عندما تكون الشاشة أساسية
+    show_instance_counter: إظهار عداد النوافذ المفتوحة
+    show_window_title: إظهار عنوان النافذة المفتوحة (أفقيًا فقط)
+    size: حجم العنصر
+    split_windows: تقسيم النوافذ (عنصر واحد لكل نافذة)
+    temporal_visibility:
+      all: الجميع
+      label: رؤية العناصر غير المثبتة
+      on_monitor: على الشاشة
+  label: قفص الاتهام / شريط المهام
+  margin: الهامش
+  mode:
+    full_width: عرض كامل الشاشة
+    min_content: صغيرة كما يمكن أن تكون
+  padding: المساحه
+  predictiveDock:
+    browser_title_change_features: توقع علامات تبويب المتصفح أيضًا
+    browser_title_change_features_desc: >-
+      يستخدم عنوان علامة تبويب المتصفح النشط كهدف للتنبؤ (Chrome / Firefox /
+      Edge). إيقاف التشغيل بشكل افتراضي: تتغير عناوين علامات تبويب المتصفح عند كل
+      مفتاح لعلامات التبويب، لذا فإن تمكين هذا يتنبأ بعلامات التبويب بدلاً من
+      النوافذ، مما يوفر مقاييس أكثر دقة ولكن أكثر ضجيجًا. يتطلب تشغيل التنبؤ على
+      مستوى النافذة.
+    clipboard_change_feature: ميزة تغيير الحافظة
+    clipboard_change_feature_desc: >-
+      إضافة إشارة "تم تغيير الحافظة" كتلميح للتنبؤ. يتم استخدام حقيقة تغيير
+      الحافظة فقط - لا تتم قراءة محتوياتها أو تخزينها أبدًا.
+    debug_overlay: تراكب التصحيح
+    debug_overlay_desc: يرسم تراكبًا يوضح أهم التوقعات ونتائجها حتى تتمكن من فحص ما يفعله المتنبئ.
+    enabled: تمكين الإرساء التنبؤي
+    enabled_desc: >-
+      يقوم بتشغيل مُجمع التركيز ويتنبأ بالنافذة التالية. لا يتم عرض أي عناصر مرئية
+      حتى يتم تسخين المتنبئ والوصول إلى الحد الأدنى من التحولات.
+    keyboard_rate_features: ميزات معدل نشاط لوحة المفاتيح
+    keyboard_rate_features_desc: >-
+      يستخدم مدى سرعة الكتابة كتلميح للتنبؤ. يتم استخدام المعدلات الإجمالية فقط -
+      لا يتم التقاط هوية المفتاح مطلقًا.
+    label: قفص الاتهام التنبؤي
+    neural_lusi: التنبؤ العصبي (محرك LUSI NPU)
+    neural_lusi_desc: >-
+      يتم تشغيل تسجيل التركيز التالي العصبي كعميل لمحرك LUSI المشترك (مسار إعادة
+      ترتيب Qwen3-Reranker، NPU-first). لا يقوم نظام NAI OS أبدًا بتحميل النماذج
+      قيد التشغيل - حيث يمتلك وكيل النماذج وحدة NPU. قم بتمكين "الترويج العصبي"
+      أعلاه لدمج درجة إعادة ترتيب LUSI في التنبؤ الأساسي بمجرد تشغيل البوابة
+      المحلية؛ وإلا فإن خط الأساس لوحدة المعالجة المركزية ماركوف يظل أساسيًا.
+    neural_lusi_status: >-
+      يعمل على مسار إعادة ترتيب محرك LUSI (NPU → GPU → CPU). لا يوجد محدد جهاز
+      منفصل: تمتلك البوابة المشتركة توجيه الجهاز.
+    min_transitions_for_visuals: الحد الأدنى من التحولات قبل المرئيات
+    min_transitions_for_visuals_desc: >-
+      كم عدد تغييرات التركيز التي يجب على المتنبئ ملاحظتها قبل أن يبدأ في عرض
+      التنبؤات المرئية. القيم الأعلى تجعلها أكثر تحفظًا.
+    neural_primary: تعزيز العصبية (استخدم LUSI NPU)
+    neural_primary_desc: >-
+      يدمج نتيجة الهدف التالي للمحرك LUSI (إعادة ترتيب NPU) في التنبؤ الأساسي.
+      عندما لا تكون البوابة المحلية قيد التشغيل، يظل خط الأساس الموثوق به لوحدة
+      المعالجة المركزية ماركوف أساسيًا وليس لهذا أي تأثير.
+    pointer_features: ميزات مسار المؤشر
+    pointer_features_desc: >-
+      يستخدم مسار المؤشر وإشارات المسافة إلى الإرساء لتحسين التنبؤات أثناء تحريك
+      الماوس.
+    shadow_only: وضع الظل (التنبؤ، لا يوجد صور)
+    shadow_only_desc: >-
+      تشغيل التنبؤ في الخلفية لجمع البيانات دون إظهار أي عناصر مرئية. قم بتشغيل
+      هذا للسماح للمتنبئ بالإحماء بهدوء.
+    surface_predicted_window: إظهار النافذة المتوقعة في قفص الاتهام
+    surface_predicted_window_desc: >-
+      إظهار النافذة المتوقعة كشريحة مؤقتة قابلة للنقر بجوار أيقونة المجموعة الخاصة
+      بها (النقر فوقها يركز على تلك النافذة بالضبط). قم بإيقاف التشغيل للحصول على
+      دليل مرئي بحت: لا تزال هالة رمز التطبيق / التوهج الخارجي تظهر التنبؤ، ولكن
+      لا يتم إدخال أي شيء إضافي في قفص الاتهام أو التركيز عليه.
+    strength_band_breath: الحد الأدنى لنطاق التنفس (0-1)
+    strength_band_breath_desc: >-
+      الحد الأدنى من قوة التمييز التي تنتج أول شريط مرئي (متنفس). أقل = يتفاعل
+      الرصيف مع التوقعات الأضعف.
+    strength_band_halo: الحد الأدنى لنطاق الهالة (0-1)
+    strength_band_halo_desc: >-
+      الحد الأدنى من قوة التمييز لنطاق الهالة. يجب أن يبقى فوق الحد الأدنى لشريط
+      التنفس.
+    strength_band_strong: الحد الأدنى للنطاق القوي (0-1)
+    strength_band_strong_desc: >-
+      الحد الأدنى من قوة التمييز للنطاق القوي. يجب أن يبقى فوق الحد الأدنى لنطاق
+      الهالة.
+    strength_band_pulse: الحد الأدنى لنطاق النبض (0-1)
+    strength_band_pulse_desc: >-
+      الحد الأدنى من قوة التمييز لأقوى نطاق (نبض). يجب أن يبقى فوق الحد الأدنى
+      للنطاق القوي.
+    activation_threshold: تسليط الضوء على عتبة التنشيط (0-1)
+    activation_threshold_desc: >-
+      ثقة التنبؤ (0-1، على سبيل المثال 0.38 = 38%) مطلوبة لبدء تمييز النافذة
+      المتوقعة. يرفع/يخفض الشريط عندما يتفاعل الرصيف على الفور. يتم تطبيقه مباشرة
+      على كل عملية إعادة حساب.
+    deactivation_threshold: تسليط الضوء على عتبة التعطيل (0-1)
+    deactivation_threshold_desc: >-
+      ثقة التنبؤ التي يتم أسفلها إسقاط التمييز النشط (الافتراضي 0.18). يبقيه بوضوح
+      تحت عتبة التنشيط للتباطؤ المستقر.
+    window_level: التنبؤ على مستوى النافذة
+    window_level_desc: يتنبأ بالنوافذ الملموسة داخل التطبيقات بدلاً من توقع التطبيق نفسه فقط.
+    profiles: ملفات تعريف التنبؤ
+    active_profile: الملف الشخصي نشط
+    active_profile_desc: >-
+      الملفات الشخصية هي قوالب. يؤدي تحديد واحد إلى تطبيق عتباته ودقة الهدف
+      واختيار النموذج وسياسة التركيز التلقائي على التكوين المباشر.
+    profile_actions: إدارة الملفات الشخصية
+    profile_edit: تحرير الملف الشخصي
+    profile_duplicate: ينسخ
+    profile_delete: يمسح
+    profile_delete_confirm: هل تريد حذف ملف التعريف المخصص هذا؟ لا يمكن حذف ملف التعريف النشط.
+    profile_saved: تم حفظ الملف الشخصي.
+    profile_duplicated: تم تكرار الملف الشخصي.
+    profile_applied: تم تطبيق الملف الشخصي.
+    profile_builtin: ملفات التعريف المضمنة للقراءة فقط. قم بتكرار واحد لإنشاء ملف تعريف مخصص.
+    profile_modified_hint: >-
+      يؤدي تغيير القيم التي يتم التحكم فيها في ملف التعريف يدويًا إلى إنشاء/تحديث
+      ملف تعريف مخصص بحيث لا تتم الكتابة فوق التكوين الخاص بك بصمت أبدًا.
+    profile_export: يصدّر
+    profile_import: يستورد
+    profile_import_hint: >-
+      قم بلصق حزمة ملف التعريف التي تم تصديرها من تثبيت NAI OS آخر. تم رفض
+      المعرفات المضمنة؛ قم باستيرادها كملفات تعريف مخصصة بدلاً من ذلك.
+    profile_imported: تم استيراد الملفات الشخصية.
+    profile_export_hint: >-
+      انسخ هذه الحزمة لعمل نسخة احتياطية من ملفات التعريف المخصصة الخاصة بك أو
+      نقلها.
+    profile_copy: ينسخ
+    profile_reset: إعادة ضبط المصنع
+    profile_reset_confirm: >-
+      استعادة الملفات الشخصية المضمنة وتطبيق متوازن؟ ستتم إزالة الملفات الشخصية
+      المخصصة.
+    profile_reset_done: إعادة تعيين ملفات التعريف إلى إعدادات المصنع الافتراضية.
+    profile_name: اسم الملف الشخصي
+    profile_save: يحفظ
+    profile_cancel: يلغي
+    target_label: هدف التنبؤ
+    browser_tab_granularity: دقة الهدف
+    browser_tab_granularity_desc: >-
+      تطبيق ينهار كافة النوافذ. تتنبأ النافذة بمساحات العمل والنوافذ غير
+      المستعرضة؛ تتنبأ علامة التبويب أيضًا بالرمز المميز للموقع الثابت لعلامة
+      تبويب المتصفح النشطة. يتم دائمًا استبعاد النوافذ الخاصة/التصفح المتخفي.
+    browser_tab_granularity_app: طلب
+    browser_tab_granularity_window: نافذة / مساحة عمل
+    browser_tab_granularity_tab: علامة تبويب المتصفح / الموقع
+    shadow_models: NAI Multi-Hop والتقييم
+    shadow_model_enabled: تشغيل تقييم الظل
+    shadow_model_enabled_desc: >-
+      يقوم بتقييم نموذج منافس في كل عملية انتقال بشكل مستقل عن نموذج الإنتاج. تظهر
+      المقاييس في المفتش.
+    shadow_model: منافس الظل
+    shadow_model_desc: >-
+      يقوم بتشغيل محرك NAI Multi-Hop (Multi-Hop-1) بالتوازي مع متنبئ الإنتاج.
+      لا يغير التركيز من تلقاء نفسه أبدًا.
+    shadow_model_none: لا أحد
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + خطوط الأساس
+    multi_hop_enabled: تمكين NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      يشغل محرك NAI Multi-Hop (النموذج Multi-Hop-1، Multi-Hop الرسوم البيانية
+      متعددة القفزات، arXiv 2603.21653) كظل و/أو أساسي. تعمل نقطة التفتيش المجمعة
+      دون توفير.
+    multi_hop_hops: Multi-Hop القفزات (1-3)
+    multi_hop_hops_desc: >-
+      عدد الرسوم البيانية للجلسة متعددة القفزات المستخدمة في الاستدلال. 3 هي بنية
+      Multi-Hop-1 الكاملة؛ 1 هو خط الأساس لاجتثاث القفزة.
+    multi_hop_eta: رأس ETA المكتسب (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      يستخدم الرأس المؤقت لـ Multi-Hop-1 المُدرب بشكل منفصل لوقت التبديل. بدونه، لا
+      يتم عرض الوقت المتوقع للوصول - وليس عنصرًا نائبًا ثابتًا أبدًا.
+    multi_hop_device: Multi-Hop جهاز التنفيذ (LUSI)
+    multi_hop_device_desc: >-
+      تقوم وحدة المعالجة المركزية بتشغيل الرسم البياني Multi-Hop-1 الدقيق قيد التشغيل
+      (لم يتم توجيه المسار LUSI بعد). مسارات اختيار NPU/GPU عبر مسار LUSI/OpenVINO
+      المشترك عندما يكون متاحًا؛ وإلا فإن وقت التشغيل يُبلغ عن السبب الاحتياطي
+      لوحدة المعالجة المركزية.
+    multi_hop_device_cpu: وحدة المعالجة المركزية (الصدأ أثناء العملية)
+    multi_hop_device_xe: إنتل GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: وحدة معالجة الرسومات المنفصلة (LUSI/OpenVINO)
+    multi_hop_device_npu: إنتل إن بي يو (LUSI/OpenVINO)
+    multi_hop_primary: استخدم NAI Multi-Hop (Multi-Hop-1) كنموذج أساسي
+    multi_hop_primary_desc: >-
+      إيقاف بشكل افتراضي. قم بالتمكين فقط بعد أن يُظهر المفتش Multi-Hop-1 متجاوزًا
+      خطوط الأساس للنافذة السابقة/ماركوف على البيانات الحقيقية. معايرة بوابات
+      التركيز التلقائي بشكل مستقل.
+    multi_hop_tagline: ثلاث قفزات أمامك. 🐇
+    model_status: حالة النموذج
+    model_checkpoint: نقطة تفتيش
+    model_train: تدريب النموذج المحلي
+    model_promote: تفعيل نقطة التفتيش
+    model_rollback: التراجع
+    model_training_started: بدأ التدريب في الخلفية. يظهر التقدم في المفتش.
+    model_promoted: تم تفعيل نقطة التفتيش.
+    model_rolled_back: تمت استعادة نقطة التفتيش السابقة.
+    training_ready: يتوفر مدرب PyTorch المحلي وأدوات التدريب على الهندسة المعمارية Multi-Hop.
+    training_unavailable: 'التدريب غير متاح: {{reason}}'
+    offline_metrics: >-
+      إعادة التشغيل دون اتصال بالإنترنت · الاختبار acc@1 {{acc1}}% · acc@3
+      {{acc3}}% · المشي للأمام {{walk}}% · n={{n}}
+    calibration_label: المعايرة والامتناع عن التصويت
+    abstain_threshold: الامتناع عن الثقة
+    abstain_threshold_desc: >-
+      تحت هذا الاحتمال الأولي، لا يُظهر وقت التشغيل أي تنبؤ (تنخفض التغطية، ويرتفع
+      الامتناع عن التصويت). لا يزال الترتيب يستخدم قائمة المرشحين الكاملة.
+    min_calibration_samples: الحد الأدنى من العينات لكل صندوق معايرة
+    min_calibration_samples_desc: >-
+      لا ينبعث الاحتمال المُعاير إلا عندما يكون لصندوق الاحتمال الخاص به هذا العدد
+      من النتائج الملحوظة. حتى ذلك الحين تظهر نتيجة التصنيف الأولية على أنها غير
+      معايرة.
+    activation_requires_calibration: تتطلب المعايرة للتركيز التلقائي
+    activation_requires_calibration_desc: >-
+      يتم رفض التركيز التلقائي حتى تتم معايرة صندوق الاحتمال، حتى عندما يتم خفض
+      الحد.
+    auto_focus_label: ضمانات التركيز التلقائي
+    automatic_focus_enabled: السماح بالتركيز التلقائي
+    automatic_focus_enabled_desc: >-
+      معطل افتراضيا. يتطلب وضع WM AutoFocus أيضًا. لا يتم إطلاقه مطلقًا أثناء
+      الكتابة/السحب، أو أثناء سياقات ملء الشاشة/الوضعية/القفل، أو أثناء فترة
+      التهدئة، أو أثناء التعليق.
+    automatic_focus_min_confidence: الحد الأدنى من الثقة معايرة
+    automatic_focus_min_confidence_desc: يتطلب التركيز التلقائي هذه الثقة المعايرة على الأقل. يبقيه مرتفعا.
+    automatic_focus_cooldown_ms: فترة التهدئة بين عمليات التنشيط (مللي ثانية)
+    automatic_focus_cooldown_ms_desc: الحد الأدنى من الوقت بين إجراءين للتركيز البرنامجي.
+    automatic_focus_max_false_streak: تعليق بعد N عمليات التنشيط الخاطئة
+    automatic_focus_max_false_streak_desc: >-
+      عمليات التنشيط المتتالية التي قام المستخدم بإلغائها على الفور. يؤدي الوصول
+      إلى هذا إلى تعليق التركيز التلقائي.
+    automatic_focus_suspend_ms: مدة التعليق (مللي ثانية)
+    automatic_focus_suspend_ms_desc: المدة التي يظل فيها التركيز التلقائي متوقفًا بعد الوصول إلى الخط الزائف.
+    prediction_horizon_ms: أفق التنبؤ (ملي ثانية)
+    prediction_horizon_ms_desc: >-
+      النافذة الزمنية المستخدمة للترجيح الوشيك وعرض الوقت المتوقع للوصول. تظل
+      احتمالات التبديل داخل ماركوف إشارات تجريبية منفصلة.
+    legacy_neural_label: إعادة الترتيب العصبي القديم
+  preview:
+    anchor_to_icon: قم بمحاذاة النافذة المنبثقة مع أيقونة الإرساء التي تم تحريكها
+    animated: متحرك
+    animation_duration: مدة الرسوم المتحركة (مللي ثانية)
+    app_aware_titles: العناوين المدركة للتطبيق
+    aspect_fixed: مُثَبَّت
+    aspect_mode: وضع نسبة العرض إلى الارتفاع
+    aspect_ratio: نسبة ثابتة (البسط)
+    aspect_source: نافذة المصدر
+    auto_grid: شبكة السيارات
+    cache_enabled: معاينة ذاكرة التخزين المؤقت
+    card_height: ارتفاع البطاقة (بكسل، 0 = تلقائي)
+    card_width: عرض البطاقة (بكسل)
+    columns: أعمدة
+    compact_titles: عناوين مدمجة
+    gap: الفجوة بين البطاقات (بكسل)
+    grouped_click_label: انقر على أيقونة مجمعة
+    grouped_click_last_used: تفعيل آخر استخدام
+    grouped_click_minimize_restore: تصغير/استعادة المجموعة
+    grouped_click_preview: فتح المعاينة
+    hover_open_delay: تأخير الفتح بالتحويم (مللي ثانية)
+    label: معاينة النافذة
+    max_columns: الأعمدة القصوى
+    max_height: الحد الأقصى لارتفاع النافذة المنبثقة (بكسل)
+    max_rows: الحد الأقصى للصفوف قبل التمرير
+    max_width: الحد الأقصى لعرض النافذة المنبثقة (بكسل)
+    min_columns: أعمدة دقيقة
+    nearest_first: الإسقاط الأقرب الأول
+    ordering: الطلب
+    ordering_alphabetical: أبجديا
+    ordering_alphabetical_desc: >-
+      يتم فرز النوافذ حسب عنوانها. يتم تحديث الترتيب عند تغيير العناوين، وليس
+      عند النقر أو التركيز.
+    ordering_application_defined: تعريف التطبيق
+    ordering_application_defined_desc: >-
+      يتبع Windows الترتيب الذي يقدمه التطبيق نفسه (ترتيب النافذة الأصلي). نادرا
+      ما يختلف عن ترتيب الخلق.
+    ordering_hybrid: هجين (يدويًا أولاً)
+    ordering_hybrid_desc: >-
+      سيتم الاحتفاظ بالأمر المسحوب الخاص بك؛ يتم إلحاق النوافذ التي لم تقم
+      بسحبها مطلقًا بالنوافذ المستخدمة مؤخرًا.
+    ordering_manual: يدوي
+    ordering_manual_desc: >-
+      يمكنك ترتيب النوافذ عن طريق سحبها. يتم الاحتفاظ بالترتيب المحفوظ وتظهر
+      بعده نوافذ جديدة؛ النقرات والتركيز لا يحركهما أبدًا.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      النافذة المستخدمة مؤخرًا تأتي أولاً. يتغير الترتيب مع كل نقرة أو تغيير في
+      التركيز، بحيث تستمر البطاقات في التحرك.
+    ordering_stable: مستقر
+    ordering_stable_desc: >-
+      يحتفظ Windows بترتيب إنشائه. لا تتغير المواضع أبدًا عند النقر على النافذة
+      أو تغيير التركيز - فقط إغلاق/إعادة فتح النوافذ يؤدي إلى تغييرها.
+    padding: المساحة المنبثقة (بكسل)
+    prepared_entries: ميزانية الذاكرة (كيلو بايت)
+    prewarm: عرض ما قبل الدفء
+    radius: نصف قطر الحدود (بكسل)
+    single_row: صف/عمود واحد حسب اتجاه الإرساء
+    stale_while_refresh: لا معنى لها أثناء التحديث
+    titles: العناوين
+    titles_hidden: مختفي
+    titles_one_line: سطر واحد
+    titles_two_lines: سطرين
+    trigger: مشغل المعاينة
+    trigger_click: انقر
+    trigger_hover: تحوم
+    trigger_hover_and_click: تحوم + انقر
+  reveal_on_attention:
+    label: إظهار متى يطلب التطبيق الاهتمام
+    never: أبداً
+    until_activated: حتى يتم فتح التطبيق
+    while_flashing: بينما يومض
+  show_end_task: إظهار مهمة النهاية في شريط المهام
+  width: العرض
+welcome:
+  give_a_review: إعطاء مراجعة
+  message: >-
+    NAI OS هي بيئة سطح مكتب مجانية ومفتوحة المصدر لنظام التشغيل Windows. هنا
+    يمكنك التحكم بشكل كامل في شكل سطح المكتب الخاص بك وسلوكه، مما يسمح لك بتخصيص
+    كل التفاصيل لتتناسب مع سير عملك وأسلوبك.
+  ok: لنبدأ!
+  review: >-
+    إذا كنت تستمتع باستخدام NAI OS، ففكر في ترك تعليق على المتجر - فملاحظاتك
+    تساعد المشروع على النمو والتحسن.
+  title: مرحبًا بك في نظام التشغيل NAI!
+widget:
+  default_instance: المثيل الافتراضي
+  default_instance_hint: نشط دائمًا، ويستخدم تكوين عنصر واجهة المستخدم الجذر
+  enable: تمكين هذه الأداة
+  enable_for_monitor: التمكين على هذه الشاشة
+  extra_instances: مثيلات إضافية
+  instance: مثال
+  instances: المثيلات
+wm:
+  animations:
+    duration: مدة الرسوم المتحركة (MS)
+    ease_function: وظيفة تسهيل الرسوم المتحركة
+    enable: تمكين الرسوم المتحركة للنافذة
+  author: المؤلف
+  auto_stack: المكدس التلقائي حسب فئة التطبيق
+  border:
+    enable: تفعيل حدود النافذة
+    offset: إزاحة الحدود
+    width: عرض الحدود
+  description: الوصف
+  drag_behavior: سلوك السحب
+  drag_behavior_options:
+    sort: فرز (إعادة ترتيب النوافذ أثناء السحب)
+    swap: مبادلة (تبديل النوافذ عند نهاية السحب)
+  floating:
+    height: ارتفاع النوافذ العائمة
+    title: حجم النوافذ العائمة
+    width: عرض النوافذ العائمة
+  keep_stack_bar_when_unfocused: احتفظ بشريط المكدس عندما لا يكون مركزًا
+  layout: التخطيط
+  resize_delta: غير حجم دلتا (%)
+  space_between_containers: المساحه بين الحاويات
+  stack_bar_visibility: رؤية شريط المكدس
+  stack_bar_visibility_options:
+    always: دائماً
+    as_needed: حسب الحاجة
+  workspace_offset: المساحه حول مساحات العمل
+  workspace_padding: المساحه بين مساحات العمل
+'yes': نعم

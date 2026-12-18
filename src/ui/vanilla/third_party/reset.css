@@ -1,0 +1,53 @@
+@layer basic-widget-reset {
+  :root {
+    font-size: 100%; /* determines the size of the rem unit */
+    color-scheme: light dark;
+    interpolate-size: allow-keywords;
+  }
+
+  *,
+  *:after,
+  *:before {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: none;
+    box-sizing: border-box;
+    vertical-align: baseline;
+    user-select: none;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  input[type="email"],
+  input[type="search"],
+  input[type="number"],
+  input[type="tel"],
+  input[type="url"],
+  textarea {
+    user-select: text;
+
+    &::after,
+    &::before {
+      user-select: text;
+    }
+  }
+
+  body {
+    /* NAI OS default font: SAP 72 (bundled + registered by the installer);
+       falls back gracefully when the family is not installed. */
+    font-family: "72", "SAP 72", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  }
+
+  img,
+  image,
+  picture,
+  video,
+  iframe,
+  figure {
+    max-height: 100%;
+    max-width: 100%;
+    width: 100%;
+    display: block;
+  }
+}

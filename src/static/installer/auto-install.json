@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "note": "Classic Win apps + agentic toolchains auto-installed by the NAI OS installer. The installer runs elevated (perMachine), so elevation-requiring pieces (Node.js machine MSI, Chocolatey bootstrap) are provisioned here instead of prompting at runtime. The script skips already-installed items; runtime lanes (python/pipx/uv/cargo/npm) resolve them from their known roots.",
+  "apps": [
+    {
+      "id": "notepadpp",
+      "name": "Notepad++",
+      "wingetId": "Notepad++.Notepad++"
+    },
+    {
+      "id": "totalcmd",
+      "name": "Total Commander",
+      "wingetId": "Ghisler.TotalCommander"
+    },
+    {
+      "id": "terminal",
+      "name": "PowerShell 7",
+      "wingetId": "Microsoft.PowerShell"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC 4 (nightly)",
+      "wingetId": "VideoLAN.VLC.Nightly"
+    }
+  ],
+  "toolchains": [
+    {
+      "id": "node",
+      "name": "Node.js LTS",
+      "wingetId": "OpenJS.NodeJS.LTS",
+      "note": "Machine-scope MSI — needs the elevated installer token; provides the npm lane."
+    },
+    {
+      "id": "python",
+      "name": "Python 3.12",
+      "wingetId": "Python.Python.3.12",
+      "note": "User-scope python.org build; base for pipx MCP servers."
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "wingetId": "astral-sh.uv",
+      "note": "Installs both uv.exe and uvx.exe into ~/.local/bin (uvx fusion360-mcp install)."
+    }
+  ],
+  "chocolatey": {
+    "note": "Chocolatey bootstrap requires administrator rights and is provisioned elevated during every fresh install (nothing is opt-in). Runtime choco installs still run through a UAC wrapper (choco itself demands elevation per install)."
+  }
+}

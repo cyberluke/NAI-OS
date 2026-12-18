@@ -1,0 +1,716 @@
+action:
+  confirm: אתה בטוח?
+  confirm_body: לא ניתן לבטל פעולה זו.
+apps_configurations:
+  app:
+    bindings: כריכה (שימו לב לשתי האפשרויות נדרשות)
+    category: קטגוריה
+    category_placeholder: אף אחד
+    monitor: צג
+    monitor_placeholder: אף אחד
+    name: שם
+    ok_create: לִיצוֹר
+    ok_edit: עדכון
+    ok_readonly: ערוך כחדש
+    options:
+      NoInteractive: אין אינטראקטיבי
+      VdPinned: הצג בכל סביבות העבודה
+      WmFloat: Twm - התחל לצוף
+      WmForce: Twm - ניהול כוח
+      WmUnmanage: Twm - בטל ניהול
+    options_label: אפשרויות נוספות
+    title_create: יצירת {{name}}
+    title_edit: עריכה {{name}}
+    title_readonly: צפייה {{name}}
+    weg_options_label: אפשרויות עגינה/שורת משימות
+    wm_options_label: אפשרויות מנהל חלונות
+    workspace: סביבת עבודה
+    workspace_placeholder: אף אחד
+  bundled_msg: >-
+    תצורות מצורפות אלה אינן ניתנות לעריכה ונועדו לספק לך את החוויה הטובה ביותר
+    ללא התאמה אישית. הם מגדירים באופן אוטומטי את היישומים הנפוצים ביותר עבורך.
+  bundled_title: תצורת אפליקציה מצורפת עם NAI OS
+  confirm_delete: האם אתה בטוח שברצונך למחוק תצורה/ים אלה?
+  confirm_delete_title: אשר מחק
+  delete: לִמְחוֹק
+  export: יְצוּא
+  export_full: הגדרות ייצוא לפי יישום
+  extra_info: >-
+    מערכת ההפעלה של NAI משתמשת רק במזהה אחד לכל אפליקציה (נמצאה התאמה ראשונה),
+    כך שסדר האופן שבו הם מוגדרים הוא חשוב, העדיפות האחרונה שנוספה תטופל, שכן
+    שימו לב, הטבלה ממוינת כברירת מחדל מהאחרון לישנה.
+  identifier:
+    add_block: הוסף בלוק
+    and: וכן
+    id: מזהה
+    kind: לזהות על ידי
+    matching_strategy: אסטרטגיה תואמת
+    matching_strategy_option:
+      contains: מכיל
+      ends_with: מסתיים ב
+      equals: שווה
+      regex: ביטוי רגולרי
+      starts_with: מתחיל עם
+    negation: שולל התאמה
+    or: או
+    remove: מחק בלוק
+    type:
+      class: מחלקה
+      exe: Exe
+      path: נָתִיב
+      title: כּוֹתֶרֶת
+  import: יְבוּא
+  import_full: ייבא הגדרות לפי יישום
+  new: חָדָשׁ
+  search: לחפש
+  swap: לְהַחלִיף
+cancel: לְבַטֵל
+close: לִסְגוֹר
+delete: לִמְחוֹק
+devtools:
+  app_folders: תיקיות אפליקציות
+  color_palette: פלטת צבעים
+  color_palette_note: >-
+    צבעים אלה מסתגלים אוטומטית למצב בהיר/כהה - כל גוון הוא ניגודיות ביחס לרקע
+    הנוכחי, לא ערך קבוע. השתמש בהם במקום בצבעים מקודדים כדי לקבל תמיכה אוטומטית
+    בנושא עיצוב.
+  custom_config_file: טען קובץ תצורה מותאם אישית
+  data_folder: תיקיית נתונים
+  enable: אפשר כלי מפתחים
+  enable_description: >-
+    פותח כלים מתקדמים לבדיקה וניפוי באגים פנימיים של מערכת ההפעלה NAI. לא מיועד
+    לשימוש קבוע.
+  icons: סמלים מאוחסנים במטמון
+  install_folder: תיקיית התקנה
+  load: טען
+  settings_file: קובץ הגדרות
+  shared_components: רכיבים סטנדרטיים של SLU
+  simulate_dialog:
+    label: הדמיית דיאלוג
+    trigger: לְהַפְעִיל
+  simulate_perm:
+    label: הדמיית בקשת הרשאת יישומון
+    result_allowed: ✓ הרשאה ניתנה
+    result_denied: ✗ הרשאה נדחתה
+    trigger: לְחַקוֹת
+    widget_id_placeholder: '@author/widget-name'
+  tools: כְּלֵי עֲבוֹדָה
+  unlock_shortcuts: בטל את הנעילה של קיצורי דרך לקריאה בלבד
+  unlock_shortcuts_description: אפשר לערוך קיצורי דרך שהם בדרך כלל לקריאה בלבד (למשל, עקיפות מערכת).
+  unstable_optimizations: אופטימיזציות לא יציבות
+  unstable_optimizations_description: |-
+    הפעל דגלי Chromium ניסיוניים המפחיתים את השימוש ב-RAM.
+    אזהרה: אם יישומון קורס, כל הווידג'טים החולקים את אותו מטעין יקרסו יחד.
+  widgets_debug:
+    actions: פעולות
+    empty: לא נטענו ווידג'טים. לחץ על רענן.
+    instance_id: מזהה מופע
+    monitor_id: מזהה צג
+    open_devtools: DevTools
+    refresh: לְרַעֲנֵן
+    status: סטָטוּס
+    tab: ווידג'טים
+    widget_id: מזהה יישומון
+discord_banner:
+  message: >-
+    התחבר עם משתמשי מערכת הפעלה NAI אחרים, קבל עזרה, שתף ערכות נושא והישאר
+    מעודכן בחדשות האחרונות.
+  title: הצטרף לקהילה שלנו
+extras:
+  backup_group: גיבוי בענן
+  backup_last_sync: סנכרון אחרון
+  backup_never_synced: מעולם לא סונכרן
+  backup_sync: סנכרון הגדרות לענן
+  backup_sync_description: גבה ושחזר את ההגדרות שלך באופן אוטומטי דרך הענן.
+  clear_icons: מטמון סמלי מערכת נקה
+  clear_icons_tooltip: ניתן להידרש להפעלה מחדש כדי להיכנס לתוקף באופן מלא על כל הווידג'טים
+  discord_rpc: נוכחות עשירה בדיסקורד
+  discord_rpc_description: תראה לכולם שיש לך סטייל!
+  exit: צא
+  relaunch: השקה מחדש
+  streaming_mode: מצב סטרימינג
+  streaming_mode_description: >-
+    מחליף מידע רגיש (למשל מיילים) במצייני מיקום כדי להגן על הפרטיות במהלך הקלטות
+    או צילומי מסך.
+  version: גרסה
+  version_fixed: >-
+    גרסאות היישום ו-WebView2 Runtime קבועות. המשמעות היא שהאפליקציה לא תקבל
+    עדכונים ו- WebView2 Runtime לא יעודכן אוטומטית עם עדכוני Windows.
+general:
+  accent_color: צבע הדגשה
+  date_format: פורמט תאריך
+  date_format_how_to: איך כותבים פורמט תאריך?
+  hardware_acceleration: האצת חומרה
+  hardware_acceleration_description: >-
+    השבתת האצת החומרה תפחית את השימוש בזיכרון. זה בטוח להשבית אם אינך משתמש
+    בהנפשות כבדות, אם כי ווידג'טים בודדים עדיין עשויים לאלץ שימוש ב-GPU ללא קשר
+    להגדרה זו.
+  icon_pack:
+    available: חבילות אייקונים זמינות
+    selected: ערכות אייקונים פעילות
+  language: שפה
+  monday: יוֹם שֵׁנִי
+  performance_mode:
+    label: אופטימיזציות
+    on_battery: על סוללה
+    on_energy_saver: על חוסך אנרגיה
+    options:
+      disabled: נָכֶה
+      extreme: קיצוני
+      minimal: מִינִימָלִי
+    plugged: מחובר או טעינה
+  polling_interval: מרווח סקרים של המערכת
+  polling_interval_description: >-
+    באיזו תדירות (בשניות) מערכת ההפעלה NAI בודקת משאבי מערכת כמו מעבד, זיכרון
+    RAM, רשת ודיסק פעילות. מספר קטן יותר פירושו עדכונים תכופים יותר, אך שימוש
+    מעט יותר במשאבים.
+  saturday: שַׁבָּת
+  start_of_week: תחילת השבוע
+  startup: לרוץ בהפעלה?
+  sunday: יוֹם רִאשׁוֹן
+  suspend_on_game_mode: השעיית ווידג'טים במצב משחק
+  suspend_on_game_mode_description: >-
+    כאשר מצב המשחק של Windows פעיל, כל תצוגות האינטרנט של הווידג'ט מושמדות כדי
+    לפנות מעבד וזיכרון למשחק. ווידג'טים משוחזרים אוטומטית כאשר מצב משחק מסתיים.
+  theme:
+    available: ערכות נושא זמינות
+    selected: ערכות נושא פעילות
+global: גלוֹבָּלִי
+header:
+  labels:
+    config: תצורות
+    developer: למפתחים
+    extras: תוספות
+    general: כללי
+    home: בַּיִת
+    iconpack: חבילות אייקון
+    monitors: צגים
+    plugin: תוספים
+    resources: אֶמְצָעִי
+    session: חֶשְׁבּוֹן
+    shortcuts: קיצורי דרך
+    soundpack: חבילות סאונד
+    specific_apps: הגדרות לפי יישום
+    theme: נושאים
+    virtual_desk: שולחנות עבודה וירטואליים
+    wallpaper: טפטים
+    widget: ווידג'טים
+home:
+  new_resources: משאבים חדשים
+inherit: ירושה
+inProgress: בתהליך...
+insert: הכנס
+join_us: הצטרפו אלינו!
+loading: טוען...
+miscellaneous: שונות
+monitors_configurations:
+  label: צג {{index}}
+more: יוֹתֵר
+'no': לֹא
+open: לִפְתוֹחַ
+quit: לְהַפְסִיק
+remove: לְהַסִיר
+reset_all_to_default: אפס את כל ערכי ברירת המחדל
+reset_configurations: אפס תצורות
+reset_to_default: אפס לערך ברירת המחדל
+resources:
+  affected_widgets: ווידג'טים מושפעים
+  app_outdated: משאב זה דורש גרסה חדשה יותר של מערכת ההפעלה NAI כדי לפעול כהלכה.
+  coming_soon: בקרוב
+  corrupted_wallpaper: חילוץ התמונה הממוזערת נכשל - פורמט וידאו פגום או לא נתמך
+  delete: מחק משאב
+  discover: לגלות משאבים נוספים
+  has_update: ניתן לקבל עדכון
+  high_impact: השפעה רבה על הביצועים
+  import_wallpapers: ייבא טפטים מקומיים
+  included_plugins: תוספים כלולים
+  modified: שונה
+  open_folder: פתיחת תיקיית משאבים
+  outdated: משאב זה תוכנן עבור גרסה ישנה יותר של מערכת ההפעלה NAI וייתכן שלא יפעל כראוי.
+  see_on_website: ראה באתר
+  update_now: לְעַדְכֵּן
+  updates_available: עדכונים זמינים
+  updates_available_description: למשאבים הבאים יש עדכונים זמינים.
+review_request:
+  not_now: לא עכשיו
+  sure: בַּטוּחַ!
+  title: נהנה ממערכת ההפעלה של NAI?
+save: להציל
+save_and_restart: שמור והפעלה מחדש
+search: לְחַפֵּשׂ
+see_more: ראה עוד
+session:
+  logout: צא
+  plan: לְתַכְנֵן
+  sign_in: היכנס
+  sign_in_hint: הדפדפן שלך ייפתח כדי שתוכל להיכנס בצורה מאובטחת.
+  upgrade_to: שדרג ל
+shortcuts:
+  disabled_tooltip: הווידג'ט וקיצורי הדרך שלו מושבתים
+  duplicate_error: זוהו קיצורי דרך מתנגשים
+  duplicate_error_hint: >-
+    מקשי קיצור מסוימים מוקצים למספר פעולות. השבת את אחד מהווידג'טים המתנגשים או
+    הקצה מחדש את כריכת המפתח הכפול לפתרון.
+  enable: אפשר מערכת קיצורי דרך מובנים
+  enable_tooltip: השבת אם תטמיע מערכת קיצורי דרך משלך באמצעות לקוח OS של NAI
+  labels:
+    create_new_workspace: צור סביבת עבודה חדשה
+    create_new_workspace_row: צור שורת סביבת עבודה חדשה
+    destroy_current_workspace: להרוס את סביבת העבודה הנוכחית
+    misc_force_quit: כוח התפטר
+    misc_force_restart: הכוח להפעיל מחדש
+    move_to_workspace: עברו לסביבת עבודה {{0}}
+    pause_toggle: השהה/המשך קיצורי דרך
+    send_to_next_workspace: שלח חלון לסביבת העבודה הבאה
+    send_to_previous_workspace: שלח חלון לסביבת העבודה הקודמת
+    send_to_workspace: שלח לסביבת עבודה {{0}}
+    send_to_workspace_down: שלח חלון לסביבת העבודה למטה
+    send_to_workspace_up: שלח חלון לסביבת העבודה למעלה
+    switch_to_next_workspace: עבור לסביבת העבודה הבאה
+    switch_to_previous_workspace: עבור לסביבת העבודה הקודמת
+    switch_to_workspace_down: עבור אל סביבת העבודה למטה
+    switch_to_workspace_up: עבור אל סביבת העבודה למעלה
+    switch_workspace: עברו לסביבת עבודה {{0}}
+  readonly_tooltip: זהו קיצור דרך לקריאה בלבד
+  reset: אפס לברירות מחדל
+sides:
+  bottom: למטה
+  left: שמאל
+  right: ימין
+  top: למעלה
+system_tray:
+  drag_reorder: אפשר סידור מחדש של גרירה
+  icon_size: גודל סמל
+  icon_spacing: מרווח סמלים
+  label: מגש מערכת
+  offline_pinned: סמלים מוצמדים במצב לא מקוון
+  offline_pinned.disabled: הצג מושבתים
+  offline_pinned.hide: לְהַסתִיר
+  overflow_arrow: חץ הצפה
+  pinned_position: מיקום סמלים מוצמדים
+  pinned_position.after: לאחר הצפת חץ
+  pinned_position.before: לפני הצפת חץ
+  show_tooltips: הצג עצות כלים
+toolbar:
+  auto_hide: הסתר אוטומטי
+  auto_hide_touch_disabled: הסתרה אוטומטית אינה זמינה במכשירי מסך מגע
+  delay_to_hide: השהה הסתרה
+  delay_to_show: השהה הצגה
+  dock_side: מצב
+  enable: אפשר
+  hide_mode:
+    always: תמיד
+    never: לעולם לא
+    on_overlap: על חפיפה
+  item_size: גודל פריט
+  label: סרגל כלים
+  margin: גודל השוליים
+  padding: גודל ריפוד
+  placeholder: {}
+update:
+  available: עדכון זמין!
+  downloading: מוריד ...
+  channel: ערוץ עדכונים
+wall:
+  blur: לְטַשׁטֵשׁ
+  cancel: לְבַטֵל
+  close: לִסְגוֹר
+  collection_name: שם האוסף
+  collections: אוספים
+  contrast: לְהַשְׁווֹת
+  corrupted_wallpapers_message: 'רקעים פגומים, שקול למחוק את אלה:'
+  coverage_pause_threshold: סף השהייה (כיסוי חלון)
+  create: לִיצוֹר
+  create_collection: צור אוסף
+  default_collection: טפט או אוסף ברירת מחדל
+  default_collection_description: מיושם על כל המסכים ומרחבי העבודה שאין להם ערכת עקיפה ספציפית.
+  delete_collection: מחק אוסף
+  edit_collection: ערוך אוסף
+  extend: הארך את היסוד
+  fit:
+    contain: לְהַכִיל
+    cover: לְכַסוֹת
+    fill: לְמַלֵא
+  flipHorizontal: הפוך אופקי
+  flipVertical: הפוך אנכי
+  generating_thumbnails: יצירת תמונות ממוזערות של טפטים
+  hours: שעות
+  interval: החלף טפטים כל
+  minutes: דקות
+  monitor_collection: אוסף מוניטור
+  multimonitor_behaviour: התנהגות מולטימוניטור
+  muted: השתקת אודיו של וידאו
+  no_background: מצגת שקופיות ריקה, באמצעות הרקע של הנושא במקום זאת.
+  no_collections: עדיין לא נוצרו אוספים. לחץ על הלחצן + כדי ליצור אחד.
+  objectFit: כושר רקע
+  objectPosition: מיקום רקע
+  overlayColor: צבע שכבה
+  overlayMixBlendMode: מצב תערובת תערובת שכבה
+  per_monitor: לכל מוניטור
+  per_monitor_config: תצורת פר-מוניטור
+  playback: מהירות ההפעלה
+  position:
+    bottom: תַחתִית
+    center: מֶרְכָּז
+    left: שְׁמֹאל
+    right: יָמִינָה
+    top: רֹאשׁ
+  processing_video: מעבד וידאו
+  random: מצגת שקופיות אקראית
+  saturation: רִוּוּי
+  seconds: שניות
+  select_collection: בחר אוסף
+  thumbnail_generation_complete: יצירת תמונות ממוזערות הושלמה
+  thumbnail_generation_finished: יצירת התמונות הממוזערות הסתיים בהצלחה
+  use_accent_color: השתמש בצבע מבטא טפט
+  wallpaper_collection: אוסף טפטים
+  wallpaper_settings: הגדרות טפט
+  wallpapers: טפטים
+  wallpapers_and_collections: טפטים ואוספים
+  withOverlay: עם שכבת -על
+  workspace_collections: אוספי סביבת עבודה
+weg:
+  auto_hide: הסתר אוטומטי
+  auto_hide_touch_disabled: הסתרה אוטומטית אינה זמינה במכשירי מסך מגע
+  automation:
+    enabled: אפשר מטוסי בקרה
+    flight_recorder: מקליט טיסה
+    label: אוטומציה (MCP / REST / CLI)
+    mcp_enabled: שרת MCP
+    rest_enabled: מתאם REST
+    rest_port: יציאת REST (0 = אוטומטי)
+  delay_to_hide: עיכוב להסתיר
+  delay_to_show: עיכוב להצגה
+  dock_side: מַצָב
+  filtering: סינון פריטים
+  gap: פער
+  hide_mode:
+    always: תָמִיד
+    never: לעולם לא
+    on_overlap: על חפיפה
+  import_error: ייבוא ​​פריטי שורת המשימות נכשל
+  import_from_taskbar:
+    button: ייבא משורת המשימות של Windows
+    label: ייבוא ​​פריטים מוצמדים
+  import_no_items: לא נמצאו פריטים מוצמדים בשורת המשימות של Windows
+  import_success: '{{count}} פריטים יובאו בהצלחה משורת המשימות של Windows'
+  items:
+    gap: רווח בין פריטים
+    label: פריטים
+    middle_click_action:
+      close_app: סגור את האפליקציה
+      label: פעולת קליק אמצעי
+      open_new_instance: פתח מופע חדש
+    pinned_visibility:
+      always: תמיד
+      label: נראות פריטים מוצמדים
+      when_primary: כאשר המוניטור הוא ראשי
+    show_instance_counter: הצג דלפק Windows פתוח
+    show_window_title: הצג כותרת חלון פתוחה (אופקית בלבד)
+    size: גודל פריט
+    split_windows: חלונות מפוצלים (פריט אחד לכל חלון)
+    temporal_visibility:
+      all: כל
+      label: נראות פריטים לא מוצמדים
+      on_monitor: על מוניטור
+  label: שורת המזח/המשימות
+  margin: שולים
+  mode:
+    full_width: רוחב מסך מלא
+    min_content: קטן ככל שניתן
+  padding: ריפוד
+  predictiveDock:
+    browser_title_change_features: חזה גם כרטיסיות של דפדפן
+    browser_title_change_features_desc: >-
+      משתמש בכותרת כרטיסיית הדפדפן הפעילה כיעד חיזוי (Chrome / Firefox / Edge).
+      OFF by default: browser tab titles change on every tab switch, so enabling
+      this predicts tabs rather than windows, which gives finer but noisier
+      metrics. מחייב חיזוי ברמת החלון כדי להיות מופעל.
+    clipboard_change_feature: תכונת שינוי לוח
+    clipboard_change_feature_desc: >-
+      מוסיף אות "לוח שונה" כרמז לחיזוי. נעשה שימוש רק בעובדה שהוחלף הלוח - התוכן
+      שלו לעולם אינו נקרא או מאוחסן.
+    debug_overlay: ניפוי באגים שכבת-על
+    debug_overlay_desc: >-
+      מצייר שכבת-על המציגה את התחזיות המובילות ואת הציונים שלהן כדי שתוכל לבדוק מה
+      עושה המנבא.
+    enabled: אפשר רציף חזוי
+    enabled_desc: >-
+      מפעיל את אספן הפוקוס ומנבא את החלון הבא שלך. לא מוצגות חזותיים עד שהמנבא
+      התחמם והגעה למינימום המעברים.
+    keyboard_rate_features: תכונות קצב פעילות מקלדת
+    keyboard_rate_features_desc: >-
+      משתמש במהירות ההקלדה כרמז לחיזוי. נעשה שימוש רק בשיעורים מצטברים - זהות
+      המפתח לעולם אינה נתפסת.
+    label: רציף חזוי
+    neural_lusi: חיזוי עצבי (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      ניקוד במיקוד הבא עצבי פועל כ-CLIENT של מנוע LUSI המשותף (מסלול מחדש של
+      Qwen3-Reranker, NPU-first). מערכת ההפעלה NAI לעולם אינה טוענת מודלים בתהליך
+      - סוכן המודלים הוא הבעלים של ה-NPU. הפעל את "קידום עצבי" למעלה כדי למזג את
+      ציון הדירוג מחדש של LUSI בתחזית הראשית ברגע שהשער המקומי פועל; אחרת, קו
+      הבסיס של המעבד מרקוב נשאר ראשוני.
+    neural_lusi_status: >-
+      פועל על מסלול הדירוג מחדש של מנוע LUSI (NPU → GPU → CPU). אין בורר מכשירים
+      נפרד: השער המשותף הוא הבעלים של ניתוב מכשירים.
+    min_transitions_for_visuals: מינימום מעברים לפני חזותיים
+    min_transitions_for_visuals_desc: >-
+      כמה שינויי מיקוד צריך המנבא לצפות לפני שהוא מתחיל להציג תחזיות גלויות. ערכים
+      גבוהים יותר הופכים את זה לשמרני יותר.
+    neural_primary: קידום עצבי (השתמש ב-LUSI NPU)
+    neural_primary_desc: >-
+      משלב את ציון היעד הבא של מנוע LUSI (דירוג מחדש של NPU) בתחזית הראשית. כאשר
+      השער המקומי אינו פועל, קו הבסיס האמין של ה-CPU Markov נשאר ראשוני ואין לכך
+      השפעה.
+    pointer_features: תכונות מסלול מצביע
+    pointer_features_desc: >-
+      משתמש במסלול מצביע ובאותות מרחק למעגן כדי לחדד את התחזיות בזמן שאתה מזיז את
+      העכבר.
+    shadow_only: מצב צל (חיזוי, ללא חזותיים)
+    shadow_only_desc: >-
+      מפעיל חיזוי ברקע לאיסוף נתונים מבלי להציג חזותיים כלשהם. הפעל את זה כדי
+      לאפשר למנבא להתחמם בשקט.
+    surface_predicted_window: הצג חלון חזוי ברציף
+    surface_predicted_window_desc: >-
+      מציג את ה-WINDOW החזוי כשבב זמני הניתן ללחיצה ליד סמל הקבוצה שלו (לחיצה עליו
+      ממקדת את החלון המדויק הזה). כבה לקבלת רמז ויזואלי גרידא: הילה של סמל
+      האפליקציה / הזוהר החיצוני עדיין מציגה את התחזית, אבל שום דבר נוסף לא מוזרק
+      לרציף או ממוקד.
+    strength_band_breath: פס נשימה מינימום (0-1)
+    strength_band_breath_desc: >-
+      חוזק הדגשה מינימלי המייצר את הלהקה הוויזואלית (הנושמת) הראשונה. תחתון = המזח
+      מגיב לתחזיות חלשות יותר.
+    strength_band_halo: רצועת הילה מינימום (0-1)
+    strength_band_halo_desc: חוזק הדגשה מינימלי עבור להקת הילה. חייב להישאר מעל פס הנשימה המינימלי.
+    strength_band_strong: מינימום פס חזק (0-1)
+    strength_band_strong_desc: חוזק הדגשה מינימלי ללהקה החזקה. חייב להישאר מעל רצועת ההילה המינימלית.
+    strength_band_pulse: רצועת דופק מינימום (0-1)
+    strength_band_pulse_desc: >-
+      חוזק הדגשה מינימלי עבור הרצועה החזקה ביותר (דופק). חייב להישאר מעל למינימום
+      הלהקה החזקה.
+    activation_threshold: הדגש את סף ההפעלה (0-1)
+    activation_threshold_desc: >-
+      ביטחון חיזוי (0-1, למשל 0.38 = 38%) נדרש כדי להתחיל להדגיש חלון חזוי.
+      מעלה/מורידה את הרף כאשר המזגן מגיב מיד. מיושם בשידור חי בכל חישוב מחדש.
+    deactivation_threshold: הדגש את סף השבתה (0-1)
+    deactivation_threshold_desc: >-
+      ביטחון חיזוי שמתחתיו נשמט סימון פעיל (ברירת מחדל 0.18). שמור אותו בבירור
+      מתחת לסף ההפעלה להיסטרזיס יציב.
+    window_level: חיזוי ברמת החלון
+    window_level_desc: מנבא חלונות בטון בתוך אפליקציות במקום לחזות רק את האפליקציה עצמה.
+    profiles: פרופילי חיזוי
+    active_profile: פרופיל פעיל
+    active_profile_desc: >-
+      פרופילים הם תבניות. בחירה באחד מיישמת את הספים, פירוט היעד, בחירת הדגם
+      ומדיניות המיקוד האוטומטי שלו על התצורה החיה.
+    profile_actions: נהל פרופילים
+    profile_edit: ערוך פרופיל
+    profile_duplicate: לְשַׁכְפֵּל
+    profile_delete: לִמְחוֹק
+    profile_delete_confirm: למחוק את הפרופיל המותאם אישית הזה? לא ניתן למחוק את הפרופיל הפעיל.
+    profile_saved: הפרופיל נשמר.
+    profile_duplicated: הפרופיל שוכפל.
+    profile_applied: הפרופיל הוחל.
+    profile_builtin: פרופילים מובנים הם לקריאה בלבד. שכפל אחד כדי ליצור פרופיל מותאם אישית.
+    profile_modified_hint: >-
+      שינוי ערכים הנשלטים על ידי פרופיל יוצר/מעדכן באופן ידני פרופיל מותאם אישית
+      כך שהתצורה שלך לעולם לא תידרוס בשקט.
+    profile_export: יְצוּא
+    profile_import: יְבוּא
+    profile_import_hint: >-
+      הדבק חבילת פרופילים שיוצאה מהתקנה אחרת של מערכת ההפעלה של NAI. מזהים מובנים
+      נדחים; לייבא אותם כפרופילים מותאמים אישית במקום זאת.
+    profile_imported: פרופילים יובאו.
+    profile_export_hint: העתק את החבילה הזו כדי לגבות או להעביר את הפרופילים המותאמים אישית שלך.
+    profile_copy: לְהַעְתִיק
+    profile_reset: איפוס להגדרות היצרן
+    profile_reset_confirm: לשחזר את הפרופילים המובנים ולהחיל Balanced? פרופילים מותאמים אישית יוסרו.
+    profile_reset_done: הפרופילים אופסו לברירות המחדל של היצרן.
+    profile_name: שם פרופיל
+    profile_save: לְהַצִיל
+    profile_cancel: לְבַטֵל
+    target_label: יעד חיזוי
+    browser_tab_granularity: פירוט יעד
+    browser_tab_granularity_desc: >-
+      יישום מכווץ את כל החלונות; Window חוזה סביבות עבודה וחלונות שאינם דפדפן; Tab
+      בנוסף חוזה את אסימון האתר היציב של כרטיסיית הדפדפן הפעילה. חלונות
+      פרטיים/גלישה בסתר תמיד אינם נכללים.
+    browser_tab_granularity_app: בַּקָשָׁה
+    browser_tab_granularity_window: חלון / סביבת עבודה
+    browser_tab_granularity_tab: כרטיסיית דפדפן / אתר
+    shadow_models: NAI Multi-Hop והערכה
+    shadow_model_enabled: הפעל הערכת צל
+    shadow_model_enabled_desc: מעריך מודל מאתגר בכל מעבר ללא תלות במודל הייצור. מדדים מופיעים במפקח.
+    shadow_model: אתגר הצללים
+    shadow_model_desc: >-
+      מפעיל את מנוע NAI Multi-Hop (Multi-Hop-1) במקביל לחיזוי הייצור. זה אף
+      פעם לא משנה מיקוד מעצמו.
+    shadow_model_none: אַף לֹא אֶחָד
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + קווי בסיס
+    multi_hop_enabled: אפשר NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      מריץ את מנוע NAI Multi-Hop (דגם Multi-Hop-1, Multi-Hop גרפי כוונות מרובות
+      הופ, arXiv 2603.21653) כצל ו/או ראשי. המחסום המצורף פועל ללא אספקה.
+    multi_hop_hops: Multi-Hop כשות (1-3)
+    multi_hop_hops_desc: >-
+      מספר גרפי הפעלות מרובי-הופ בשימוש בהסקה. 3 היא ארכיטקטורת Multi-Hop-1 המלאה; 1
+      הוא קו הבסיס של אבלציה כשות.
+    multi_hop_eta: ראש ETA למד (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      משתמש בראש הזמני מאומן בנפרד של Multi-Hop-1 לזמן המעבר. בלי זה לא מוצג ETA - אף
+      פעם לא מציין מיקום קבוע.
+    multi_hop_device: Multi-Hop התקן ביצוע (LUSI)
+    multi_hop_device_desc: >-
+      המעבד מריץ את גרף Multi-Hop-1 המדויק בתהליך (הנתיב LUSI עדיין לא מנותב). מסלולי
+      בחירת NPU/GPU דרך נתיב LUSI/OpenVINO המשותף כאשר הוא זמין; אחרת זמן הריצה
+      מדווח על סיבת ה-CPU.
+    multi_hop_device_cpu: מעבד (חלודה בתהליך)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: GPU דיסקרטי (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: השתמש ב-NAI Multi-Hop (Multi-Hop-1) כמודל ראשי
+    multi_hop_primary_desc: >-
+      כבוי כברירת מחדל. הפעל רק לאחר שהמפקח מראה Multi-Hop-1 מנצח את קווי הבסיס של
+      החלון הקודם/מרקוב על נתונים אמיתיים. שערי כיול מיקוד אוטומטי באופן עצמאי.
+    multi_hop_tagline: שלוש קפיצות לפניך. 🐇
+    model_status: מצב דגם
+    model_checkpoint: מחסום
+    model_train: הרכבת דגם מקומי
+    model_promote: הפעל את המחסום
+    model_rollback: חזרה לאחור
+    model_training_started: האימון התחיל ברקע; ההתקדמות מופיעה במפקח.
+    model_promoted: מחסום הופעל.
+    model_rolled_back: המחסום הקודם שוחזר.
+    training_ready: מאמן PyTorch מקומי וכלי ההדרכה של ארכיטקטורת Multi-Hop זמינים.
+    training_unavailable: 'הדרכה לא זמינה: {{reason}}'
+    offline_metrics: >-
+      שידור חוזר לא מקוון · בדיקה acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: כיול והימנעות
+    abstain_threshold: הימנע מתחת לאמון
+    abstain_threshold_desc: >-
+      מתחת להסתברות גולמית זו, זמן הריצה אינו מציג חיזוי (הכיסוי יורד, ההימנעות
+      עולה). הדירוג עדיין משתמש ברשימת המועמדים המלאה.
+    min_calibration_samples: מינימום דגימות לכל סל כיול
+    min_calibration_samples_desc: >-
+      הסתברות מכוילת נפלטת רק כאשר לפח ההסתברות שלו יש כל כך הרבה תוצאות שנצפו. עד
+      אז ציון הדירוג הגולמי מוצג כלא מכויל.
+    activation_requires_calibration: דרוש כיול עבור מיקוד אוטומטי
+    activation_requires_calibration_desc: מיקוד אוטומטי מסרבים עד לכיול סל ההסתברות, גם כאשר הסף מונמך.
+    auto_focus_label: אמצעי הגנה אוטומטיים למיקוד
+    automatic_focus_enabled: אפשר מיקוד אוטומטי
+    automatic_focus_enabled_desc: >-
+      מושבת כברירת מחדל. דורש גם מצב פוקוס אוטומטי של WM. לעולם אל תירה בזמן
+      הקלדה/גרירה, בהקשרים של מסך מלא/מודאלי/נעילה, במהלך התקררות או בזמן השעיה.
+    automatic_focus_min_confidence: מינימום ביטחון מכויל
+    automatic_focus_min_confidence_desc: מיקוד אוטומטי דורש לפחות את הביטחון המכויל הזה. שמור על זה גבוה.
+    automatic_focus_cooldown_ms: התקררות בין הפעלות (ms)
+    automatic_focus_cooldown_ms_desc: זמן מינימלי בין שתי פעולות מיקוד פרוגרמטיות.
+    automatic_focus_max_false_streak: השעה לאחר N הפעלות שגויות
+    automatic_focus_max_false_streak_desc: הפעלות רצופות שהמשתמש ביטל מיד. הגעה לזה משעה את המיקוד האוטומטי.
+    automatic_focus_suspend_ms: משך השעיה (מילישניות)
+    automatic_focus_suspend_ms_desc: כמה זמן המיקוד האוטומטי נשאר כבוי לאחר הגעת הפס השקרי.
+    prediction_horizon_ms: אופק חיזוי (ms)
+    prediction_horizon_ms_desc: >-
+      חלון זמן המשמש לשקלול קרוב והצגת ETA. ההסתברויות למעבר של מרקוב נשארות אותות
+      אמפיריים נפרדים.
+    legacy_neural_label: דירוג עצבי מדור קודם
+  preview:
+    animated: אנימציה
+    animation_duration: משך הנפשה (מילישניות)
+    app_aware_titles: כותרות המודעות לאפליקציות
+    aspect_fixed: קָבוּעַ
+    aspect_mode: מצב יחס גובה-רוחב
+    aspect_ratio: יחס קבוע (מונה)
+    aspect_source: חלון מקור
+    auto_grid: רשת אוטומטית
+    cache_enabled: תצוגה מקדימה של מטמון
+    card_height: גובה הכרטיס (px, 0 = אוטומטי)
+    card_width: רוחב הכרטיס (px)
+    columns: עמודות
+    compact_titles: כותרות קומפקטיות
+    gap: פער בין כרטיסים (px)
+    grouped_click_label: לחיצה על סמל מקובץ
+    grouped_click_last_used: הפעל את השימוש האחרון
+    grouped_click_minimize_restore: צמצם/שחזר קבוצה
+    grouped_click_preview: פתח את התצוגה המקדימה
+    hover_open_delay: עיכוב פתיחת ריחוף (מילישניות)
+    label: תצוגה מקדימה של חלון
+    max_columns: מקסימום עמודות
+    max_height: גובה מוקפץ מקסימלי (פיקסלים)
+    max_rows: מקסימום שורות לפני הגלילה
+    max_width: רוחב קופץ מקסימלי (פיקסלים)
+    min_columns: מינימום עמודות
+    nearest_first: הקרנה הקרובה-ראשונה
+    ordering: הזמנה
+    ordering_alphabetical: אָלֶף בֵּיתִי
+    ordering_application_defined: יישום מוגדר
+    ordering_hybrid: היברידי (תחילה ידני)
+    ordering_manual: יָדָנִי
+    ordering_mru: MRU
+    ordering_stable: יַצִיב
+    padding: ריפוד קופץ (px)
+    prepared_entries: תקציב זיכרון (KiB)
+    prewarm: נוף מוקדם
+    radius: רדיוס גבול (px)
+    stale_while_refresh: מעופש-בזמן-רענון
+    titles: כותרות
+    titles_hidden: מוּסתָר
+    titles_one_line: שורה אחת
+    titles_two_lines: שתי שורות
+    trigger: מפעיל תצוגה מקדימה
+    trigger_click: נְקִישָׁה
+    trigger_hover: לְרַחֵף
+    trigger_hover_and_click: רחף + לחץ
+  show_end_task: הצג את משימת הסיום בשורת המשימות
+  width: רוחב
+welcome:
+  give_a_review: תן סקירה
+  message: >-
+    NAI OS היא סביבת שולחן עבודה חופשית וקוד פתוח עבור Windows. כאן יש לך שליטה
+    מלאה על איך שולחן העבודה שלך נראה ומתנהג, מה שמאפשר לך להתאים אישית כל פרט
+    כך שיתאים לזרימת העבודה ולסגנון שלך.
+  ok: בואו נתחיל!
+  review: >-
+    אם אתה נהנה להשתמש במערכת ההפעלה NAI, שקול להשאיר ביקורת על החנות - המשוב
+    שלך עוזר לפרויקט לצמוח ולהשתפר.
+  title: ברוכים הבאים ל-NAI OS!
+widget:
+  default_instance: מופע ברירת מחדל
+  default_instance_hint: פעיל תמיד, משתמש בתצורת ה-Widget השורש
+  enable: אפשר יישומון זה
+  enable_for_monitor: אפשר בצג זה
+  extra_instances: מופעים נוספים
+  instance: דוּגמָה
+  instances: מקרים
+wm:
+  animations:
+    duration: משך אנימציה (MS)
+    ease_function: הפונקציה הקלת האנימציה
+    enable: אפשר אנימציות של חלון
+  author: מחבר
+  auto_stack: ערימה אוטומטית לפי קטגוריית אפליקציה
+  border:
+    enable: אפשר את גבול החלון
+    offset: קיזוז גבול
+    width: רוחב גבול
+  description: תיאור
+  drag_behavior: התנהגות גרירה
+  drag_behavior_options:
+    sort: מיון (סדר מחדש את החלונות תוך כדי גרירה)
+    swap: החלפה (החלפה של חלונות בקצה הגרירה)
+  floating:
+    height: גובה חלונות צף
+    title: גודל חלונות צף
+    width: רוחב חלונות צף
+  layout: מערך
+  resize_delta: שינוי גודל דלתא (%)
+  space_between_containers: רווח בין מיכלים
+  stack_bar_visibility: נראות סרגל מחסנית
+  stack_bar_visibility_options:
+    always: תָמִיד
+    as_needed: לפי הצורך
+  workspace_offset: הסטת שולי סביבת עבודה
+  workspace_padding: ריפוד סביבת עבודה
+'yes': כֵּן

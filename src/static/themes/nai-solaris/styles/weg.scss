@@ -1,0 +1,56 @@
+// NAI Solaris Workstation — lavender folded ribbon monogram start button.
+//
+// Scoped strictly to @nai/solaris-workstation (bundled and enabled by default).
+// Uses web-processed 128x128 RGBA WebP (~4.7 KB) instead of raw source resolution.
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]) {
+  background: transparent;
+  background-image: none;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]) .weg-item-icon {
+  filter: brightness(1.04) contrast(1.04) saturate(1.04);
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]) .weg-item-icon img[src*="n-logo"] {
+  content: url("data:image/webp;base64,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");
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]):hover {
+  background: transparent;
+  background-image: none;
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, #c4a4ff 32%, transparent),
+    0 0 16px color-mix(in oklab, #b894f6 20%, transparent);
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]):hover .weg-item-icon {
+  filter: brightness(1.12) contrast(1.06) saturate(1.08)
+    drop-shadow(0 0 6px color-mix(in oklab, #c4a4ff 48%, transparent));
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]):active {
+  transform: scale(0.94);
+}
+
+:root .taskbar[data-apps-menu-open="true"]
+  .weg-item:has(.weg-item-icon img[src*="n-logo"]) {
+  outline: none;
+  box-shadow:
+    inset 0 -2px 0 #c4a4ff,
+    0 0 12px color-mix(in oklab, #b894f6 18%, transparent);
+}
+
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]):focus,
+:root .taskbar .weg-item:has(.weg-item-icon img[src*="n-logo"]):focus-visible {
+  outline: none;
+  box-shadow:
+    inset 0 -2px 0 #c4a4ff,
+    0 0 12px color-mix(in oklab, #b894f6 18%, transparent);
+}

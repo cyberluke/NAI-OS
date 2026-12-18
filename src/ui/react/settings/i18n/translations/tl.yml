@@ -1,0 +1,736 @@
+action:
+  confirm: Sigurado ka ba?
+  confirm_body: Ang pagkilos na ito ay hindi maaaring magawa.
+apps_configurations:
+  app:
+    bindings: Ang pagbubuklod (tandaan ang parehong mga pagpipilian ay kinakailangan)
+    category: Kategorya
+    category_placeholder: Wala
+    monitor: Subaybayan
+    monitor_placeholder: Wala
+    name: Pangalan
+    ok_create: Lumikha
+    ok_edit: I -update
+    ok_readonly: I -edit bilang bago
+    options:
+      NoInteractive: Walang interactive
+      VdPinned: Ipakita sa lahat ng mga lugar ng trabaho
+      WmFloat: TWM - Simulan ang lumulutang
+      WmForce: TWM - Pamahalaan ang Pamahalaan
+      WmUnmanage: TWM - hindi namamahala
+    options_label: Dagdag na mga pagpipilian
+    title_create: Lumilikha ng {{pangalan}}
+    title_edit: Pag -edit {{pangalan}}
+    title_readonly: Pagtingin {{pangalan}}
+    weg_options_label: Mga pagpipilian sa pantalan/taskbar
+    wm_options_label: Mga pagpipilian sa Window Manager
+    workspace: Workspace
+    workspace_placeholder: Wala
+  bundled_msg: >-
+    Ang mga naka -bundle na mga pagsasaayos ay hindi mai -edit at idinisenyo
+    upang mabigyan ka ng pinakamahusay na karanasan nang walang pagpapasadya.
+    Awtomatiko nilang i -configure ang pinaka -karaniwang mga aplikasyon para sa
+    iyo.
+  bundled_title: Ang config ng app na naka -bundle kay NAI OS
+  confirm_delete: Sigurado ka bang nais mong tanggalin ang pagsasaayos na ito/s?
+  confirm_delete_title: Kumpirmahin ang Tanggalin
+  delete: Tanggalin
+  export: I -export
+  export_full: Mga setting ng pag -export sa pamamagitan ng aplikasyon
+  extra_info: >-
+    Ang NAI OS ay gumagamit lamang ng isang identifier bawat app (unang tugma
+    na natagpuan) kaya ang pagkakasunud -sunod sa kung paano ang tinukoy ay
+    mahalaga, ang pinakabagong idinagdag ay unahin, dahil ang tala ang
+    talahanayan ay pinagsunod -sunod ng default mula sa pinakabagong hanggang sa
+    luma.
+  identifier:
+    add_block: Magdagdag ng block
+    and: At
+    id: Identifier
+    kind: Kilalanin ng
+    matching_strategy: Diskarte sa pagtutugma
+    matching_strategy_option:
+      contains: Naglalaman
+      ends_with: Nagtatapos sa
+      equals: katumbas
+      regex: Regular na pagpapahayag
+      starts_with: Nagsisimula sa
+    negation: Negate pagtutugma
+    or: O
+    remove: Tanggalin ang bloke
+    type:
+      class: Klase
+      exe: Exe
+      path: Daan
+      title: Pamagat
+  import: Angkat
+  import_full: Mga setting ng pag -import sa pamamagitan ng application
+  new: Bago
+  search: Maghanap
+  swap: Ipagpalit
+cancel: Kanselahin
+close: Malapit
+delete: Tanggalin
+devtools:
+  app_folders: Mga folder ng app
+  color_palette: Palette ng Kulay
+  color_palette_note: >-
+    Ang mga kulay na ito ay awtomatikong umaangkop sa light/dark mode — bawat
+    shade ay contrast-relative sa kasalukuyang background, hindi isang fixed
+    value. Gamitin ang mga ito sa halip na mga hardcoded na kulay para makakuha
+    ng awtomatikong suporta sa tema.
+  custom_config_file: I -load ang pasadyang config file
+  data_folder: Folder ng data
+  enable: Paganahin ang mga tool ng developer
+  enable_description: >-
+    Ina-unlock ang mga advanced na tool para sa pag-inspeksyon at pag-debug sa
+    mga internal ng NAI OS. Hindi inilaan para sa regular na paggamit.
+  icons: Mga Naka-cache na Icon
+  install_folder: Folder ng pag -install
+  load: Mag -load
+  settings_file: File ng mga setting
+  shared_components: Mga Pamantayang Bahagi ng SLU
+  simulate_dialog:
+    label: Gayahin ang Dialog
+    trigger: Trigger
+  simulate_perm:
+    label: Gayahin ang Kahilingan ng Pahintulot sa Widget
+    result_allowed: ✓ Ipinagkaloob ang pahintulot
+    result_denied: ✗ Tinanggihan ang pahintulot
+    trigger: Gayahin
+    widget_id_placeholder: '@author/widget-name'
+  tools: Mga gamit
+  unlock_shortcuts: I-unlock ang Mga Read-Only na Shortcut
+  unlock_shortcuts_description: >-
+    Payagan ang pag-edit ng mga shortcut na karaniwang read-only (hal.
+    pag-override ng system).
+  unstable_optimizations: Mga Hindi Matatag na Optimization
+  unstable_optimizations_description: >-
+    I-enable ang pang-eksperimentong mga flag ng Chromium na nagpapababa sa
+    paggamit ng RAM. 
+
+    Babala: kung ang isang widget ay nag-crash, ang lahat ng mga widget na
+    nagbabahagi ng parehong loader ay magkaka-crash.
+  widgets_debug:
+    actions: Mga aksyon
+    empty: Walang na-load na mga widget. I-click ang I-refresh.
+    instance_id: Instance ID
+    monitor_id: Monitor ID
+    open_devtools: DevTools
+    refresh: I-refresh
+    status: Katayuan
+    tab: Mga Widget
+    widget_id: Widget ID
+discord_banner:
+  message: >-
+    Kumonekta sa iba pang user ng NAI OS, humingi ng tulong, magbahagi ng mga
+    tema, at manatiling napapanahon sa pinakabagong balita.
+  title: Sumali sa aming Komunidad
+extras:
+  backup_group: Cloud Backup
+  backup_last_sync: Huling pag-sync
+  backup_never_synced: Hindi kailanman naka-sync
+  backup_sync: I-sync ang mga setting sa cloud
+  backup_sync_description: >-
+    Awtomatikong i-back up at i-restore ang iyong mga setting sa pamamagitan ng
+    cloud.
+  clear_icons: I -clear ang Mga Icon ng System Cache
+  clear_icons_tooltip: >-
+    Ang isang pag -restart ay maaaring kailanganin upang ganap na maisakatuparan
+    ang lahat ng mga widget
+  discord_rpc: Discord rich presence
+  discord_rpc_description: Ipakita sa lahat na mayroon kang istilo!
+  exit: Huminto/exit
+  relaunch: Muling pagsasaayos
+  streaming_mode: Streaming Mode
+  streaming_mode_description: >-
+    Pinapalitan ang sensitibong impormasyon (hal. mga email) ng mga placeholder
+    upang protektahan ang privacy habang nagre-record o mga screenshot.
+  version: Bersyon
+  version_fixed: >-
+    Ang mga bersyon ng application at WebView2 Runtime ay naayos na.
+    Nangangahulugan ito na ang application ay hindi makakatanggap ng mga update
+    at ang WebView2 Runtime ay hindi awtomatikong maa-update sa Windows update.
+general:
+  accent_color: Kulay ng accent
+  date_format: Format ng petsa
+  date_format_how_to: Paano magsulat ng format ng petsa?
+  hardware_acceleration: Pagpapabilis ng Hardware
+  hardware_acceleration_description: >-
+    Ang hindi pagpapagana ng hardware acceleration ay makakabawas sa paggamit ng
+    memorya. Ligtas itong i-disable kung hindi ka gumagamit ng mabibigat na
+    animation, kahit na ang mga indibidwal na widget ay maaari pa ring pilitin
+    ang paggamit ng GPU anuman ang setting na ito.
+  icon_pack:
+    available: Magagamit na Mga Icon Pack
+    selected: Mga Aktibong Icon Pack
+  language: Wika
+  monday: Lunes
+  performance_mode:
+    label: Mga pag-optimize
+    on_battery: Sa baterya
+    on_energy_saver: Sa enerhiya saver
+    options:
+      disabled: Hindi pinagana
+      extreme: Matinding
+      minimal: Minimal
+    plugged: Naka -plug o singilin
+  polling_interval: Agwat ng botohan ng system
+  polling_interval_description: >-
+    Gaano kadalas (sa mga segundo) sinusuri ng NAI OS ang mga mapagkukunan ng
+    system tulad ng CPU, RAM, network, at aktibidad ng disk. Ang mas maliit na
+    bilang ay nangangahulugan ng mas madalas na pag-update, ngunit bahagyang mas
+    mataas ang paggamit ng mapagkukunan.
+  saturday: Sabado
+  start_of_week: Simula ng Linggo
+  startup: Patakbuhin sa Startup?
+  sunday: Linggo
+  suspend_on_game_mode: Suspindihin ang mga widget sa Game Mode
+  suspend_on_game_mode_description: >-
+    Kapag aktibo ang Windows Game Mode, sisirain ang lahat ng widget sa webview
+    para mabakante ang CPU at memorya para sa laro. Awtomatikong nare-restore
+    ang mga widget kapag natapos na ang Game Mode.
+  theme:
+    available: Magagamit na Mga Tema
+    selected: Mga Aktibong Tema
+global: Global
+header:
+  labels:
+    config: Mga pagsasaayos
+    developer: Para sa mga developer
+    extras: Extras
+    general: Pangkalahatan
+    home: Home
+    iconpack: Icon pack
+    monitors: Monitor
+    plugin: Plugins
+    resources: Mga mapagkukunan
+    session: Account
+    shortcuts: Mga shortcut
+    soundpack: Mga tunog pack
+    specific_apps: Mga setting sa pamamagitan ng application
+    theme: Mga tema
+    virtual_desk: Mga Virtual Desktop
+    wallpaper: Wallpaper
+    widget: Mga widget
+home:
+  new_resources: Mga bagong mapagkukunan
+inherit: Magmana
+inProgress: Sa pag -unlad ...
+insert: Ipasok
+join_us: Samahan mo kami!
+loading: Naglo -load ...
+miscellaneous: Miscellaneous
+monitors_configurations:
+  label: Subaybayan {{index}}
+more: Higit pa
+'no': Hindi
+open: Buksan
+quit: Huminto ka
+remove: Alisin
+reset_all_to_default: I -reset ang lahat sa mga default na halaga
+reset_configurations: I-reset ang mga configuration
+reset_to_default: I -reset sa default na halaga
+resources:
+  affected_widgets: Mga Apektadong Widget
+  app_outdated: >-
+    Ang mapagkukunang ito ay nangangailangan ng isang mas bagong bersyon ng
+    NAI OS upang gumana nang maayos.
+  coming_soon: Malapit na
+  corrupted_wallpaper: >-
+    Nabigong i-extract ang thumbnail - sira o hindi sinusuportahang format ng
+    video
+  delete: Tanggalin ang mapagkukunan
+  discover: Tuklasin ang higit pang mga mapagkukunan
+  has_update: Magagamit ang isang pag -update
+  high_impact: Mataas na epekto sa pagganap
+  import_wallpapers: Mag -import ng mga lokal na wallpaper
+  included_plugins: Kasamang Mga Plugin
+  modified: Binago
+  open_folder: Buksan ang folder ng mapagkukunan
+  outdated: >-
+    Ang mapagkukunang ito ay dinisenyo para sa isang mas lumang bersyon ng
+    NAI OS at maaaring hindi gumana nang maayos.
+  see_on_website: Tingnan sa website
+  update_now: Update
+  updates_available: Magagamit ang mga Update
+  updates_available_description: Ang mga sumusunod na mapagkukunan ay may magagamit na mga update.
+review_request:
+  not_now: Hindi ngayon
+  sure: Oo naman!
+  title: Nasisiyahan sa NAI OS?
+save: I -save
+save_and_restart: I -save at i -restart
+search: Maghanap
+see_more: Makita pa
+session:
+  logout: Mag-sign Out
+  plan: Plano
+  sign_in: Mag-sign In
+  sign_in_hint: Magbubukas ang iyong browser upang ligtas kang makapag-sign in.
+  upgrade_to: Mag-upgrade sa
+shortcuts:
+  disabled_tooltip: Ang widget at ang mga shortcut nito ay hindi pinagana
+  duplicate_error: May nakitang mga salungat na shortcut
+  duplicate_error_hint: >-
+    Ang ilang mga shortcut ay itinalaga sa maraming pagkilos. Huwag paganahin
+    ang isa sa mga magkasalungat na widget o muling italaga ang duplicate na key
+    binding upang malutas.
+  enable: Paganahin ang built-in na mga shortcut system
+  enable_tooltip: >-
+    Huwag paganahin kung ipatutupad mo ang iyong sariling sistema ng mga
+    shortcut gamit ang NAI OS Client
+  labels:
+    create_new_workspace: Lumikha ng bagong workspace
+    create_new_workspace_row: Gumawa ng Bagong Workspace Row
+    destroy_current_workspace: Wasakin ang kasalukuyang workspace
+    misc_force_quit: Puwersa na huminto
+    misc_force_restart: Force restart
+    move_to_workspace: Lumipat sa workspace {{0}}
+    pause_toggle: I-pause/Ipagpatuloy ang Mga Shortcut
+    send_to_next_workspace: Ipadala ang Window sa Susunod na Workspace
+    send_to_previous_workspace: Ipadala ang Window sa Nakaraang Workspace
+    send_to_workspace: Ipadala sa Workspace {{0}}
+    send_to_workspace_down: Ipadala ang Window sa Workspace sa ibaba
+    send_to_workspace_up: Ipadala ang Window sa Workspace sa Itaas
+    switch_to_next_workspace: Lumipat sa Susunod na Workspace
+    switch_to_previous_workspace: Lumipat sa nakaraang workspace
+    switch_to_workspace_down: Lumipat sa Workspace sa ibaba
+    switch_to_workspace_up: Lumipat sa Workspace sa Itaas
+    switch_workspace: Lumipat sa workspace {{0}}
+  readonly_tooltip: Ito ay isang shortcut na basahin lamang
+  reset: I -reset sa mga default
+sides:
+  bottom: Ilalim
+  left: Kaliwa
+  right: Tama
+  top: Tuktok
+toolbar:
+  auto_hide: Auto itago
+  auto_hide_touch_disabled: Hindi available ang auto hide sa mga touch screen device
+  delay_to_hide: Delay sa pagtatago
+  delay_to_show: Pagkaantala sa pagpapakita
+  dock_side: Posisyon
+  enable: Paganahin ang magarbong toolbar
+  hide_mode:
+    always: Laging
+    never: Hindi kailanman
+    on_overlap: Sa overlap
+  item_size: Laki ng Item
+  label: Toolbar
+  margin: Laki ng Margin
+  padding: Laki ng Padding
+  placeholder: {}
+update:
+  available: Mag -update Magagamit!
+  channel: I -update ang channel
+  downloading: Pag -download ...
+wall:
+  blur: Malabo
+  cancel: Kanselahin
+  close: Isara
+  collection_name: Pangalan ng Koleksyon
+  collections: Mga koleksyon
+  contrast: Kaibahan
+  corrupted_wallpapers_message: 'Mga sirang wallpaper, isaalang-alang ang pagtanggal ng mga ito:'
+  coverage_pause_threshold: I-pause ang threshold (saklaw sa bintana)
+  create: Lumikha
+  create_collection: Lumikha ng Koleksyon
+  default_collection: Default na wallpaper o koleksyon
+  default_collection_description: >-
+    Inilapat sa lahat ng monitor at workspace na walang partikular na set ng
+    override.
+  delete_collection: Tanggalin ang Koleksyon
+  edit_collection: I-edit ang Koleksyon
+  extend: Palawakin ang pangunahin
+  fit:
+    contain: Naglalaman
+    cover: Takpan
+    fill: Punan
+  flipHorizontal: I -flip ang pahalang
+  flipVertical: Flip vertical
+  generating_thumbnails: Pagbuo ng Mga Thumbnail ng Wallpaper
+  hours: oras
+  interval: Baguhin ang wallpaper bawat
+  minutes: minuto
+  monitor_collection: Monitor Collection
+  multimonitor_behaviour: Pag-uugali ng Multimonitor
+  muted: Mute Video Audio
+  no_background: Walang laman na slideshow, gamit ang background ng tema sa halip.
+  no_collections: Wala pang nagawang koleksyon. I-click ang + button para gumawa ng isa.
+  objectFit: Pagkasyahin sa background
+  objectPosition: Posisyon sa background
+  overlayColor: Kulay ng overlay
+  overlayMixBlendMode: Overlay Mix Blend Mode
+  per_monitor: Bawat monitor
+  per_monitor_config: Bawat-Monitor Configuration
+  playback: Bilis ng pag -playback
+  position:
+    bottom: Ilalim
+    center: Sentro
+    left: Kaliwa
+    right: Tama
+    top: Tuktok
+  processing_video: Pinoproseso ang video
+  random: Randomize slideshow
+  saturation: Saturation
+  seconds: segundo
+  select_collection: Piliin ang Koleksyon
+  thumbnail_generation_complete: Kumpleto na ang Pagbuo ng Thumbnail
+  thumbnail_generation_finished: Matagumpay na natapos ang pagbuo ng thumbnail
+  use_accent_color: Gumamit ng kulay ng accent ng wallpaper
+  wallpaper_collection: Koleksyon ng Wallpaper
+  wallpaper_settings: Mga Setting ng Wallpaper
+  wallpapers: Mga Wallpaper
+  wallpapers_and_collections: Mga Wallpaper at Koleksyon
+  withOverlay: Na may overlay
+  workspace_collections: Mga Koleksyon ng Workspace
+weg:
+  auto_hide: Auto itago
+  auto_hide_touch_disabled: Hindi available ang auto hide sa mga touch screen device
+  delay_to_hide: Delay sa pagtatago
+  delay_to_show: Pagkaantala sa pagpapakita
+  dock_side: Posisyon
+  filtering: Pag -filter ng item
+  gap: Gap
+  hide_mode:
+    always: Laging
+    never: Hindi kailanman
+    on_overlap: Sa overlap
+  import_error: Nabigong mag-import ng mga item sa taskbar
+  import_from_taskbar:
+    button: Mag-import mula sa Windows Taskbar
+    label: Mag-import ng Mga Naka-pin na Item
+  import_no_items: Walang nakitang mga naka-pin na item sa Windows taskbar
+  import_success: Matagumpay na na-import ang {{count}} (mga) item mula sa Windows taskbar
+  items:
+    gap: Puwang sa pagitan ng mga item
+    label: Mga item
+    middle_click_action:
+      close_app: Isara ang App
+      label: Gitnang Pag-click na Aksyon
+      open_new_instance: Buksan ang Bagong Instance
+    pinned_visibility:
+      always: Laging
+      label: Visibility ng Mga Naka-pin na Item
+      when_primary: Kapag ang monitor ay pangunahin
+    show_instance_counter: Ipakita ang bukas na counter ng windows
+    show_window_title: Ipakita ang Buksan ang Pamagat ng Window (Pahalang lamang)
+    size: Laki ng item
+    split_windows: Hatiin ang Windows (isang item sa bawat window)
+    temporal_visibility:
+      all: Lahat
+      label: Visibility ng Mga Na-unpin na Item
+      on_monitor: Sa Monitor
+  label: Dock/Taskbar
+  margin: Margin
+  mode:
+    full_width: Buong lapad ng screen
+    min_content: Maliit hangga't maaari
+  padding: Padding
+  show_end_task: Ipakita ang pagtatapos ng gawain sa taskbar
+  width: Lapad
+  predictiveDock:
+    browser_title_change_features: Hulaan din ang mga tab ng browser
+    browser_title_change_features_desc: >-
+      Ginagamit ang aktibong pamagat ng tab ng browser bilang target ng hula
+      (Chrome / Firefox / Edge). NAKA-OFF bilang default: nagbabago ang mga
+      pamagat ng tab ng browser sa bawat switch ng tab, kaya ang pagpapagana nito
+      ay hinuhulaan ang mga tab sa halip na mga window, na nagbibigay ng mas pino
+      ngunit mas maingay na sukatan. Nangangailangan na naka-on ang hula sa antas
+      ng window.
+    clipboard_change_feature: tampok na pagbabago sa clipboard
+    clipboard_change_feature_desc: >-
+      Nagdaragdag ng signal na "nabago ang clipboard" bilang pahiwatig ng hula.
+      Tanging ang katotohanan na ang clipboard ay nagbago ang ginagamit - ang mga
+      nilalaman nito ay hindi kailanman binabasa o iniimbak.
+    debug_overlay: Debug overlay
+    debug_overlay_desc: >-
+      Gumuhit ng overlay na nagpapakita ng mga nangungunang hula at kanilang mga
+      marka upang masuri mo kung ano ang ginagawa ng predictor.
+    enabled: I-enable ang predictive dock
+    enabled_desc: >-
+      Pinapatakbo ang collector ng focus at hinuhulaan ang iyong susunod na
+      window. Walang ipinapakitang visual hanggang sa uminit ang predictor at
+      maabot ang pinakamababang transition.
+    keyboard_rate_features: Mga tampok ng rate ng aktibidad ng keyboard
+    keyboard_rate_features_desc: >-
+      Ginagamit kung gaano kabilis ang iyong pag-type bilang pahiwatig ng hula.
+      Mga pinagsama-samang rate lang ang ginagamit - hindi kailanman nakukuha ang
+      pangunahing pagkakakilanlan.
+    label: Predictive Dock
+    neural_lusi: Neural prediction (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Tumatakbo ang neural next-focus scoring bilang CLIENT ng ibinahaging LUSI
+      Engine (Qwen3-Reranker rerank lane, NPU-first). Ang NAI OS ay hindi
+      kailanman naglo-load ng mga modelong nasa proseso — pagmamay-ari ng ahente
+      ng Models ang NPU. Paganahin ang "I-promote ang neural" sa itaas upang ihalo
+      ang marka ng rerank ng LUSI sa pangunahing hula kapag tumatakbo na ang lokal
+      na gateway; kung hindi man ay mananatiling pangunahin ang baseline ng CPU
+      Markov.
+    neural_lusi_status: >-
+      Tumatakbo sa LUSI Engine rerank lane (NPU → GPU → CPU). Walang hiwalay na
+      tagapili ng device: pagmamay-ari ng nakabahaging gateway ang pagruruta ng
+      device.
+    min_transitions_for_visuals: Minimum na mga transition bago ang mga visual
+    min_transitions_for_visuals_desc: >-
+      Gaano karaming pagbabago sa focus ang kailangang obserbahan ng predictor
+      bago ito magsimulang magpakita ng mga nakikitang hula. Ang mas mataas na
+      halaga ay ginagawa itong mas konserbatibo.
+    neural_primary: I-promote ang neural (gumamit ng LUSI NPU)
+    neural_primary_desc: >-
+      Pinagsasama ang susunod na target na marka ng LUSI Engine (NPU rerank) sa
+      pangunahing hula. Kapag ang lokal na gateway ay hindi tumatakbo, ang
+      maaasahang CPU Markov baseline ay mananatiling pangunahin at ito ay walang
+      epekto.
+    pointer_features: Mga tampok ng pointer trajectory
+    pointer_features_desc: >-
+      Gumagamit ng pointer trajectory at distance-to-dock signal upang pinuhin ang
+      mga hula habang ginagalaw mo ang mouse.
+    shadow_only: Shadow mode (hula, walang visual)
+    shadow_only_desc: >-
+      Nagpapatakbo ng hula sa background para sa pangongolekta ng data nang hindi
+      nagpapakita ng anumang mga visual. I-on ito para tahimik na magpainit ang
+      predictor.
+    surface_predicted_window: Ipakita ang hinulaang window sa dock
+    surface_predicted_window_desc: >-
+      Pinapakita ang hinulaang WINDOW bilang pansamantalang naki-click na chip sa
+      tabi ng icon ng grupo nito (pag-click dito ay nakatutok ang eksaktong window
+      na iyon). I-OFF para sa isang puro visual na bakas: ang app-icon halo /
+      panlabas na glow ay nagpapakita pa rin ng hula, ngunit walang karagdagang
+      ini-inject sa dock o nakatutok.
+    strength_band_breath: Pinakamababa sa breath band (0-1)
+    strength_band_breath_desc: >-
+      Pinakamababang lakas ng highlight na gumagawa ng unang (paghinga) visual
+      band. Lower = ang pantalan ay tumutugon sa mas mahinang mga hula.
+    strength_band_halo: Halo band minimum (0-1)
+    strength_band_halo_desc: >-
+      Pinakamababang lakas ng highlight para sa halo band. Dapat manatili sa itaas
+      ng pinakamababa sa breath band.
+    strength_band_strong: Malakas na banda minimum (0-1)
+    strength_band_strong_desc: >-
+      Pinakamababang lakas ng highlight para sa malakas na banda. Dapat manatili
+      sa itaas ng minimum na halo band.
+    strength_band_pulse: Pinakamababa ng pulse band (0-1)
+    strength_band_pulse_desc: >-
+      Pinakamababang lakas ng highlight para sa pinakamalakas (pulse) band. Dapat
+      manatili sa itaas ng pinakamalakas na banda minimum.
+    activation_threshold: I-highlight ang activation threshold (0-1)
+    activation_threshold_desc: >-
+      Ang kumpiyansa sa hula (0-1, hal. 0.38 = 38%) ay kailangan para MAGSIMULA sa
+      pag-highlight ng hinulaang window. Itataas/ibinababa ang bar para sa kapag
+      ang pantalan ay tumutugon kaagad. Inilapat nang live sa bawat recompute.
+    deactivation_threshold: I-highlight ang deactivation threshold (0-1)
+    deactivation_threshold_desc: >-
+      Ang kumpiyansa ng hula sa ibaba kung saan ang isang aktibong highlight ay
+      ibinaba (default 0.18). Panatilihin itong malinaw sa ibaba ng activation
+      threshold para sa stable hysteresis.
+    window_level: Paghula sa antas ng bintana
+    window_level_desc: >-
+      Hulaan ang mga konkretong bintana sa loob ng mga app sa halip na hulaan
+      lamang ang app mismo.
+    profiles: Mga profile ng hula
+    active_profile: Aktibong profile
+    active_profile_desc: >-
+      Ang mga profile ay mga template. Ang pagpili ng isa ay nalalapat sa mga
+      limitasyon nito, target na granularity, pagpili ng modelo at patakaran sa
+      awtomatikong pagtutok sa live na configuration.
+    profile_actions: Pamahalaan ang mga profile
+    profile_edit: I-edit ang profile
+    profile_duplicate: Duplicate
+    profile_delete: Tanggalin
+    profile_delete_confirm: >-
+      Tanggalin ang custom na profile na ito? Hindi matatanggal ang aktibong
+      profile.
+    profile_saved: Na-save ang profile.
+    profile_duplicated: Nadoble ang profile.
+    profile_applied: Inilapat ang profile.
+    profile_builtin: >-
+      Ang mga built-in na profile ay read-only. Doblehin ang isa para gumawa ng
+      custom na profile.
+    profile_modified_hint: >-
+      Ang pagbabago ng mga value na kinokontrol ng profile ay manu-manong
+      gumagawa/nag-a-update ng Custom na profile upang ang iyong configuration ay
+      hindi kailanman tahimik na ma-overwrite.
+    profile_export: I-export
+    profile_import: Mag-import
+    profile_import_hint: >-
+      Mag-paste ng profile bundle na na-export mula sa isa pang pag-install ng NAI
+      OS. Ang mga built-in na id ay tinatanggihan; i-import ang mga ito bilang mga
+      custom na profile sa halip.
+    profile_imported: Na-import ang mga profile.
+    profile_export_hint: >-
+      Kopyahin ang bundle na ito para i-back up o ilipat ang iyong mga custom na
+      profile.
+    profile_copy: Kopyahin
+    profile_reset: Factory reset
+    profile_reset_confirm: >-
+      Ibalik ang mga built-in na profile at ilapat ang Balanse? Aalisin ang mga
+      custom na profile.
+    profile_reset_done: Ni-reset ang mga profile sa mga factory default.
+    profile_name: Pangalan ng profile
+    profile_save: I-save
+    profile_cancel: Kanselahin
+    target_label: Target ng hula
+    browser_tab_granularity: Target na granularity
+    browser_tab_granularity_desc: >-
+      Bina-collapse ng application ang lahat ng bintana; Hinulaan ng window ang
+      mga workspace at mga window na hindi browser; Hinulaan din ng tab ang stable
+      na site token ng aktibong tab ng browser. Palaging hindi kasama ang mga
+      pribado/incognito na window.
+    browser_tab_granularity_app: Aplikasyon
+    browser_tab_granularity_window: Window / workspace
+    browser_tab_granularity_tab: Tab / site ng browser
+    shadow_models: NAI Multi-Hop at pagsusuri
+    shadow_model_enabled: Patakbuhin ang pagsusuri ng anino
+    shadow_model_enabled_desc: >-
+      Sinusuri ang isang challenger model sa bawat transition nang hiwalay sa
+      production model. Lumilitaw ang mga sukatan sa Inspektor.
+    shadow_model: Tagapaghamon ng anino
+    shadow_model_desc: >-
+      Pinapatakbo ang NAI Multi-Hop engine (Multi-Hop-1) kasabay ng
+      production predictor. Hindi nito binabago ang focus sa kanyang sarili.
+    shadow_model_none: wala
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + mga baseline
+    multi_hop_enabled: Paganahin ang NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Pinapatakbo ang NAI Multi-Hop engine (modelo Multi-Hop-1, Multi-Hop
+      multi-hop intent graphs, arXiv 2603.21653) bilang anino at/o pangunahin.
+      Gumagana ang naka-bundle na checkpoint nang walang provisioning.
+    multi_hop_hops: Multi-Hop hops (1-3)
+    multi_hop_hops_desc: >-
+      Bilang ng mga multi-hop session graph na ginamit sa hinuha. Ang 3 ay ang
+      buong Multi-Hop-1 na arkitektura; 1 ay ang hop ablation baseline.
+    multi_hop_eta: Natutong ETA head (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Gumagamit ng hiwalay na sinanay na temporal na ulo ni Multi-Hop-1 para sa
+      time-to-switch. Kung wala ito walang ETA na ipinapakita — hindi kailanman
+      isang palaging placeholder.
+    multi_hop_device: Multi-Hop execution device (LUSI)
+    multi_hop_device_desc: >-
+      Pinapatakbo ng CPU ang eksaktong Multi-Hop-1 na graph na nasa proseso (ang LUSI
+      na lane ay hindi pa nairuruta). Mga ruta ng pagpili ng NPU/GPU sa
+      pamamagitan ng nakabahaging LUSI/OpenVINO lane kapag available ito; kung
+      hindi, ang runtime ay nag-uulat ng CPU fallback na dahilan.
+    multi_hop_device_cpu: CPU (in-process na kalawang)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Discrete GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Gamitin ang NAI Multi-Hop (Multi-Hop-1) bilang pangunahing modelo
+    multi_hop_primary_desc: >-
+      Naka-off bilang default. I-enable lang pagkatapos ipakita ng Inspector ang
+      Multi-Hop-1 na tinatalo ang dating-window/Markov baseline sa totoong data. Ang
+      mga gate ng pagkakalibrate ay awtomatikong tumutok nang nakapag-iisa.
+    multi_hop_tagline: Tatlong hops sa unahan mo. 🐇
+    model_status: Katayuan ng modelo
+    model_checkpoint: Checkpoint
+    model_train: Sanayin ang lokal na modelo
+    model_promote: I-activate ang checkpoint
+    model_rollback: Rollback
+    model_training_started: Nagsimula ang pagsasanay sa background; lumalabas ang progreso sa Inspektor.
+    model_promoted: Na-activate ang checkpoint.
+    model_rolled_back: Naibalik ang dating checkpoint.
+    training_ready: >-
+      Available ang lokal na tagapagsanay ng PyTorch at ang Multi-Hop-architecture
+      training tool.
+    training_unavailable: 'Hindi available ang pagsasanay: {{reason}}'
+    offline_metrics: >-
+      Offline replay · pagsubok acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Pag-calibrate at abstention
+    abstain_threshold: Umiwas sa ilalim ng kumpiyansa
+    abstain_threshold_desc: >-
+      Sa ibaba ng hilaw na posibilidad na ito ang runtime ay hindi nagpapakita ng
+      hula (bumaba ang saklaw, tumaas ang abstention). Ginagamit pa rin ng ranggo
+      ang buong listahan ng kandidato.
+    min_calibration_samples: Minimum na sample sa bawat calibration bin
+    min_calibration_samples_desc: >-
+      Ang isang naka-calibrate na probabilidad ay ilalabas lamang kapag ang
+      probability bin nito ay may ganito karaming naobserbahang resulta. Hanggang
+      sa panahong iyon, ipinapakita ang raw ranking score bilang hindi
+      na-calibrate.
+    activation_requires_calibration: Nangangailangan ng pagkakalibrate para sa awtomatikong pagtutok
+    activation_requires_calibration_desc: >-
+      Ang awtomatikong pagtutok ay tinatanggihan hanggang sa ma-calibrate ang
+      probability bin, kahit na binabaan ang threshold.
+    auto_focus_label: Mga awtomatikong pag-iingat ng focus
+    automatic_focus_enabled: Payagan ang awtomatikong pagtutok
+    automatic_focus_enabled_desc: >-
+      Hindi pinagana bilang default. Nangangailangan din ng WM AutoFocus mode.
+      Huwag kailanman magpapagana habang nagta-type/nagdi-drag, sa
+      fullscreen/modal/lock na mga konteksto, sa panahon ng cooldown, o habang
+      sinuspinde.
+    automatic_focus_min_confidence: Minimum na naka-calibrate na kumpiyansa
+    automatic_focus_min_confidence_desc: >-
+      Ang awtomatikong pagtutok ay nangangailangan ng hindi bababa sa
+      naka-calibrate na kumpiyansa. Panatilihin itong mataas.
+    automatic_focus_cooldown_ms: Cooldown sa pagitan ng mga activation (ms)
+    automatic_focus_cooldown_ms_desc: >-
+      Pinakamababang oras sa pagitan ng dalawang pagkilos na nakatuon sa
+      programmatic.
+    automatic_focus_max_false_streak: Suspindihin pagkatapos ng N maling pag-activate
+    automatic_focus_max_false_streak_desc: >-
+      Ang magkakasunod na pag-activate ay agad na tinanggal ng user. Kapag naabot
+      ito, sinuspinde ang awtomatikong pagtutok.
+    automatic_focus_suspend_ms: Tagal ng pagsususpinde (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Gaano katagal nananatiling naka-off ang awtomatikong pagtutok pagkatapos
+      maabot ang false streak.
+    prediction_horizon_ms: Horizon ng hula (ms)
+    prediction_horizon_ms_desc: >-
+      Time window na ginamit para sa nalalapit na weighting at ETA presentation.
+      Ang Markov switch-within probabilities ay nananatiling hiwalay na empirical
+      signal.
+    legacy_neural_label: Legacy neural rerank
+welcome:
+  give_a_review: Magbigay ng Review
+  message: >-
+    Ang NAI OS ay isang libre at open source na desktop environment para sa
+    Windows. Dito mayroon kang ganap na kontrol sa hitsura at pag-uugali ng
+    iyong desktop, na nagbibigay-daan sa iyong i-customize ang bawat detalye
+    upang tumugma sa iyong daloy ng trabaho at istilo.
+  ok: Magsimula na tayo!
+  review: >-
+    Kung masisiyahan ka sa paggamit ng NAI OS, isaalang-alang ang pag-iwan ng
+    review sa tindahan — ang iyong feedback ay nakakatulong sa proyekto na
+    lumago at umunlad.
+  title: Maligayang pagdating sa NAI OS!
+widget:
+  default_instance: Default na Instance
+  default_instance_hint: Palaging aktibo, gumagamit ng root widget config
+  enable: Paganahin ang widget na ito
+  enable_for_monitor: Paganahin sa monitor na ito
+  extra_instances: Mga Dagdag na Instance
+  instance: Halimbawa
+  instances: Mga pagkakataon
+wm:
+  animations:
+    duration: Tagal ng Animation (MS)
+    ease_function: Pag -andar ng pag -easing ng animation
+    enable: Paganahin ang mga animation ng window
+  author: May -akda
+  auto_stack: Auto stack ayon sa kategorya ng app
+  border:
+    enable: Paganahin ang hangganan ng window
+    offset: Border Offset
+    width: Lapad ng hangganan
+  description: Paglalarawan
+  drag_behavior: I-drag ang Gawi
+  drag_behavior_options:
+    sort: Pagbukud-bukurin (muling ayusin ang mga bintana habang nagda-drag)
+    swap: Magpalit (magpalit ng mga bintana sa dulo ng pag-drag)
+  floating:
+    height: Lumulutang na Taas ng Windows
+    title: Lumulutang na Sukat ng Windows
+    width: Lumulutang na Lapad ng Windows
+  layout: Layout
+  resize_delta: Baguhin ang laki ng Delta (%)
+  space_between_containers: Puwang sa pagitan ng mga lalagyan
+  stack_bar_visibility: Stack Bar Visibility
+  stack_bar_visibility_options:
+    always: Laging
+    as_needed: Kung kinakailangan
+  workspace_offset: Workspaces Offset (Margin)
+  workspace_padding: Mga workspaces padding
+'yes': Oo

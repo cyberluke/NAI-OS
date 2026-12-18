@@ -1,0 +1,971 @@
+action:
+  confirm: Esteu segur?
+  confirm_body: Aquesta acció no es pot desfer.
+apps_configurations:
+  app:
+    bindings: Enquadernació (nota les dues opcions són necessàries)
+    category: Categoria
+    category_placeholder: Res
+    monitor: Observar
+    monitor_placeholder: Res
+    name: Nom
+    ok_create: Crear
+    ok_edit: Actualitzar
+    ok_readonly: Edita com a nou
+    options:
+      NoInteractive: No interactiu
+      VdPinned: Mostra a tots els espais de treball
+      WmFloat: Twm - Comença a flotar
+      WmForce: Twm - Força de gestió
+      WmUnmanage: Twm - Desadministrar
+    options_label: Opcions addicionals
+    title_create: Creació {{nom}}
+    title_edit: Edició {{nom}}
+    title_readonly: Visualització {{nom}}
+    weg_options_label: Opcions de moll/barra de tasques
+    wm_options_label: Opcions del gestor de finestres
+    workspace: Espai de treball
+    workspace_placeholder: Res
+  bundled_msg: >-
+    Aquestes configuracions agrupades no són editables i estan dissenyades per
+    proporcionar -vos la millor experiència sense personalització. Configuen
+    automàticament les aplicacions més habituals per a vosaltres.
+  bundled_title: Configuració de l'aplicació inclosa amb NAI OS
+  confirm_delete: Esteu segur que voleu suprimir aquesta configuració/s?
+  confirm_delete_title: Confirmeu Suprimeix
+  delete: Esborrar
+  export: Exportar
+  export_full: Exporta la configuració per sol·licitud
+  extra_info: >-
+    NAI OS només utilitza un identificador per aplicació (la primera
+    coincidència trobada), de manera que l'ordre en com s'especifiquen és
+    important, es prioritzarà l'últim afegit, ja que tingueu en compte que la
+    taula s'ordena de manera predeterminada de l'últim a l'antigu.
+  identifier:
+    add_block: Afegiu bloc
+    and: I
+    id: Identificador
+    kind: Identificar -se per
+    matching_strategy: Estratègia de coincidència
+    matching_strategy_option:
+      contains: Conté
+      ends_with: Acaba amb
+      equals: Iguals
+      regex: Expressió regular
+      starts_with: Comença amb
+    negation: Negar la concordança
+    or: O
+    remove: Esborra el bloc
+    type:
+      class: Classe
+      exe: Exe
+      path: Camí
+      title: Títol
+  import: Importar
+  import_full: Importa la configuració per sol·licitud
+  new: Nou
+  search: Cerca
+  swap: Canviar
+cancel: Cancel · lar
+close: Tancar -se
+connections:
+  cast:
+    reconnect: Torna a connectar
+    service: Servei
+    start: Comença Experimental Cast
+    title: Experimental Cast Cast
+  club:
+    connect: Connecta't
+    disconnect: Desconnecta
+    title: Social (club.v271.cz)
+  connected: Connectat
+  kelvin:
+    description: >-
+      Combina el sistema operatiu NAI per encaminar xat, incrustacions,
+      reclassificació, AI Vision, transcripció Whisper, parla supertònica i
+      cerca semàntica del llançador a través de Kelvin.
+    pair: Parellament/reparació
+    privacy: >-
+      Les credencials es mantenen a Windows Credential Vault. Kelvin controla
+      l'encaminament local/núvol. Si Kelvin no està disponible, les sol·licituds
+      d'IA fallaran explícitament; La cerca local ordinària continua disponible.
+      Desenllaçar aquí no revoca la identitat en Kelvin.
+    title: Estació de treball Kelvin AI
+    unavailable: Parellat, però no verificat
+    unpair: Desenllaça el NAI
+    verify: Verifica la connexió
+  missing: Falta
+  not_connected: No connectat
+  present: Present
+  sign_out: Tanca la sessió
+  youtube:
+    account: Compte
+    api_key: Clau de l'API
+    client_secret: Secret del client
+    credentials: Credencials
+    oauth_status: Estat d'OAuth
+    reconnect: Torna a connectar
+    scopes: Àmbits
+    title: YouTube
+delete: Esborrar
+devtools:
+  app_folders: Carpetes d'aplicacions
+  color_palette: Paleta de colors
+  color_palette_note: >-
+    Aquests colors s'adapten automàticament al mode clar/fosc: cada to és el
+    contrast relatiu al fons actual, no un valor fix. Utilitzeu-los en lloc de
+    colors codificats per obtenir suport automàtic de temes.
+  custom_config_file: Carregueu el fitxer de configuració personalitzada
+  data_folder: Carpeta de dades
+  enable: Activa les eines de desenvolupadors
+  enable_description: >-
+    Desbloqueja eines avançades per inspeccionar i depurar els elements interns
+    del sistema operatiu NAI. No està pensat per a un ús habitual.
+  icons: Icones en memòria cau
+  install_folder: Carpeta d'instal·lació
+  load: Carregar
+  settings_file: Arxiu de configuració
+  shared_components: Components estàndard de la SLU
+  simulate_dialog:
+    label: Diàleg de simulació
+    trigger: Disparador
+  simulate_perm:
+    label: Simula la sol·licitud de permís de widget
+    result_allowed: ✓ Autorització concedida
+    result_denied: ✗ Permís denegat
+    trigger: Simular
+    widget_id_placeholder: '@autor/nom-widget'
+  tools: Eines
+  unlock_shortcuts: Desbloqueja les dreceres de només lectura
+  unlock_shortcuts_description: >-
+    Permet l'edició de dreceres que normalment són només de lectura (p. ex.,
+    substitucions del sistema).
+  unstable_optimizations: Optimitzacions inestables
+  unstable_optimizations_description: >-
+    Activa les marques experimentals de Chromium que redueixen l'ús de RAM.
+
+    Avís: si un giny es bloqueja, tots els ginys que comparteixin el mateix
+    carregador es bloquejaran junts.
+  widgets_debug:
+    actions: Accions
+    empty: No s'han carregat widgets. Feu clic a Actualitza.
+    instance_id: ID de la instància
+    monitor_id: ID del monitor
+    open_devtools: DevTools
+    refresh: Actualitza
+    status: Estat
+    tab: Ginys
+    widget_id: ID del widget
+discord_banner:
+  message: >-
+    Connecteu-vos amb altres usuaris de NAI OS, obteniu ajuda, compartiu temes i
+    estigueu al dia de les últimes notícies.
+  title: Uneix-te a la nostra comunitat
+extras:
+  backup_export: Exporta la còpia de seguretat del llançador NAI
+  backup_group: Còpia de seguretat al núvol
+  backup_import: Importa la còpia de seguretat del llançador NAI
+  backup_last_sync: Última sincronització
+  backup_never_synced: Mai sincronitzat
+  backup_sync: Sincronitza la configuració amb el núvol
+  backup_sync_description: >-
+    Feu una còpia de seguretat i restaurau automàticament la vostra configuració
+    mitjançant el núvol.
+  clear_icons: Esborrar la memòria cau de les icones del sistema
+  clear_icons_tooltip: Es pot requerir un reinici per tenir efecte sobre tots els ginys
+  discord_rpc: Presència rica en discòrdia
+  discord_rpc_description: Mostra a tothom que tens estil!
+  exit: Deixar/sortir
+  relaunch: Rellançar
+  streaming_mode: Mode de streaming
+  streaming_mode_description: >-
+    Substitueix la informació sensible (per exemple, els correus electrònics)
+    per marcadors de posició per protegir la privadesa durant les gravacions o
+    les captures de pantalla.
+  version: Versió
+  version_fixed: >-
+    Les versions de l'aplicació i WebView2 Runtime estan arreglades. Això vol
+    dir que l'aplicació no rebrà actualitzacions i que el temps d'execució de
+    WebView2 no s'actualitzarà automàticament amb les actualitzacions de
+    Windows.
+general:
+  accent_color: Color d’accent
+  autoplay_media: Reproducció automàtica de mitjans
+  date_format: Format de la data
+  date_format_how_to: Com escriure un format de data?
+  hardware_acceleration: Acceleració de maquinari
+  hardware_acceleration_description: >-
+    Desactivar l'acceleració de maquinari reduirà l'ús de memòria. És segur
+    desactivar-lo si no feu servir animacions pesades, tot i que els ginys
+    individuals encara poden forçar l'ús de la GPU independentment d'aquesta
+    configuració.
+  high_contrast: Alt contrast
+  icon_pack:
+    available: Paquets d'icones disponibles
+    selected: Paquets d'icones actius
+  language: Llenguatge
+  launcher_accent: Accent
+  launcher_centered: Centrat en el monitor
+  launcher_cursor: A prop del cursor del ratolí
+  launcher_density: Densitat del llançador
+  launcher_placement: Col·locació del llançador
+  monday: dilluns
+  nai_group: Llançador NAI i mitjans
+  performance_mode:
+    label: Optimitzacions
+    on_battery: A la bateria
+    on_energy_saver: A l'estalvi d'energia
+    options:
+      disabled: Inepte
+      extreme: Extrem
+      minimal: Mínim
+    plugged: Tassa o càrrega
+  polling_interval: Interval de sondeig del sistema
+  polling_interval_description: >-
+    Amb quina freqüència (en segons) NAI OS comprova els recursos del sistema
+    com la CPU, la memòria RAM, la xarxa i l'activitat del disc. Un nombre més
+    petit significa actualitzacions més freqüents, però un ús de recursos
+    lleugerament superior.
+  quiet_hours: Hores tranquil·les
+  reduce_motion: Reduir el moviment
+  saturday: dissabte
+  start_of_week: Inici de setmana
+  startup: Executeu la posada en marxa?
+  sunday: diumenge
+  suspend_on_game_mode: Suspensió dels ginys al mode de joc
+  suspend_on_game_mode_description: >-
+    Quan el mode de joc de Windows està actiu, totes les vistes web del widget
+    es destrueixen per alliberar CPU i memòria per al joc. Els widgets es
+    restauren automàticament quan finalitza el mode de joc.
+  telemetry_opt_in: Comparteix telemetria de maquinari anònima
+  telemetry_opt_in_description: >-
+    Desactivat per defecte. Quan està activat, NAI OS pot mostrar la residència
+    de CPU/RAM/NPU per a diagnòstics locals.
+  theme:
+    available: Temes disponibles
+    selected: Temes actius
+  youtube_client_id: Identificador de client OAuth de YouTube
+  youtube_client_id_description: >-
+    Opcional. Buit manté el valor emmagatzemat o torna al client NAI OS
+    integrat.
+  youtube_client_id_placeholder: Enganxeu el vostre ID de client OAuth
+  youtube_client_secret: Secret del client OAuth de YouTube
+  youtube_client_secret_description: >-
+    Necessari per iniciar la sessió. Buit manté el valor emmagatzemat.
+    Emmagatzemat al Gestor de credencials de Windows, mai a prefs.json.
+  youtube_client_secret_placeholder: Enganxeu el vostre secret de client OAuth
+  youtube_key: Clau de l'API de dades de YouTube
+  youtube_key_description: >-
+    Opcional. La clau NAI OS compartida s'utilitza de manera predeterminada i
+    està disponible per a tots els usuaris. Enganxeu la vostra pròpia clau de
+    l'API de dades de YouTube v3 per substituir-la en temps d'execució. La clau
+    emmagatzemada no es mostra mai; deixeu el camp buit per esborrar la vostra
+    anul·lació i torneu a la clau compartida.
+  youtube_key_placeholder: Enganxeu la vostra pròpia clau (buida = clau NAI OS compartida)
+  youtube_signed_in: YouTube ha iniciat la sessió
+  youtube_signin: Inicieu la sessió a YouTube
+global: Global
+header:
+  labels:
+    agent: Temps d'execució de l'agent
+    config: Configuracions
+    connections: Connexions
+    developer: Per als desenvolupadors
+    extras: Extres
+    general: General
+    home: NAI OS Launcher
+    iconpack: Paquets d’icones
+    monitors: Monitors
+    platform: Plataforma de desenvolupadors
+    plugin: Tapins
+    resources: Recursos
+    session: Compte
+    shortcuts: Dreceres
+    soundpack: Paquets de son
+    specific_apps: Configuració per aplicació
+    store: AI Apps Store
+    theme: Temes
+    virtual_desk: Desktops virtuals
+    wallpaper: Fons de pantalla
+    widget: Widgets
+home:
+  new_resources: Recursos nous
+inherit: Heretar
+inProgress: En progrés...
+insert: Inserir
+install: Instal·lar
+join_us: Uneix-te a nosaltres!
+loading: Carregant ...
+miscellaneous: Divers
+monitors_configurations:
+  label: Monitor {{index}}
+more: Més
+nai:
+  activities: Activitats
+  apps: Aplicacions NAI
+  capabilities: Registre de capacitats
+  capsules: Càpsules de context
+  control_planes: Plans de control
+  files_dialogs: Diàlegs de fitxers
+  files_dialogs_desc: >-
+    Permet que l'aplicació de fitxers agrupada respongui als selectors de
+    fitxers del sistema. Les commutacions s'apliquen immediatament (per usuari,
+    sense elevació).
+  files_dialogs_folder: Selector de carpetes
+  files_dialogs_folder_desc: >-
+    Respecta les sol·licituds només de carpetes (FOS_PICKFOLDERS) com a selector
+    de carpetes
+  files_dialogs_legacy: Diàlegs heretats
+  files_dialogs_legacy_desc: >-
+    Intercepteu els antics selectors GetOpenFileName / GetSaveFileName /
+    SHBrowseForFolder mitjançant un ganxo d'importació de taula. Opt-in: el
+    ganxo es carrega en processos de bombeig de missatges (64 bits i 32 bits).
+  files_dialogs_open: Obre el diàleg
+  files_dialogs_open_desc: Substituïu el selector Obrir/carregar — navegadors inclosos
+  files_dialogs_save: Desa el diàleg
+  files_dialogs_save_desc: Substitueix els selectors Desa/Desa com
+  gateway: Model Gateway
+  installed: Instal·lat
+  nai_apps: Aplicacions NAI
+  no_results: Encara no hi ha cap objecte al gràfic semàntic
+  not_installed: No instal·lat
+  npilot: Pregunteu a N-Pilot
+  npilot_desc: >-
+    El compositor de la barra de tasques al Dock. Pregunteu, cerqueu les vostres
+    aplicacions i obteniu respostes locals de la vostra estació de treball
+    Kelvin AI.
+  npilot_enabled: Mostra al Dock
+  npilot_kelvin_paired: 'Kelvin emparellat: {{count}} models de xat disponibles'
+  npilot_kelvin_unpaired: Vincula Kelvin a Connections per activar les respostes
+  npilot_model: Model de xat
+  npilot_model_auto: Automàtic
+  npilot_placeholder: Text de marcador de posició
+  npilot_side: Posició de moll
+  npilot_side_center: Centre
+  npilot_side_left: Esquerra (després de la icona del llançador)
+  npilot_side_right: D'acord
+  npilot_vision: Botó de visió (enganxa la imatge)
+  npilot_voice: Botó de veu (Experimental Cast)
+  npilot_width: Amplada del camp (px)
+  open_cast_experimental: Experimental Cast
+  pinned: Fixat
+  queue_history: Historial d'instal·lacions d'Agent
+  queue_history_clear: Esborra l'historial
+  queue_history_desc: >-
+    Els treballs de cua d'instal·lació finalitzats persisteixen durant els
+    reinicis: aplicació, abast, resultat i marca de temps.
+  queue_history_empty: >-
+    Encara no s'han acabat les tasques d'instal·lació. Executeu l'assistent
+    Enhancer o un treball de cua d'instal·lació i el resultat arriba aquí.
+  queue_history_error: Error
+  queue_history_finished: Acabat
+  queue_history_outcome: Resultat
+  queue_history_scope: Àmbit
+  recent: Recent
+  restart: Reinicieu NAI OS
+  running: Córrer
+  semantic_graph: Gràfic semàntic d'escriptori
+  store: AI Apps Store
+  system: Dreceres del sistema
+  tagline: Estació de treball Windows nativa d'IA
+  undo: Desfer l'última acció
+  unknown: Desconegut
+  update: Actualització
+'no': 'No'
+open: Obrir
+quit: Abandonar
+remove: Treure
+reset_all_to_default: Restableix tot als valors predeterminats
+reset_configurations: Restablir configuracions
+reset_to_default: Restableix al valor predeterminat
+resources:
+  affected_widgets: Ginys afectats
+  app_outdated: >-
+    Aquest recurs requereix una versió més nova de NAI OS per funcionar
+    correctament.
+  coming_soon: Aviat
+  corrupted_wallpaper: 'No s''ha pogut extreure la miniatura: format de vídeo danyat o no compatible'
+  delete: Esborra el recurs
+  discover: Descobriu més recursos
+  has_update: Hi ha disponible una actualització
+  high_impact: Alt impacte en el rendiment
+  import_wallpapers: Importa fons de pantalla locals
+  included_plugins: Connectors inclosos
+  modified: Modificat
+  open_folder: Obrir la carpeta de recursos
+  outdated: >-
+    Aquest recurs s'ha dissenyat per a una versió anterior del sistema operatiu
+    NAI i és possible que no funcioni correctament.
+  see_on_website: Veure al lloc web
+  update_now: Actualització
+  updates_available: Actualitzacions disponibles
+  updates_available_description: Els recursos següents tenen actualitzacions disponibles.
+review_request:
+  not_now: Ara no
+  sure: Segur!
+  title: Us agrada NAI OS?
+save: Estalviar
+save_and_restart: Desar i reiniciar
+search: Cerca
+see_more: Veure més
+session:
+  logout: Tanca la sessió
+  plan: Pla
+  sign_in: Inicieu la sessió
+  sign_in_hint: >-
+    El vostre navegador s'obrirà perquè pugueu iniciar la sessió de manera
+    segura.
+  upgrade_to: Actualitza a
+settings_search: Configuració de cerca
+shortcuts:
+  disabled_tooltip: El giny i les seves dreceres estan desactivats
+  duplicate_error: S'han detectat dreceres conflictives
+  duplicate_error_hint: >-
+    Algunes dreceres s'assignen a diverses accions. Desactiveu un dels widgets
+    en conflicte o reassigneu l'enllaç de tecles duplicats per resoldre'ls.
+  enable: Activa el sistema integrat de dreceres
+  enable_tooltip: >-
+    Desactiveu si implementareu el vostre propi sistema de dreceres mitjançant
+    el client NAI OS
+  labels:
+    create_new_workspace: Creeu un espai de treball nou
+    create_new_workspace_row: Crea una fila d'espai de treball nova
+    destroy_current_workspace: Destrueix l'espai de treball actual
+    misc_force_quit: Força deixar de fumar
+    misc_force_restart: Reinici de la força
+    move_to_workspace: Desplaceu -vos a l'espai de treball {{0}}
+    pause_toggle: Pausa/reprèn les dreceres
+    send_to_next_workspace: Envia la finestra a l'espai de treball següent
+    send_to_previous_workspace: Envia la finestra a l'espai de treball anterior
+    send_to_workspace: Enviar a l'espai de treball {{0}}
+    send_to_workspace_down: Envia la finestra a l'espai de treball a continuació
+    send_to_workspace_up: Envia la finestra a l'espai de treball de dalt
+    switch_to_next_workspace: Canvieu al següent espai de treball
+    switch_to_previous_workspace: Canvieu a l'espai de treball anterior
+    switch_to_workspace_down: Canvia a l'espai de treball a continuació
+    switch_to_workspace_up: Canvia a l'espai de treball superior
+    switch_workspace: Switch a Workspace {{0}}
+  readonly_tooltip: Aquesta és una drecera de només lectura
+  reset: Restableix als valors predeterminats
+sides:
+  bottom: Fons
+  left: Esquerre
+  right: Dret
+  top: Superior
+system_tray:
+  drag_reorder: Activa la reordenació de l'arrossegament
+  icon_size: Mida de la icona
+  icon_spacing: Espaiat entre icones
+  label: Safata del sistema
+  offline_pinned: Icones fixades fora de línia
+  offline_pinned.disabled: Mostra desactivat
+  offline_pinned.hide: Amaga
+  overflow_arrow: fletxa de desbordament
+  pinned_position: Posició de les icones fixades
+  pinned_position.after: Després de la fletxa de desbordament
+  pinned_position.before: Fletxa abans del desbordament
+  show_tooltips: Mostra informació sobre eines
+toolbar:
+  auto_hide: Auto amaga
+  auto_hide_touch_disabled: L'ocultació automàtica no està disponible als dispositius de pantalla tàctil
+  delay_to_hide: Tarda en amagar-se
+  delay_to_show: Retard per mostrar
+  dock_side: Posició
+  enable: Activa la barra d’eines de luxe
+  hide_mode:
+    always: Sempre
+    never: Mai
+    on_overlap: Sobre la superposició
+  item_size: Mida de l'article
+  label: Barra d’eines
+  margin: Mida del marge
+  padding: Mida del farciment
+  placeholder: {}
+update:
+  available: Actualitzeu disponible.
+  downloading: Descarregant ...
+  channel: Canal d'actualització
+wall:
+  blur: Borrosa
+  cancel: Cancel·la
+  close: Tancar
+  collection_name: Nom de la col·lecció
+  collections: Col·leccions
+  contrast: Contrast
+  corrupted_wallpapers_message: 'Fons de pantalla danyats, penseu a suprimir-los:'
+  coverage_pause_threshold: Llindar de pausa (cobertura de la finestra)
+  create: Crear
+  create_collection: Crea col·lecció
+  default_collection: Fons de pantalla o col·lecció per defecte
+  default_collection_description: >-
+    S'aplica a tots els monitors i espais de treball que no tenen un conjunt de
+    substitució específic.
+  delete_collection: Suprimeix la col·lecció
+  edit_collection: Edita la col·lecció
+  extend: Ampliar primària
+  fit:
+    contain: Contenir
+    cover: Tapa
+    fill: Replenar
+  flipHorizontal: Flipeu horitzontal
+  flipVertical: Flip vertical
+  generating_thumbnails: Generació de miniatures de fons de pantalla
+  hours: hores
+  interval: Canvieu el fons de pantalla cada
+  minutes: minuts
+  monitor_collection: Col·lecció de monitors
+  multimonitor_behaviour: Comportament multimonitor
+  muted: Silencia l'àudio del vídeo
+  no_background: A la presentació de diapositives buides, utilitzant el fons del tema.
+  no_collections: Encara no s'ha creat cap col·lecció. Feu clic al botó + per crear-ne un.
+  objectFit: Fixació de fons
+  objectPosition: Posició de fons
+  overlayColor: Color de superposició
+  overlayMixBlendMode: Mode de barreja de barreja de superposició
+  per_monitor: Per monitor
+  per_monitor_config: Configuració per monitor
+  playback: Velocitat de reproducció
+  position:
+    bottom: Fons
+    center: Centre
+    left: Esquerre
+    right: Dret
+    top: Cim
+  processing_video: Processament de vídeo
+  random: Randomize Show de diapositives
+  saturation: Saturació
+  seconds: segons
+  select_collection: Seleccioneu Col·lecció
+  thumbnail_generation_complete: S'ha completat la generació de miniatures
+  thumbnail_generation_finished: La generació de miniatures ha finalitzat correctament
+  use_accent_color: Utilitzeu el color d'accent del fons de pantalla
+  wallpaper_collection: Col·lecció de fons de pantalla
+  wallpaper_settings: Configuració del fons de pantalla
+  wallpapers: Fons de pantalla
+  wallpapers_and_collections: Fons de pantalla i col·leccions
+  withOverlay: Amb superposició
+  workspace_collections: Col·leccions d'espais de treball
+weg:
+  auto_hide: Amaga automàtic
+  auto_hide_touch_disabled: L'ocultació automàtica no està disponible als dispositius de pantalla tàctil
+  automation:
+    enabled: Habilita els plans de control
+    flight_recorder: Enregistrador de vol
+    label: Automatització (MCP / REST / CLI)
+    mcp_enabled: Servidor MCP
+    rest_enabled: Adaptador REST
+    rest_port: Port REST (0 = automàtic)
+  delay_to_hide: Tarda en amagar-se
+  delay_to_show: Retard per mostrar
+  dock_side: Posició
+  filtering: Filtratge d'elements
+  gap: Escletxa
+  hide_mode:
+    always: Sempre
+    never: Mai
+    on_overlap: Sobre la superposició
+  import_error: No s'han pogut importar els elements de la barra de tasques
+  import_from_taskbar:
+    button: Importa des de la barra de tasques de Windows
+    label: Importa elements fixats
+  import_no_items: No s'han trobat elements fixats a la barra de tasques de Windows
+  import_success: >-
+    S'han importat correctament {{count}} elements de la barra de tasques de
+    Windows
+  items:
+    gap: Espai entre articles
+    label: Plantes
+    middle_click_action:
+      close_app: Tanca l'aplicació
+      label: Acció de clic al mig
+      open_new_instance: Obriu una nova instància
+    pinned_visibility:
+      always: Sempre
+      label: Visibilitat dels elements fixats
+      when_primary: Quan el monitor és principal
+    show_instance_counter: Mostra el comptador de Windows obert
+    show_window_title: Mostra el títol de la finestra oberta (només horitzontal)
+    size: Mida de l'article
+    split_windows: Dividir finestres (un element per finestra)
+    temporal_visibility:
+      all: Tots
+      label: Visibilitat dels elements sense fixar
+      on_monitor: Al monitor
+  label: Moll/barra de tasques
+  margin: Marge
+  mode:
+    full_width: Amplada de pantalla completa
+    min_content: Petit com pot ser
+  padding: Encoir
+  predictiveDock:
+    browser_title_change_features: També prediu les pestanyes del navegador
+    browser_title_change_features_desc: >-
+      Utilitza el títol de la pestanya del navegador actiu com a objectiu de
+      predicció (Chrome/Firefox/Edge). DESACTIVAT de manera predeterminada: els
+      títols de les pestanyes del navegador canvien a cada canvi de pestanya, de
+      manera que activar-ho prediu les pestanyes en lloc de les finestres, cosa
+      que ofereix mètriques més fines però sorolloses. Requereix que la predicció
+      a nivell de finestra estigui activada.
+    clipboard_change_feature: Funció de canvi de porta-retalls
+    clipboard_change_feature_desc: >-
+      Afegeix un senyal "Porta-retalls canviat" com a pista de predicció. Només
+      s'utilitza el fet que el porta-retalls hagi canviat: el seu contingut mai es
+      llegeix ni s'emmagatzema.
+    debug_overlay: Superposició de depuració
+    debug_overlay_desc: >-
+      Dibuixa una superposició que mostra les principals prediccions i les seves
+      puntuacions perquè pugueu inspeccionar el que fa el predictor.
+    enabled: Activa el moll predictiu
+    enabled_desc: >-
+      Executa el col·lector de focus i prediu la propera finestra. No es mostra
+      cap visualització fins que el predictor s'hagi escalfat i s'assoleixen les
+      transicions mínimes.
+    keyboard_rate_features: Funcions de taxa d'activitat del teclat
+    keyboard_rate_features_desc: >-
+      Utilitza la rapidesa amb què escriviu com a pista de predicció. Només
+      s'utilitzen tarifes agregades: mai es captura la identitat de la clau.
+    label: Moll predictiu
+    neural_lusi: Predicció neuronal (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      La puntuació del proper focus neuronal s'executa com a CLIENT del motor LUSI
+      compartit (carril de reclassificació Qwen3-Reranker, primer NPU). NAI OS mai
+      carrega models en procés: l'agent Models és propietari de la NPU. Habiliteu
+      "Promociona neural" a dalt per combinar la puntuació de reclassificació de
+      LUSI amb la predicció principal un cop s'executi la passarel·la local; en
+      cas contrari, la línia base de la CPU Markov es manté principal.
+    neural_lusi_status: >-
+      S'executa al carril de reclassificació del motor LUSI (NPU → GPU → CPU). No
+      hi ha selector de dispositiu independent: la passarel·la compartida és
+      propietari de l'encaminament del dispositiu.
+    min_transitions_for_visuals: Transicions mínimes abans de visuals
+    min_transitions_for_visuals_desc: >-
+      Quants canvis de focus ha d'observar el predictor abans de començar a
+      mostrar prediccions visibles. Els valors més alts el fan més conservador.
+    neural_primary: Promociona neuronal (utilitza LUSI NPU)
+    neural_primary_desc: >-
+      Combina la puntuació del següent objectiu del motor LUSI (reclassificació
+      NPU) amb la predicció principal. Quan la passarel·la local no s'executa, la
+      línia de base fiable de la CPU Markov es manté principal i això no té cap
+      efecte.
+    pointer_features: Característiques de la trajectòria del punter
+    pointer_features_desc: >-
+      Utilitza la trajectòria del punter i els senyals de distància fins al moll
+      per afinar les prediccions mentre moveu el ratolí.
+    shadow_only: Mode d'ombra (predir, sense visuals)
+    shadow_only_desc: >-
+      Executa la predicció en segon pla per a la recollida de dades sense mostrar
+      cap visual. Activeu-ho perquè el predictor s'escalfi tranquil·lament.
+    surface_predicted_window: Mostra la finestra prevista al dock
+    surface_predicted_window_desc: >-
+      Apareix la FINESTRA prevista com un xip temporal en què es pot fer clic al
+      costat de la icona del seu grup (en fer clic s'enfoca aquesta finestra
+      exacta). Apagueu per obtenir una pista purament visual: l'aureola /
+      resplendor extern de la icona de l'aplicació encara mostra la predicció,
+      però no s'injecta res addicional al moll ni s'enfoca.
+    strength_band_breath: Banda de respiració mínima (0-1)
+    strength_band_breath_desc: >-
+      Força de ressaltat mínima que produeix la primera banda visual
+      (respiratòria). Inferior = el moll reacciona a prediccions més febles.
+    strength_band_halo: Banda halo mínima (0-1)
+    strength_band_halo_desc: >-
+      Força de ressaltat mínima per a la banda d'halo. S'ha de mantenir per sobre
+      de la banda de respiració mínima.
+    strength_band_strong: Mínim de banda forta (0-1)
+    strength_band_strong_desc: >-
+      Força de ressaltat mínima per a la banda forta. S'ha de mantenir per sobre
+      del mínim de la banda d'halo.
+    strength_band_pulse: Banda de pols mínima (0-1)
+    strength_band_pulse_desc: >-
+      Força de ressaltat mínima per a la banda (pols) més forta. Ha de mantenir-se
+      per sobre del mínim de banda forta.
+    activation_threshold: Ressalta el llindar d'activació (0-1)
+    activation_threshold_desc: >-
+      La confiança de la predicció (0-1, p. ex. 0,38 = 38%) es necessita per
+      COMENÇAR a ressaltar una finestra prevista. Puja/baixa la barra per quan el
+      moll reacciona immediatament. Aplicat en directe a cada recàlcul.
+    deactivation_threshold: Ressalta el llindar de desactivació (0-1)
+    deactivation_threshold_desc: >-
+      Confiança de la predicció per sota de la qual es deixa caure un ressaltat
+      actiu (per defecte 0,18). Manteniu-lo clarament per sota del llindar
+      d'activació per a una histèresi estable.
+    window_level: Predicció a nivell de finestra
+    window_level_desc: >-
+      Prediu finestres concretes dins de les aplicacions en lloc de predir només
+      l'aplicació en si.
+    profiles: Perfils de predicció
+    active_profile: Perfil actiu
+    active_profile_desc: >-
+      Els perfils són plantilles. En seleccionar-ne un, s'aplica els seus
+      llindars, la granularitat de l'objectiu, la selecció de models i la política
+      d'enfocament automàtic a la configuració en directe.
+    profile_actions: Gestionar perfils
+    profile_edit: Edita el perfil
+    profile_duplicate: Duplicat
+    profile_delete: Suprimeix
+    profile_delete_confirm: >-
+      Vols suprimir aquest perfil personalitzat? El perfil actiu no es pot
+      suprimir.
+    profile_saved: S'ha desat el perfil.
+    profile_duplicated: Perfil duplicat.
+    profile_applied: Perfil aplicat.
+    profile_builtin: >-
+      Els perfils integrats són només de lectura. Dupliqueu-ne un per crear un
+      perfil personalitzat.
+    profile_modified_hint: >-
+      Si canvieu els valors controlats pel perfil, es crea/actualitza manualment
+      un perfil personalitzat, de manera que la vostra configuració no es
+      sobreescriu mai en silenci.
+    profile_export: Exporta
+    profile_import: Importar
+    profile_import_hint: >-
+      Enganxeu un paquet de perfils exportat des d'una altra instal·lació del
+      sistema operatiu NAI. Els identificadors integrats es rebutgen; importar-los
+      com a perfils personalitzats.
+    profile_imported: Perfils importats.
+    profile_export_hint: >-
+      Copieu aquest paquet per fer una còpia de seguretat o moure els vostres
+      perfils personalitzats.
+    profile_copy: Còpia
+    profile_reset: Restabliment de fàbrica
+    profile_reset_confirm: >-
+      Restaurar els perfils integrats i aplicar Balanced? Els perfils
+      personalitzats s'eliminaran.
+    profile_reset_done: Els perfils es restableixen als valors predeterminats de fàbrica.
+    profile_name: Nom del perfil
+    profile_save: Desa
+    profile_cancel: Cancel·la
+    target_label: Objectiu de predicció
+    browser_tab_granularity: Granularitat de l'objectiu
+    browser_tab_granularity_desc: >-
+      L'aplicació col·lapsa totes les finestres; La finestra prediu espais de
+      treball i finestres que no són del navegador; Tab també prediu el testimoni
+      del lloc estable de la pestanya del navegador actiu. Les finestres
+      privades/d'incògnit sempre estan excloses.
+    browser_tab_granularity_app: Aplicació
+    browser_tab_granularity_window: Finestra / espai de treball
+    browser_tab_granularity_tab: Pestanya/lloc del navegador
+    shadow_models: NAI Multi-Hop i avaluació
+    shadow_model_enabled: Executeu l'avaluació d'ombra
+    shadow_model_enabled_desc: >-
+      Avalua un model desafiador en cada transició independentment del model de
+      producció. Les mètriques apareixen a l'Inspector.
+    shadow_model: Challenger de l'ombra
+    shadow_model_desc: >-
+      Executa el motor NAI Multi-Hop (Multi-Hop-1) en paral·lel amb el
+      predictor de producció. Mai canvia d'enfocament per si mateix.
+    shadow_model_none: Cap
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + línies de base
+    multi_hop_enabled: Activa NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Executa el motor NAI Multi-Hop (model Multi-Hop-1, Multi-Hop gràfics
+      d'intencions multi-hop, arXiv 2603.21653) com a ombra i/o principal. El punt
+      de control agrupat funciona sense subministrament.
+    multi_hop_hops: Multi-Hop llúpols (1-3)
+    multi_hop_hops_desc: >-
+      Nombre de gràfics de sessió multi-salt utilitzats en la inferència. 3 és
+      l'arquitectura Multi-Hop-1 completa; 1 és la línia de base de l'ablació del
+      llúpol.
+    multi_hop_eta: Cap d'ETA apres (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Utilitza el cap temporal entrenat per separat de Multi-Hop-1 per canviar el
+      temps. Sense ell no es mostra cap ETA, mai un marcador de posició constant.
+    multi_hop_device: Multi-Hop dispositiu d'execució (LUSI)
+    multi_hop_device_desc: >-
+      La CPU executa el gràfic exacte Multi-Hop-1 en procés (el carril LUSI encara no
+      està encaminat). Rutes de selecció de NPU/GPU pel carril LUSI/OpenVINO
+      compartit quan estigui disponible; en cas contrari, el temps d'execució
+      informa del motiu de reserva de la CPU.
+    multi_hop_device_cpu: CPU (rovell en procés)
+    multi_hop_device_xe: GPU Intel (LUSI/OpenVINO)
+    multi_hop_device_dgpu: GPU discreta (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Utilitzeu NAI Multi-Hop (Multi-Hop-1) com a model principal
+    multi_hop_primary_desc: >-
+      Desactivat per defecte. Activa només després que l'Inspector mostri Multi-Hop-1
+      superant les línies de base de la finestra anterior/Markov en dades reals.
+      Portes de calibratge enfocament automàtic de forma independent.
+    multi_hop_tagline: Tres salts per davant teu. 🐇
+    model_status: Estat del model
+    model_checkpoint: Punt de control
+    model_train: Model de formació local
+    model_promote: Activa el punt de control
+    model_rollback: Retrocés
+    model_training_started: La formació va començar en segon pla; el progrés apareix a l'Inspector.
+    model_promoted: Punt de control activat.
+    model_rolled_back: S'ha restaurat el punt de control anterior.
+    training_ready: >-
+      L'entrenador local de PyTorch i les eines de formació Multi-Hop-arquitectura
+      estan disponibles.
+    training_unavailable: 'Formació no disponible: {{reason}}'
+    offline_metrics: >-
+      Repetició fora de línia · prova acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Calibració i abstenció
+    abstain_threshold: Abstenir-se per sota de la confiança
+    abstain_threshold_desc: >-
+      Per sota d'aquesta probabilitat bruta, el temps d'execució no mostra cap
+      predicció (la cobertura baixa, l'abstenció augmenta). La classificació
+      encara utilitza la llista completa de candidats.
+    min_calibration_samples: Mínim de mostres per recipient de calibratge
+    min_calibration_samples_desc: >-
+      Una probabilitat calibrada només s'emet quan el seu contenidor de
+      probabilitats té tants resultats observats. Fins aleshores, la puntuació
+      bruta de la classificació es mostra com a no calibrada.
+    activation_requires_calibration: Requereix calibratge per a l'enfocament automàtic
+    activation_requires_calibration_desc: >-
+      L'enfocament automàtic es rebutja fins que es calibre el contenidor de
+      probabilitats, fins i tot quan es redueix el llindar.
+    auto_focus_label: Proteccions d'enfocament automàtic
+    automatic_focus_enabled: Permet l'enfocament automàtic
+    automatic_focus_enabled_desc: >-
+      Desactivat per defecte. També requereix el mode d'enfocament automàtic WM.
+      No s'activa mai mentre escriviu/arrossegueu, durant els contextos de
+      pantalla completa/modal/bloqueig, durant el temps de reutilització o durant
+      la suspensió.
+    automatic_focus_min_confidence: Confiança calibrada mínima
+    automatic_focus_min_confidence_desc: >-
+      L'enfocament automàtic requereix almenys aquesta confiança calibrada.
+      Manteniu-ho alt.
+    automatic_focus_cooldown_ms: Refrigeració entre activacions (ms)
+    automatic_focus_cooldown_ms_desc: Temps mínim entre dues accions d'enfocament programàtic.
+    automatic_focus_max_false_streak: Suspensió després de N activacions incorrectes
+    automatic_focus_max_false_streak_desc: >-
+      Activacions consecutives que l'usuari va desfer immediatament. Arribar-hi se
+      suspèn l'enfocament automàtic.
+    automatic_focus_suspend_ms: Durada de la suspensió (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Quant de temps roman desactivat l'enfocament automàtic després d'arribar a
+      la falsa ratxa.
+    prediction_horizon_ms: Horitzó de predicció (ms)
+    prediction_horizon_ms_desc: >-
+      Finestra de temps utilitzada per a la ponderació d'imminència i la
+      presentació de l'ETA. Les probabilitats de commutació de Markov continuen
+      sent senyals empírics separats.
+    legacy_neural_label: Reclassificació neuronal heretada
+  preview:
+    anchor_to_icon: Alineeu la finestra emergent amb la icona del moll passat
+    animated: Animat
+    animation_duration: Durada de l'animació (ms)
+    app_aware_titles: Títols sensibles a l'aplicació
+    aspect_fixed: Arreglat
+    aspect_mode: Mode de relació d'aspecte
+    aspect_ratio: Relació fixa (numerador)
+    aspect_source: Finestra d'origen
+    auto_grid: Quadrícula automàtica
+    cache_enabled: Vista prèvia de la memòria cau
+    card_height: Alçada de la targeta (px, 0 = automàtic)
+    card_width: Amplada de la targeta (px)
+    columns: Columnes
+    compact_titles: Títols compactes
+    gap: Espai entre targetes (px)
+    grouped_click_label: Clic a la icona agrupada
+    grouped_click_last_used: Activa l'últim utilitzat
+    grouped_click_minimize_restore: Minimitzar/restaurar el grup
+    grouped_click_preview: Obre la vista prèvia
+    hover_open_delay: Retard d'obertura del cursor (ms)
+    label: Vista prèvia de la finestra
+    max_columns: Columnes màximes
+    max_height: Alçada màxima de la finestra emergent (px)
+    max_rows: Màxim de files abans del desplaçament
+    max_width: Amplada màxima de la finestra emergent (px)
+    min_columns: Columnes mínimes
+    nearest_first: Projecció més propera-primera
+    ordering: Encàrrec
+    ordering_alphabetical: Alfabètic
+    ordering_alphabetical_desc: >-
+      Les finestres estan ordenades pel seu títol. L'ordre s'actualitza quan
+      canvien els títols, no al clic o al focus.
+    ordering_application_defined: Aplicació definida
+    ordering_application_defined_desc: >-
+      Les finestres segueixen l'ordre que l'aplicació mateixa informa (ordre de
+      finestres natiu). Rarament diferent de l'ordre de creació.
+    ordering_hybrid: Híbrid (manual primer)
+    ordering_hybrid_desc: >-
+      L'ordre arrossegat es manté; Les finestres que no heu arrossegat mai
+      s'afegeixen a les que s'han utilitzat més recentment.
+    ordering_manual: Manual
+    ordering_manual_desc: >-
+      Organitzeu les finestres arrossegant-les. L'ordre desat es manté i després
+      apareixen noves finestres; els clics i el focus no els mouen mai.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      La finestra utilitzada més recentment és la primera. L'ordre canvia amb
+      cada clic o canvi de focus, de manera que les cartes continuen movent-se.
+    ordering_stable: Estable
+    ordering_stable_desc: >-
+      Windows manté el seu ordre de creació. Les posicions mai canvien en fer
+      clic a la finestra o en canviar el focus; només tancar/reobrir les
+      finestres les canvia.
+    padding: Encoixinat emergent (px)
+    prepared_entries: Pressupost de memòria (KiB)
+    prewarm: Vista preescalfada
+    radius: Radi de la vora (px)
+    single_row: Una sola fila/columna per orientació del moll
+    stale_while_refresh: Rancia mentre es refresca
+    titles: Títols
+    titles_hidden: Ocult
+    titles_one_line: Una línia
+    titles_two_lines: Dues línies
+    trigger: Activador de previsualització
+    trigger_click: Feu clic
+    trigger_hover: Passa el cursor
+    trigger_hover_and_click: Passeu el cursor + feu clic
+  reveal_on_attention:
+    label: Mostra quan una aplicació demana atenció
+    never: Mai
+    until_activated: Fins que s'obre l'aplicació
+    while_flashing: Mentre parpelleja
+  show_end_task: Mostra la tasca final a la barra de tasques
+  width: Amplada
+welcome:
+  give_a_review: Fes una ressenya
+  message: >-
+    NAI OS és un entorn d'escriptori gratuït i de codi obert per a Windows. Aquí
+    teniu un control total sobre com es veu i es comporta el vostre escriptori,
+    cosa que us permet personalitzar cada detall perquè coincideixi amb el
+    vostre flux de treball i estil.
+  ok: Comencem!
+  review: >-
+    Si us agrada utilitzar NAI OS, penseu a deixar una ressenya a la botiga: els
+    vostres comentaris ajuden el projecte a créixer i millorar.
+  title: Benvingut a NAI OS!
+widget:
+  default_instance: Instància per defecte
+  default_instance_hint: Sempre actiu, utilitza la configuració del widget arrel
+  enable: Activa aquest widget
+  enable_for_monitor: Activa en aquest monitor
+  extra_instances: Instàncies addicionals
+  instance: Instància
+  instances: Instàncies
+wm:
+  animations:
+    duration: Durada de l'animació (MS)
+    ease_function: Funció d'alleujament d'animació
+    enable: Activa les animacions de la finestra
+  author: Autora
+  auto_stack: Apilament automàtic per categoria d'aplicació
+  border:
+    enable: Activa la vora de la finestra
+    offset: Compensació fronterera
+    width: Amplada de la frontera
+  description: Descripció
+  drag_behavior: Comportament de l'arrossegament
+  drag_behavior_options:
+    sort: Ordena (reordena les finestres mentre arrossegues)
+    swap: Canvi (canvi de finestres a l'extrem d'arrossegament)
+  floating:
+    height: Alçada de finestres flotants
+    title: Mida de les finestres flotants
+    width: Amplada de finestres flotants
+  keep_stack_bar_when_unfocused: Mantenir la barra de pila quan no estigui enfocada
+  layout: Pla
+  resize_delta: Redimensiona el delta (%)
+  space_between_containers: Espai entre contenidors
+  stack_bar_visibility: Visibilitat de la barra de pila
+  stack_bar_visibility_options:
+    always: Sempre
+    as_needed: Segons calgui
+  workspace_offset: Offset d'espais de treball (marges)
+  workspace_padding: Rado d’espais de treball
+'yes': Sí

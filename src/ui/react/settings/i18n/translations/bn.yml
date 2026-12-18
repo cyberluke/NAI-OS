@@ -1,0 +1,936 @@
+action:
+  confirm: তুমি কি নিশ্চিত?
+  confirm_body: এই ক্রিয়াটি পূর্বাবস্থায় ফিরে যেতে পারে না।
+apps_configurations:
+  app:
+    bindings: বাইন্ডিং (নোট উভয় বিকল্পের প্রয়োজন)
+    category: বিভাগ
+    category_placeholder: কিছুই না
+    monitor: মনিটর
+    monitor_placeholder: কিছুই না
+    name: নাম
+    ok_create: সৃষ্টি
+    ok_edit: হালনাগাদ
+    ok_readonly: নতুন হিসাবে সম্পাদনা
+    options:
+      NoInteractive: কোন ইন্টারেক্টিভ
+      VdPinned: সমস্ত কর্মক্ষেত্রে দেখান
+      WmFloat: Twm - ভাসতে শুরু করুন
+      WmForce: Twm - ফোর্স ম্যানেজ
+      WmUnmanage: Twm - Unmanage
+    options_label: অতিরিক্ত বিকল্প
+    title_create: '{{নাম}} তৈরি করা'
+    title_edit: সম্পাদনা {{নাম}}
+    title_readonly: '{{নাম}} দেখুন'
+    weg_options_label: ডক/টাস্কবার বিকল্প
+    wm_options_label: উইন্ডো ম্যানেজার বিকল্পগুলি
+    workspace: কর্মক্ষেত্র
+    workspace_placeholder: কিছুই না
+  bundled_msg: >-
+    এই বান্ডিলযুক্ত কনফিগারেশনগুলি সম্পাদনাযোগ্য নয় এবং আপনাকে কাস্টমাইজেশন
+    ছাড়াই সেরা অভিজ্ঞতা সরবরাহ করার জন্য ডিজাইন করা হয়েছে। তারা
+    স্বয়ংক্রিয়ভাবে আপনার জন্য সর্বাধিক সাধারণ অ্যাপ্লিকেশনগুলি কনফিগার করে।
+  bundled_title: অ্যাপ কনফিগারেশন NAI OS এর সাথে বান্ডেল করা হয়েছে
+  confirm_delete: আপনি কি নিশ্চিত যে আপনি এই কনফিগারেশন/গুলি মুছতে চান?
+  confirm_delete_title: নিশ্চিত বাতিল
+  delete: মুছে ফেলা
+  export: রফতানি
+  export_full: অ্যাপ্লিকেশন দ্বারা রফতানি সেটিংস
+  extra_info: >-
+    NAI OS প্রতি অ্যাপে শুধুমাত্র একটি শনাক্তকারী ব্যবহার করে (প্রথম মিল পাওয়া
+    গেছে) তাই কীভাবে নির্দিষ্ট করা হয়েছে তার ক্রম গুরুত্বপূর্ণ, সর্বশেষ যোগ করা
+    অগ্রাধিকার দেওয়া হবে, কারণ মনে রাখবেন টেবিলটি সর্বশেষ থেকে পুরানো পর্যন্ত
+    ডিফল্টভাবে সাজানো থাকে।
+  identifier:
+    add_block: ব্লক যুক্ত করুন
+    and: এবং
+    id: সনাক্তকারী
+    kind: দ্বারা চিহ্নিত করুন
+    matching_strategy: ম্যাচিং কৌশল
+    matching_strategy_option:
+      contains: ধারণ করে
+      ends_with: দিয়ে শেষ হয়
+      equals: সমান
+      regex: নিয়মিত অভিব্যক্তি
+      starts_with: দিয়ে শুরু হয়
+    negation: ম্যাচিং অবহেলা
+    or: বা
+    remove: ব্লক মুছুন
+    type:
+      class: ক্লাস
+      exe: Exe
+      path: পথ
+      title: শিরোনাম
+  import: আমদানি
+  import_full: আবেদন দ্বারা সেটিংস আমদানি করুন
+  new: নতুন
+  search: অনুসন্ধান
+  swap: অদলবদল
+cancel: বাতিল
+close: বন্ধ
+connections:
+  cast:
+    reconnect: পুনরায় সংযোগ করুন
+    service: সেবা
+    start: Experimental Cast শুরু করুন
+    title: Experimental Cast কাস্ট
+  club:
+    connect: সংযোগ করুন
+    disconnect: সংযোগ বিচ্ছিন্ন করুন
+    title: সামাজিক (club.v271.cz)
+  connected: সংযুক্ত
+  kelvin:
+    description: >-
+      কেলভিনের মাধ্যমে চ্যাট, এম্বেডিং, পুনঃর্যাঙ্কিং, এআই ভিশন, হুইস্পার
+      ট্রান্সক্রিপশন, সুপারটোনিক স্পিচ এবং লঞ্চার শব্দার্থিক অনুসন্ধান রুট করতে
+      NAI OS যুক্ত করুন।
+    pair: জোড়া / মেরামত জোড়া
+    privacy: >-
+      শংসাপত্রগুলি উইন্ডোজ ক্রেডেনশিয়াল ভল্টে থাকে। কেলভিন স্থানীয়/ক্লাউড
+      রাউটিং নিয়ন্ত্রণ করে। কেলভিন অনুপলব্ধ হলে, AI অনুরোধগুলি স্পষ্টভাবে
+      ব্যর্থ হয়; সাধারণ স্থানীয় অনুসন্ধান উপলব্ধ থাকে। এখানে লিঙ্কমুক্ত করা
+      কেলভিনের পরিচয় প্রত্যাহার করে না।
+    title: কেলভিন এআই ওয়ার্কস্টেশন
+    unavailable: পেয়ার করা হয়েছে, কিন্তু যাচাই করা হয়নি
+    unpair: NAI থেকে লিঙ্কমুক্ত করুন
+    verify: সংযোগ যাচাই করুন
+  missing: অনুপস্থিত
+  not_connected: সংযুক্ত নয়
+  present: বর্তমান
+  sign_out: সাইন আউট করুন
+  youtube:
+    account: হিসাব
+    api_key: API কী
+    client_secret: ক্লায়েন্ট গোপন
+    credentials: শংসাপত্র
+    oauth_status: OAuth স্থিতি
+    reconnect: পুনরায় সংযোগ করুন
+    scopes: স্কোপ
+    title: YouTube
+delete: মুছে ফেলা
+devtools:
+  app_folders: অ্যাপ্লিকেশন ফোল্ডার
+  color_palette: কালার প্যালেট
+  color_palette_note: >-
+    এই রঙগুলি স্বয়ংক্রিয়ভাবে হালকা/অন্ধকার মোডে খাপ খাইয়ে নেয় — প্রতিটি
+    ছায়া বর্তমান পটভূমির সাথে বৈপরীত্য-সম্পর্কিত, একটি নির্দিষ্ট মান নয়।
+    স্বয়ংক্রিয় থিম সমর্থন পেতে হার্ডকোডেড রঙের পরিবর্তে এগুলি ব্যবহার করুন।
+  custom_config_file: কাস্টম কনফিগার ফাইল লোড করুন
+  data_folder: ডেটা ফোল্ডার
+  enable: বিকাশকারী সরঞ্জাম সক্ষম করুন
+  enable_description: >-
+    NAI OS অভ্যন্তরীণ পরিদর্শন এবং ডিবাগ করার জন্য উন্নত সরঞ্জামগুলি আনলক করে৷
+    নিয়মিত ব্যবহারের উদ্দেশ্যে নয়।
+  icons: ক্যাশে আইকন
+  install_folder: ইনস্টলেশন ফোল্ডার
+  load: বোঝা
+  settings_file: সেটিংস ফাইল
+  shared_components: SLU স্ট্যান্ডার্ড উপাদান
+  simulate_dialog:
+    label: ডায়ালগ অনুকরণ করুন
+    trigger: ট্রিগার
+  simulate_perm:
+    label: উইজেট অনুমতি অনুরোধ অনুকরণ
+    result_allowed: ✓ অনুমতি দেওয়া হয়েছে
+    result_denied: ✗ অনুমতি অস্বীকৃত
+    trigger: অনুকরণ
+    widget_id_placeholder: '@লেখক/উইজেট-নাম'
+  tools: টুলস
+  unlock_shortcuts: শুধুমাত্র পঠনযোগ্য শর্টকাট আনলক করুন
+  unlock_shortcuts_description: সাধারণত পঠনযোগ্য শর্টকাট সম্পাদনা করার অনুমতি দিন (যেমন সিস্টেম ওভাররাইড)।
+  unstable_optimizations: অস্থির অপ্টিমাইজেশান
+  unstable_optimizations_description: >-
+    পরীক্ষামূলক ক্রোমিয়াম পতাকাগুলি সক্ষম করে যা RAM ব্যবহার হ্রাস করে৷
+
+    সতর্কতা: যদি একটি উইজেট ক্র্যাশ হয়, একই লোডার ভাগ করে নেওয়া সমস্ত উইজেট
+    একসাথে ক্র্যাশ হবে৷
+  widgets_debug:
+    actions: কর্ম
+    empty: কোনো উইজেট লোড হয়নি। রিফ্রেশ ক্লিক করুন.
+    instance_id: ইনস্ট্যান্স আইডি
+    monitor_id: মনিটর আইডি
+    open_devtools: DevTools
+    refresh: রিফ্রেশ
+    status: স্ট্যাটাস
+    tab: উইজেট
+    widget_id: উইজেট আইডি
+discord_banner:
+  message: >-
+    অন্যান্য NAI OS ব্যবহারকারীদের সাথে সংযোগ করুন, সাহায্য পান, থিম শেয়ার করুন
+    এবং সর্বশেষ খবরের সাথে আপ টু ডেট থাকুন।
+  title: আমাদের সম্প্রদায়ে যোগদান করুন
+extras:
+  backup_export: NAI লঞ্চার ব্যাকআপ রপ্তানি করুন
+  backup_group: ক্লাউড ব্যাকআপ
+  backup_import: NAI লঞ্চার ব্যাকআপ আমদানি করুন
+  backup_last_sync: শেষ সিঙ্ক
+  backup_never_synced: কখনই সিঙ্ক করা হয়নি
+  backup_sync: ক্লাউডে সিঙ্ক সেটিংস
+  backup_sync_description: >-
+    স্বয়ংক্রিয়ভাবে ব্যাক আপ করুন এবং ক্লাউডের মাধ্যমে আপনার সেটিংস পুনরুদ্ধার
+    করুন।
+  clear_icons: ক্লিয়ার সিস্টেম আইকন ক্যাশে
+  clear_icons_tooltip: >-
+    সমস্ত উইজেটগুলিতে পুরোপুরি কার্যকর করার জন্য একটি পুনঃসূচনা প্রয়োজন হতে
+    পারে
+  discord_rpc: বিরোধ সমৃদ্ধ উপস্থিতি
+  discord_rpc_description: আপনার শৈলী আছে সবাইকে দেখান!
+  exit: প্রস্থান/প্রস্থান
+  relaunch: পুনরায় চালু
+  streaming_mode: স্ট্রিমিং মোড
+  streaming_mode_description: >-
+    রেকর্ডিং বা স্ক্রিনশটের সময় গোপনীয়তা রক্ষা করতে স্থানধারকদের সাথে
+    সংবেদনশীল তথ্য (যেমন ইমেল) প্রতিস্থাপন করে।
+  version: সংস্করণ
+  version_fixed: >-
+    অ্যাপ্লিকেশন এবং WebView2 রানটাইম সংস্করণ স্থির করা হয়েছে। এর মানে হল যে
+    অ্যাপ্লিকেশনটি আপডেট পাবে না এবং WebView2 রানটাইম স্বয়ংক্রিয়ভাবে উইন্ডোজ
+    আপডেটের সাথে আপডেট হবে না।
+general:
+  accent_color: সুরের ধাপের রঙ
+  autoplay_media: অটোপ্লে মিডিয়া
+  date_format: তারিখ ফর্ম্যাট
+  date_format_how_to: কিভাবে একটি তারিখ বিন্যাস লিখতে?
+  hardware_acceleration: হার্ডওয়্যার ত্বরণ
+  hardware_acceleration_description: >-
+    হার্ডওয়্যার ত্বরণ নিষ্ক্রিয় করা মেমরি ব্যবহার হ্রাস করবে। আপনি যদি ভারী
+    অ্যানিমেশন ব্যবহার না করেন তবে এটি অক্ষম করা নিরাপদ, যদিও পৃথক উইজেটগুলি
+    এখনও এই সেটিং নির্বিশেষে GPU ব্যবহার বাধ্য করতে পারে৷
+  high_contrast: উচ্চ বৈসাদৃশ্য
+  icon_pack:
+    available: উপলব্ধ আইকন প্যাক
+    selected: সক্রিয় আইকন প্যাক
+  language: ভাষা
+  launcher_accent: উচ্চারণ
+  launcher_centered: মনিটরে কেন্দ্রীভূত
+  launcher_cursor: মাউস কার্সারের কাছাকাছি
+  launcher_density: লঞ্চার ঘনত্ব
+  launcher_placement: লঞ্চার বসানো
+  monday: সোমবার
+  nai_group: NAI লঞ্চার এবং মিডিয়া
+  performance_mode:
+    label: অপ্টিমাইজেশন
+    on_battery: ব্যাটারিতে
+    on_energy_saver: শক্তি সঞ্চয় উপর
+    options:
+      disabled: অক্ষম
+      extreme: চরম
+      minimal: ন্যূনতম
+    plugged: প্লাগ বা চার্জিং
+  polling_interval: সিস্টেম পোলিং ব্যবধান
+  polling_interval_description: >-
+    কত ঘন ঘন (সেকেন্ডে) NAI OS CPU, RAM, নেটওয়ার্ক এবং ডিস্ক কার্যকলাপের মতো
+    সিস্টেম সংস্থানগুলি পরীক্ষা করে। একটি ছোট সংখ্যা মানে আরো ঘন ঘন আপডেট,
+    কিন্তু সামান্য বেশি সম্পদ ব্যবহার।
+  quiet_hours: শান্ত ঘন্টা
+  reduce_motion: গতি কমানো
+  saturday: শনিবার
+  start_of_week: সপ্তাহের শুরু
+  startup: প্রারম্ভকালে চালানো?
+  sunday: রবিবার
+  suspend_on_game_mode: গেম মোডে উইজেট স্থগিত করুন
+  suspend_on_game_mode_description: >-
+    যখন উইন্ডোজ গেম মোড সক্রিয় থাকে, তখন গেমের জন্য CPU এবং মেমরি ফ্রি করতে
+    সমস্ত উইজেট ওয়েবভিউ ধ্বংস হয়ে যায়। গেম মোড শেষ হলে উইজেটগুলি
+    স্বয়ংক্রিয়ভাবে পুনরুদ্ধার করা হয়।
+  telemetry_opt_in: বেনামী হার্ডওয়্যার টেলিমেট্রি শেয়ার করুন
+  telemetry_opt_in_description: >-
+    ডিফল্টরূপে বন্ধ। সক্রিয় করা হলে, NAI OS স্থানীয় ডায়াগনস্টিকসের জন্য
+    CPU/RAM/NPU রেসিডেন্সির নমুনা দিতে পারে।
+  theme:
+    available: উপলব্ধ থিম
+    selected: সক্রিয় থিম
+  youtube_client_id: YouTube OAuth ক্লায়েন্ট আইডি
+  youtube_client_id_description: ঐচ্ছিক। Empty সংরক্ষিত মান রাখে বা বিল্ট-ইন NAI OS ক্লায়েন্টে ফিরে আসে।
+  youtube_client_id_placeholder: আপনার OAuth ক্লায়েন্ট আইডি পেস্ট করুন
+  youtube_client_secret: YouTube OAuth ক্লায়েন্ট গোপন
+  youtube_client_secret_description: >-
+    সাইন-ইন করার জন্য প্রয়োজনীয়। খালি সঞ্চিত মান রাখে। Windows Credential
+    Manager-এ সংরক্ষিত, prefs.json-এ কখনই নয়।
+  youtube_client_secret_placeholder: আপনার OAuth ক্লায়েন্ট গোপন আটকান
+  youtube_key: YouTube ডেটা API কী
+  youtube_key_description: >-
+    ঐচ্ছিক। ভাগ করা NAI OS কী ডিফল্টরূপে ব্যবহৃত হয় এবং প্রতিটি ব্যবহারকারীর
+    জন্য উপলব্ধ। রানটাইমে ওভাররাইড করতে আপনার নিজস্ব YouTube ডেটা API v3 কী
+    পেস্ট করুন। সংরক্ষিত কী কখনই দেখানো হয় না; আপনার ওভাররাইড মুছে ফেলার জন্য
+    ক্ষেত্রটি খালি রাখুন এবং ভাগ করা কীতে ফিরে যান।
+  youtube_key_placeholder: আপনার নিজের কী পেস্ট করুন (খালি = শেয়ার করা NAI OS কী)
+  youtube_signed_in: YouTube সাইন ইন করেছে
+  youtube_signin: YouTube-এ সাইন ইন করুন
+global: গ্লোবাল
+header:
+  labels:
+    agent: এজেন্ট রানটাইম
+    config: কনফিগারেশন
+    connections: সংযোগ
+    developer: বিকাশকারীদের জন্য
+    extras: অতিরিক্ত
+    general: সাধারণ
+    home: NAI OS লঞ্চার
+    iconpack: আইকন প্যাকস
+    monitors: মনিটর
+    platform: বিকাশকারী প্ল্যাটফর্ম
+    plugin: প্লাগইন
+    resources: সংস্থান
+    session: হিসাব
+    shortcuts: শর্টকাটস
+    soundpack: সাউন্ড প্যাকস
+    specific_apps: আবেদন দ্বারা সেটিংস
+    store: এআই অ্যাপস স্টোর
+    theme: থিম
+    virtual_desk: ভার্চুয়াল ডেস্কটপস
+    wallpaper: ওয়ালপেপার
+    widget: উইজেটস
+home:
+  new_resources: নতুন সংস্থান
+inherit: উত্তরাধিকারী
+inProgress: চলমান...
+insert: .োকান
+install: ইনস্টল করুন
+join_us: আমাদের সাথে যোগ দিন!
+loading: লোড হচ্ছে ...
+miscellaneous: বিবিধ
+monitors_configurations:
+  label: '{{সূচক}} মনিটর'
+more: আরও
+nai:
+  activities: কার্যক্রম
+  apps: NAI অ্যাপস
+  capabilities: সক্ষমতা রেজিস্ট্রি
+  capsules: প্রসঙ্গ ক্যাপসুল
+  control_planes: কন্ট্রোল প্লেন
+  files_dialogs: ফাইল ডায়ালগ
+  files_dialogs_desc: >-
+    বান্ডেল করা ফাইল অ্যাপকে সিস্টেম ফাইল পিকারের উত্তর দিতে দিন। টগলগুলি
+    অবিলম্বে প্রযোজ্য (ব্যবহারকারী প্রতি, কোন উচ্চতা নেই)।
+  files_dialogs_folder: ফোল্ডার পিকার
+  files_dialogs_folder_desc: >-
+    ফোল্ডার বাছাইকারী হিসাবে শুধুমাত্র ফোল্ডার অনুরোধ (FOS_PICKFOLDERS) সম্মান
+    করুন
+  files_dialogs_legacy: লিগ্যাসি ডায়ালগ
+  files_dialogs_legacy_desc: >-
+    একটি আমদানি-টেবিল হুকের মাধ্যমে পুরানো GetOpenFileName / GetSaveFileName /
+    SHBrowseForFolder বাছাইকারীদের আটকান৷ অপ্ট-ইন: হুক বার্তা-পাম্পিং
+    প্রক্রিয়ায় লোড হয় (64-বিট এবং 32-বিট)।
+  files_dialogs_open: ডায়ালগ খুলুন
+  files_dialogs_open_desc: ওপেন/আপলোড পিকার প্রতিস্থাপন করুন — ব্রাউজার অন্তর্ভুক্ত
+  files_dialogs_save: সংলাপ সংরক্ষণ করুন
+  files_dialogs_save_desc: সেভ/সেভ অ্যাজ পিকার প্রতিস্থাপন করুন
+  gateway: মডেল গেটওয়ে
+  installed: ইনস্টল করা হয়েছে
+  nai_apps: NAI অ্যাপস
+  no_results: শব্দার্থিক গ্রাফে এখনো কোনো বস্তু নেই
+  not_installed: ইনস্টল করা হয়নি
+  npilot: এন-পাইলটকে জিজ্ঞাসা করুন
+  npilot_desc: >-
+    ডকে টাস্কবার কম্পোজার। জিজ্ঞাসা করুন, আপনার অ্যাপগুলি অনুসন্ধান করুন এবং
+    আপনার কেলভিন এআই ওয়ার্কস্টেশন থেকে স্থানীয় উত্তর পান৷
+  npilot_enabled: ডকে দেখান
+  npilot_kelvin_paired: কেলভিন জুটিবদ্ধ — {{count}}টি চ্যাট মডেল উপলব্ধ৷
+  npilot_kelvin_unpaired: উত্তরগুলি সক্ষম করতে সংযোগগুলিতে কেলভিন যুক্ত করুন৷
+  npilot_model: চ্যাট মডেল
+  npilot_model_auto: অটো
+  npilot_placeholder: স্থানধারক পাঠ্য
+  npilot_side: ডক অবস্থান
+  npilot_side_center: কেন্দ্র
+  npilot_side_left: বাম (লঞ্চার আইকনের পরে)
+  npilot_side_right: ঠিক
+  npilot_vision: দৃষ্টি বোতাম (চিত্র পেস্ট করুন)
+  npilot_voice: ভয়েস বোতাম (Experimental Cast)
+  npilot_width: ক্ষেত্রের প্রস্থ (px)
+  open_cast_experimental: Experimental Cast
+  pinned: পিন করা হয়েছে
+  queue_history: এজেন্টিক ইনস্টল ইতিহাস
+  queue_history_clear: ইতিহাস পরিষ্কার করুন
+  queue_history_desc: >-
+    সমাপ্ত ইনস্টল-সারি কাজগুলি রিস্টার্ট জুড়ে থাকে — অ্যাপ, সুযোগ, ফলাফল এবং
+    টাইমস্ট্যাম্প।
+  queue_history_empty: >-
+    এখনও কোন সমাপ্ত ইনস্টল কাজ. এনহ্যান্সার উইজার্ড বা একটি ইনস্টল-কিউ কাজ চালান
+    এবং ফলাফল এখানে আসে।
+  queue_history_error: ত্রুটি
+  queue_history_finished: সমাপ্ত
+  queue_history_outcome: ফলাফল
+  queue_history_scope: ব্যাপ্তি
+  recent: সাম্প্রতিক
+  restart: NAI OS পুনরায় চালু করুন
+  running: চলছে
+  semantic_graph: শব্দার্থিক ডেস্কটপ গ্রাফ
+  store: এআই অ্যাপস স্টোর
+  system: সিস্টেম শর্টকাট
+  tagline: এআই-নেটিভ উইন্ডোজ ওয়ার্কস্টেশন
+  undo: শেষ অ্যাকশন পূর্বাবস্থায় ফেরান
+  unknown: অজানা
+  update: আপডেট
+'no': না
+open: খোলা
+quit: প্রস্থান
+remove: সরান
+reset_all_to_default: সমস্ত ডিফল্ট মানগুলিতে পুনরায় সেট করুন
+reset_configurations: কনফিগারেশন রিসেট করুন
+reset_to_default: ডিফল্ট মান পুনরায় সেট করুন
+resources:
+  affected_widgets: প্রভাবিত উইজেট
+  app_outdated: এই সংস্থানটির সঠিকভাবে কাজ করার জন্য NAI OS-এর একটি নতুন সংস্করণ প্রয়োজন।
+  coming_soon: শীঘ্রই আসছে
+  corrupted_wallpaper: থাম্বনেল বের করতে ব্যর্থ হয়েছে - দূষিত বা অসমর্থিত ভিডিও বিন্যাস
+  delete: সংস্থান মুছুন
+  discover: আরও সংস্থান আবিষ্কার করুন
+  has_update: একটি আপডেট উপলব্ধ
+  high_impact: কর্মক্ষমতা উপর উচ্চ প্রভাব
+  import_wallpapers: স্থানীয় ওয়ালপেপার আমদানি করুন
+  included_plugins: অন্তর্ভুক্ত প্লাগইন
+  modified: পরিবর্তিত
+  open_folder: ওপেন রিসোর্স ফোল্ডার
+  outdated: >-
+    এই সংস্থানটি NAI OS এর একটি পুরানো সংস্করণের জন্য ডিজাইন করা হয়েছে এবং
+    সঠিকভাবে কাজ নাও করতে পারে৷
+  see_on_website: ওয়েবসাইটে দেখুন
+  update_now: আপডেট
+  updates_available: আপডেট উপলব্ধ
+  updates_available_description: নিম্নলিখিত সংস্থান আপডেট উপলব্ধ আছে.
+review_request:
+  not_now: এখন না
+  sure: নিশ্চিত!
+  title: NAI OS উপভোগ করছেন?
+save: সংরক্ষণ
+save_and_restart: সংরক্ষণ করুন এবং পুনরায় চালু করুন
+search: অনুসন্ধান করুন
+see_more: আরও দেখুন
+session:
+  logout: সাইন আউট
+  plan: পরিকল্পনা
+  sign_in: সাইন ইন করুন
+  sign_in_hint: আপনার ব্রাউজার খুলবে যাতে আপনি নিরাপদে সাইন ইন করতে পারেন।
+  upgrade_to: আপগ্রেড করুন
+settings_search: অনুসন্ধান সেটিংস
+shortcuts:
+  disabled_tooltip: উইজেট এবং এর শর্টকাটগুলি অক্ষম করা হয়েছে৷
+  duplicate_error: পরস্পরবিরোধী শর্টকাট সনাক্ত করা হয়েছে৷
+  duplicate_error_hint: >-
+    কিছু শর্টকাট একাধিক অ্যাকশনের জন্য বরাদ্দ করা হয়েছে। বিরোধপূর্ণ উইজেটগুলির
+    একটি অক্ষম করুন বা সমাধানের জন্য ডুপ্লিকেট কী বাইন্ডিং পুনরায় বরাদ্দ করুন৷
+  enable: অন্তর্নির্মিত শর্টকাট সিস্টেম সক্ষম করুন
+  enable_tooltip: >-
+    আপনি যদি NAI OS ক্লায়েন্ট ব্যবহার করে আপনার নিজস্ব শর্টকাট সিস্টেম
+    বাস্তবায়ন করেন তাহলে অক্ষম করুন৷
+  labels:
+    create_new_workspace: নতুন কর্মক্ষেত্র তৈরি করুন
+    create_new_workspace_row: নতুন ওয়ার্কস্পেস সারি তৈরি করুন
+    destroy_current_workspace: বর্তমান কর্মক্ষেত্র ধ্বংস করুন
+    misc_force_quit: ফোর্স প্রস্থান
+    misc_force_restart: জোর পুনরায় চালু করুন
+    move_to_workspace: ওয়ার্কস্পেসে যান {{0}}
+    pause_toggle: শর্টকাট বিরতি/পুনরায় শুরু করুন
+    send_to_next_workspace: পরবর্তী কর্মক্ষেত্রে উইন্ডো পাঠান
+    send_to_previous_workspace: পূর্ববর্তী কর্মক্ষেত্রে উইন্ডো পাঠান
+    send_to_workspace: ওয়ার্কস্পেসে প্রেরণ করুন {{0}}
+    send_to_workspace_down: নিচের ওয়ার্কস্পেসে উইন্ডো পাঠান
+    send_to_workspace_up: উপরের ওয়ার্কস্পেসে উইন্ডো পাঠান
+    switch_to_next_workspace: পরবর্তী কর্মক্ষেত্রে স্যুইচ করুন
+    switch_to_previous_workspace: পূর্ববর্তী কর্মক্ষেত্রে স্যুইচ করুন
+    switch_to_workspace_down: নীচের কর্মক্ষেত্রে স্যুইচ করুন
+    switch_to_workspace_up: উপরে ওয়ার্কস্পেস এ স্যুইচ করুন
+    switch_workspace: ওয়ার্কস্পেসে স্যুইচ করুন {{0}}
+  readonly_tooltip: এটি কেবল একটি পঠিত শর্টকাট
+  reset: ডিফল্ট পুনরায় সেট করুন
+sides:
+  bottom: নীচে
+  left: বাম
+  right: ঠিক আছে
+  top: শীর্ষ
+system_tray:
+  drag_reorder: টেনে পুনরায় সাজাতে সক্ষম করুন
+  icon_size: আইকনের আকার
+  icon_spacing: আইকন ব্যবধান
+  label: সিস্টেম ট্রে
+  offline_pinned: অফলাইন পিন করা আইকন
+  offline_pinned.disabled: অক্ষম দেখান
+  offline_pinned.hide: লুকান
+  overflow_arrow: ওভারফ্লো তীর
+  pinned_position: পিন করা আইকন অবস্থান
+  pinned_position.after: ওভারফ্লো তীর পরে
+  pinned_position.before: ওভারফ্লো তীর আগে
+  show_tooltips: টুলটিপ দেখান
+toolbar:
+  auto_hide: অটো আড়াল
+  auto_hide_touch_disabled: টাচ স্ক্রীন ডিভাইসে স্বয়ংক্রিয় লুকান উপলব্ধ নয়
+  delay_to_hide: আড়াল করতে বিলম্ব
+  delay_to_show: দেখাতে বিলম্ব
+  dock_side: অবস্থান
+  enable: অভিনব সরঞ্জামদণ্ড সক্ষম করুন
+  hide_mode:
+    always: সর্বদা
+    never: কখনই না
+    on_overlap: ওভারল্যাপে
+  item_size: আইটেম আকার
+  label: সরঞ্জামদণ্ড
+  margin: মার্জিন সাইজ
+  padding: প্যাডিং আকার
+  placeholder: {}
+update:
+  available: আপডেট উপলব্ধ!
+  downloading: ডাউনলোড ...
+  channel: আপডেট চ্যানেল
+wall:
+  blur: অস্পষ্টতা
+  cancel: বাতিল করুন
+  close: বন্ধ
+  collection_name: সংগ্রহের নাম
+  collections: সংগ্রহ
+  contrast: বিপরীতে
+  corrupted_wallpapers_message: 'দূষিত ওয়ালপেপার, এগুলি মুছে ফেলার কথা বিবেচনা করুন:'
+  coverage_pause_threshold: পজ থ্রেশহোল্ড (উইন্ডো কভারেজ)
+  create: তৈরি করুন
+  create_collection: সংগ্রহ তৈরি করুন
+  default_collection: ডিফল্ট ওয়ালপেপার বা সংগ্রহ
+  default_collection_description: নির্দিষ্ট ওভাররাইড সেট নেই এমন সমস্ত মনিটর এবং ওয়ার্কস্পেসগুলিতে প্রযোজ্য৷
+  delete_collection: সংগ্রহ মুছুন
+  edit_collection: সংগ্রহ সম্পাদনা করুন
+  extend: প্রাথমিক প্রসারিত
+  fit:
+    contain: ধারণ করে
+    cover: কভার
+    fill: পূরণ করুন
+  flipHorizontal: অনুভূমিক ফ্লিপ
+  flipVertical: উল্লম্ব ফ্লিপ
+  generating_thumbnails: ওয়ালপেপার থাম্বনেল তৈরি করা হচ্ছে
+  hours: ঘন্টা
+  interval: প্রতিটি ওয়ালপেপার পরিবর্তন করুন
+  minutes: মিনিট
+  monitor_collection: সংগ্রহ মনিটর
+  multimonitor_behaviour: মাল্টিমনিটর আচরণ
+  muted: ভিডিও অডিও নিঃশব্দ করুন
+  no_background: পরিবর্তে থিমের পটভূমি ব্যবহার করে খালি স্লাইডশো।
+  no_collections: এখনো কোনো সংগ্রহ তৈরি করা হয়নি। একটি তৈরি করতে + বোতামে ক্লিক করুন।
+  objectFit: পটভূমি ফিট
+  objectPosition: পটভূমি অবস্থান
+  overlayColor: ওভারলে রঙ
+  overlayMixBlendMode: ওভারলে মিক্স মিশ্রণ মোড
+  per_monitor: মনিটর প্রতি
+  per_monitor_config: প্রতি-মনিটর কনফিগারেশন
+  playback: প্লেব্যাক গতি
+  position:
+    bottom: নীচে
+    center: কেন্দ্র
+    left: বাম
+    right: ঠিক আছে
+    top: শীর্ষ
+  processing_video: ভিডিও প্রসেস করা হচ্ছে
+  random: এলোমেলোভাবে স্লাইডশো
+  saturation: স্যাচুরেশন
+  seconds: সেকেন্ড
+  select_collection: সংগ্রহ নির্বাচন করুন
+  thumbnail_generation_complete: থাম্বনেইল জেনারেশন সম্পূর্ণ
+  thumbnail_generation_finished: থাম্বনেইল জেনারেশন সফলভাবে শেষ হয়েছে
+  use_accent_color: ওয়ালপেপার অ্যাকসেন্ট রঙ ব্যবহার করুন
+  wallpaper_collection: ওয়ালপেপার সংগ্রহ
+  wallpaper_settings: ওয়ালপেপার সেটিংস
+  wallpapers: ওয়ালপেপার
+  wallpapers_and_collections: ওয়ালপেপার এবং সংগ্রহ
+  withOverlay: ওভারলে সহ
+  workspace_collections: ওয়ার্কস্পেস সংগ্রহ
+weg:
+  auto_hide: স্বয়ং চামড়া
+  auto_hide_touch_disabled: টাচ স্ক্রীন ডিভাইসে স্বয়ংক্রিয় লুকান উপলব্ধ নয়
+  automation:
+    enabled: কন্ট্রোল প্লেন সক্ষম করুন
+    flight_recorder: ফ্লাইট রেকর্ডার
+    label: অটোমেশন (MCP / REST / CLI)
+    mcp_enabled: MCP সার্ভার
+    rest_enabled: REST অ্যাডাপ্টার
+    rest_port: REST পোর্ট (0 = স্বয়ংক্রিয়)
+  delay_to_hide: আড়াল করতে বিলম্ব
+  delay_to_show: দেখাতে বিলম্ব
+  dock_side: অবস্থান
+  filtering: আইটেম ফিল্টারিং
+  gap: ফাঁক
+  hide_mode:
+    always: সর্বদা
+    never: কখনই না
+    on_overlap: ওভারল্যাপে
+  import_error: টাস্কবার আইটেম আমদানি করতে ব্যর্থ হয়েছে
+  import_from_taskbar:
+    button: উইন্ডোজ টাস্কবার থেকে আমদানি করুন
+    label: পিন করা আইটেম আমদানি করুন
+  import_no_items: Windows টাস্কবারে কোনো পিন করা আইটেম পাওয়া যায়নি
+  import_success: Windows টাস্কবার থেকে সফলভাবে {{count}}টি আইটেম(গুলি) আমদানি করা হয়েছে৷
+  items:
+    gap: আইটেম মধ্যে স্থান
+    label: আইটেম
+    middle_click_action:
+      close_app: অ্যাপ বন্ধ করুন
+      label: মিডল ক্লিক অ্যাকশন
+      open_new_instance: নতুন উদাহরণ খুলুন
+    pinned_visibility:
+      always: সর্বদা
+      label: পিন করা আইটেম দৃশ্যমানতা
+      when_primary: যখন মনিটর প্রাথমিক হয়
+    show_instance_counter: ওপেন উইন্ডোজ কাউন্টার দেখান
+    show_window_title: ওপেন উইন্ডো শিরোনাম দেখান (কেবল অনুভূমিক)
+    size: আইটেমের আকার
+    split_windows: স্প্লিট উইন্ডোজ (প্রতি উইন্ডোতে একটি আইটেম)
+    temporal_visibility:
+      all: সব
+      label: আনপিন করা আইটেম দৃশ্যমানতা
+      on_monitor: মনিটরে
+  label: ডক/টাস্কবার
+  margin: মার্জিন
+  mode:
+    full_width: পূর্ণ পর্দা প্রস্থ
+    min_content: যতটা সম্ভব ছোট
+  padding: প্যাডিং
+  predictiveDock:
+    browser_title_change_features: ব্রাউজার ট্যাবগুলিও অনুমান করুন
+    browser_title_change_features_desc: >-
+      একটি ভবিষ্যদ্বাণী লক্ষ্য (Chrome / Firefox / Edge) হিসাবে সক্রিয় ব্রাউজার
+      ট্যাব শিরোনাম ব্যবহার করে। ডিফল্টরূপে বন্ধ: প্রতিটি ট্যাব সুইচে ব্রাউজার
+      ট্যাব শিরোনাম পরিবর্তিত হয়, তাই এটি সক্রিয় করা উইন্ডোর পরিবর্তে ট্যাবগুলির
+      পূর্বাভাস দেয়, যা আরও সূক্ষ্ম কিন্তু শোরগোল মেট্রিক্স দেয়৷ উইন্ডো-স্তরের
+      পূর্বাভাস চালু থাকা প্রয়োজন।
+    clipboard_change_feature: ক্লিপবোর্ড-পরিবর্তন বৈশিষ্ট্য
+    clipboard_change_feature_desc: >-
+      একটি ভবিষ্যদ্বাণী ইঙ্গিত হিসাবে একটি "ক্লিপবোর্ড পরিবর্তিত" সংকেত যোগ করে৷
+      শুধুমাত্র ক্লিপবোর্ড পরিবর্তিত ব্যবহার করা হয় - এর বিষয়বস্তু পড়া বা
+      সংরক্ষণ করা হয় না।
+    debug_overlay: ডিবাগ ওভারলে
+    debug_overlay_desc: >-
+      শীর্ষস্থানীয় ভবিষ্যদ্বাণী এবং তাদের স্কোরগুলি দেখানো একটি ওভারলে আঁকে যাতে
+      আপনি ভবিষ্যদ্বাণীকারী কী করছেন তা পরিদর্শন করতে পারেন।
+    enabled: ভবিষ্যদ্বাণীমূলক ডক সক্ষম করুন
+    enabled_desc: >-
+      ফোকাস সংগ্রাহক চালায় এবং আপনার পরবর্তী উইন্ডোর পূর্বাভাস দেয়।
+      ভবিষ্যদ্বাণীকারী উষ্ণ না হওয়া পর্যন্ত এবং ন্যূনতম রূপান্তর না হওয়া পর্যন্ত
+      কোনো ভিজ্যুয়াল দেখানো হয় না।
+    keyboard_rate_features: কীবোর্ড কার্যকলাপ হার বৈশিষ্ট্য
+    keyboard_rate_features_desc: >-
+      ভবিষ্যদ্বাণীর ইঙ্গিত হিসাবে আপনি কত দ্রুত টাইপ করেন তা ব্যবহার করে।
+      শুধুমাত্র সমষ্টিগত হার ব্যবহার করা হয় - মূল পরিচয় কখনই ধরা হয় না।
+    label: ভবিষ্যদ্বাণীমূলক ডক
+    neural_lusi: নিউরাল পূর্বাভাস (LUSI ইঞ্জিন NPU)
+    neural_lusi_desc: >-
+      নিউরাল নেক্সট-ফোকাস স্কোরিং শেয়ার করা LUSI ইঞ্জিনের ক্লায়েন্ট হিসেবে চলে
+      (Qwen3-Reranker rerank লেন, NPU-first)। NAI OS কখনই প্রক্রিয়ায় মডেলগুলি
+      লোড করে না — মডেল এজেন্ট NPU-এর মালিক৷ স্থানীয় গেটওয়ে চালু হওয়ার পরে
+      প্রাথমিক ভবিষ্যদ্বাণীতে LUSI রির্যাঙ্ক স্কোর মিশ্রিত করতে উপরে "প্রোমোট
+      নিউরাল" সক্ষম করুন; অন্যথায় CPU Markov বেসলাইন প্রাথমিক থাকে।
+    neural_lusi_status: >-
+      LUSI ইঞ্জিন রিরাঙ্ক লেনে চলে (NPU → GPU → CPU)। আলাদা ডিভাইস নির্বাচক নেই:
+      শেয়ার্ড গেটওয়ে ডিভাইস রাউটিং এর মালিক।
+    min_transitions_for_visuals: ভিজ্যুয়ালের আগে ন্যূনতম ট্রানজিশন
+    min_transitions_for_visuals_desc: >-
+      দৃশ্যমান ভবিষ্যদ্বাণী দেখানো শুরু করার আগে ভবিষ্যদ্বাণীকারীকে কতগুলি ফোকাস
+      পরিবর্তন পর্যবেক্ষণ করতে হবে। উচ্চতর মান এটিকে আরও রক্ষণশীল করে তোলে।
+    neural_primary: নিউরাল প্রচার করুন (LUSI NPU ব্যবহার করুন)
+    neural_primary_desc: >-
+      প্রাথমিক ভবিষ্যদ্বাণীতে LUSI ইঞ্জিনের (NPU রিরাঙ্ক) পরবর্তী-টার্গেট স্কোরকে
+      মিশ্রিত করে। যখন স্থানীয় গেটওয়ে চলছে না, তখন নির্ভরযোগ্য সিপিইউ মার্কভ
+      বেসলাইন প্রাথমিক থাকে এবং এর কোন প্রভাব নেই।
+    pointer_features: পয়েন্টার ট্র্যাজেক্টরি বৈশিষ্ট্য
+    pointer_features_desc: >-
+      আপনি মাউস সরানোর সময় পূর্বাভাস পরিমার্জিত করতে পয়েন্টার ট্র্যাজেক্টোরি এবং
+      দূরত্ব-টু-ডক সংকেত ব্যবহার করে।
+    shadow_only: ছায়া মোড (ভবিষ্যদ্বাণী, কোন ভিজ্যুয়াল নেই)
+    shadow_only_desc: >-
+      কোনো ভিজ্যুয়াল না দেখিয়ে ডেটা সংগ্রহের জন্য পটভূমিতে পূর্বাভাস চালায়।
+      ভবিষ্যদ্বাণীকারীকে শান্তভাবে উষ্ণ হতে দেওয়ার জন্য এটি চালু করুন।
+    surface_predicted_window: ডকে পূর্বাভাসিত উইন্ডো দেখান
+    surface_predicted_window_desc: >-
+      পূর্বাভাসিত উইন্ডোটিকে তার গ্রুপ আইকনের পাশে একটি অস্থায়ী ক্লিকযোগ্য চিপ
+      হিসাবে সারফেস করে (এটিতে ক্লিক করা সেই সঠিক উইন্ডোটিকে ফোকাস করে)। একটি
+      বিশুদ্ধভাবে চাক্ষুষ সূত্রের জন্য বন্ধ করুন: অ্যাপ-আইকন হ্যালো / বাহ্যিক আভা
+      এখনও ভবিষ্যদ্বাণী দেখায়, কিন্তু অতিরিক্ত কিছুই ডকে ইনজেকশন বা ফোকাস করা হয়
+      না।
+    strength_band_breath: সর্বনিম্ন ব্রেথ ব্যান্ড (0-1)
+    strength_band_breath_desc: >-
+      ন্যূনতম হাইলাইট শক্তি যা প্রথম (শ্বাস নেওয়া) ভিজ্যুয়াল ব্যান্ড তৈরি করে।
+      নিম্ন = ডক দুর্বল পূর্বাভাস প্রতিক্রিয়া.
+    strength_band_halo: হ্যালো ব্যান্ড ন্যূনতম (0-1)
+    strength_band_halo_desc: >-
+      হ্যালো ব্যান্ডের জন্য ন্যূনতম হাইলাইট শক্তি। সর্বনিম্ন শ্বাস ব্যান্ডের উপরে
+      থাকতে হবে।
+    strength_band_strong: সর্বনিম্ন শক্তিশালী ব্যান্ড (0-1)
+    strength_band_strong_desc: >-
+      শক্তিশালী ব্যান্ডের জন্য ন্যূনতম হাইলাইট শক্তি। হ্যালো ব্যান্ডের ন্যূনতম
+      উপরে থাকতে হবে।
+    strength_band_pulse: পালস ব্যান্ড ন্যূনতম (0-1)
+    strength_band_pulse_desc: >-
+      শক্তিশালী (পালস) ব্যান্ডের জন্য ন্যূনতম হাইলাইট শক্তি। সর্বনিম্ন শক্তিশালী
+      ব্যান্ডের উপরে থাকতে হবে।
+    activation_threshold: হাইলাইট অ্যাক্টিভেশন থ্রেশহোল্ড (0-1)
+    activation_threshold_desc: >-
+      ভবিষ্যদ্বাণীর আস্থা (0-1, যেমন 0.38 = 38%) একটি পূর্বাভাসিত উইন্ডো হাইলাইট
+      করা শুরু করার জন্য প্রয়োজন। যখন ডক অবিলম্বে প্রতিক্রিয়া জানায় তখন বারটি
+      বাড়ায়/কমায়। প্রতিটি পুনর্গণনার উপর লাইভ প্রয়োগ করা হয়েছে।
+    deactivation_threshold: নিষ্ক্রিয়করণ থ্রেশহোল্ড হাইলাইট করুন (0-1)
+    deactivation_threshold_desc: >-
+      পূর্বাভাস আত্মবিশ্বাস যার নিচে একটি সক্রিয় হাইলাইট বাদ দেওয়া হয়েছে
+      (ডিফল্ট 0.18)। স্থিতিশীল হিস্টেরেসিসের জন্য এটি সক্রিয়করণ থ্রেশহোল্ডের নীচে
+      পরিষ্কারভাবে রাখুন।
+    window_level: উইন্ডো-স্তরের পূর্বাভাস
+    window_level_desc: >-
+      শুধুমাত্র অ্যাপের ভবিষ্যদ্বাণী করার পরিবর্তে অ্যাপের ভিতরে কংক্রিট উইন্ডোর
+      পূর্বাভাস দেয়।
+    profiles: ভবিষ্যদ্বাণী প্রোফাইল
+    active_profile: সক্রিয় প্রোফাইল
+    active_profile_desc: >-
+      প্রোফাইল হল টেমপ্লেট। একটি নির্বাচন করা তার থ্রেশহোল্ড, লক্ষ্য গ্রানুলারিটি,
+      মডেল নির্বাচন এবং লাইভ কনফিগারেশনে স্বয়ংক্রিয়-ফোকাস নীতি প্রয়োগ করে।
+    profile_actions: প্রোফাইল পরিচালনা করুন
+    profile_edit: প্রোফাইল সম্পাদনা করুন
+    profile_duplicate: ডুপ্লিকেট
+    profile_delete: মুছুন
+    profile_delete_confirm: এই কাস্টম প্রোফাইল মুছবেন? সক্রিয় প্রোফাইল মুছে ফেলা যাবে না.
+    profile_saved: প্রোফাইল সংরক্ষিত.
+    profile_duplicated: প্রোফাইল সদৃশ.
+    profile_applied: প্রোফাইল প্রয়োগ করা হয়েছে।
+    profile_builtin: >-
+      অন্তর্নির্মিত প্রোফাইল শুধুমাত্র পঠনযোগ্য. একটি কাস্টম প্রোফাইল তৈরি করতে
+      একটি নকল করুন৷
+    profile_modified_hint: >-
+      প্রোফাইল-নিয়ন্ত্রিত মান পরিবর্তন করা ম্যানুয়ালি একটি কাস্টম প্রোফাইল
+      তৈরি/আপডেট করে যাতে আপনার কনফিগারেশন কখনই নীরবে ওভাররাইট না হয়।
+    profile_export: রপ্তানি
+    profile_import: আমদানি
+    profile_import_hint: >-
+      অন্য NAI OS ইনস্টলেশন থেকে এক্সপোর্ট করা একটি প্রোফাইল বান্ডেল আটকান।
+      অন্তর্নির্মিত আইডি প্রত্যাখ্যান করা হয়; পরিবর্তে কাস্টম প্রোফাইল হিসাবে
+      তাদের আমদানি করুন.
+    profile_imported: প্রোফাইল আমদানি করা হয়েছে।
+    profile_export_hint: ব্যাক আপ বা আপনার কাস্টম প্রোফাইল সরাতে এই বান্ডিল অনুলিপি করুন.
+    profile_copy: কপি
+    profile_reset: ফ্যাক্টরি রিসেট
+    profile_reset_confirm: >-
+      অন্তর্নির্মিত প্রোফাইলগুলি পুনরুদ্ধার করুন এবং ব্যালেন্সড প্রয়োগ করবেন?
+      কাস্টম প্রোফাইল মুছে ফেলা হবে।
+    profile_reset_done: প্রোফাইলগুলি ফ্যাক্টরি ডিফল্টে রিসেট হয়েছে৷
+    profile_name: প্রোফাইল নাম
+    profile_save: সংরক্ষণ করুন
+    profile_cancel: বাতিল করুন
+    target_label: ভবিষ্যদ্বাণী লক্ষ্য
+    browser_tab_granularity: লক্ষ্য গ্রানুলারিটি
+    browser_tab_granularity_desc: >-
+      অ্যাপ্লিকেশানটি সমস্ত উইন্ডোকে ভেঙে দেয়; উইন্ডো ওয়ার্কস্পেস এবং
+      নন-ব্রাউজার উইন্ডোর পূর্বাভাস দেয়; ট্যাব অতিরিক্তভাবে সক্রিয় ব্রাউজার
+      ট্যাবের স্থিতিশীল সাইট টোকেনের পূর্বাভাস দেয়। ব্যক্তিগত/ছদ্মবেশী উইন্ডোগুলি
+      সর্বদা বাদ দেওয়া হয়।
+    browser_tab_granularity_app: আবেদন
+    browser_tab_granularity_window: উইন্ডো/ওয়ার্কস্পেস
+    browser_tab_granularity_tab: ব্রাউজার ট্যাব/সাইট
+    shadow_models: NAI Multi-Hop এবং মূল্যায়ন
+    shadow_model_enabled: ছায়া মূল্যায়ন চালান
+    shadow_model_enabled_desc: >-
+      প্রোডাকশন মডেল থেকে স্বাধীনভাবে প্রতিটি ট্রানজিশনে একটি চ্যালেঞ্জার মডেল
+      মূল্যায়ন করে। পরিদর্শক মধ্যে মেট্রিক্স প্রদর্শিত.
+    shadow_model: ছায়া চ্যালেঞ্জার
+    shadow_model_desc: >-
+      উত্পাদন পূর্বাভাসের সাথে সমান্তরালে NAI Multi-Hop ইঞ্জিন (Multi-Hop-1)
+      চালায়। এটি নিজে থেকে ফোকাস পরিবর্তন করে না।
+    shadow_model_none: কোনোটিই নয়
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + বেসলাইন
+    multi_hop_enabled: সক্ষম করুন NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      ছায়া এবং/অথবা প্রাথমিক হিসাবে NAI Multi-Hop ইঞ্জিন (মডেল Multi-Hop-1,
+      Multi-Hop মাল্টি-হপ ইন্টেন্ট গ্রাফ, arXiv 2603.21653) চালায়। বান্ডিল
+      চেকপয়েন্ট বিধান ছাড়া কাজ করে.
+    multi_hop_hops: Multi-Hop হপস (1-3)
+    multi_hop_hops_desc: >-
+      অনুমানে ব্যবহৃত মাল্টি-হপ সেশন গ্রাফের সংখ্যা। 3 হল সম্পূর্ণ Multi-Hop-1
+      আর্কিটেকচার; 1 হল হপ অ্যাবলেশন বেসলাইন।
+    multi_hop_eta: শিখেছে ETA প্রধান (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      টাইম-টু-সুইচের জন্য Multi-Hop-1 এর আলাদাভাবে প্রশিক্ষিত টেম্পোরাল হেড ব্যবহার
+      করে। এটি ছাড়া কোনও ETA দেখানো হয় না — কখনই একটি ধ্রুবক স্থানধারক।
+    multi_hop_device: Multi-Hop এক্সিকিউশন ডিভাইস (LUSI)
+    multi_hop_device_desc: >-
+      সিপিইউ সঠিক Multi-Hop-1 গ্রাফ ইন-প্রসেস চালায় (LUSI লেনটি এখনও রাউট করা
+      হয়নি)। শেয়ার্ড LUSI/ওপেনভিনো লেনের মাধ্যমে NPU/GPU নির্বাচন রুট যখন এটি
+      উপলব্ধ থাকে; অন্যথায় রানটাইম CPU ফলব্যাক কারণ রিপোর্ট করে।
+    multi_hop_device_cpu: CPU (ইন-প্রসেস মরিচা)
+    multi_hop_device_xe: ইন্টেল GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: বিচ্ছিন্ন GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: ইন্টেল NPU (LUSI/OpenVINO)
+    multi_hop_primary: প্রাথমিক মডেল হিসেবে NAI Multi-Hop (Multi-Hop-1) ব্যবহার করুন
+    multi_hop_primary_desc: >-
+      ডিফল্টরূপে বন্ধ। ইন্সপেক্টর Multi-Hop-1 পূর্ববর্তী-উইন্ডো/মার্কভ বেসলাইনকে
+      বাস্তব ডেটাতে মারধর দেখালেই কেবল সক্ষম করুন। ক্রমাঙ্কন গেট স্বয়ংক্রিয়ভাবে
+      ফোকাস স্বাধীনভাবে.
+    multi_hop_tagline: আপনার সামনে তিনটি হপ। 🐇
+    model_status: মডেল স্ট্যাটাস
+    model_checkpoint: চেকপয়েন্ট
+    model_train: স্থানীয় মডেল ট্রেন
+    model_promote: চেকপয়েন্ট সক্রিয় করুন
+    model_rollback: রোলব্যাক
+    model_training_started: ব্যাকগ্রাউন্ডে প্রশিক্ষণ শুরু হয়; অগ্রগতি পরিদর্শক প্রদর্শিত হয়.
+    model_promoted: চেকপয়েন্ট সক্রিয় করা হয়েছে।
+    model_rolled_back: আগের চেকপয়েন্ট পুনরুদ্ধার করা হয়েছে।
+    training_ready: স্থানীয় PyTorch প্রশিক্ষক এবং Multi-Hop-আর্কিটেকচার প্রশিক্ষণ টুল উপলব্ধ।
+    training_unavailable: 'প্রশিক্ষণ অনুপলব্ধ: {{reason}}'
+    offline_metrics: >-
+      অফলাইন রিপ্লে · পরীক্ষা acc@1 {{acc1}}% · acc@3 {{acc3}}% · ওয়াক-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: ক্রমাঙ্কন এবং বিরতি
+    abstain_threshold: নিচের আত্মবিশ্বাস থেকে বিরত থাকুন
+    abstain_threshold_desc: >-
+      এই কাঁচা সম্ভাবনার নিচে রানটাইম কোনো ভবিষ্যদ্বাণী দেখায় না (কভারেজ ড্রপ,
+      বিরতি বেড়ে যায়)। র‌্যাঙ্কিং এখনও সম্পূর্ণ প্রার্থী তালিকা ব্যবহার করে।
+    min_calibration_samples: ক্রমাঙ্কন বিন প্রতি ন্যূনতম নমুনা
+    min_calibration_samples_desc: >-
+      একটি ক্যালিব্রেটেড সম্ভাব্যতা তখনই নির্গত হয় যখন এর সম্ভাব্যতা বিনের
+      অনেকগুলি পর্যবেক্ষণ করা ফলাফল থাকে। ততক্ষণ পর্যন্ত কাঁচা র‌্যাঙ্কিং স্কোরকে
+      ক্যালিব্রেটেড হিসেবে দেখানো হয়।
+    activation_requires_calibration: স্বয়ংক্রিয় ফোকাসের জন্য ক্রমাঙ্কন প্রয়োজন
+    activation_requires_calibration_desc: >-
+      সম্ভাব্যতা বিন ক্রমাঙ্কিত না হওয়া পর্যন্ত স্বয়ংক্রিয় ফোকাস প্রত্যাখ্যান
+      করা হয়, এমনকি থ্রেশহোল্ড কম করা হলেও।
+    auto_focus_label: স্বয়ংক্রিয় ফোকাস সুরক্ষা
+    automatic_focus_enabled: স্বয়ংক্রিয় ফোকাসের অনুমতি দিন
+    automatic_focus_enabled_desc: >-
+      ডিফল্টরূপে নিষ্ক্রিয়. WM অটোফোকাস মোডেরও প্রয়োজন। টাইপিং/ড্র্যাগ করার
+      সময়, ফুলস্ক্রিন/মডাল/লক প্রসঙ্গ, কুলডাউনের সময়, বা সাসপেন্ড করার সময় কখনই
+      ফায়ার করবেন না।
+    automatic_focus_min_confidence: ন্যূনতম ক্রমাঙ্কিত আত্মবিশ্বাস
+    automatic_focus_min_confidence_desc: >-
+      স্বয়ংক্রিয় ফোকাসের জন্য অন্তত এই ক্রমাঙ্কিত আত্মবিশ্বাসের প্রয়োজন। এটা
+      উচ্চ রাখুন.
+    automatic_focus_cooldown_ms: সক্রিয়করণের মধ্যে কুলডাউন (ms)
+    automatic_focus_cooldown_ms_desc: দুটি প্রোগ্রাম্যাটিক ফোকাস অ্যাকশনের মধ্যে ন্যূনতম সময়।
+    automatic_focus_max_false_streak: N ভুল অ্যাক্টিভেশনের পরে সাসপেন্ড করুন
+    automatic_focus_max_false_streak_desc: >-
+      ক্রমাগত সক্রিয়করণ ব্যবহারকারী অবিলম্বে আনডিড. এটি পৌঁছানো স্বয়ংক্রিয়
+      ফোকাস স্থগিত করে।
+    automatic_focus_suspend_ms: সাসপেনশনের সময়কাল (ms)
+    automatic_focus_suspend_ms_desc: মিথ্যা স্ট্রিকে পৌঁছানোর পরে কতক্ষণ স্বয়ংক্রিয় ফোকাস বন্ধ থাকে।
+    prediction_horizon_ms: পূর্বাভাস দিগন্ত (ms)
+    prediction_horizon_ms_desc: >-
+      টাইম উইন্ডো আসন্ন ওজন এবং ETA উপস্থাপনার জন্য ব্যবহৃত হয়। মার্কভ সুইচ-এর
+      মধ্যে সম্ভাব্যতাগুলি পৃথক অভিজ্ঞতামূলক সংকেত থেকে যায়।
+    legacy_neural_label: লিগ্যাসি নিউরাল রিরেঙ্ক
+  preview:
+    anchor_to_icon: হোভারড ডক আইকনে পপআপ সারিবদ্ধ করুন
+    animated: অ্যানিমেটেড
+    animation_duration: অ্যানিমেশন সময়কাল (ms)
+    app_aware_titles: অ্যাপ্লিকেশন-সচেতন শিরোনাম
+    aspect_fixed: স্থির
+    aspect_mode: আকৃতির অনুপাত মোড
+    aspect_ratio: স্থির অনুপাত (অঙ্ক)
+    aspect_source: উৎস উইন্ডো
+    auto_grid: অটো গ্রিড
+    cache_enabled: প্রিভিউ ক্যাশে
+    card_height: কার্ডের উচ্চতা (px, 0 = স্বয়ংক্রিয়)
+    card_width: কার্ডের প্রস্থ (px)
+    columns: কলাম
+    compact_titles: কমপ্যাক্ট শিরোনাম
+    gap: কার্ডের মধ্যে ব্যবধান (px)
+    grouped_click_label: গোষ্ঠীবদ্ধ আইকনে ক্লিক করুন
+    grouped_click_last_used: সর্বশেষ ব্যবহৃত সক্রিয়
+    grouped_click_minimize_restore: গোষ্ঠীকে ছোট/পুনরুদ্ধার করুন
+    grouped_click_preview: পূর্বরূপ খুলুন
+    hover_open_delay: হোভার খোলা বিলম্ব (ms)
+    label: উইন্ডো প্রিভিউ
+    max_columns: সর্বোচ্চ কলাম
+    max_height: সর্বোচ্চ পপআপ উচ্চতা (px)
+    max_rows: স্ক্রোল করার আগে সর্বাধিক সারি
+    max_width: সর্বাধিক পপআপ প্রস্থ (px)
+    min_columns: সর্বনিম্ন কলাম
+    nearest_first: নিকটতম-প্রথম অভিক্ষেপ
+    ordering: অর্ডার দিচ্ছে
+    ordering_alphabetical: বর্ণানুক্রমিক
+    ordering_alphabetical_desc: >-
+      উইন্ডোজ তাদের শিরোনাম অনুসারে সাজানো হয়। টাইটেল পরিবর্তন হলে অর্ডার আপডেট
+      হয়, ক্লিক বা ফোকাসে নয়।
+    ordering_application_defined: অ্যাপ্লিকেশন সংজ্ঞায়িত
+    ordering_application_defined_desc: >-
+      উইন্ডোজ সেই ক্রম অনুসরণ করে যা অ্যাপ্লিকেশন নিজেই রিপোর্ট করে (নেটিভ
+      উইন্ডো অর্ডার)। কদাচিৎ সৃষ্টি ক্রম থেকে ভিন্ন।
+    ordering_hybrid: হাইব্রিড (ম্যানুয়াল প্রথমে)
+    ordering_hybrid_desc: >-
+      আপনার টেনে আনা অর্ডার রাখা হয়; আপনি কখনই টেনে আনেননি এমন উইন্ডোগুলি
+      সাম্প্রতিক-ব্যবহৃত দ্বারা যুক্ত করা হয়েছে৷
+    ordering_manual: ম্যানুয়াল
+    ordering_manual_desc: >-
+      আপনি তাদের টেনে জানালা সাজান. সংরক্ষিত অর্ডার রাখা হয় এবং তাদের পরে নতুন
+      উইন্ডো প্রদর্শিত হয়; ক্লিক এবং ফোকাস তাদের সরানো হয় না।
+    ordering_mru: এমআরইউ
+    ordering_mru_desc: >-
+      সবচেয়ে সাম্প্রতিক ব্যবহৃত উইন্ডোটি প্রথমে আসে। প্রতিটি ক্লিক বা ফোকাস
+      পরিবর্তনের সাথে অর্ডার পরিবর্তন হয়, তাই কার্ডগুলি চলতে থাকে।
+    ordering_stable: স্থিতিশীল
+    ordering_stable_desc: >-
+      উইন্ডোজ তাদের ক্রিয়েশন অর্ডার রাখে। উইন্ডো ক্লিক বা ফোকাস পরিবর্তনে
+      অবস্থানগুলি কখনই পরিবর্তিত হয় না - শুধুমাত্র উইন্ডোগুলি বন্ধ/পুনরায়
+      খোলার ফলে সেগুলি স্থানান্তরিত হয়৷
+    padding: পপআপ প্যাডিং (px)
+    prepared_entries: মেমরি বাজেট (KiB)
+    prewarm: পূর্ব উষ্ণ দৃশ্য
+    radius: সীমানা ব্যাসার্ধ (px)
+    single_row: ডক অভিযোজন দ্বারা একক সারি/কলাম
+    stale_while_refresh: বাসি-যখন-রিফ্রেশ
+    titles: শিরোনাম
+    titles_hidden: লুকানো
+    titles_one_line: এক লাইন
+    titles_two_lines: দুই লাইন
+    trigger: প্রিভিউ ট্রিগার
+    trigger_click: ক্লিক করুন
+    trigger_hover: হোভার
+    trigger_hover_and_click: হোভার + ক্লিক করুন
+  reveal_on_attention:
+    label: কোনো অ্যাপ মনোযোগের অনুরোধ করলে দেখান
+    never: কখনই না
+    until_activated: অ্যাপটি ওপেন না হওয়া পর্যন্ত
+    while_flashing: এটা ঝলকানি যখন
+  show_end_task: টাস্কবারে শেষ টাস্ক দেখান
+  width: প্রস্থ
+welcome:
+  give_a_review: একটি পর্যালোচনা দিন
+  message: >-
+    NAI OS হল উইন্ডোজের জন্য একটি বিনামূল্যের এবং ওপেন সোর্স ডেস্কটপ পরিবেশ।
+    এখানে আপনার ডেস্কটপ কেমন দেখায় এবং আচরণ করে তার উপর আপনার সম্পূর্ণ
+    নিয়ন্ত্রণ রয়েছে, আপনাকে আপনার কর্মপ্রবাহ এবং শৈলীর সাথে মেলে প্রতিটি বিবরণ
+    কাস্টমাইজ করার অনুমতি দেয়।
+  ok: শুরু করা যাক!
+  review: >-
+    আপনি যদি NAI OS ব্যবহার করে উপভোগ করেন, তাহলে দোকানে একটি পর্যালোচনা করার
+    কথা বিবেচনা করুন — আপনার প্রতিক্রিয়া প্রকল্পের বৃদ্ধি এবং উন্নতিতে সাহায্য
+    করে৷
+  title: NAI OS তে স্বাগতম!
+widget:
+  default_instance: ডিফল্ট উদাহরণ
+  default_instance_hint: সর্বদা সক্রিয়, রুট উইজেট কনফিগারেশন ব্যবহার করে
+  enable: এই উইজেট সক্ষম করুন
+  enable_for_monitor: এই মনিটরে সক্ষম করুন
+  extra_instances: অতিরিক্ত উদাহরণ
+  instance: দৃষ্টান্ত
+  instances: উদাহরণ
+wm:
+  animations:
+    duration: অ্যানিমেশন সময়কাল (এমএস)
+    ease_function: অ্যানিমেশন ইজিং ফাংশন
+    enable: উইন্ডোর অ্যানিমেশনগুলি সক্ষম করুন
+  author: লেখক
+  auto_stack: অ্যাপ্লিকেশন বিভাগ দ্বারা স্বয়ংক্রিয় স্ট্যাক
+  border:
+    enable: উইন্ডোর সীমানা সক্ষম করুন
+    offset: সীমান্ত অফসেট
+    width: সীমানার প্রশস্থতা
+  description: বর্ণনা
+  drag_behavior: টেনে আনার আচরণ
+  drag_behavior_options:
+    sort: সাজান (ড্র্যাগ করার সময় উইন্ডোজ পুনরায় সাজান)
+    swap: অদলবদল (ড্র্যাগ এন্ডে সোয়াপ উইন্ডো)
+  floating:
+    height: ভাসমান উইন্ডোজের উচ্চতা
+    title: ফ্লোটিং উইন্ডোজ সাইজ
+    width: ভাসমান উইন্ডোজ প্রস্থ
+  keep_stack_bar_when_unfocused: অনফোকাস থাকলে স্ট্যাক বার রাখুন
+  layout: বিন্যাস
+  resize_delta: পুনরায় আকার ডেল্টা (%)
+  space_between_containers: পাত্রে স্থান
+  stack_bar_visibility: স্ট্যাক বার দৃশ্যমানতা
+  stack_bar_visibility_options:
+    always: সর্বদা
+    as_needed: প্রয়োজন মতো
+  workspace_offset: ওয়ার্কস্পেস অফসেট (মার্জিন)
+  workspace_padding: ওয়ার্কস্পেস প্যাডিং
+'yes': হ্যাঁ

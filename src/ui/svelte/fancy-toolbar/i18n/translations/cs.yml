@@ -1,0 +1,144 @@
+battery:
+  remaining: Zbývá {{0}} %.
+  smart_charge: Chytré nabíjení
+bluetooth:
+  available: Dostupná zařízení (nespárovaná)
+  cancel: Zrušit
+  connected: Připojená zařízení
+  forget: Zapomenout
+  lowenergy: Nízká spotřeba energie
+  more: Další nastavení Bluetooth
+  not_found: Nebyla nalezena žádná zařízení Bluetooth
+  pair: Párovat
+  paired: Uložená zařízení
+  placeholder:
+    passphrase: Heslo, kód nebo PIN
+  scanning: Skenování zařízení
+context_menu:
+  add_custom_text: Přidání vlastní textové položky
+  modules: Moduly
+  remove: Odebrat modul
+  reorder_disable: Zamknout panel nástrojů
+  reorder_enable: Odemknout panel nástrojů
+  restore: Obnovení výchozího nastavení
+  settings: Nastavení
+  task_manager: Správce úloh
+media:
+  default_multimedia_volume: Multimediální hlasitost
+  device:
+    channel:
+      system: Zvuky systému
+    comunications: Komunikace
+    missing: Chybějící zařízení
+    mixer: Směšovač hlasitosti
+    multimedia: Multimédia
+    settings: Další nastavení zařízení
+    volume: Hlasitost zařízení
+  input_devices: Vstupní zařízení
+  output_devices: Výstupní zařízení
+  players: Přehrávače médií
+notifications:
+  clear: Vymazat vše
+  empty: Žádné oznámení
+  settings: Další nastavení oznámení
+  title: Oznámení
+placeholder:
+  bluetooth_devices: Bluetooth & zařízení
+  ethernet_connected: Přístup na internet
+  ethernet_disconnected: Žádný přístup na internet
+  notifications: Oznámení
+  settings: Rychlé nastavení
+  volume: Hlasitost
+plugged: Zapojené
+settings:
+  app_settings: Nastavení aplikace
+  brightness: Jas
+  power: Napájení
+  restart: Restart
+  title: Nastavení
+show_desktop: Zobrazit plochu
+
+agentic_queue:
+  title: AI Instalační fronta
+  phases:
+    Queued: Ve frontě
+    Downloading: Stahování
+    Installing: Instalace
+    WaitingForUser: Dokončete instalační průvodce
+    Processing: Zpracování
+    Scripting: Skriptování
+    Initializing: Inicializace
+    Verifying: Ověřování
+    Done: Hotovo
+    Failed: Selhalo
+    Cancelled: Zrušeno
+  cancel: Zrušit
+  open: Otevřít průvodce
+  active: "{count} aktivní"
+  retry: Zkusit znovu
+
+lattice:
+  tooltip: NAI Lattice — otevřít dashboard
+  offline: Hostitel NAI Lattice neběží; hardware používá nativní vzorkování
+  stale: poslední změřený snapshot je zastaralý
+  collapse: Sbalit widgety Lattice
+  expand: Rozbalit widgety Lattice
+  open_dashboard: Otevřít přehled Lattice
+  open_lusi_studio: Otevřít LUSI Studio
+  open_lusi_dashboard: Otevřít LUSI v Lattice
+  toggle_density: Přepnout kompaktní / plné zobrazení
+  ticker_all: "Pás: Zobrazit vše"
+  ticker_rotate: "Pás: Střídat"
+  ticker_static: "Pás: Statický"
+  refresh: Obnovit stav
+  configure_widgets: Nastavit moduly lišty
+
+predictor:
+  tooltip: Prediktor fokusu — otevřít inspektor
+  empty: Zatím žádná predikce fokusu
+  open_inspector: Otevřít inspektor predikce
+
+toolbar_menus:
+  open_launcher: Otevřít NAI Spouštěč a Aplikace
+  open_store: Otevřít Obchod AI a Agentních aplikací
+  open_settings: Otevřít Nastavení NAI OS
+  open_module: Otevřít
+  open_keyboard: Přepnout rozložení klávesnice
+  win_keyboard_settings: Nastavení klávesnice a jazyka
+  open_network: Otevřít Síť
+  win_network_settings: Nastavení sítě a internetu
+  open_bluetooth: Otevřít Bluetooth
+  win_bluetooth_settings: Nastavení Bluetooth a zařízení
+  open_media: Otevřít Směšovač hlasitosti
+  win_sound_settings: Nastavení zvuku
+  open_notifications: Otevřít Oznámení
+  clear_notifications: Vymazat všechna oznámení
+  win_notification_settings: Nastavení oznámení
+  open_calendar: Otevřít Kalendář
+  win_datetime_settings: Nastavení data a času
+  open_quick_settings: Otevřít Rychlé ovládání
+  win_settings: Nastavení Windows
+  open_power: Otevřít Napájení
+  win_power_settings: Nastavení napájení a spánku
+  open_user_menu: Otevřít Účet
+
+updates:
+  open_manager: Otevřít Správce přenosů
+  up_to_date: Vše je aktuální
+  checking: Kontrola aktualizací…
+  updating_item: "{{0}} · {{1}} %"
+  finishing: Dokončování aktualizace…
+  restarting_in: "Dokončení za {{0}} s"
+  paused: Pozastaveno
+  paused_until_restart: Pozastaveno do restartu
+  just_updated: Aktualizováno
+  later: Později
+  resume: Pokračovat
+  pause_1h: Pozastavit na 1 hodinu
+  pause_4h: Pozastavit na 4 hodiny
+  pause_restart: Pozastavit do restartu
+  resume_now: Obnovit aktualizace
+  check_now: Zkontrolovat aktualizace
+  clear_recent: Vymazat historii
+  smart_delta: "Chytrá delta ušetřila {{0}} MB"
+  install_failed: "{{0}} se nepodařilo dokončit — kliknutím zkusíte znovu"

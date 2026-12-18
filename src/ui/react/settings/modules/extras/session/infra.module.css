@@ -1,0 +1,154 @@
+.accountShell {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+}
+
+.profileCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m);
+  padding: var(--spacing-m) var(--spacing-l);
+  background-color: var(--color-gray-50);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--config-border-radius);
+}
+
+.profileHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-m);
+}
+
+.avatar {
+  flex-shrink: 0;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xs);
+  min-width: 0;
+  flex: 1;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.displayName {
+  font-size: 1rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.statusTag {
+  margin-inline-end: 0 !important;
+}
+
+.email,
+.syncTime {
+  font-size: 0.82rem;
+  color: var(--color-gray-400);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.error {
+  margin: 0;
+  padding: var(--spacing-xs) var(--spacing-s);
+  width: 100%;
+  font-size: 0.82rem;
+  color: var(--color-red-800);
+  background-color: color-mix(in srgb, var(--color-red-800) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-red-800) 20%, transparent);
+  border-radius: var(--config-border-radius);
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: var(--spacing-xs);
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--spacing-m);
+}
+
+.subCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-s);
+  padding: var(--spacing-m);
+  background-color: var(--color-gray-50);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--config-border-radius);
+}
+
+.subCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.subCardTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.subCardBody {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--color-gray-500);
+  line-height: 1.4;
+}
+
+.subCardMeta {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--color-gray-400);
+}
+
+.walletMetrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.metricItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metricLabel {
+  font-size: 0.74rem;
+  color: var(--color-gray-400);
+}
+
+.metricValue {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.subCardActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 4px;
+}

@@ -1,0 +1,2784 @@
+{
+  "id": "@seelen/candy-icons",
+  "metadata": {
+    "displayName": "Candy",
+    "description": "Candy icon pack for NAI OS, based on the community Candy icon theme. Provides app, file-type and system icons.",
+    "tags": [
+      "icons",
+      "apps"
+    ],
+    "premium": false
+  },
+  "missing": {
+    "base": "system/missing.png"
+  },
+  "entries": [
+    {
+      "type": "shared",
+      "extension": "3gp",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "7z",
+      "icon": {
+        "base": "mimetypes/application-7zip.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "7zip",
+      "icon": {
+        "base": "mimetypes/application-7zip.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "aac",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ace",
+      "icon": {
+        "base": "mimetypes/application-x-ace.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "aiff",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "amr",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "apk",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "appimage",
+      "icon": {
+        "base": "mimetypes/application-vnd.appimage.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "arj",
+      "icon": {
+        "base": "mimetypes/application-x-arj.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "arw",
+      "icon": {
+        "base": "mimetypes/image-x-adobe-dng.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "avi",
+      "icon": {
+        "base": "mimetypes/video-x-msvideo.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "avif",
+      "icon": {
+        "base": "mimetypes/image-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "bat",
+      "icon": {
+        "base": "mimetypes/text-x-script.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "bmp",
+      "icon": {
+        "base": "mimetypes/image-bmp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "bz",
+      "icon": {
+        "base": "mimetypes/application-x-bzip-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "bz2",
+      "icon": {
+        "base": "mimetypes/application-x-bzip-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "c",
+      "icon": {
+        "base": "mimetypes/text-x-csrc.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cab",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-cab-compressed.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cbr",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cbz",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cc",
+      "icon": {
+        "base": "mimetypes/text-x-cpp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cfg",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cmd",
+      "icon": {
+        "base": "mimetypes/text-x-script.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "conf",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cpp",
+      "icon": {
+        "base": "mimetypes/text-x-cpp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cr2",
+      "icon": {
+        "base": "mimetypes/image-x-adobe-dng.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cs",
+      "icon": {
+        "base": "mimetypes/text-x-csharp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "csproj",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "css",
+      "icon": {
+        "base": "mimetypes/text-css.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "csv",
+      "icon": {
+        "base": "mimetypes/text-csv.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "cxx",
+      "icon": {
+        "base": "mimetypes/text-x-cpp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "dart",
+      "icon": {
+        "base": "mimetypes/text-x-javascript.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "db",
+      "icon": {
+        "base": "mimetypes/application-x-sqlite3.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "deb",
+      "icon": {
+        "base": "mimetypes/application-x-deb.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "dmg",
+      "icon": {
+        "base": "mimetypes/application-x-cd-image.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "dng",
+      "icon": {
+        "base": "mimetypes/image-x-adobe-dng.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "doc",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "docm",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-word.document.macroenabled.12.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "docx",
+      "icon": {
+        "base": "mimetypes/application-vnd.openxmlformats-officedocument.wordprocessingml.document.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "dot",
+      "icon": {
+        "base": "mimetypes/x-office-document-template.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "emf",
+      "icon": {
+        "base": "mimetypes/image-x-emf.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "eot",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "eps",
+      "icon": {
+        "base": "mimetypes/image-x-eps.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "flac",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "flv",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "gif",
+      "icon": {
+        "base": "mimetypes/image-gif.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "go",
+      "icon": {
+        "base": "mimetypes/text-x-go.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "gz",
+      "icon": {
+        "base": "mimetypes/application-x-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "h",
+      "icon": {
+        "base": "mimetypes/text-x-csrc.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "heic",
+      "icon": {
+        "base": "mimetypes/image-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "heif",
+      "icon": {
+        "base": "mimetypes/image-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "hpp",
+      "icon": {
+        "base": "mimetypes/text-x-cpp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "htm",
+      "icon": {
+        "base": "mimetypes/text-html.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "html",
+      "icon": {
+        "base": "mimetypes/text-html.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "hxx",
+      "icon": {
+        "base": "mimetypes/text-x-cpp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ico",
+      "icon": {
+        "base": "mimetypes/image-vnd.microsoft.icon.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "img",
+      "icon": {
+        "base": "mimetypes/application-x-raw-disk-image.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ini",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ipynb",
+      "icon": {
+        "base": "mimetypes/application-x-ipynb+json.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "iso",
+      "icon": {
+        "base": "mimetypes/application-x-cd-image.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "jar",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "java",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "jpeg",
+      "icon": {
+        "base": "mimetypes/image-jpeg.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "jpg",
+      "icon": {
+        "base": "mimetypes/image-jpeg.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "js",
+      "icon": {
+        "base": "mimetypes/text-x-javascript.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "json",
+      "icon": {
+        "base": "mimetypes/application-json.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "jsx",
+      "icon": {
+        "base": "mimetypes/text-x-javascript.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "key",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "kotlin",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "lisp",
+      "icon": {
+        "base": "mimetypes/text-x-emacs-lisp.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "log",
+      "icon": {
+        "base": "mimetypes/text-x-log.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "lua",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "lz4",
+      "icon": {
+        "base": "mimetypes/application-x-lz4-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "lzh",
+      "icon": {
+        "base": "mimetypes/application-x-lha.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "lzma",
+      "icon": {
+        "base": "mimetypes/application-x-lzma-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "m4a",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "m4v",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "markdown",
+      "icon": {
+        "base": "mimetypes/text-markdown.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "md",
+      "icon": {
+        "base": "mimetypes/text-markdown.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mid",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "midi",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mjs",
+      "icon": {
+        "base": "mimetypes/text-x-javascript.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mkv",
+      "icon": {
+        "base": "mimetypes/video-x-matroska.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mov",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mp3",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mp4",
+      "icon": {
+        "base": "mimetypes/video-mp4.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mpeg",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "mpg",
+      "icon": {
+        "base": "mimetypes/video-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "msi",
+      "icon": {
+        "base": "mimetypes/package-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "nef",
+      "icon": {
+        "base": "mimetypes/image-x-adobe-dng.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "numbers",
+      "icon": {
+        "base": "mimetypes/x-office-spreadsheet.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "nupkg",
+      "icon": {
+        "base": "mimetypes/package-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ods",
+      "icon": {
+        "base": "mimetypes/application-vnd.oasis.opendocument.spreadsheet.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "odt",
+      "icon": {
+        "base": "mimetypes/application-vnd.oasis.opendocument.text.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ogg",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "opus",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "otf",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "pages",
+      "icon": {
+        "base": "mimetypes/x-office-document.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "pdf",
+      "icon": {
+        "base": "mimetypes/application-pdf.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "php",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "pkg",
+      "icon": {
+        "base": "mimetypes/package-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "pl",
+      "icon": {
+        "base": "mimetypes/text-x-perl.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "png",
+      "icon": {
+        "base": "mimetypes/image-png.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ppt",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "pptx",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "properties",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ps1",
+      "icon": {
+        "base": "mimetypes/text-x-script.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "psd",
+      "icon": {
+        "base": "mimetypes/image-vnd.adobe.photoshop.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "py",
+      "icon": {
+        "base": "mimetypes/text-x-python.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "py3",
+      "icon": {
+        "base": "mimetypes/text-x-python3.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "r",
+      "icon": {
+        "base": "mimetypes/text-x-r-source.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rar",
+      "icon": {
+        "base": "mimetypes/application-vnd.rar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "raw",
+      "icon": {
+        "base": "mimetypes/image-x-adobe-dng.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rb",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rpm",
+      "icon": {
+        "base": "mimetypes/application-x-rpm.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rs",
+      "icon": {
+        "base": "mimetypes/text-rust.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rst",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "rtf",
+      "icon": {
+        "base": "mimetypes/application-rtf.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sass",
+      "icon": {
+        "base": "mimetypes/text-x-sass.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "scss",
+      "icon": {
+        "base": "mimetypes/text-x-scss.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sh",
+      "icon": {
+        "base": "mimetypes/text-x-script.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sln",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sql",
+      "icon": {
+        "base": "mimetypes/text-x-sql.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sqlite",
+      "icon": {
+        "base": "mimetypes/application-x-sqlite3.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "sqlite3",
+      "icon": {
+        "base": "mimetypes/application-x-sqlite3.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "svg",
+      "icon": {
+        "base": "mimetypes/image-svg+xml.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "svgz",
+      "icon": {
+        "base": "mimetypes/image-svg+xml-compressed.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tar",
+      "icon": {
+        "base": "mimetypes/application-x-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "text",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tgz",
+      "icon": {
+        "base": "mimetypes/application-x-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tif",
+      "icon": {
+        "base": "mimetypes/image-tiff.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tiff",
+      "icon": {
+        "base": "mimetypes/image-tiff.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "toml",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "torrent",
+      "icon": {
+        "base": "mimetypes/application-x-bittorrent.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ts",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tsv",
+      "icon": {
+        "base": "mimetypes/text-tab-separated-values.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "tsx",
+      "icon": {
+        "base": "mimetypes/text-x-java.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "ttf",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "txt",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wav",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "weba",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "webm",
+      "icon": {
+        "base": "mimetypes/video-webm.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "webp",
+      "icon": {
+        "base": "mimetypes/image-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wim",
+      "icon": {
+        "base": "mimetypes/application-x-ms-wim.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wma",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wmf",
+      "icon": {
+        "base": "mimetypes/image-x-wmf.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wmv",
+      "icon": {
+        "base": "mimetypes/video-x-ms-wmv.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "woff",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "woff2",
+      "icon": {
+        "base": "mimetypes/application-x-archive.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wpd",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "wps",
+      "icon": {
+        "base": "mimetypes/wps-office-wps.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xls",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-excel.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xlsb",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-excel.sheet.binary.macroenabled.12.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xlsm",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-excel.sheet.macroenabled.12.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xlsx",
+      "icon": {
+        "base": "mimetypes/application-vnd.openxmlformats-officedocument.spreadsheetml.sheet.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xlt",
+      "icon": {
+        "base": "mimetypes/application-vnd.ms-excel.template.macroenabled.12.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xml",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "xz",
+      "icon": {
+        "base": "mimetypes/application-x-xz-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "yaml",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "yml",
+      "icon": {
+        "base": "mimetypes/text-x-generic.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "z",
+      "icon": {
+        "base": "mimetypes/application-x-compressed-tar.svg"
+      }
+    },
+    {
+      "type": "shared",
+      "extension": "zip",
+      "icon": {
+        "base": "mimetypes/application-zip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "1password.exe",
+      "icon": {
+        "base": "apps/1password.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "mspaint.exe",
+      "icon": {
+        "base": "apps/pinta.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "calc.exe",
+      "icon": {
+        "base": "apps/accessories-calculator.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "calculatorapp.exe",
+      "icon": {
+        "base": "apps/accessories-calculator.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "systemsettings.exe",
+      "icon": {
+        "base": "apps/preferences-system.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "ms-settings:",
+      "icon": {
+        "base": "apps/preferences-system.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "explorer.exe",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "files.app.exe",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "7z.exe",
+      "icon": {
+        "base": "apps/7zip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "7zfm.exe",
+      "icon": {
+        "base": "apps/7zip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "alacritty.exe",
+      "icon": {
+        "base": "apps/alacritty.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "android-studio.exe",
+      "icon": {
+        "base": "apps/android-studio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "audacity.exe",
+      "icon": {
+        "base": "apps/audacity.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "bitwarden.exe",
+      "icon": {
+        "base": "apps/bitwarden.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "blender.exe",
+      "icon": {
+        "base": "apps/blender.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "brave.exe",
+      "icon": {
+        "base": "apps/brave-browser.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "clion64.exe",
+      "icon": {
+        "base": "apps/clion.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "code-insiders.exe",
+      "icon": {
+        "base": "apps/code-insiders.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "code.exe",
+      "icon": {
+        "base": "apps/code.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "datagrip64.exe",
+      "icon": {
+        "base": "apps/datagrip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "dbeaver.exe",
+      "icon": {
+        "base": "apps/dbeaver.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "discord.exe",
+      "icon": {
+        "base": "apps/discord.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "epicgameslauncher.exe",
+      "icon": {
+        "base": "apps/epic-games.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "figma.exe",
+      "icon": {
+        "base": "apps/figma.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "filezilla.exe",
+      "icon": {
+        "base": "apps/filezilla.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "firefox.exe",
+      "icon": {
+        "base": "apps/firefox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "gedit.exe",
+      "icon": {
+        "base": "apps/gedit.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "gimp-2.10.30.exe",
+      "icon": {
+        "base": "apps/gimp-2.10.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "gimp-2.10.exe",
+      "icon": {
+        "base": "apps/gimp-2.10.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "gimp.exe",
+      "icon": {
+        "base": "apps/gimp.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "gitkraken.exe",
+      "icon": {
+        "base": "apps/gitkraken.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "goland64.exe",
+      "icon": {
+        "base": "apps/goland.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "chrome.app.exe",
+      "icon": {
+        "base": "apps/chromium.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "chrome.exe",
+      "icon": {
+        "base": "apps/chromium.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "chromium.exe",
+      "icon": {
+        "base": "apps/chromium.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "idea64.exe",
+      "icon": {
+        "base": "apps/intellij-idea.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "inkscape.exe",
+      "icon": {
+        "base": "apps/inkscape.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "kdenlive.exe",
+      "icon": {
+        "base": "apps/kdenlive.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "keepassxc.exe",
+      "icon": {
+        "base": "apps/keepassxc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "kitty.exe",
+      "icon": {
+        "base": "apps/kitty.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "krita.exe",
+      "icon": {
+        "base": "apps/krita.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "mpv.exe",
+      "icon": {
+        "base": "apps/mpv.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "ms-teams.exe",
+      "icon": {
+        "base": "apps/teams-for-linux.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "msedge.exe",
+      "icon": {
+        "base": "apps/com.microsoft.Edge.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "notepad.exe",
+      "icon": {
+        "base": "apps/notepad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "obs32.exe",
+      "icon": {
+        "base": "apps/com.obsproject.Studio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "obs64.exe",
+      "icon": {
+        "base": "apps/com.obsproject.Studio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "obsidian.exe",
+      "icon": {
+        "base": "apps/obsidian.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "openshot.exe",
+      "icon": {
+        "base": "apps/openshot.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "phpstorm64.exe",
+      "icon": {
+        "base": "apps/phpstorm.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "postman.exe",
+      "icon": {
+        "base": "apps/postman.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "pycharm64.exe",
+      "icon": {
+        "base": "apps/pycharm.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "qemu-system-x86_64.exe",
+      "icon": {
+        "base": "apps/qemu.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "rider64.exe",
+      "icon": {
+        "base": "apps/rider.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "shotcut.exe",
+      "icon": {
+        "base": "apps/shotcut.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "skype.exe",
+      "icon": {
+        "base": "apps/skype.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "slack.exe",
+      "icon": {
+        "base": "apps/slack.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "soffice.bin",
+      "icon": {
+        "base": "apps/libreoffice.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "soffice.exe",
+      "icon": {
+        "base": "apps/libreoffice.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "spotify.exe",
+      "icon": {
+        "base": "apps/spotify.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "steam.exe",
+      "icon": {
+        "base": "apps/steam.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "studio64.exe",
+      "icon": {
+        "base": "apps/android-studio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "subl.exe",
+      "icon": {
+        "base": "apps/sublime_text.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "sublime_text.exe",
+      "icon": {
+        "base": "apps/sublime_text.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "teams.exe",
+      "icon": {
+        "base": "apps/teams-for-linux.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "telegram.exe",
+      "icon": {
+        "base": "apps/telegram.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "telegramdesktop.exe",
+      "icon": {
+        "base": "apps/telegram.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "thunderbird.exe",
+      "icon": {
+        "base": "apps/thunderbird.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "tshark.exe",
+      "icon": {
+        "base": "apps/wireshark.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "typora.exe",
+      "icon": {
+        "base": "apps/typora.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "veracrypt.exe",
+      "icon": {
+        "base": "apps/veracrypt.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "virtualbox.exe",
+      "icon": {
+        "base": "apps/virtualbox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "virtualboxvm.exe",
+      "icon": {
+        "base": "apps/virtualbox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "vlc.exe",
+      "icon": {
+        "base": "apps/vlc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "vmware.exe",
+      "icon": {
+        "base": "apps/vmware.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "webstorm64.exe",
+      "icon": {
+        "base": "apps/webstorm.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "wireshark.exe",
+      "icon": {
+        "base": "apps/wireshark.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "wt.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "pwsh.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "powershell.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "notepad++.exe",
+      "icon": {
+        "base": "apps/notepad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "zoom.exe",
+      "icon": {
+        "base": "apps/zoom.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Paint_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/pinta.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/accessories-calculator.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel",
+      "icon": {
+        "base": "apps/preferences-system.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "FilesDev_w1kma8hx1t516!App",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "NAI.Files_w1kma8hx1t516!App",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsStore_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/software-store.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/notepad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsTerminal_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsTerminalPreview_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsTerminal_8wekyb3d8bbwe!TerminalApp",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsTerminalPreview_8wekyb3d8bbwe!TerminalApp",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "arduino ide.exe",
+      "icon": {
+        "base": "apps/arduino.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "cmake-gui.exe",
+      "icon": {
+        "base": "apps/CMakeSetup.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "code - insiders.exe",
+      "icon": {
+        "base": "apps/code-insiders.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "cursor.exe",
+      "icon": {
+        "base": "apps/cursor.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "deluge.exe",
+      "icon": {
+        "base": "apps/deluge.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "docker desktop.exe",
+      "icon": {
+        "base": "apps/docker-desktop.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "excel.exe",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "freac.exe",
+      "icon": {
+        "base": "apps/freac.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "freecad.exe",
+      "icon": {
+        "base": "apps/freecad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "kleopatra.exe",
+      "icon": {
+        "base": "apps/password-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "mediawriter.exe",
+      "icon": {
+        "base": "apps/mediawriter.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "mullvad vpn.exe",
+      "icon": {
+        "base": "apps/mullvad-vpn.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "nvidia ai workbench.exe",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "nvidia app.exe",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "nvidia sync.exe",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "outlook.exe",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "pgadmin4.exe",
+      "icon": {
+        "base": "apps/pgadmin.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "qbittorrent.exe",
+      "icon": {
+        "base": "apps/qbittorrent.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "shutter encoder.exe",
+      "icon": {
+        "base": "apps/shutter.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "studio pro.exe",
+      "icon": {
+        "base": "apps/androidstudio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "vncviewer.exe",
+      "icon": {
+        "base": "apps/vncviewer.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Mozilla.Firefox_n80bbvh6b1yt2!App",
+      "icon": {
+        "base": "apps/firefox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\7-Zip\\7zFM.exe",
+      "icon": {
+        "base": "apps/7zip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\7-Zip\\7-zip.chm",
+      "icon": {
+        "base": "apps/7zip.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.MSACCESS.EXE.15",
+      "icon": {
+        "base": "preferences/preferences-desktop-accessibility.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "cc.arduino.IDE2",
+      "icon": {
+        "base": "apps/arduino.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\Audacity\\Audacity.exe",
+      "icon": {
+        "base": "apps/audacity.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\Blender Foundation\\Blender 5.2\\blender-launcher.exe",
+      "icon": {
+        "base": "apps/blender.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Brave.ZVOG6655264LR6TVZXV2U5H3SU",
+      "icon": {
+        "base": "apps/brave.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.M365Companions_8wekyb3d8bbwe!Calendar",
+      "icon": {
+        "base": "apps/office-calendar.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsCamera_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/accessories-camera.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.WindowsAlarms_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/preferences-system-time.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\CMake\\bin\\cmake-gui.exe",
+      "icon": {
+        "base": "apps/CMakeSetup.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\CMake\\doc\\cmake\\html\\index.html",
+      "icon": {
+        "base": "apps/CMakeSetup.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{8ABD94FB-E7D6-84A6-A997-C918EDDE0AE5}",
+      "icon": {
+        "base": "preferences/preferences-desktop-display.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Anysphere.Cursor",
+      "icon": {
+        "base": "apps/cursor.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\Deluge\\deluge.exe",
+      "icon": {
+        "base": "apps/deluge.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "com.squirrel.Discord.Discord",
+      "icon": {
+        "base": "apps/discord.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Docker.DockerForWindows.Settings",
+      "icon": {
+        "base": "apps/docker-desktop.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\VideoLAN\\VLC\\Documentation.url",
+      "icon": {
+        "base": "apps/libreoffice-writer.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Windows Kits\\10\\Shortcuts\\DesktopAppsDocumentation.url",
+      "icon": {
+        "base": "apps/libreoffice-writer.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Windows Kits\\10\\Shortcuts\\UWPAppsDocumentation.url",
+      "icon": {
+        "base": "apps/libreoffice-writer.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "steam://rungameid/469800",
+      "icon": {
+        "base": "apps/evolution.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.EXCEL.EXE.15",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Windows.Explorer",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.M365Companions_8wekyb3d8bbwe!Files",
+      "icon": {
+        "base": "apps/system-file-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "368329B7A5AE0CE7",
+      "icon": {
+        "base": "apps/firefox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "308046B0AF4A39CB",
+      "icon": {
+        "base": "apps/firefox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "308046B0AF4A39CB;PrivateBrowsingAUMID",
+      "icon": {
+        "base": "apps/firefox.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\freac\\freac.exe",
+      "icon": {
+        "base": "apps/freac.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\freac\\manual\\index.html",
+      "icon": {
+        "base": "apps/freac.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\FreeCAD 1.1\\bin\\freecad.exe",
+      "icon": {
+        "base": "apps/freecad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "https://www.freecad.org/",
+      "icon": {
+        "base": "apps/freecad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "https://wiki.freecad.org/Main_Page",
+      "icon": {
+        "base": "apps/freecad.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "com.squirrel.gitkraken.gitkraken",
+      "icon": {
+        "base": "apps/gitkraken.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Chrome",
+      "icon": {
+        "base": "apps/chromium.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\HWiNFO64\\HWiNFO Manual.pdf",
+      "icon": {
+        "base": "apps/hwinfo.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\JetBrains\\IntelliJ IDEA 2026.2.0.1\\bin\\idea64.exe",
+      "icon": {
+        "base": "apps/intellij-idea.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\JDownloader\\JDownloader2.exe",
+      "icon": {
+        "base": "apps/jdownloader.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Gpg4win\\bin\\kleopatra.exe",
+      "icon": {
+        "base": "apps/password-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "steam://rungameid/503280",
+      "icon": {
+        "base": "apps/marble.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "MSEdge",
+      "icon": {
+        "base": "apps/com.microsoft.Edge.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "MSTeams_8wekyb3d8bbwe!MSTeams",
+      "icon": {
+        "base": "apps/teams-for-linux.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\MPV Player\\mpv.exe",
+      "icon": {
+        "base": "apps/mpv.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "net.mullvad.vpn",
+      "icon": {
+        "base": "apps/mullvad-vpn.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{D2872DFE-4EC4-CD29-E597-62FB105E7FDA}",
+      "icon": {
+        "base": "apps/nmap.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "NVIDIA.AIWorkbench.Desktop.application",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "com.nvidia.nvapp",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "NVIDIACorp.NVIDIAControlPanel_56jybvy8sckqj!NVIDIACorp.NVIDIAControlPanel",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "com.nvidia.nvidia-sync",
+      "icon": {
+        "base": "apps/nvidia.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\obs-studio\\bin\\64bit\\obs64.exe",
+      "icon": {
+        "base": "apps/com.obsproject.Studio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.OutlookForWindows_8wekyb3d8bbwe!Microsoft.OutlookforWindows",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.OUTLOOK.EXE.15",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "5448AdrianWagner.PasswordGeneratorUW_mzjk1s65q0814!App",
+      "icon": {
+        "base": "apps/password-manager.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\pgAdmin 4\\runtime\\pgAdmin4.exe",
+      "icon": {
+        "base": "apps/pgadmin.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "file://C:\\Program Files\\PostgreSQL\\16/pgAdmin 4/docs/en_US/html/index.html",
+      "icon": {
+        "base": "apps/pgadmin.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.YourPhone_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "devices/smartphone.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "com.squirrel.Postman.Postman",
+      "icon": {
+        "base": "apps/postman.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.POWERPNT.EXE.15",
+      "icon": {
+        "base": "mimetypes/application-msexcel.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.PowerShell_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{CD9EFC53-1ACE-EA00-530A-3EC179D1971C}",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.PowerShellPreview_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\Python\\Python311\\Doc\\html\\index.html",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{FBCFE395-3E40-FD46-9C91-B624E3987FFC}",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\Python\\Python312\\Doc\\html\\index.html",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{44266DD2-8228-7C97-1E55-CA378587F01E}",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "C:\\Python313\\python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "C:\\Python313\\Doc\\html\\index.html",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{295F2481-2276-6B09-3695-02EC7A4DE3A6}",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "C:\\Python314\\python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\AppData\\Local\\Programs\\Python\\Python314t\\python.exe",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "C:\\Python314\\Doc\\html\\index.html",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{2AD88A19-430D-1BB6-5461-9708F456DF10}",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{540FF1E7-8B08-C073-5719-5A6ACAE54F09}",
+      "icon": {
+        "base": "apps/python.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "D:\\Program Files\\qBittorrent\\qbittorrent.exe",
+      "icon": {
+        "base": "apps/qbittorrent.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\Rockstar Games\\Launcher\\LauncherPatcher.exe",
+      "icon": {
+        "base": "apps/rockstar.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\Shutter Encoder\\Shutter Encoder.exe",
+      "icon": {
+        "base": "apps/shutter.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.lync.exe.15",
+      "icon": {
+        "base": "apps/skype.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Steam\\Steam.exe",
+      "icon": {
+        "base": "apps/steam.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "steam://rungameid/613220",
+      "icon": {
+        "base": "apps/steam.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "http://support.steampowered.com/",
+      "icon": {
+        "base": "apps/steam.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App",
+      "icon": {
+        "base": "apps/accessories-notes.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.OneNote.MemoryPreview",
+      "icon": {
+        "base": "apps/accessories-notes.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "D:\\Program Files\\Fender\\Studio Pro 8\\Studio Pro.exe",
+      "icon": {
+        "base": "apps/androidstudio.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\TigerVNC\\vncviewer.exe",
+      "icon": {
+        "base": "apps/tigervnc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "<home>\\OneDrive - NANOTRIK.cz\\Desktop\\Tor Browser\\Browser\\firefox.exe",
+      "icon": {
+        "base": "apps/tor.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.VisualStudioCode",
+      "icon": {
+        "base": "apps/code.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.VisualStudioCodeInsiders",
+      "icon": {
+        "base": "apps/visual-studio-code-insiders.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{6D809377-6AF0-444B-8957-A3773F02200E}\\VideoLAN\\VLC\\vlc.exe",
+      "icon": {
+        "base": "apps/vlc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{51325390-AE6A-68FC-A315-0950CC83A166}",
+      "icon": {
+        "base": "apps/vlc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.AutoGenerated.{30BD9A02-CB9A-93FD-A859-09C8803F2346}",
+      "icon": {
+        "base": "apps/vlc.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App",
+      "icon": {
+        "base": "apps/whatsapp.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{D65231B0-B2F1-4857-A4CE-A8E7C6EA7D27}\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\WindowsPowerShell\\v1.0\\PowerShell_ISE.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "{D65231B0-B2F1-4857-A4CE-A8E7C6EA7D27}\\WindowsPowerShell\\v1.0\\PowerShell_ISE.exe",
+      "icon": {
+        "base": "apps/gnome-terminal.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "Microsoft.Office.WINWORD.EXE.15",
+      "icon": {
+        "base": "mimetypes/application-msword.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "steam://rungameid/755770",
+      "icon": {
+        "base": "apps/youtube.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "zoom.us.Zoom Video Meetings",
+      "icon": {
+        "base": "apps/zoom.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder",
+      "icon": {
+        "base": "system/folder.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-home",
+      "icon": {
+        "base": "system/folder-home.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-desktop",
+      "icon": {
+        "base": "system/folder-desktop.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-downloads",
+      "icon": {
+        "base": "system/folder-downloads.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-documents",
+      "icon": {
+        "base": "system/folder-documents.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-music",
+      "icon": {
+        "base": "system/folder-music.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-pictures",
+      "icon": {
+        "base": "system/folder-pictures.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-videos",
+      "icon": {
+        "base": "system/folder-videos.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-templates",
+      "icon": {
+        "base": "system/folder-templates.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::folder-publicshare",
+      "icon": {
+        "base": "system/folder-publicshare.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "bin::full",
+      "icon": {
+        "base": "system/user-trash-full.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "@seelen/weg::show-desktop",
+      "icon": {
+        "base": "system/desktop.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "defaultPlayerThumbnail",
+      "icon": {
+        "base": "mimetypes/audio-x-generic.svg"
+      }
+    },
+    {
+      "type": "custom",
+      "key": "bin::empty",
+      "icon": {
+        "base": "system/user-trash.svg"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "NAI.Lattice.Dashboard",
+      "icon": {
+        "base": "apps/nai-lattice.png"
+      }
+    },
+    {
+      "type": "unique",
+      "path": "nai_navigator.exe",
+      "icon": {
+        "base": "apps/nai-navigator.png"
+      }
+    },
+    {
+      "type": "unique",
+      "umid": "NAI_Navigator.ZVOG6655264LR6TVZXV2U5H3SU",
+      "icon": {
+        "base": "apps/nai-navigator.png"
+      }
+    }
+  ],
+  "remoteEntries": [],
+  "downloaded": false
+}

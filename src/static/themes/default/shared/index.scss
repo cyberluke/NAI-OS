@@ -1,0 +1,164 @@
+/*
+ * The idea with this feature of Shared styles over all widgets, is to provide a way to
+ * reusable components and styles that can be used across all widgets.
+ *
+ * As example all bundled widgets related to popups uses these shared styles.
+ *
+ * By default we shouldn't touch global scopes like `body`, `button`, `input` etc.
+ * Instead we use data attributes to target specific elements, and only if the developer
+ * decides to use these shared components/styles in their widgets.
+ */
+
+@import "./inputs.scss";
+@import "./buttons.scss";
+
+:root {
+  --slu-std-fg-color: var(--color-gray-900);
+  --slu-std-fg-secondary-color: var(--color-gray-700);
+  --slu-std-fg-muted-color: var(--color-gray-500);
+  --slu-std-fg-disabled-color: var(--color-gray-400);
+
+  --slu-std-bg-dark-color: light-dark(var(--color-gray-75), var(--color-gray-25));
+  --slu-std-bg-color: var(--color-gray-50);
+  --slu-std-bg-light-color: light-dark(var(--color-gray-25), var(--color-gray-75));
+
+  --slu-std-ui-color: light-dark(var(--system-accent-dark-color), var(--system-accent-light-color));
+  --slu-std-ui-hover-color: light-dark(
+    var(--system-accent-darker-color),
+    var(--system-accent-lighter-color)
+  );
+
+  --slu-std-ui-hover-overlay: oklch(from var(--system-accent-color) l c h / 0.2);
+  --slu-std-ui-pressed-overlay: oklch(from var(--system-accent-color) l c h / 0.3);
+
+  // =====================================================================
+  // NAI shell typography — one semantic ramp shared by the program manager,
+  // window titles, hardware telemetry and the system tray. Surfaces consume
+  // these tokens instead of declaring their own family/size/weight, so the
+  // shell chrome cannot drift surface by surface.
+  //
+  // Sizes are px on purpose: the toolbar widget scopes `:root` font-size to
+  // `--config-item-size` (24px), so rem tokens would render 1.5x larger there
+  // than in the launcher or a popup.
+  // =====================================================================
+  --nai-font-ui: "72", "SAP 72", "Segoe UI Variable Text", "Segoe UI", "Tahoma", sans-serif;
+  --nai-font-mono: "Cascadia Mono", "Consolas", "Courier New", monospace;
+
+  --nai-text-display: 27px;
+  --nai-text-title: 15px;
+  --nai-text-body: 14px;
+  --nai-text-caption: 12px;
+  --nai-text-shell: 11px;
+  --nai-text-shell-value: 12px;
+  --nai-text-shell-label: 9px;
+
+  --nai-weight-regular: 500;
+  --nai-weight-semibold: 600;
+
+  --nai-type-display: var(--nai-weight-semibold) var(--nai-text-display) / 1.15 var(--nai-font-ui);
+  --nai-type-title: var(--nai-weight-semibold) var(--nai-text-title) / 1.2 var(--nai-font-ui);
+  --nai-type-body: var(--nai-weight-regular) var(--nai-text-body) / 1.35 var(--nai-font-ui);
+  --nai-type-caption: var(--nai-weight-regular) var(--nai-text-caption) / 1.3 var(--nai-font-ui);
+  --nai-type-shell: var(--nai-weight-semibold) var(--nai-text-shell) / 1.2 var(--nai-font-ui);
+  --nai-type-shell-value: var(--nai-weight-semibold) var(--nai-text-shell-value) / 1
+    var(--nai-font-ui);
+  --nai-type-shell-label: var(--nai-weight-semibold) var(--nai-text-shell-label) / 1
+    var(--nai-font-ui);
+  --nai-tracking-caps: 0.08em;
+
+  // =====================================================================
+  // Solaris / OS/2 shell surfaces — matte graphite, anthracite and a
+  // restrained champagne-metal hairline. These are design tokens, not
+  // per-component hex values, so the toolbar, dock and dock popups stay
+  // in one material family.
+  // =====================================================================
+  --nai-shell-graphite: #11151c;
+  --nai-shell-anthracite: #252a32;
+  --nai-shell-anthracite-raised: #2e3540;
+  --nai-shell-metal: #d4be8a;
+  --nai-shell-metal-soft: rgba(212, 190, 138, 0.16);
+  --nai-shell-metal-strong: rgba(212, 190, 138, 0.4);
+  --nai-shell-inner-highlight: rgba(255, 255, 255, 0.09);
+  --nai-shell-shade: rgba(0, 0, 0, 0.5);
+  --nai-shell-yellow: #ebc201;
+  --nai-shell-turquoise: #50d1ba;
+  --nai-shell-ink: #e8edf5;
+  --nai-shell-ink-muted: #9aa5b6;
+}
+
+// default hide/show widget animations.
+:root {
+  opacity: 1;
+  transition: opacity 150ms ease-out;
+
+  &[data-widget-hidden] {
+    opacity: 0;
+  }
+}
+
+// Accessibility Improvement
+*:focus-visible {
+  outline-offset: 2px;
+  outline-style: solid;
+  outline-width: 2px;
+  outline-color: var(--system-accent-color);
+}
+
+// standard scroll
+* {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--color-gray-300);
+    border-radius: 8px;
+
+    &:active {
+      background-color: var(--color-gray-400);
+    }
+  }
+}
+
+body {
+  color: var(--slu-std-fg-color);
+  background-color: var(--slu-std-bg-color);
+  font-family: var(--nai-font-ui);
+}
+
+// Standard for popover
+body:has(> div > .slu-std-popover) {
+  background-color: transparent;
+  overflow: hidden;
+
+  > #root,
+   > #app {
+    width: min-content;
+    height: min-content;
+    overflow: hidden; // disable margin collapse
+  }
+}
+
+.slu-std-popover {
+  width: 300px;
+  max-height: 700px;
+  overflow: auto;
+
+  padding: var(--spacing-xs);
+  margin: 10px; // this margin will allow the box-shadow to be visible
+
+  background-color: var(--slu-std-bg-color);
+  border-radius: 0;
+
+  box-shadow: var(--shadow-m);
+  font-size: 0.8rem;
+
+  .svg-icon {
+    height: 1rem;
+  }
+}

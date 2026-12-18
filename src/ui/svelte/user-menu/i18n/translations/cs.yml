@@ -1,0 +1,49 @@
+empty_list: Žádné položky
+folders:
+  desktop: Desktop
+  documents: Dokumenty
+  downloads: Stahování
+  more_items: Zobrazit více...
+  music: Hudba
+  pictures: obrázky
+  recent: Nedávno použité
+  reduce_items: Zobrazit méně...
+  title: Uživatelské adresáře
+  videos: videa
+nai_account:
+  account_settings: Nastavení účtu
+  active_unit: aktivní
+  add_funds: Dobít kredit
+  compute_sessions: Výpočty
+  continue_locally: Pokračovat lokálně
+  create_account: Vytvořit účet
+  guest_name: Uživatel NAI Cloud
+  local_hint: NAI OS funguje i bez cloudového účtu.
+  local_mode_title: Odhlášeno
+  optional_badge: Volitelné
+  refresh: Obnovit stav účtu
+  report_bug: Nahlásit chybu
+  report_bug_hint: Odeslat hlášení chyby na bugs@nai-haus.com
+  sign_in: Přihlásit se
+  sign_in_again: Přihlásit se znovu
+  sign_out: Odhlásit se
+  sign_out_hint: Odhlásit pouze z NAI Cloud účtu (Windows zůstane přihlášen)
+  status_anonymous: Odhlášeno
+  status_expired: Vypršelo
+  status_offline: Offline
+  status_revoked: Zrušeno
+  status_signed_in: Přihlášeno
+  support_project: Podpořit projekt
+  supporter_active: Podporovatel
+  switch_account: Přepnout účet
+  title: Účet
+  wallet_balance: Zůstatek
+profile:
+  accounts: Otevřete nastavení účtu
+  log_out: Odhlaste se
+  open_onedrive: Otevřete adresář OneDrive
+  open_user_folder: Otevřete adresář uživatele
+seelen_options:
+  open_installation_folder: Otevřete složku nastavení NAI OS
+  open_log_folder: Otevřete složku protokolu NAI OS
+  title: NAI OS adresáře

@@ -1,0 +1,562 @@
+action:
+  confirm: 你確定嗎？
+  confirm_body: 該動作不能撤消。
+apps_configurations:
+  app:
+    bindings: 綁定（需要兩個選項）
+    category: 類別
+    category_placeholder: 無
+    monitor: 顯示器
+    monitor_placeholder: 無
+    name: 姓名
+    ok_create: 創造
+    ok_edit: 更新
+    ok_readonly: 編輯為新
+    options:
+      NoInteractive: 沒有互動
+      VdPinned: 在所有工作區中顯示
+      WmFloat: Twm - 開始浮動
+      WmForce: Twm - 強制管理
+      WmUnmanage: Twm - 取消管理
+    options_label: 額外的選擇
+    title_create: 創建{{name}}
+    title_edit: 編輯{{name}}
+    title_readonly: 查看{{name}}
+    weg_options_label: Dock
+    wm_options_label: 視窗管理器
+    workspace: 工作區
+    workspace_placeholder: 無
+  bundled_msg: 這些捆綁的配置不可編輯，旨在為您提供最佳體驗而沒有自定義。他們會自動為您配置最常見的應用程序。
+  bundled_title: App Config與NAI捆綁在一起
+  confirm_delete: 您確定要刪除此設定嗎？
+  confirm_delete_title: 確認刪除
+  delete: 刪除
+  export: 匯出
+  export_full: 按應用程式匯出設定
+  extra_info: >-
+    NAI OS僅使用每個應用程序使用一個標識符（第一次匹配），因此“如何指定”的順序很重要，最新添加的添加將得到優先級，因為註意表的默認情況下是從最新到舊的。
+  identifier:
+    add_block: 添加塊
+    and: 和
+    id: 標識符
+    kind: 識別方式
+    matching_strategy: 匹配策略
+    matching_strategy_option:
+      contains: 包含
+      ends_with: 結束於
+      equals: 相等
+      regex: 正則表達式
+      starts_with: 開始於
+    negation: 否定匹配
+    or: 或者
+    remove: 刪除塊
+    type:
+      class: 類型
+      exe: EXE文件
+      path: 路徑
+      title: 標題
+  import: 匯入
+  import_full: 通過應用程式匯入設定
+  new: 新增
+  search: 搜尋
+  swap: 交換
+cancel: 取消
+close: 關閉
+delete: 刪除
+devtools:
+  app_folders: 應用文件夾
+  color_palette: 調色盤
+  color_palette_note: 這些顏色會自動適應淺色/深色模式——每種色調都與當前背景對比度相關，而不是固定值。使用它們代替寫死的顏色，即可獲得自動主題支援。
+  custom_config_file: 載入自定義設定文件
+  data_folder: 數據文件夾
+  enable: 啟用開發人員工具
+  enable_description: 解鎖用於檢查和除錯 NAI OS 內部結構的進階工具。不建議日常使用。
+  icons: 快取圖示
+  install_folder: 安裝文件夾
+  load: 載入
+  settings_file: 設定文件
+  shared_components: SLU 標準元件
+  simulate_dialog:
+    label: 模擬對話
+    trigger: 扳機
+  simulate_perm:
+    label: 模擬Widget權限請求
+    result_allowed: ✓ 已取得許可
+    result_denied: ✗ 權限被拒絕
+    trigger: 模擬
+    widget_id_placeholder: '@作者/小工具名稱'
+  tools: 工具
+  unlock_shortcuts: 解鎖唯讀捷徑
+  unlock_shortcuts_description: 允許編輯通常為唯讀的捷徑（例如系統覆蓋）。
+  unstable_optimizations: 不穩定的最佳化
+  unstable_optimizations_description: |-
+    啟用可減少 RAM 使用的實驗性 Chromium 標誌。
+    警告：如果一個小工具崩潰，共享相同載入器的所有小工具將一起崩潰。
+  widgets_debug:
+    actions: 行動
+    empty: 沒有載入小部件。單擊刷新。
+    instance_id: 實例ID
+    monitor_id: 顯示器ID
+    open_devtools: 開發工具
+    refresh: 重新整理
+    status: 地位
+    tab: 小部件
+    widget_id: 小部件 ID
+discord_banner:
+  message: 與其他 NAI OS 使用者聯繫、獲取協助、分享主題並了解最新消息。
+  title: 加入我們的社群
+extras:
+  backup_group: 雲端備份
+  backup_last_sync: 上次同步
+  backup_never_synced: 從未同步過
+  backup_sync: 將設定同步到雲端
+  backup_sync_description: 透過雲端自動備份和還原您的設定。
+  clear_icons: 清除系統圖示快取
+  clear_icons_tooltip: 小工具可能需要重新啟動才會生效
+  discord_rpc: Discord富狀態
+  discord_rpc_description: 向大家展示您的風格！
+  exit: 退出NAI
+  relaunch: 重新啟動NAI
+  streaming_mode: 串流模式
+  streaming_mode_description: 用佔位符取代敏感資訊（例如電子郵件），以在錄製或螢幕截圖期間保護隱私。
+  version: 版本
+  version_fixed: >-
+    應用程式和 WebView2 runtime 版本已修復。這意味著應用程式將不會接收更新，並且 WebView2 runtime 也不會隨
+    Windows 更新自動更新。
+general:
+  accent_color: 主色調
+  date_format: 日期格式
+  date_format_how_to: 日期格式怎麼寫？
+  hardware_acceleration: 硬體加速
+  hardware_acceleration_description: 停用硬體加速將減少記憶體使用。如果您不使用大量動畫，則停用它是安全的，但無論此設定如何，單一小工具仍可能強制使用 GPU。
+  icon_pack:
+    available: 可用的icon包
+    selected: 使用中的icon包
+  language: 語言
+  monday: 星期一
+  performance_mode:
+    label: 效能優化
+    on_battery: 使用電池時
+    on_energy_saver: 系統省電模式下
+    options:
+      disabled: 不調整
+      extreme: 極致優化
+      minimal: 基本優化
+    plugged: 插電或充電時
+  polling_interval: 系統輪詢間隔
+  polling_interval_description: NAI OS 檢查 CPU、RAM、網路和磁碟活動等系統資源的頻率（以秒為單位）。數字越小意味著更新越頻繁，但資源使用率會稍高。
+  saturday: 星期六
+  start_of_week: 一週的第一天
+  startup: 開機時自動啟動
+  sunday: 星期日
+  suspend_on_game_mode: 在遊戲模式下暫停小工具
+  suspend_on_game_mode_description: 當 Windows 遊戲模式處於活動狀態時，所有小工具 Web 視圖都會被銷毀，以釋出遊戲的 CPU 和記憶體。遊戲模式結束時小工具會自動恢復。
+  theme:
+    available: 可用的主題
+    selected: 使用中的主題
+global: 全球的
+header:
+  labels:
+    config: 設定
+    developer: 開發人員選項
+    extras: 附加功能
+    general: 一般設定
+    home: 首頁
+    iconpack: icon包
+    monitors: 顯示器
+    plugin: 擴充功能
+    resources: 資源
+    session: 帳戶
+    shortcuts: 快捷鍵
+    soundpack: 聲音包
+    specific_apps: 個別應用程式設定
+    theme: 主題
+    virtual_desk: 虛擬桌面
+    wallpaper: 桌布
+    widget: 小工具
+home:
+  new_resources: 新資源
+inherit: 繼承
+inProgress: 進行中...
+insert: 插入
+join_us: 加入我們！
+loading: 載入中...
+miscellaneous: 雜項
+monitors_configurations:
+  label: 顯示器{{index}}
+more: 更多的
+'no': 否
+open: 打開
+quit: 離開
+remove: 移除
+reset_all_to_default: 全部恢復為預設值
+reset_configurations: 重置設定
+reset_to_default: 恢復為預設值
+resources:
+  affected_widgets: 受影響的小工具
+  app_outdated: 此資源需要較新版本的NAI OS才能正常運作。
+  coming_soon: 即將推出
+  corrupted_wallpaper: 無法擷取縮圖 - 影片格式已損壞或不受支持
+  delete: 刪除資源
+  discover: 發現更多資源
+  has_update: 有更新可用
+  high_impact: 對性能影響很大
+  import_wallpapers: 匯入本機桌布
+  included_plugins: 包含的擴充功能
+  modified: 已修改
+  open_folder: 打開資源文件夾
+  outdated: 此資源是為舊版NAI OS設計的，可能無法正常運作。
+  see_on_website: 查看詳情
+  update_now: 更新
+  updates_available: 可用更新
+  updates_available_description: 以下資源有可用更新。
+review_request:
+  not_now: 再體驗看看
+  sure: 當然！
+  title: 喜歡NAI OS嗎？
+save: 保存
+save_and_restart: 保存並重新啟動
+search: 搜尋
+see_more: 查看更多
+session:
+  logout: 登出
+  plan: 方案
+  sign_in: 登入
+  sign_in_hint: 您的瀏覽器將會打開，以便您可以安全登入。
+  upgrade_to: 升級至
+shortcuts:
+  disabled_tooltip: 小工具及其快捷鍵已停用
+  duplicate_error: 偵測到衝突的捷徑
+  duplicate_error_hint: 有些快捷鍵被指派給多個操作。禁用衝突的小部件之一或重新分配重複的鍵綁定來解決。
+  enable: 使用內建快捷鍵
+  enable_tooltip: 禁用您使用NAI OS客戶端實現自己的快捷方式系統
+  labels:
+    create_new_workspace: 創建新工作區
+    create_new_workspace_row: 建立新的工作區行
+    destroy_current_workspace: 刪除當前工作區
+    misc_force_quit: 強制退出NAI
+    misc_force_restart: 強制重新啟動NAI
+    move_to_workspace: 移至工作區{{0}}
+    pause_toggle: 暫停/恢復快捷方式
+    send_to_next_workspace: 將視窗傳送到下一個工作區
+    send_to_previous_workspace: 將視窗傳送到上一個工作區
+    send_to_workspace: 發送到工作區{{0}}
+    send_to_workspace_down: 將視窗傳送到下面的工作區
+    send_to_workspace_up: 將視窗傳送到上面的工作區
+    switch_to_next_workspace: 切換到下一個工作區
+    switch_to_previous_workspace: 切換到前一個的工作區
+    switch_to_workspace_down: 切換到下面的工作區
+    switch_to_workspace_up: 切換到上面的工作區
+    switch_workspace: 切換到工作區{{0}}
+  readonly_tooltip: 這是不可變更的快捷鍵
+  reset: 重置為預設值
+sides:
+  bottom: 底部
+  left: 左邊
+  right: 右邊
+  top: 頂部
+toolbar:
+  auto_hide: 自動隱藏
+  auto_hide_touch_disabled: 自動隱藏在觸控螢幕裝置上不可用
+  delay_to_hide: 延遲隱藏
+  delay_to_show: 延遲顯示
+  dock_side: 位置
+  enable: 啟用精美工具欄
+  hide_mode:
+    always: 總是
+    never: 絕不
+    on_overlap: 視窗重疊時
+  item_size: 尺寸
+  label: 工具欄
+  margin: 邊距大小
+  padding: 填充尺寸
+  placeholder: {}
+update:
+  available: 有更新！
+  channel: 更新頻道
+  downloading: 下載...
+wall:
+  blur: 模糊
+  cancel: 取消
+  close: 關閉
+  collection_name: 收藏名稱
+  collections: 收藏
+  contrast: 對比
+  corrupted_wallpapers_message: 損壞的桌布，請考慮刪除這些：
+  coverage_pause_threshold: 暫停閾值（視窗覆蓋率）
+  create: 創建
+  create_collection: 創建收藏
+  default_collection: 預設桌布或集合
+  default_collection_description: 應用於沒有特定覆蓋集的所有監視器和工作區。
+  delete_collection: 刪除集合
+  edit_collection: 編輯收藏
+  extend: 擴展主螢幕
+  fit:
+    contain: 適應
+    cover: 覆蓋
+    fill: 填充
+  flipHorizontal: 水平翻轉
+  flipVertical: 垂直翻轉
+  generating_thumbnails: 生成桌布縮圖
+  hours: 小時
+  interval: 更換桌布的時間間隔
+  minutes: 分鐘
+  monitor_collection: 顯示器集合
+  multimonitor_behaviour: 多顯示器行為
+  muted: 將影片音訊靜音
+  no_background: 使用主題的背景為空幻燈片。
+  no_collections: 尚未創建任何集合。單擊 + 按鈕創建一個。
+  objectFit: 背景適應方式
+  objectPosition: 背景位置
+  overlayColor: 覆蓋顏色
+  overlayMixBlendMode: 疊加混合混合模式
+  per_monitor: 每台顯示器
+  per_monitor_config: 每個顯示器的配置
+  playback: 播放速度
+  position:
+    bottom: 底部
+    center: 中心
+    left: 左邊
+    right: 右邊
+    top: 頂部
+  processing_video: 處理影片
+  random: 隨機化幻燈片
+  saturation: 飽和
+  seconds: 秒
+  select_collection: 選擇系列
+  thumbnail_generation_complete: 縮圖生成完成
+  thumbnail_generation_finished: 縮圖生成已成功完成
+  use_accent_color: 使用桌布強調色
+  wallpaper_collection: 桌布合集
+  wallpaper_settings: 桌布設定
+  wallpapers: 桌布
+  wallpapers_and_collections: 桌布和收藏
+  withOverlay: 啟用疊加層
+  workspace_collections: 工作區集合
+weg:
+  auto_hide: 自動隱藏
+  auto_hide_touch_disabled: 自動隱藏在觸控螢幕裝置上不可用
+  delay_to_hide: 延遲隱藏
+  delay_to_show: 延遲顯示
+  dock_side: 位置
+  filtering: 項目過濾
+  gap: 間距
+  hide_mode:
+    always: 總是
+    never: 絕不
+    on_overlap: 視窗重疊時
+  import_error: 無法匯入工作列項目
+  import_from_taskbar:
+    button: 從 Windows 工作列匯入
+    label: 導入固定項目
+  import_no_items: 在 Windows 工作列中找不到固定項目
+  import_success: 已成功從 Windows 工作列匯入 {{count}} 項
+  items:
+    gap: 項目間距
+    label: 項目
+    middle_click_action:
+      close_app: 關閉應用程式
+      label: 中鍵點擊操作
+      open_new_instance: 開啟新視窗
+    pinned_visibility:
+      always: 總是
+      label: 固定物品可見性
+      when_primary: 當顯示器是主顯示器時
+    show_instance_counter: 顯示打開的視窗計數器
+    show_window_title: 顯示打開的視窗標題（僅水平）
+    size: 項目大小
+    split_windows: 拆分視窗（每個視窗一項）
+    temporal_visibility:
+      all: 全部
+      label: 未鎖定的物品可見性
+      on_monitor: 在顯示器上
+  label: Dock
+  margin: 邊距
+  mode:
+    full_width: 與螢幕同寬
+    min_content: 緊密排列
+  padding: 內邊距
+  show_end_task: 在Dock中顯示結束的程式
+  width: 寬度
+  predictiveDock:
+    browser_title_change_features: 也預測瀏覽器選項卡
+    browser_title_change_features_desc: >-
+      使用活動瀏覽器標籤標題作為預測目標（Chrome / Firefox / Edge）。
+      預設為關閉：瀏覽器選項卡標題在每次選項卡切換時都會發生變化，因此啟用此選項會預測選項卡而不是窗口，從而提供更精細但更嘈雜的指標。 需要開啟視窗級預測。
+    clipboard_change_feature: 剪貼簿更改功能
+    clipboard_change_feature_desc: 新增「剪貼簿已變更」訊號作為預測提示。 僅使用剪貼簿更改的事實 - 其內容永遠不會被讀取或儲存。
+    debug_overlay: 調試覆蓋
+    debug_overlay_desc: 繪製一個疊加層，顯示最重要的預測及其分數，以便您可以檢查預測器正在做什麼。
+    enabled: 啟用預測停靠
+    enabled_desc: 運行焦點收集器並預測下一個視窗。 在預測器預熱並達到最小轉換之前，不會顯示任何視覺效果。
+    keyboard_rate_features: 鍵盤活動率特徵
+    keyboard_rate_features_desc: 使用您鍵入的速度作為預測提示。 僅使用聚合費率 - 永遠不會捕獲關鍵身分。
+    label: 預測碼頭
+    neural_lusi: 神經預測（LUSI引擎NPU）
+    neural_lusi_desc: >-
+      神經下一個焦點評分作為共享 LUSI 引擎的客戶端運作（Qwen3-Reranker 重新排序通道，NPU 優先）。 NAI OS
+      絕不會在進程中載入模型－模型代理程式擁有 NPU。 一旦本地網關運行，啟用上面的「促進神經」即可將 LUSI 重新排序分數混合到主要預測中；否則，CPU
+      馬可夫基線保持主要狀態。
+    neural_lusi_status: 在 LUSI 引擎重新排序通道上運作（NPU → GPU → CPU）。 沒有單獨的設備選擇器：共享網關擁有設備路由。
+    min_transitions_for_visuals: 視覺效果之前最少的過渡
+    min_transitions_for_visuals_desc: 在開始顯示可見的預測之前，預測器需要觀察多少焦點變化。 數值越高則越保守。
+    neural_primary: 促進神經（使用LUSI NPU）
+    neural_primary_desc: 將 LUSI 引擎（NPU 重新排序）的下一個目標分數混合到主要預測中。當本地網關未運作時，可靠的 CPU 馬可夫基準保持主要狀態，這不會產生任何影響。
+    pointer_features: 指針軌跡特徵
+    pointer_features_desc: 當您移動滑鼠時，請使用指標軌跡和到停靠點的距離訊號來完善預測。
+    shadow_only: 陰影模式（預測，無視覺效果）
+    shadow_only_desc: 在背景執行預測以收集數據，而不顯示任何視覺效果。 開啟此選項可讓預測器安靜預熱。
+    surface_predicted_window: 在擴充座中顯示預測視窗
+    surface_predicted_window_desc: >-
+      將預測的視窗顯示為其群組圖示旁邊的臨時可點擊晶片（單擊它會聚焦到該視窗）。
+      關閉以獲得純粹的視覺線索：應用程式圖標光環/外部發光仍然顯示預測，但沒有任何額外的內容被注入到擴展塢或聚焦。
+    strength_band_breath: 呼吸帶最小值 (0-1)
+    strength_band_breath_desc: 產生第一個（呼吸）視覺帶的最小高光強度。 較低 = 碼頭對較弱的預測做出反應。
+    strength_band_halo: 光環帶最小值 (0-1)
+    strength_band_halo_desc: 光暈帶的最小高光強度。 必須保持在最低呼吸帶以上。
+    strength_band_strong: 強帶最小值 (0-1)
+    strength_band_strong_desc: 強帶的最小突出強度。 必須保持在暈環帶最小值以上。
+    strength_band_pulse: 脈衝帶最小值 (0-1)
+    strength_band_pulse_desc: 最強（脈衝）頻帶的最小高光強度。 必須保持在強帶最小值之上。
+    activation_threshold: 高亮激活閾值（0-1）
+    activation_threshold_desc: 開始突出顯示預測視窗所需的預測置信度（0-1，例如 0.38 = 38%）。 提高/降低塢站立即反應的標準。 每次重新計算時都會即時應用。
+    deactivation_threshold: 反白顯示停用閾值 (0-1)
+    deactivation_threshold_desc: 預測置信度，低於該置信度，活動高亮部分將被刪除（預設為 0.18）。 使其明顯低於穩定滯後的活化閾值。
+    window_level: 視窗級預測
+    window_level_desc: 預測應用程式內的具體窗口，而不僅僅是預測應用程式本身。
+    profiles: 預測概況
+    active_profile: 活動檔案
+    active_profile_desc: 配置檔案是模板。選擇其中一個會將其閾值、目標粒度、模型選擇和自動聚焦策略應用於即時配置。
+    profile_actions: 管理個人資料
+    profile_edit: 編輯個人資料
+    profile_duplicate: 複製
+    profile_delete: 刪除
+    profile_delete_confirm: 刪除此自訂設定檔嗎？無法刪除活動的設定檔。
+    profile_saved: 個人資料已儲存。
+    profile_duplicated: 個人資料重複。
+    profile_applied: 應用設定檔。
+    profile_builtin: 內建設定檔是唯讀的。複製一份以建立自訂設定檔。
+    profile_modified_hint: 更改設定檔控制的值會手動建立/更新自訂設定文件，因此您的設定永遠不會被靜默覆蓋。
+    profile_export: 出口
+    profile_import: 進口
+    profile_import_hint: 貼上從另一個 NAI OS 安裝匯出的設定檔包。內建id被拒絕；相反，將它們匯入為自訂設定檔。
+    profile_imported: 導入設定檔。
+    profile_export_hint: 複製此捆綁包以備份或移動您的自訂設定檔。
+    profile_copy: 複製
+    profile_reset: 恢復出廠設定
+    profile_reset_confirm: 恢復內建設定檔並應用平衡？自訂設定檔將被刪除。
+    profile_reset_done: 設定檔重設為出廠預設值。
+    profile_name: 個人資料名稱
+    profile_save: 節省
+    profile_cancel: 取消
+    target_label: 預測目標
+    browser_tab_granularity: 目標粒度
+    browser_tab_granularity_desc: 應用程式折疊所有視窗；視窗預測工作區和非瀏覽器視窗； Tab 也預測活動瀏覽器標籤的穩定網站令牌。私人/隱身視窗始終被排除在外。
+    browser_tab_granularity_app: 應用
+    browser_tab_granularity_window: 視窗/工作區
+    browser_tab_granularity_tab: 瀏覽器標籤/站點
+    shadow_models: NAI Multi-Hop 和評估
+    shadow_model_enabled: 運行影子評估
+    shadow_model_enabled_desc: 獨立於生產模型，在每次轉換時評估挑戰者模型。指標出現在檢查器中。
+    shadow_model: 影子挑戰者
+    shadow_model_desc: 與生產預測器並行運作 NAI Multi-Hop 引擎 (Multi-Hop-1)。它永遠不會自行改變焦點。
+    shadow_model_none: 沒有任何
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + 基線
+    multi_hop_enabled: 啟用 NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      以影子和/或主要運作 NAI Multi-Hop 引擎（模型 Multi-Hop-1、Multi-Hop 多跳意圖圖、arXiv
+      2603.21653）。捆綁檢查點無需配置即可運作。
+    multi_hop_hops: Multi-Hop 跳數 (1-3)
+    multi_hop_hops_desc: 推理時使用的多跳會話圖的數量。 3 是完整的Multi-Hop-1架構；1 是跳躍消融基線。
+    multi_hop_eta: 了解的預計到達時間 (Multi-Hop-1)
+    multi_hop_eta_desc: 使用 Multi-Hop-1 單獨訓練的顳頭進行時間切換。如果沒有它，就不會顯示預計到達時間——永遠不會是一個恆定的佔位符。
+    multi_hop_device: Multi-Hop 執行設備 (LUSI)
+    multi_hop_device_desc: >-
+      CPU 在進程中運行精確的 Multi-Hop-1 圖（LUSI 通道尚未路由）。 NPU/GPU 選擇透過共用 LUSI/OpenVINO
+      通道（如果可用）；否則，執行時會報告 CPU 回退原因。
+    multi_hop_device_cpu: CPU（進程內 Rust）
+    multi_hop_device_xe: 英特爾 GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: 獨立 GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: 英特爾 NPU (LUSI/OpenVINO)
+    multi_hop_primary: 使用 NAI Multi-Hop (Multi-Hop-1) 作為主要模型
+    multi_hop_primary_desc: 預設關閉。僅在 Inspector 顯示 Multi-Hop-1 在實際資料上擊敗前一個視窗/馬可夫基線後啟用。校準門獨立自動對焦。
+    multi_hop_tagline: 領先你三跳。 🐇
+    model_status: 型號狀態
+    model_checkpoint: 檢查站
+    model_train: 訓練本地模型
+    model_promote: 啟動檢查點
+    model_rollback: 復原
+    model_training_started: 訓練在後台開始；進度顯示在檢查器中。
+    model_promoted: 檢查點已啟動。
+    model_rolled_back: 之前的檢查點已恢復。
+    training_ready: 提供本地 PyTorch 訓練器和 Multi-Hop 架構訓練工具。
+    training_unavailable: 無法訓練：{{reason}}
+    offline_metrics: 離線回放 · 測試 acc@1 {{acc1}}% · acc@3 {{acc3}}% · 步行前進 {{walk}}% · n={{n}}
+    calibration_label: 校準和棄權
+    abstain_threshold: 放棄信心以下
+    abstain_threshold_desc: 低於這個原始機率，運行時間不會顯示任何預測（覆蓋率下降，棄權率上升）。排名仍採用完整候選名單。
+    min_calibration_samples: 每個校準箱的最小樣品數
+    min_calibration_samples_desc: 只有當其機率箱具有這麼多觀察到的結果時，才會發出校準機率。在此之前，原始排名分數顯示為未校準。
+    activation_requires_calibration: 自動對焦需要校準
+    activation_requires_calibration_desc: 即使閾值降低，在校準機率箱之前，自動聚焦都會被拒絕。
+    auto_focus_label: 自動對焦保障
+    automatic_focus_enabled: 允許自動對焦
+    automatic_focus_enabled_desc: 預設禁用。也需要 WM 自動對焦模式。在打字/拖曳、全螢幕/模式/鎖定上下文期間、冷卻期間或暫停時不會觸發。
+    automatic_focus_min_confidence: 最小校準置信度
+    automatic_focus_min_confidence_desc: 自動對焦至少需要這種校準置信度。保持高水準。
+    automatic_focus_cooldown_ms: 啟動之間的冷卻時間（毫秒）
+    automatic_focus_cooldown_ms_desc: 兩次程序化焦點操作之間的最短時間。
+    automatic_focus_max_false_streak: N次錯誤啟動後暫停
+    automatic_focus_max_false_streak_desc: 用戶立即取消連續啟動。達到此值會暫停自動對焦。
+    automatic_focus_suspend_ms: 暫停時間（毫秒）
+    automatic_focus_suspend_ms_desc: 達到假條紋後自動對焦保持關閉的時間有多長。
+    prediction_horizon_ms: 預測範圍（毫秒）
+    prediction_horizon_ms_desc: 用於即時加權和 ETA 表示的時間視窗。馬可夫內切換機率仍然是單獨的經驗訊號。
+    legacy_neural_label: 遺留神經重新排序
+welcome:
+  give_a_review: 發表評論
+  message: >-
+    NAI OS 是一個適用於 Windows 的免費開源桌面環境。
+    在這裡，您可以完全控制桌面的外觀和行為，允許您自定義每個細節以匹配您的工作流程和風格。
+  ok: 讓我們開始吧！
+  review: 如果您喜歡使用 NAI OS，請考慮在商店留下評論，您的回饋有助於專案的發展和改進。
+  title: 歡迎來到NAI OS！
+widget:
+  default_instance: 預設視窗
+  default_instance_hint: 始終處於活動狀態，使用根小工具配置
+  enable: 啟用這個小工具
+  enable_for_monitor: 在此顯示器上啟用
+  extra_instances: 額外視窗
+  instance: 視窗
+  instances: 視窗
+wm:
+  animations:
+    duration: 動畫持續時間（MS）
+    ease_function: 動畫種類
+    enable: 啟用視窗動畫
+  author: 作者
+  auto_stack: 按應用程式類別自動堆疊
+  border:
+    enable: 啟用視窗邊框
+    offset: 邊界偏移
+    width: 邊界寬度
+  description: 描述
+  drag_behavior: 拖動行為
+  drag_behavior_options:
+    sort: 排序（拖動時重新排序窗口）
+    swap: 交換（在拖動端交換窗口）
+  floating:
+    height: 浮動視窗高度
+    title: 浮動視窗大小
+    width: 浮動視窗寬度
+  layout: 佈局
+  resize_delta: 調整大小增量（％）
+  space_between_containers: 容器之間的空間
+  stack_bar_visibility: 堆疊欄可見性
+  stack_bar_visibility_options:
+    always: 總是
+    as_needed: 根據需要
+  workspace_offset: 工作區偏移（邊距）
+  workspace_padding: 工作區填充
+'yes': 是的

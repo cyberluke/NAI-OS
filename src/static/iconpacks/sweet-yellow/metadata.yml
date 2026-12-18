@@ -1,0 +1,50 @@
+id: "@seelen/sweet-yellow-folders"
+
+metadata:
+  displayName: "Sweet Yellow Folders"
+  description: "Sweet Yellow folder icons for NAI OS, ported from the Sweet folders icon theme."
+  tags:
+    - icons
+    - folders
+  premium: false
+
+missing:
+  base: folder.svg
+
+entries:
+  - type: custom
+    key: "@seelen/weg::folder"
+    icon:
+      base: folder.svg
+  - type: custom
+    key: "@seelen/weg::folder-home"
+    icon:
+      base: user-home.svg
+  - type: custom
+    key: "@seelen/weg::folder-downloads"
+    icon:
+      base: folder-download.svg
+  - type: custom
+    key: "@seelen/weg::folder-documents"
+    icon:
+      base: folder-documents.svg
+  - type: custom
+    key: "@seelen/weg::folder-music"
+    icon:
+      base: folder-music.svg
+  - type: custom
+    key: "@seelen/weg::folder-pictures"
+    icon:
+      base: folder-pictures.svg
+  - type: custom
+    key: "@seelen/weg::folder-videos"
+    icon:
+      base: folder-videos.svg
+  - type: custom
+    key: "@seelen/weg::folder-templates"
+    icon:
+      base: folder-templates.svg
+  - type: custom
+    key: "@seelen/weg::folder-publicshare"
+    icon:
+      base: folder-publicshare.svg

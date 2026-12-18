@@ -1,0 +1,436 @@
+/**
+ * The styles in this file are only structural for Seelenweg,
+ * all the design should be added to the default theme css.
+ */
+
+:root {
+  --weg-max-taskbar-width: calc(100vw - var(--config-margin) * 2);
+  --weg-max-taskbar-height: calc(100vh - var(--config-margin) * 2);
+  --dock-size: calc(var(--config-item-size) + (var(--config-padding) + var(--config-margin)) * 2);
+}
+
+body {
+  overflow: hidden;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  outline: none;
+
+  &:has(.taskbar.left) {
+    justify-content: flex-start;
+  }
+
+  &:has(.taskbar.right) {
+    justify-content: flex-end;
+  }
+
+  &:has(.taskbar.top) {
+    align-items: flex-start;
+  }
+
+  &:has(.taskbar.bottom) {
+    align-items: flex-end;
+  }
+}
+
+/** Root Styles */
+#root {
+  position: relative;
+  height: min-content;
+  width: min-content;
+  max-width: 100vw;
+  max-height: 100vh;
+  padding: var(--config-margin);
+
+  transition: transform var(--nai-motion-duration, 200ms) var(--nai-motion-easing, ease-out);
+
+  &:not(:hover) {
+    &:has(.taskbar.hidden.left) {
+      transform: translate(calc(var(--dock-size) * -1), 0);
+    }
+
+    &:has(.taskbar.hidden.right) {
+      transform: translate(var(--dock-size), 0);
+    }
+
+    &:has(.taskbar.hidden.top) {
+      transform: translate(0, calc(var(--dock-size) * -1));
+    }
+
+    &:has(.taskbar.hidden.bottom) {
+      transform: translate(0, var(--dock-size));
+    }
+  }
+}
+
+/** Taskbar Styles */
+.taskbar {
+  position: relative;
+  width: min-content;
+  height: min-content;
+  outline: none;
+
+  .weg-items-container {
+    position: relative;
+    scrollbar-width: none;
+
+    max-width: var(--weg-max-taskbar-width);
+    max-height: var(--weg-max-taskbar-height);
+    height: 100%;
+
+    padding: var(--config-padding);
+
+    .weg-items {
+      display: flex;
+      align-items: center;
+      min-width: 100%;
+      width: max-content;
+    }
+
+    .weg-items-left,
+    .weg-items-center,
+    .weg-items-right {
+      flex: 1 0 0px;
+      display: flex;
+      align-items: center;
+      gap: var(--config-space-between-items);
+    }
+  }
+
+  &.horizontal {
+    &[data-size="full-width"] {
+      width: var(--weg-max-taskbar-width);
+
+      .weg-items {
+        display: grid;
+        grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+        align-items: center;
+      }
+
+      .weg-items-left,
+      .weg-items-center,
+      .weg-items-right {
+        flex: initial;
+      }
+
+      .weg-items-left {
+        justify-content: flex-start;
+      }
+
+      .weg-items-right {
+        justify-content: flex-end;
+      }
+
+      .weg-items-center {
+        justify-content: center;
+      }
+    }
+
+    .weg-items-container {
+      overflow: visible;
+
+      &[data-scrollable="true"] {
+        overflow-x: auto;
+        overflow-y: hidden;
+      }
+    }
+
+    .weg-items {
+      flex-direction: row;
+      min-width: 100%;
+      width: max-content;
+      height: var(--config-item-size);
+    }
+
+    .weg-items-left,
+    .weg-items-center,
+    .weg-items-right {
+      flex-direction: row;
+    }
+
+    .weg-items-container:has(.weg-items-left:empty) {
+      .weg-item-drag-container:first-child:has(.weg-separator) {
+        margin-right: calc(var(--config-space-between-items) * -1);
+      }
+    }
+
+    .weg-items-container:has(.weg-items-right:empty) {
+      .weg-item-drag-container:last-child:has(.weg-separator) {
+        margin-left: calc(var(--config-space-between-items) * -1);
+      }
+    }
+  }
+
+  &.vertical {
+    &[data-size="full-width"] {
+      height: var(--weg-max-taskbar-height);
+
+      .weg-items-left {
+        justify-content: flex-start;
+      }
+
+      .weg-items-right {
+        justify-content: flex-end;
+      }
+
+      .weg-items-center {
+        justify-content: center;
+      }
+    }
+
+    .weg-items-container {
+      overflow: visible;
+
+      &[data-scrollable="true"] {
+        overflow-x: hidden;
+        overflow-y: auto;
+      }
+    }
+
+    .weg-items {
+      flex-direction: column;
+      min-height: 100%;
+      height: max-content;
+      width: var(--config-item-size);
+    }
+
+    .weg-items-left,
+    .weg-items-center,
+    .weg-items-right {
+      flex-direction: column;
+    }
+
+    .weg-items-container:has(.weg-items-left:empty) {
+      .weg-item-drag-container:first-child:has(.weg-separator) {
+        margin-bottom: calc(var(--config-space-between-items) * -1);
+      }
+    }
+
+    .weg-items-container:has(.weg-items-right:empty) {
+      .weg-item-drag-container:last-child:has(.weg-separator) {
+        margin-top: calc(var(--config-space-between-items) * -1);
+      }
+    }
+  }
+
+  &.bottom {
+    --weg-hop-x: 0px;
+    --weg-hop-y: -12px;
+  }
+
+  &.top {
+    --weg-hop-x: 0px;
+    --weg-hop-y: 12px;
+  }
+
+  &.left {
+    --weg-hop-x: 12px;
+    --weg-hop-y: 0px;
+  }
+
+  &.right {
+    --weg-hop-x: -12px;
+    --weg-hop-y: 0px;
+  }
+
+  &:has(.weg-item-drag-container.dragging) {
+    pointer-events: none;
+  }
+}
+
+/* ========================================================================
+   GPU-Composited Dock Motion (transform + opacity only)
+   - Stationary .weg-item-overlay keeps click hitboxes & weg-preview anchors exact.
+   - .weg-item-launch-stage drives orthogonal spring launch bounce.
+   - .weg-item drives the rAF Gaussian magnification wave via CSS custom properties.
+   - .weg-item-open-sign morphs dot <-> pill via scaleX/scaleY + opacity only.
+   ======================================================================== */
+
+.weg-item-overlay[data-weg-magnify] {
+  z-index: var(--weg-wave-z, auto);
+  pointer-events: auto;
+}
+
+.weg-item-overlay[data-weg-magnify] > .weg-item-launch-stage,
+.weg-item-overlay[data-weg-magnify] > .weg-item {
+  pointer-events: none;
+}
+
+.weg-item-overlay[data-weg-magnify]:active {
+  --weg-press-scale: 0.94;
+}
+
+.weg-item-launch-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.weg-item-launch-stage.weg-item-launching {
+  animation: weg-launch-hop 760ms cubic-bezier(0.22, 1, 0.36, 1) 3;
+  will-change: transform;
+}
+
+@keyframes weg-launch-hop {
+  0% {
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  36% {
+    transform: translate3d(var(--weg-hop-x, 0px), var(--weg-hop-y, -12px), 0) scale3d(1.04, 1.04, 1);
+    animation-timing-function: cubic-bezier(0.55, 0.05, 0.68, 0.53);
+  }
+  68% {
+    transform: translate3d(0, 0, 0) scale3d(0.98, 0.98, 1);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  84% {
+    transform: translate3d(
+        calc(var(--weg-hop-x, 0px) * 0.28),
+        calc(var(--weg-hop-y, -12px) * 0.28),
+        0
+      )
+      scale3d(1.01, 1.01, 1);
+    animation-timing-function: cubic-bezier(0.55, 0.05, 0.68, 0.53);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+}
+
+/* Override legacy single-item :hover/:active transforms in theme weg.scss with
+   the rAF-driven Gaussian neighbor wave (transform + opacity only). */
+:root .taskbar .weg-items .weg-item-overlay[data-weg-magnify] .weg-item {
+  transform: translate3d(var(--weg-wave-tx, 0px), var(--weg-wave-ty, 0px), 0)
+    scale3d(
+      calc(var(--weg-wave-scale, 1) * var(--weg-press-scale, 1)),
+      calc(var(--weg-wave-scale, 1) * var(--weg-press-scale, 1)),
+      1
+    );
+  transition-property: width, height, padding, border-radius, background-color;
+}
+
+/* Running dot <-> pill morph: fixed layout box, GPU-composited scaleX/scaleY + opacity only */
+:root .taskbar .weg-item-overlay .weg-item-open-sign {
+  border-radius: 999px;
+  transition-property: transform, opacity;
+  transition-duration: var(--nai-motion-duration, 200ms);
+  transition-timing-function: var(--nai-motion-easing, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+:root .taskbar.horizontal .weg-item-overlay .weg-item-open-sign {
+  width: calc(var(--config-item-size) * 0.55);
+  height: 3px;
+}
+
+:root .taskbar.vertical .weg-item-overlay .weg-item-open-sign {
+  width: 3px;
+  height: calc(var(--config-item-size) * 0.55);
+}
+
+:root .taskbar.top .weg-item-overlay .weg-item-open-sign {
+  transform: translate3d(-50%, -50%, 0) scaleX(0) scaleY(0.6);
+  opacity: 0;
+}
+:root .taskbar.top .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-active {
+  transform: translate3d(-50%, -50%, 0) scaleX(var(--weg-open-sign-dot-scale, 0.16)) scaleY(1);
+  opacity: 1;
+}
+:root .taskbar.top .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-attention {
+  transform: translate3d(-50%, -50%, 0) scaleX(var(--weg-open-sign-attn-scale, 0.32)) scaleY(1.1);
+  opacity: 1;
+}
+:root .taskbar.top .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-focused {
+  transform: translate3d(-50%, -50%, 0) scaleX(1) scaleY(1.1);
+  opacity: 1;
+}
+
+:root .taskbar.bottom .weg-item-overlay .weg-item-open-sign {
+  transform: translate3d(-50%, 50%, 0) scaleX(0) scaleY(0.6);
+  opacity: 0;
+}
+:root .taskbar.bottom .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-active {
+  transform: translate3d(-50%, 50%, 0) scaleX(var(--weg-open-sign-dot-scale, 0.16)) scaleY(1);
+  opacity: 1;
+}
+:root .taskbar.bottom .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-attention {
+  transform: translate3d(-50%, 50%, 0) scaleX(var(--weg-open-sign-attn-scale, 0.32)) scaleY(1.1);
+  opacity: 1;
+}
+:root .taskbar.bottom .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-focused {
+  transform: translate3d(-50%, 50%, 0) scaleX(1) scaleY(1.1);
+  opacity: 1;
+}
+
+:root .taskbar.left .weg-item-overlay .weg-item-open-sign {
+  transform: translate3d(-50%, -50%, 0) scaleX(0.6) scaleY(0);
+  opacity: 0;
+}
+:root .taskbar.left .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-active {
+  transform: translate3d(-50%, -50%, 0) scaleX(1) scaleY(var(--weg-open-sign-dot-scale, 0.16));
+  opacity: 1;
+}
+:root .taskbar.left .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-attention {
+  transform: translate3d(-50%, -50%, 0) scaleX(1.1) scaleY(var(--weg-open-sign-attn-scale, 0.32));
+  opacity: 1;
+}
+:root .taskbar.left .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-focused {
+  transform: translate3d(-50%, -50%, 0) scaleX(1.1) scaleY(1);
+  opacity: 1;
+}
+
+:root .taskbar.right .weg-item-overlay .weg-item-open-sign {
+  transform: translate3d(50%, -50%, 0) scaleX(0.6) scaleY(0);
+  opacity: 0;
+}
+:root .taskbar.right .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-active {
+  transform: translate3d(50%, -50%, 0) scaleX(1) scaleY(var(--weg-open-sign-dot-scale, 0.16));
+  opacity: 1;
+}
+:root .taskbar.right .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-attention {
+  transform: translate3d(50%, -50%, 0) scaleX(1.1) scaleY(var(--weg-open-sign-attn-scale, 0.32));
+  opacity: 1;
+}
+:root .taskbar.right .weg-item-overlay .weg-item-open-sign.weg-item-open-sign-focused {
+  transform: translate3d(50%, -50%, 0) scaleX(1.1) scaleY(1);
+  opacity: 1;
+}
+
+/* Motion never gates activation. Reduced-motion, Extreme performance mode,
+   and Off preset disable decorative animations & transitions cleanly. */
+@media (prefers-reduced-motion: reduce) {
+  #root {
+    transition-duration: 0ms;
+  }
+
+  :root .taskbar .weg-item-launch-stage.weg-item-launching {
+    animation: none !important;
+  }
+
+  :root .taskbar .weg-item-overlay .weg-item-open-sign {
+    transition-duration: 0ms !important;
+  }
+
+  :root .taskbar .weg-items .weg-item-overlay[data-weg-magnify] .weg-item {
+    transform: none !important;
+  }
+}
+
+:root[data-performance-mode="Extreme"] .taskbar .weg-item-launch-stage.weg-item-launching,
+:root .taskbar[data-motion-preset="Off"] .weg-item-launch-stage.weg-item-launching {
+  animation: none !important;
+}
+
+:root[data-performance-mode="Extreme"] .taskbar .weg-item-overlay .weg-item-open-sign,
+:root .taskbar[data-motion-preset="Off"] .weg-item-overlay .weg-item-open-sign {
+  transition-duration: 0ms !important;
+}
+
+:root[data-performance-mode="Extreme"] .taskbar .weg-items .weg-item-overlay[data-weg-magnify] .weg-item,
+:root .taskbar[data-motion-preset="Off"] .weg-items .weg-item-overlay[data-weg-magnify] .weg-item {
+  transform: none !important;
+}

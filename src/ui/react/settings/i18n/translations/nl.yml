@@ -1,0 +1,722 @@
+action:
+  confirm: Weet je het zeker?
+  confirm_body: Deze actie kan niet ongedaan worden gemaakt.
+apps_configurations:
+  app:
+    bindings: Binding (beide opties zijn vereist)
+    category: Categorie
+    category_placeholder: Geen
+    monitor: Monitor
+    monitor_placeholder: Geen
+    name: Naam
+    ok_create: Creëren
+    ok_edit: Update
+    ok_readonly: Bewerken als nieuw
+    options:
+      NoInteractive: Geen interactief
+      VdPinned: Toon in alle werkruimten
+      WmFloat: Twm - Begin met zweven
+      WmForce: Twm - Forceer beheer
+      WmUnmanage: Twm - Niet beheren
+    options_label: Extra opties
+    title_create: Het maken van {{name}}
+    title_edit: Bewerken {{name}}
+    title_readonly: '{{{Name}} bekijken'
+    weg_options_label: Dock/taakbalkopties
+    wm_options_label: Opties voor vensterbeheerder
+    workspace: Werkruimte
+    workspace_placeholder: Geen
+  bundled_msg: >-
+    Deze gebundelde configuraties zijn niet bewerkbaar en zijn ontworpen om u de
+    beste ervaring zonder aanpassing te bieden. Ze configureren automatisch de
+    meest voorkomende toepassingen voor u.
+  bundled_title: App -configuratie gebundeld met NAI OS
+  confirm_delete: Weet u zeker dat u deze configuratie(s) wilt verwijderen?
+  confirm_delete_title: Bevestig verwijderen
+  delete: Verwijderen
+  export: Exporteren
+  export_full: Instellingen exporteren per toepassing
+  extra_info: >-
+    NAI OS gebruikt slechts één ID per app (eerste gevonden match), dus de
+    volgorde waarin ze worden gespecificeerd is belangrijk. De laatst
+    toegevoegde krijgt prioriteit, aangezien de tabel standaard wordt gesorteerd
+    van nieuwste naar oude.
+  identifier:
+    add_block: Block toevoegen
+    and: EN
+    id: Identificatie
+    kind: Identificeren door
+    matching_strategy: Matching -strategie
+    matching_strategy_option:
+      contains: Bevat
+      ends_with: Eindigt met
+      equals: Gelijk aan
+      regex: Reguliere expressie
+      starts_with: Begint met
+    negation: Ontkennen matching
+    or: OF
+    remove: Verwijder blok
+    type:
+      class: Klas
+      exe: Ex
+      path: Pad
+      title: Titel
+  import: Importeren
+  import_full: Instellingen importeren per toepassing
+  new: Nieuw
+  search: Zoekopdracht
+  swap: Ruilen
+cancel: Annuleren
+close: Sluiten
+delete: Verwijderen
+devtools:
+  app_folders: App -mappen
+  color_palette: Kleurenpalet
+  color_palette_note: >-
+    Deze kleuren passen zich automatisch aan de licht/donker-modus aan: elke
+    tint is contrastrijk ten opzichte van de huidige achtergrond en heeft geen
+    vaste waarde. Gebruik ze in plaats van hardgecodeerde kleuren om
+    automatische thema-ondersteuning te krijgen.
+  custom_config_file: Laad het aangepaste configuratiebestand
+  data_folder: Gegevensmap
+  enable: Schakel ontwikkelaarstools in
+  enable_description: >-
+    Ontgrendelt geavanceerde tools voor het inspecteren en debuggen van NAI OS
+    UI-internals. Niet bedoeld voor regelmatig gebruik.
+  icons: Gecachte pictogrammen
+  install_folder: Installatiemap
+  load: Laden
+  settings_file: Instellingenbestand
+  shared_components: SLU-standaardcomponenten
+  simulate_dialog:
+    label: Simuleer dialoog
+    trigger: Trekker
+  simulate_perm:
+    label: Simuleer het verzoek om widgettoestemming
+    result_allowed: ✓ Toestemming verleend
+    result_denied: ✗ Toestemming geweigerd
+    trigger: Simuleren
+    widget_id_placeholder: '@auteur/widgetnaam'
+  tools: Hulpmiddelen
+  unlock_shortcuts: Ontgrendel alleen-lezen snelkoppelingen
+  unlock_shortcuts_description: >-
+    Sta bewerkingssnelkoppelingen toe die normaal gesproken alleen-lezen zijn
+    (bijvoorbeeld systeemoverschrijvingen).
+  unstable_optimizations: Onstabiele optimalisaties
+  unstable_optimizations_description: >-
+    Schakel experimentele Chromium-vlaggen in die het RAM-gebruik verminderen.
+
+    Waarschuwing: als een widget crasht, zullen alle widgets die dezelfde lader
+    delen samen crashen.
+  widgets_debug:
+    actions: Acties
+    empty: Geen widgets geladen. Klik op Vernieuwen.
+    instance_id: Instantie-ID
+    monitor_id: Monitor-ID
+    open_devtools: Ontwikkelaars
+    refresh: Vernieuwen
+    status: Status
+    tab: Widgets
+    widget_id: Widget-ID
+discord_banner:
+  message: >-
+    Maak contact met andere NAI OS-gebruikers, krijg hulp, deel thema's en
+    blijf op de hoogte van het laatste nieuws.
+  title: Word lid van onze gemeenschap
+extras:
+  backup_group: Cloud-back-up
+  backup_last_sync: Laatste synchronisatie
+  backup_never_synced: Nooit gesynchroniseerd
+  backup_sync: Synchroniseer instellingen naar de cloud
+  backup_sync_description: Maak automatisch een back-up van uw instellingen en herstel ze via de cloud.
+  clear_icons: Systeempictogrammen cache wissen
+  clear_icons_tooltip: Er kan een herstart nodig zijn om volledig effect te hebben op alle widgets
+  discord_rpc: Onenigheid rijke aanwezigheid
+  discord_rpc_description: Laat iedereen zien dat je stijl hebt!
+  exit: Stop/exit
+  relaunch: Opnieuw starten
+  streaming_mode: Streaming-modus
+  streaming_mode_description: >-
+    Vervangt gevoelige informatie (bijvoorbeeld e-mails) door tijdelijke
+    aanduidingen om de privacy te beschermen tijdens opnames of
+    schermafbeeldingen.
+  version: Versie
+  version_fixed: >-
+    De applicatie- en WebView2 Runtime-versies staan ​​vast. Dit betekent dat de
+    applicatie geen updates ontvangt en dat de WebView2 Runtime niet automatisch
+    wordt bijgewerkt met Windows-updates.
+general:
+  accent_color: Accent kleur
+  date_format: Datumformaat
+  date_format_how_to: Hoe schrijf je een datumformaat?
+  hardware_acceleration: Hardwareversnelling
+  hardware_acceleration_description: >-
+    Als u hardwareversnelling uitschakelt, wordt het geheugengebruik verminderd.
+    Het is veilig om dit uit te schakelen als u geen zware animaties gebruikt,
+    hoewel individuele widgets ongeacht deze instelling nog steeds GPU-gebruik
+    kunnen afdwingen.
+  icon_pack:
+    available: Beschikbare pictogrampakketten
+    selected: Actieve pictogrampakketten
+  language: Taal
+  monday: Maandag
+  performance_mode:
+    label: Optimalisaties
+    on_battery: Op de batterij
+    on_energy_saver: Op energiebespaarder
+    options:
+      disabled: Gehandicapt
+      extreme: Extreem
+      minimal: Minimaal
+    plugged: Aangesloten of opladen
+  polling_interval: Systeem polling-interval
+  polling_interval_description: >-
+    Hoe vaak (in seconden) NAI OS systeembronnen zoals CPU, RAM, netwerk en
+    schijfactiviteit controleert. Een kleiner aantal betekent frequentere
+    updates, maar een iets hoger bronnengebruik.
+  saturday: Zaterdag
+  start_of_week: Begin van de week
+  startup: Uitvoeren bij het starten?
+  sunday: Zondag
+  suspend_on_game_mode: Widgets onderbreken in de Spelmodus
+  suspend_on_game_mode_description: >-
+    Wanneer de Windows Game-modus actief is, worden alle widgetwebweergaven
+    vernietigd om CPU en geheugen vrij te maken voor de game. Widgets worden
+    automatisch hersteld wanneer de Spelmodus eindigt.
+  theme:
+    available: Beschikbare thema's
+    selected: Actieve thema's
+global: Globaal
+header:
+  labels:
+    config: Configuraties
+    developer: Voor ontwikkelaars
+    extras: Extra's
+    general: Algemeen
+    home: Thuis
+    iconpack: Pictogrammenpakketten
+    monitors: Monitors
+    plugin: Plugins
+    resources: Bronnen
+    session: Rekening
+    shortcuts: Snelkoppelingen
+    soundpack: Geluidspakketten
+    specific_apps: Instellingen per toepassing
+    theme: Thema's
+    virtual_desk: Virtuele desktops
+    wallpaper: Behang
+    widget: Widgets
+home:
+  new_resources: Nieuwe bronnen
+inherit: Erven
+inProgress: Bezig...
+insert: Invoegen
+join_us: Sluit je bij ons aan!
+loading: Bezig met laden...
+miscellaneous: Gemengd
+monitors_configurations:
+  label: Monitor {{index}}
+more: Meer
+'no': Nee
+open: Open
+quit: Afsluiten
+remove: Verwijderen
+reset_all_to_default: Alles resetten naar standaardwaarden
+reset_configurations: Configuraties resetten
+reset_to_default: Terugzetten naar standaardwaarde
+resources:
+  affected_widgets: Betrokken widgets
+  app_outdated: Deze bron vereist een nieuwere versie van NAI OS om goed te werken.
+  coming_soon: Binnenkort beschikbaar
+  corrupted_wallpaper: Kan miniatuur niet extraheren - beschadigd of niet-ondersteund videoformaat
+  delete: Verwijder resource
+  discover: Ontdek meer bronnen
+  has_update: Er is een update beschikbaar
+  high_impact: Grote impact op de prestaties
+  import_wallpapers: Lokale achtergronden importeren
+  included_plugins: Inclusief plug-ins
+  modified: Gewijzigd
+  open_folder: Map met bronnen openen
+  outdated: >-
+    Deze bron is ontworpen voor een oudere versie van NAI OS en werkt
+    mogelijk niet goed.
+  see_on_website: Zie op website
+  update_now: Update
+  updates_available: Updates beschikbaar
+  updates_available_description: Voor de volgende bronnen zijn updates beschikbaar.
+review_request:
+  not_now: Niet nu
+  sure: Zeker!
+  title: Geniet je van de NAI OS-gebruikersinterface?
+save: Opslaan
+save_and_restart: Opslaan en opnieuw opstarten
+search: Zoekopdracht
+see_more: Meer zien
+session:
+  logout: Uitloggen
+  plan: Plan
+  sign_in: Inloggen
+  sign_in_hint: Uw browser wordt geopend zodat u veilig kunt inloggen.
+  upgrade_to: Upgrade naar
+shortcuts:
+  disabled_tooltip: De widget en de snelkoppelingen zijn uitgeschakeld
+  duplicate_error: Conflicterende snelkoppelingen gedetecteerd
+  duplicate_error_hint: >-
+    Sommige snelkoppelingen zijn aan meerdere acties toegewezen. Schakel een van
+    de conflicterende widgets uit of wijs de dubbele sleutelbinding opnieuw toe
+    om het probleem op te lossen.
+  enable: Schakel ingebouwd snelkoppelsysteem in
+  enable_tooltip: >-
+    Schakel uit of u uw eigen snelkoppelsysteem implementeert met behulp van de
+    Selen UI -client
+  labels:
+    create_new_workspace: Maak een nieuwe werkruimte
+    create_new_workspace_row: Maak een nieuwe werkruimterij
+    destroy_current_workspace: Vernietig de huidige werkruimte
+    misc_force_quit: Force stoppen
+    misc_force_restart: Opnieuw opstarten forceren
+    move_to_workspace: Ga naar de werkruimte {{0}}
+    pause_toggle: Snelkoppelingen pauzeren/hervatten
+    send_to_next_workspace: Venster naar volgende werkruimte verzenden
+    send_to_previous_workspace: Venster naar vorige werkruimte verzenden
+    send_to_workspace: Verzenden naar werkruimte {{0}}
+    send_to_workspace_down: Stuur venster naar onderstaande werkruimte
+    send_to_workspace_up: Stuur venster naar werkruimte hierboven
+    switch_to_next_workspace: Schakel over naar de volgende werkruimte
+    switch_to_previous_workspace: Schakel over naar vorige werkruimte
+    switch_to_workspace_down: Schakel hieronder over naar de werkruimte
+    switch_to_workspace_up: Schakel over naar Werkruimte hierboven
+    switch_workspace: Schakel over naar werkruimte {{0}}
+  readonly_tooltip: Dit is een alleen-lezen snelkoppeling
+  reset: Reset naar standaardwaarden
+sides:
+  bottom: Onderkant
+  left: Links
+  right: Rechts
+  top: Bovenkant
+toolbar:
+  auto_hide: Automatisch verbergen
+  auto_hide_touch_disabled: Automatisch verbergen is niet beschikbaar op apparaten met aanraakscherm
+  delay_to_hide: Vertraging om te verbergen
+  delay_to_show: Vertraging om te tonen
+  dock_side: Positie
+  enable: Schakel fancy werkbalk in
+  hide_mode:
+    always: Altijd
+    never: Nooit
+    on_overlap: Op overlap
+  item_size: Artikelgrootte
+  label: Werkbalk
+  margin: Margegrootte
+  padding: Maat vulling
+  placeholder: {}
+update:
+  available: Update beschikbaar!
+  channel: Updatekanaal
+  downloading: Downloaden ...
+wall:
+  blur: Vervagen
+  cancel: Annuleren
+  close: Dichtbij
+  collection_name: Collectienaam
+  collections: Collecties
+  contrast: Contrast
+  corrupted_wallpapers_message: 'Beschadigde achtergronden, overweeg deze te verwijderen:'
+  coverage_pause_threshold: Pauzedrempel (vensterdekking)
+  create: Creëren
+  create_collection: Verzameling maken
+  default_collection: Standaard wallpaper of collectie
+  default_collection_description: >-
+    Toegepast op alle monitoren en werkruimten waarvoor geen specifieke
+    override-set is ingesteld.
+  delete_collection: Verzameling verwijderen
+  edit_collection: Verzameling bewerken
+  extend: Primair uitbreiden
+  fit:
+    contain: Bevat
+    cover: Omslag
+    fill: Vullen
+  flipHorizontal: Flip Horizontaal
+  flipVertical: Verticaal klappen
+  generating_thumbnails: Achtergrondminiaturen genereren
+  hours: uren
+  interval: Verander wallpaper elke
+  minutes: notulen
+  monitor_collection: Monitor-collectie
+  multimonitor_behaviour: Multimonitor-gedrag
+  muted: Video-audio dempen
+  no_background: >-
+    Lege diavoorstelling, gebruikt in plaats daarvan de achtergrond van het
+    thema.
+  no_collections: >-
+    Er zijn nog geen collecties aangemaakt. Klik op de knop + om er een te
+    maken.
+  objectFit: Achtergrond
+  objectPosition: Achtergrond Positie
+  overlayColor: Overlay Kleur
+  overlayMixBlendMode: Overlay Mix Mengmodus
+  per_monitor: Per monitor
+  per_monitor_config: Configuratie per monitor
+  playback: Afspeelsnelheid
+  position:
+    bottom: Bodem
+    center: Midden
+    left: Links
+    right: Rechts
+    top: Top
+  processing_video: Video verwerken
+  random: Randomize diavoorstelling
+  saturation: Verzadiging
+  seconds: seconden
+  select_collection: Selecteer Verzameling
+  thumbnail_generation_complete: Het genereren van miniaturen is voltooid
+  thumbnail_generation_finished: Het genereren van miniaturen is met succes voltooid
+  use_accent_color: Gebruik de accentkleur van het behang
+  wallpaper_collection: Behangcollectie
+  wallpaper_settings: Achtergrondinstellingen
+  wallpapers: Achtergronden
+  wallpapers_and_collections: Achtergronden en collecties
+  withOverlay: Met overlay
+  workspace_collections: Werkruimtecollecties
+weg:
+  auto_hide: Automatisch Verbergen
+  auto_hide_touch_disabled: Automatisch verbergen is niet beschikbaar op apparaten met aanraakscherm
+  delay_to_hide: Vertraging om te verbergen
+  delay_to_show: Vertraging om te tonen
+  dock_side: Positie
+  filtering: Item filteren
+  gap: Gat
+  hide_mode:
+    always: Altijd
+    never: Nooit
+    on_overlap: Op overlap
+  import_error: Kan taakbalkitems niet importeren
+  import_from_taskbar:
+    button: Importeren vanuit de Windows-taakbalk
+    label: Vastgezette items importeren
+  import_no_items: Geen vastgezette items gevonden in de Windows-taakbalk
+  import_success: Met succes {{count}} item(s) geïmporteerd uit de Windows-taakbalk
+  items:
+    gap: Ruimte tussen items
+    label: Items
+    middle_click_action:
+      close_app: App sluiten
+      label: Middelste klikactie
+      open_new_instance: Open een nieuw exemplaar
+    pinned_visibility:
+      always: Altijd
+      label: Zichtbaarheid van vastgezette items
+      when_primary: Wanneer de monitor primair is
+    show_instance_counter: Toon open vensters teller
+    show_window_title: Titel van geopend venster tonen (alleen horizontaal)
+    size: Item grootte
+    split_windows: Vensters splitsen (één item per venster)
+    temporal_visibility:
+      all: Alle
+      label: Zichtbaarheid van losgemaakte items
+      on_monitor: Op monitor
+  label: Dock/taakbalk
+  margin: Marge
+  mode:
+    full_width: Volledige schermbreedte
+    min_content: Klein als het maar kan zijn
+  padding: Vulling
+  show_end_task: Taak beëindigen in taakbalk weergeven
+  width: Breedte
+  predictiveDock:
+    browser_title_change_features: Voorspel ook browsertabbladen
+    browser_title_change_features_desc: >-
+      Gebruikt de titel van het actieve browsertabblad als voorspellingsdoel
+      (Chrome / Firefox / Edge). Standaard UIT: de titels van browsertabbladen
+      veranderen bij elke tabbladschakelaar, dus als u dit inschakelt, worden
+      tabbladen voorspeld in plaats van vensters, wat fijnere maar luidruchtigere
+      statistieken oplevert. Vereist dat voorspelling op vensterniveau is
+      ingeschakeld.
+    clipboard_change_feature: Functie voor het wijzigen van het klembord
+    clipboard_change_feature_desc: >-
+      Voegt een signaal 'Klembord gewijzigd' toe als voorspellingshint. Alleen het
+      feit dat het klembord is gewijzigd, wordt gebruikt - de inhoud ervan wordt
+      nooit gelezen of opgeslagen.
+    debug_overlay: Overlay voor foutopsporing
+    debug_overlay_desc: >-
+      Tekent een overlay met de beste voorspellingen en hun scores, zodat u kunt
+      zien wat de voorspeller doet.
+    enabled: Schakel voorspellend dock in
+    enabled_desc: >-
+      Voert de focuscollector uit en voorspelt uw volgende venster. Er worden geen
+      beelden getoond totdat de voorspeller is opgewarmd en de minimale overgangen
+      zijn bereikt.
+    keyboard_rate_features: Functies voor toetsenbordactiviteit
+    keyboard_rate_features_desc: >-
+      Gebruikt hoe snel u typt als voorspellingshint. Er worden alleen
+      geaggregeerde tarieven gebruikt; de sleutelidentiteit wordt nooit
+      vastgelegd.
+    label: Voorspellend dok
+    neural_lusi: Neurale voorspelling (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Neurale next-focus scoring wordt uitgevoerd als CLIENT van de gedeelde LUSI
+      Engine (Qwen3-Reranker rerank lane, NPU-first). NAI OS laadt nooit modellen
+      die in bewerking zijn: de Models-agent is eigenaar van de NPU. Schakel
+      hierboven 'Neural promoten' in om de LUSI-herrangschikkingsscore te
+      combineren met de primaire voorspelling zodra de lokale gateway actief is;
+      anders blijft de CPU Markov-basislijn primair.
+    neural_lusi_status: >-
+      Draait op de LUSI Engine-herrangschikkingsbaan (NPU → GPU → CPU). Geen
+      aparte apparaatkiezer: de gedeelde gateway is eigenaar van de
+      apparaatroutering.
+    min_transitions_for_visuals: Minimale overgangen vóór beelden
+    min_transitions_for_visuals_desc: >-
+      Hoeveel focusveranderingen de voorspeller moet waarnemen voordat hij
+      zichtbare voorspellingen begint te tonen. Hogere waarden maken het
+      conservatiever.
+    neural_primary: Neuraal promoten (gebruik LUSI NPU)
+    neural_primary_desc: >-
+      Combineert de volgende doelscore van de LUSI Engine (NPU-herschikking) met
+      de primaire voorspelling. Wanneer de lokale gateway niet actief is, blijft
+      de betrouwbare CPU Markov-basislijn primair en dit heeft geen effect.
+    pointer_features: Aanwijzertrajectfuncties
+    pointer_features_desc: >-
+      Gebruikt aanwijzertraject en afstand-tot-dock-signalen om voorspellingen te
+      verfijnen terwijl u de muis beweegt.
+    shadow_only: Schaduwmodus (voorspellen, geen beelden)
+    shadow_only_desc: >-
+      Voert voorspelling uit op de achtergrond voor het verzamelen van gegevens
+      zonder enige visuele weergave. Schakel dit in om de voorspeller rustig te
+      laten opwarmen.
+    surface_predicted_window: Toon voorspeld venster in dock
+    surface_predicted_window_desc: >-
+      Toont het voorspelde VENSTER als een tijdelijke klikbare chip naast het
+      groepspictogram (als u erop klikt, wordt dat exacte venster scherpgesteld).
+      Schakel UIT voor een puur visuele aanwijzing: de halo/externe gloed van het
+      app-pictogram toont nog steeds de voorspelling, maar er wordt niets extra's
+      in het dock geïnjecteerd of gefocust.
+    strength_band_breath: Minimum ademband (0-1)
+    strength_band_breath_desc: >-
+      Minimale highlight-sterkte die de eerste (ademende) visuele band produceert.
+      Lager = het dok reageert op zwakkere voorspellingen.
+    strength_band_halo: Minimum haloband (0-1)
+    strength_band_halo_desc: >-
+      Minimale highlightsterkte voor de haloband. Moet boven het minimum van de
+      ademband blijven.
+    strength_band_strong: Minimum sterke band (0-1)
+    strength_band_strong_desc: >-
+      Minimale hoogtepuntsterkte voor de sterke band. Moet boven het minimum van
+      de haloband blijven.
+    strength_band_pulse: Pulsband minimaal (0-1)
+    strength_band_pulse_desc: >-
+      Minimale highlightsterkte voor de sterkste (puls)band. Moet boven het sterke
+      bandminimum blijven.
+    activation_threshold: Activeringsdrempel markeren (0-1)
+    activation_threshold_desc: >-
+      Voorspellingsbetrouwbaarheid (0-1, bijvoorbeeld 0,38 = 38%) is nodig om een
+      ​​voorspeld venster te kunnen markeren. Verhoogt/verlaagt de lat voor
+      wanneer het dok onmiddellijk reageert. Live toegepast op elke herberekening.
+    deactivation_threshold: Markeer deactiveringsdrempel (0-1)
+    deactivation_threshold_desc: >-
+      Voorspellingsbetrouwbaarheid waaronder een actief hoogtepunt wordt geschrapt
+      (standaard 0,18). Houd deze duidelijk onder de activeringsdrempel voor een
+      stabiele hysteresis.
+    window_level: Voorspelling op vensterniveau
+    window_level_desc: >-
+      Voorspelt concrete vensters binnen apps in plaats van alleen de app zelf te
+      voorspellen.
+    profiles: Voorspellingsprofielen
+    active_profile: Actief profiel
+    active_profile_desc: >-
+      Profielen zijn sjablonen. Als u er één selecteert, worden de drempelwaarden,
+      de granulariteit van het doel, de modelselectie en het automatische
+      focusbeleid toegepast op de live configuratie.
+    profile_actions: Beheer profielen
+    profile_edit: Profiel bewerken
+    profile_duplicate: Duplicaat
+    profile_delete: Verwijderen
+    profile_delete_confirm: >-
+      Dit aangepaste profiel verwijderen? Het actieve profiel kan niet worden
+      verwijderd.
+    profile_saved: Profiel opgeslagen.
+    profile_duplicated: Profiel gedupliceerd.
+    profile_applied: Profiel toegepast.
+    profile_builtin: >-
+      Ingebouwde profielen zijn alleen-lezen. Dupliceer er één om een ​​aangepast
+      profiel te maken.
+    profile_modified_hint: >-
+      Door handmatig profielgestuurde waarden te wijzigen, wordt een aangepast
+      profiel gemaakt/bijgewerkt, zodat uw configuratie nooit stilletjes wordt
+      overschreven.
+    profile_export: Exporteren
+    profile_import: Importeren
+    profile_import_hint: >-
+      Plak een profielbundel die is geëxporteerd vanuit een andere NAI
+      OS-installatie. Ingebouwde ID's worden afgewezen; importeer ze in plaats
+      daarvan als aangepaste profielen.
+    profile_imported: Profielen geïmporteerd.
+    profile_export_hint: >-
+      Kopieer deze bundel om een ​​back-up te maken van uw aangepaste profielen of
+      deze te verplaatsen.
+    profile_copy: Kopiëren
+    profile_reset: Fabrieksreset
+    profile_reset_confirm: >-
+      Herstel de ingebouwde profielen en pas Balanced? Aangepaste profielen worden
+      verwijderd.
+    profile_reset_done: Profielen worden teruggezet naar de fabrieksinstellingen.
+    profile_name: Profielnaam
+    profile_save: Redden
+    profile_cancel: Annuleren
+    target_label: Voorspelling doel
+    browser_tab_granularity: Doelgranulariteit
+    browser_tab_granularity_desc: >-
+      Applicatie vouwt alle vensters samen; Window voorspelt werkruimten en
+      niet-browservensters; Tab voorspelt bovendien het stabiele sitetoken van het
+      actieve browsertabblad. Privé-/incognitovensters zijn altijd uitgesloten.
+    browser_tab_granularity_app: Sollicitatie
+    browser_tab_granularity_window: Raam/werkruimte
+    browser_tab_granularity_tab: Browsertabblad/site
+    shadow_models: NAI Multi-Hop & evaluatie
+    shadow_model_enabled: Voer schaduwevaluatie uit
+    shadow_model_enabled_desc: >-
+      Evalueert een challenger-model bij elke transitie, onafhankelijk van het
+      productiemodel. Metrieken verschijnen in de Inspector.
+    shadow_model: Schaduwuitdager
+    shadow_model_desc: >-
+      Voert de NAI Multi-Hop-engine (Multi-Hop-1) parallel uit met de
+      productievoorspeller. Het verandert nooit vanzelf de focus.
+    shadow_model_none: Geen
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + basislijnen
+    multi_hop_enabled: NAI Multi-Hop inschakelen (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Voert de NAI Multi-Hop-engine uit (model Multi-Hop-1, Multi-Hop multi-hop
+      intent graphs, arXiv 2603.21653) als schaduw en/of primair. Het gebundelde
+      controlepunt werkt zonder inrichting.
+    multi_hop_hops: Multi-Hop hoppen (1-3)
+    multi_hop_hops_desc: >-
+      Aantal multi-hop-sessiegrafieken gebruikt bij inferentie. 3 is de volledige
+      Multi-Hop-1-architectuur; 1 is de basislijn van de hopablatie.
+    multi_hop_eta: Geleerd ETA hoofd (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Gebruikt de afzonderlijk getrainde slaapkop van Multi-Hop-1 voor de tijd tot
+      overschakeling. Zonder dit wordt er geen verwachte aankomsttijd weergegeven
+      – nooit een constante tijdelijke aanduiding.
+    multi_hop_device: Multi-Hop uitvoeringsapparaat (LUSI)
+    multi_hop_device_desc: >-
+      De CPU voert de exacte Multi-Hop-1-grafiek uit (de LUSI-baan is nog niet
+      gerouteerd). NPU/GPU-selectie loopt via de gedeelde LUSI/OpenVINO-baan
+      wanneer deze beschikbaar is; anders rapporteert de runtime de reden voor de
+      terugval van de CPU.
+    multi_hop_device_cpu: CPU (in proces roest)
+    multi_hop_device_xe: Intel-GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Discrete GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Gebruik NAI Multi-Hop (Multi-Hop-1) als primair model
+    multi_hop_primary_desc: >-
+      Standaard uitgeschakeld. Alleen inschakelen nadat de Inspector laat zien dat
+      Multi-Hop-1 de basislijnen van het vorige venster/Markov verslaat op echte
+      gegevens. Kalibratie regelt de automatische scherpstelling onafhankelijk.
+    multi_hop_tagline: Drie sprongen voor je. 🐇
+    model_status: Modelstatus
+    model_checkpoint: Controlepunt
+    model_train: Trein lokaal model
+    model_promote: Activeer controlepunt
+    model_rollback: Terugdraaien
+    model_training_started: De training begon op de achtergrond; voortgang verschijnt in de Inspector.
+    model_promoted: Controlepunt geactiveerd.
+    model_rolled_back: Vorig controlepunt hersteld.
+    training_ready: >-
+      Lokale PyTorch-trainer en de Multi-Hop-architectuurtrainingstools zijn
+      beschikbaar.
+    training_unavailable: 'Training niet beschikbaar: {{reason}}'
+    offline_metrics: >-
+      Offline herhaling · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · walk-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Kalibratie & onthouding
+    abstain_threshold: Onthouden onder vertrouwen
+    abstain_threshold_desc: >-
+      Beneden deze ruwe waarschijnlijkheid vertoont de looptijd geen voorspelling
+      (dekking daalt, onthouding stijgt). Ranking gebruikt nog steeds de volledige
+      kandidatenlijst.
+    min_calibration_samples: Minimummonsters per kalibratiebak
+    min_calibration_samples_desc: >-
+      Een gekalibreerde waarschijnlijkheid wordt alleen uitgezonden als de
+      waarschijnlijkheidsbak zoveel waargenomen uitkomsten heeft. Tot die tijd
+      wordt de ruwe rankingscore als ongekalibreerd weergegeven.
+    activation_requires_calibration: Kalibratie vereisen voor automatische scherpstelling
+    activation_requires_calibration_desc: >-
+      Automatische focus wordt geweigerd totdat de waarschijnlijkheidsbak is
+      gekalibreerd, zelfs als de drempel wordt verlaagd.
+    auto_focus_label: Automatische focusbeveiligingen
+    automatic_focus_enabled: Automatische focus toestaan
+    automatic_focus_enabled_desc: >-
+      Standaard uitgeschakeld. Vereist ook de WM AutoFocus-modus. Wordt nooit
+      geactiveerd tijdens het typen/slepen, tijdens volledig
+      scherm/modale/vergrendelcontexten, tijdens het afkoelen of tijdens de pauze.
+    automatic_focus_min_confidence: Minimaal gekalibreerd vertrouwen
+    automatic_focus_min_confidence_desc: >-
+      Automatische scherpstelling vereist op zijn minst dit gekalibreerde
+      vertrouwen. Houd het hoog.
+    automatic_focus_cooldown_ms: Cooldown tussen activeringen (ms)
+    automatic_focus_cooldown_ms_desc: Minimale tijd tussen twee programmatische focusacties.
+    automatic_focus_max_false_streak: Onderbreken na N verkeerde activeringen
+    automatic_focus_max_false_streak_desc: >-
+      Opeenvolgende activeringen hebben de gebruiker onmiddellijk ongedaan
+      gemaakt. Als u dit bereikt, wordt de automatische scherpstelling opgeschort.
+    automatic_focus_suspend_ms: Duur van de opschorting (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Hoe lang de automatische scherpstelling uit blijft nadat de valse streak is
+      bereikt.
+    prediction_horizon_ms: Voorspellingshorizon (ms)
+    prediction_horizon_ms_desc: >-
+      Tijdvenster dat wordt gebruikt voor de weging van de dreiging en de
+      presentatie van de verwachte aankomsttijd. De
+      Markov-switch-binnen-waarschijnlijkheden blijven afzonderlijke empirische
+      signalen.
+    legacy_neural_label: Legacy neurale reranking
+welcome:
+  give_a_review: Geef een recensie
+  message: >-
+    NAI OS is een gratis en open source desktopomgeving voor Windows. Hier
+    heeft u volledige controle over hoe uw bureaublad eruitziet en zich
+    gedraagt, zodat u elk detail kunt aanpassen aan uw workflow en stijl.
+  ok: Laten we beginnen!
+  review: >-
+    Als u de NAI OS graag gebruikt, overweeg dan om een ​​recensie achter te
+    laten in de winkel. Uw feedback helpt het project te groeien en te
+    verbeteren.
+  title: Welkom bij de NAI OS-gebruikersinterface!
+widget:
+  default_instance: Standaardinstantie
+  default_instance_hint: Altijd actief, gebruikt de rootwidgetconfiguratie
+  enable: Deze widget inschakelen
+  enable_for_monitor: Inschakelen op deze monitor
+  extra_instances: Extra exemplaren
+  instance: Aanleg
+  instances: Instanties
+wm:
+  animations:
+    duration: Animatieduur (MS)
+    ease_function: Animatie -versoepelingsfunctie
+    enable: Schakel Window's animaties in
+  author: Auteur
+  auto_stack: Automatische stapeling per app-categorie
+  border:
+    enable: Schakel Window's Border in
+    offset: Grens offset
+    width: Grensbreedte
+  description: Beschrijving
+  drag_behavior: Sleepgedrag
+  drag_behavior_options:
+    sort: Sorteren (vensters opnieuw ordenen tijdens slepen)
+    swap: Wisselen (vensters verwisselen aan het einde van het slepen)
+  floating:
+    height: Zwevende vensterhoogte
+    title: Zwevende Windows-grootte
+    width: Zwevende vensterbreedte
+  layout: Lay -out
+  resize_delta: Wijzig de wijzers van delta (%)
+  space_between_containers: Ruimte tussen containers
+  stack_bar_visibility: Zichtbaarheid stapelbalk
+  stack_bar_visibility_options:
+    always: Altijd
+    as_needed: Indien nodig
+  workspace_offset: Workspaces Offset (marges)
+  workspace_padding: Workspaces -vulling
+'yes': Ja

@@ -1,0 +1,26 @@
+id: "@default/nai-lattice"
+metadata:
+  displayName: !extend i18n/display_name.yml
+  description: !extend i18n/description.yml
+  icon: PiGridFour
+target: "@seelen/fancy-toolbar"
+plugin:
+  tooltip: |-
+    return "NAI Lattice · composable telemetry and the local observability dashboard";
+  template: !include plugin/template.js
+  onClickV2: |-
+    // Fancy-toolbar plugin actions are evaluated in a SANDBOXED, SYNCHRONOUS,
+    // fire-and-forget context: `invoke` is a void wrapper (no returned Promise)
+    // and the code runs to completion immediately on click. Neither a top-level
+    // `await` nor a chained `.then()/.catch()` works here — `await` throws
+    // "Illegal use of 'await', must be inside async function", and `.then` on
+    // the wrapper's `undefined` result throws "ReferenceError: then is not
+    // defined" (both were observed live). Use a bare, synchronous `invoke(...)`:
+    // the sandbox `invoke` gate logs any non-allowlisted command and the backend
+    // logs the open (`NAI_OS::exposed`), so failures are still diagnosable.
+    //
+    // N-Pilot wiring (host side, no extra command here): the dashboard window is
+    // created with the injected `window.naiNpilot` bridge, and this same open
+    // attaches the N-Pilot flyout when the agent runtime is enabled AND Lattice
+    // published a selected context. No context / agent off => plain dashboard.
+    invoke(SeelenCommand.OpenLatticeDashboard);

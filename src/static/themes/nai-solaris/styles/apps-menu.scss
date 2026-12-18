@@ -1,0 +1,1487 @@
+// NAI Solaris Workstation — conventional shell only.
+//
+// Theme CSS is injected inside a CSS cascade layer; the widget's unlayered
+// Svelte rules would otherwise win. The shell overrides below are therefore
+// explicit important declarations. The Copilot+ search lane, N-Pilot composer,
+// Vision panel and other AI surfaces are intentionally not targeted.
+
+:root .apps-menu {
+  --nai-solaris-gold: #dfc58c;
+  --nai-solaris-yellow: #f0c93a;
+  --nai-solaris-turquoise: #5ac6b0;
+  --nai-solaris-graphite: #14161c;
+  --nai-solaris-anthracite: #282a31;
+  --nai-solaris-silver: #ccc7bf;
+  --nai-solaris-silver-dim: #9e9992;
+}
+
+// ---------------------------------------------------------------------------
+// Conventional navigation: no illuminated purple/cyan pill; a thin champagne
+// rule is the only active indicator.
+// ---------------------------------------------------------------------------
+:root .apps-menu .apps-menu-nav {
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 88%, transparent) !important;
+  border-bottom: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+}
+
+:root .apps-menu .apps-menu-nav .nav-item {
+  border-radius: 6px !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  letter-spacing: 0.015em !important;
+}
+
+:root .apps-menu .apps-menu-nav .nav-item:hover {
+  background: color-mix(in oklab, var(--nai-solaris-gold) 7%, transparent) !important;
+  color: var(--nai-solaris-gold) !important;
+  border-color: transparent !important;
+}
+
+:root .apps-menu .apps-menu-nav .nav-item:focus-visible {
+  outline: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 55%, transparent) !important;
+  outline-offset: 1px !important;
+}
+
+:root .apps-menu .apps-menu-nav .nav-item.active,
+:root .apps-menu .apps-menu-nav .nav-item.home-tab.active {
+  color: var(--nai-solaris-yellow) !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: inset 0 -2px 0 var(--nai-solaris-gold) !important;
+  text-shadow: none !important;
+}
+
+// ---------------------------------------------------------------------------
+// Section headings.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-title {
+  color: var(--nai-solaris-gold) !important;
+  letter-spacing: 0.012em !important;
+}
+
+:root .apps-menu .nai-section-title {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .all-apps-letter {
+  color: var(--nai-solaris-gold) !important;
+  letter-spacing: 0.05em !important;
+}
+
+// ---------------------------------------------------------------------------
+// Featured applications: the icon is the object. No border around a border,
+// no inset dark plate, no label embedded in the artwork.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-featured-card {
+  grid-template-rows: auto auto !important;
+  gap: 6px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+:root .apps-menu .nai-featured-card:hover:not(:disabled),
+:root .apps-menu .nai-featured-card:focus-visible:not(:disabled) {
+  transform: none !important;
+  border-color: transparent !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 7%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-featured-card:focus-visible:not(:disabled) {
+  outline: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 55%, transparent) !important;
+  outline-offset: 2px !important;
+}
+
+:root .apps-menu .nai-featured-tile {
+  border: 0 !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-featured-tile::after {
+  display: none !important;
+}
+
+:root .apps-menu .nai-featured-name {
+  position: static !important;
+  inset: auto !important;
+  max-width: 100% !important;
+  margin-top: 0 !important;
+  overflow: hidden !important;
+  color: var(--nai-solaris-silver) !important;
+  font: 600 0.72rem/1.2 "72", "Segoe UI", sans-serif !important;
+  letter-spacing: 0.01em !important;
+  text-align: center !important;
+  text-overflow: ellipsis !important;
+  text-transform: none !important;
+  text-shadow: none !important;
+  white-space: nowrap !important;
+}
+
+:root .apps-menu .nai-featured-card.is-coming-soon .nai-featured-name {
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+// ---------------------------------------------------------------------------
+// Classic / Home / All Apps tiles. The glyph floats on the surface; the only
+// hover chrome is a single champagne hairline.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-classic-card,
+:root .apps-menu .nai-card,
+:root .apps-menu .all-apps-item {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-classic-card:hover,
+:root .apps-menu .nai-classic-card:focus-visible,
+:root .apps-menu .nai-card:hover,
+:root .apps-menu .nai-card:focus-visible,
+:root .apps-menu .nai-card:focus-within,
+:root .apps-menu .all-apps-item:hover,
+:root .apps-menu .all-apps-item:focus-visible {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 36%, transparent) !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  outline: none !important;
+}
+
+:root .apps-menu .all-apps-item.is-selected {
+  outline: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 60%, transparent) !important;
+  outline-offset: 2px !important;
+}
+
+// Remove any CSS plate a legacy icon wrapper may still apply. Candy artwork
+// itself is untouched.
+:root .apps-menu .slu-icon-outer,
+:root .apps-menu .slu-icon-outer img,
+:root .apps-menu .nai-classic-icon,
+:root .apps-menu .nai-app-icon,
+:root .apps-menu .nai-featured-icon {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+// ---------------------------------------------------------------------------
+// Workstation controls. The AI store's primary action stays prominent but is
+// champagne, not purple; secondary actions are graphite.
+// ---------------------------------------------------------------------------
+:root .apps-menu button[data-skin="solid"] {
+  background: var(--nai-solaris-gold) !important;
+  color: #14181f !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-yellow) 55%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu button[data-skin="solid"]:hover:enabled {
+  background: #e2cfa0 !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu button[data-skin="solid"]:active:enabled {
+  background: #c8ad76 !important;
+}
+
+:root .apps-menu button[data-skin="default"] {
+  background: var(--nai-solaris-anthracite) !important;
+  color: #d7dbe3 !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 22%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu button[data-skin="default"]:hover:enabled {
+  background: #2d333d !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 45%, transparent) !important;
+}
+
+// ---------------------------------------------------------------------------
+// One scrollbar language for every launcher tab. The installed shell still
+// scrolls conventional tabs on `.apps-menu-body` (default theme) while the
+// newer source scrolls on `.apps-menu-scroll`; both are covered, plus the two
+// inner viewports. Slim 10px gold channel, transparent track, squared thumb.
+//
+// `scrollbar-width`/`scrollbar-color` are forced back to `auto`: any non-auto
+// standard value makes Chromium paint the platform scrollbar and ignore
+// `::-webkit-scrollbar`, which silently clamps or recolours the channel.
+// `overflow-x: hidden` is part of the contract: a single wide child must be
+// clipped by its pane, never turn into a second horizontal scrollbar.
+// ---------------------------------------------------------------------------
+:root .apps-menu .apps-menu-body,
+:root .apps-menu .apps-menu-scroll,
+:root .apps-menu .nai-store-scroll,
+:root .apps-menu .media-viewport {
+  scrollbar-width: auto !important;
+  scrollbar-color: auto !important;
+  scrollbar-gutter: stable !important;
+  overscroll-behavior: contain !important;
+  overflow-x: hidden !important;
+}
+
+:root .apps-menu .apps-menu-body::-webkit-scrollbar,
+:root .apps-menu .apps-menu-scroll::-webkit-scrollbar,
+:root .apps-menu .nai-store-scroll::-webkit-scrollbar,
+:root .apps-menu .media-viewport::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+:root .apps-menu .apps-menu-body::-webkit-scrollbar-track,
+:root .apps-menu .apps-menu-scroll::-webkit-scrollbar-track,
+:root .apps-menu .nai-store-scroll::-webkit-scrollbar-track,
+:root .apps-menu .media-viewport::-webkit-scrollbar-track {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+:root .apps-menu .apps-menu-body::-webkit-scrollbar-thumb,
+:root .apps-menu .apps-menu-scroll::-webkit-scrollbar-thumb,
+:root .apps-menu .nai-store-scroll::-webkit-scrollbar-thumb,
+:root .apps-menu .media-viewport::-webkit-scrollbar-thumb {
+  border: 0 !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 62%, transparent) !important;
+  background-clip: border-box !important;
+}
+
+:root .apps-menu .apps-menu-body::-webkit-scrollbar-thumb:hover,
+:root .apps-menu .apps-menu-scroll::-webkit-scrollbar-thumb:hover,
+:root .apps-menu .nai-store-scroll::-webkit-scrollbar-thumb:hover,
+:root .apps-menu .media-viewport::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in oklab, var(--nai-solaris-gold) 86%, transparent) !important;
+}
+
+:root .apps-menu .apps-menu-body::-webkit-scrollbar-corner,
+:root .apps-menu .apps-menu-scroll::-webkit-scrollbar-corner,
+:root .apps-menu .nai-store-scroll::-webkit-scrollbar-corner,
+:root .apps-menu .media-viewport::-webkit-scrollbar-corner {
+  background: transparent !important;
+}
+
+// Store and Media hide the outer viewport and scroll in their own pane. The
+// outer body must not keep a stable gutter in that mode: otherwise it reserves
+// a second, invisible 10px channel and the inner thumb floats ~10px inside the
+// nav-pane edge while every conventional tab is flush.
+:root .apps-menu .apps-menu-body.store-route,
+:root .apps-menu .apps-menu-body.media-route {
+  scrollbar-gutter: auto !important;
+}
+
+:root .apps-menu .store-route > .apps-menu-scroll,
+:root .apps-menu .media-route > .apps-menu-scroll {
+  padding-right: 0 !important;
+  scrollbar-gutter: auto !important;
+}
+
+// The store/media route used to inset its whole pane on the right, which put
+// the inner scrollbar ~8-10px inside the nav-pane boundary while the
+// conventional tabs were flush. Drop the route/store inset, then keep the
+// card/panel breathing room *inside* the pane so the thumb stays on the edge.
+:root .apps-menu .store-route .apps-menu-route,
+:root .apps-menu .media-route .apps-menu-route,
+:root .apps-menu .store-route .nai-store,
+:root .apps-menu .media-route .media-view {
+  padding-right: 0 !important;
+  margin-right: 0 !important;
+}
+
+:root .apps-menu .nai-store-scroll,
+:root .apps-menu .media-viewport {
+  padding-right: 10px !important;
+}
+
+// ---------------------------------------------------------------------------
+// Conventional launcher cards: no white/resting box, no competing hover
+// outline. The icon is the object; hover is one Solaris hairline.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-card,
+:root .apps-menu .nai-card-main,
+:root .apps-menu .nai-home-app,
+:root .apps-menu .nai-classic-card,
+:root .apps-menu .nai-pinned-series .nai-card {
+  border: 1px solid transparent !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-card:hover,
+:root .apps-menu .nai-card:focus-visible,
+:root .apps-menu .nai-card:focus-within,
+:root .apps-menu .nai-home-app:hover,
+:root .apps-menu .nai-home-app:focus-visible,
+:root .apps-menu .nai-classic-card:hover,
+:root .apps-menu .nai-classic-card:focus-visible,
+:root .apps-menu .nai-pinned-series .nai-card:hover,
+:root .apps-menu .nai-pinned-series .nai-card:focus-visible {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 38%, transparent) !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  outline: none !important;
+}
+
+:root .apps-menu .nai-card:focus-visible,
+:root .apps-menu .nai-home-app:focus-visible,
+:root .apps-menu .nai-classic-card:focus-visible,
+:root .apps-menu .nai-pinned-series .nai-card:focus-visible,
+:root .apps-menu .nai-featured-card:focus-visible {
+  outline: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 55%, transparent) !important;
+  outline-offset: 1px !important;
+}
+
+// Pinned cards use the same "icon + name below" grammar as Featured. No
+// embedded white name over artwork, no square box around the glyph.
+:root .apps-menu .nai-pinned-series .nai-card {
+  display: grid !important;
+  grid-template-rows: auto auto !important;
+  gap: 6px !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+:root .apps-menu .nai-pinned-series .nai-app-icon {
+  position: static !important;
+  inset: auto !important;
+  width: var(--nai-icon-size-tile, 96px) !important;
+  height: var(--nai-icon-size-tile, 96px) !important;
+  margin: 0 auto !important;
+  overflow: visible !important;
+}
+
+:root .apps-menu .nai-pinned-series .nai-card-name {
+  position: static !important;
+  inset: auto !important;
+  color: var(--nai-solaris-silver) !important;
+  font: 600 0.72rem/1.2 "72", "Segoe UI", sans-serif !important;
+  letter-spacing: 0.01em !important;
+  text-align: center !important;
+  text-shadow: none !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+// ---------------------------------------------------------------------------
+// Agentic Apps and AI Apps store: remove the purple gradient boxes and white
+// borders. Flat graphite hairlines, squared corners, badge-backed metadata.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-agentic-card,
+:root .apps-menu .nai-card.nai-store-card {
+  border: 1px solid transparent !important;
+  border-radius: 2px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-agentic-card:hover,
+:root .apps-menu .nai-agentic-card:focus-visible,
+:root .apps-menu .nai-agentic-card.is-selected,
+:root .apps-menu .nai-card.nai-store-card:hover,
+:root .apps-menu .nai-card.nai-store-card:focus-within {
+  transform: none !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 38%, transparent) !important;
+  background: transparent !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+}
+
+:root .apps-menu .nai-agentic-id .nai-kicker,
+:root .apps-menu .nai-store-card .nai-kicker {
+  /* The kicker lives in a grid column; without an explicit intrinsic width it
+     stretches into a full-width black stripe ("MSSTORE" bar). */
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  padding: 2px 6px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 82%, transparent) !important;
+  color: var(--nai-solaris-silver) !important;
+  opacity: 0.9 !important;
+}
+
+// Shared badge chrome for agentic/store metadata.
+:root .apps-menu .nai-agentic-id .nai-caption,
+:root .apps-menu .nai-store-head .nai-caption {
+  padding: 2px 6px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 76%, transparent) !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .nai-agentic-id .nai-caption {
+  display: inline-flex !important;
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+// The store description is the card's only multi-line text. It MUST wrap and
+// clamp: `width: max-content` made the card's min-content width equal to the
+// full sentence, which inflated the grid column and produced the horizontal
+// scrollbar. Two clamped lines keep every card in its track. Unlike the
+// kicker, the description is plain text — a full-width badge reads as a black
+// stripe and was the ugliest part of the store card.
+:root .apps-menu .nai-store-head .nai-caption {
+  display: -webkit-box !important;
+  justify-self: stretch !important;
+  width: auto !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  overflow-wrap: anywhere !important;
+  -webkit-line-clamp: 2 !important;
+  line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+}
+
+// Card containment: the grid column is the authority. The card never grows
+// past it, and the text column can always shrink, so one long sentence can
+// never widen a track or push the row past the pane.
+:root .apps-menu .nai-card-grid.nai-store-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)) !important;
+  gap: 14px !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+:root .apps-menu .nai-card-grid.nai-store-grid > .nai-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  justify-self: stretch !important;
+}
+
+:root .apps-menu .nai-store-head {
+  min-width: 0 !important;
+  align-items: flex-start !important;
+}
+
+:root .apps-menu .nai-store-head > div {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+:root .apps-menu .nai-store-head .nai-card-name {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+// The store toolbar is a fixed one-line row. A button that shrinks must not
+// split its label ("Update all" used to become two rows); the input absorbs
+// the remaining width instead.
+:root .apps-menu .nai-store-header button {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+:root .apps-menu .nai-store-header input {
+  min-width: 0 !important;
+}
+
+:root .apps-menu .nai-badge-label,
+:root .apps-menu .nai-state {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 86%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 22%, transparent) !important;
+}
+
+// ---------------------------------------------------------------------------
+// Activities: workspace snapshots get a readable Solaris layout, clipped
+// window titles and a squared utility surface. No overlapping text columns.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-activity-grid {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)) !important;
+  gap: 10px !important;
+  align-items: stretch !important;
+}
+
+:root .apps-menu .nai-activity-card {
+  min-height: 150px !important;
+  align-content: start !important;
+  overflow: hidden !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 13%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 58%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-activity-card:hover,
+:root .apps-menu .nai-activity-card:focus-visible,
+:root .apps-menu .nai-activity-card.is-selected {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 40%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 70%, transparent) !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+}
+
+:root .apps-menu .nai-activity-window {
+  padding-left: 7px !important;
+  border-left: 2px solid color-mix(in oklab, var(--nai-solaris-gold) 20%, transparent) !important;
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+:root .apps-menu .nai-activity-closed {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .nai-workspace {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 62%, transparent) !important;
+}
+
+:root .apps-menu .nai-workspace-label {
+  color: var(--nai-solaris-gold) !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+:root .apps-menu .nai-workspace textarea {
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 82%, transparent) !important;
+  color: #d7dbe3 !important;
+}
+
+// ---------------------------------------------------------------------------
+// Media tab: the conventional Media view follows the workstation shell.
+// Status green/red remains semantic; purple/mint decoration does not.
+// ---------------------------------------------------------------------------
+:root .apps-menu .media-view-title {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .media-tabs {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 80%, transparent) !important;
+}
+
+:root .apps-menu .media-tab {
+  color: var(--nai-solaris-silver-dim) !important;
+  border-radius: 2px !important;
+}
+
+:root .apps-menu .media-tab:hover {
+  color: var(--nai-solaris-gold) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 7%, transparent) !important;
+}
+
+:root .apps-menu .media-tab.active {
+  color: var(--nai-solaris-yellow) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 8%, transparent) !important;
+  box-shadow: inset 0 -2px 0 var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .media-tab:focus-visible {
+  outline: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 55%, transparent) !important;
+  outline-offset: 1px !important;
+}
+
+:root .apps-menu .media-kicker {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .media-cast-card,
+:root .apps-menu .media-cast-state,
+:root .apps-menu .media-cast-refresh {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 55%, transparent) !important;
+}
+
+:root .apps-menu .media-cast-offline,
+:root .apps-menu .media-cast-offline-glyph {
+  border-radius: 2px !important;
+}
+
+:root .apps-menu .media-cast-service {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 70%, transparent) !important;
+}
+
+:root .apps-menu .media-cast-state {
+  border-style: solid !important;
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+:root .apps-menu .media-cast-card:hover,
+:root .apps-menu .media-cast-card:focus-visible,
+:root .apps-menu .media-cast-card.active {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 44%, transparent) !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+}
+
+:root .apps-menu .media-cast-card-icon {
+  border-radius: 2px !important;
+  color: var(--nai-solaris-gold) !important;
+  background: transparent !important;
+}
+
+:root .apps-menu .media-cast-session {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 24%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 4%, transparent) !important;
+}
+
+:root .apps-menu .media-cast-refresh:hover {
+  color: var(--nai-solaris-gold) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 45%, transparent) !important;
+}
+
+:root .apps-menu .media-cast-busy {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .media-voicepe-note {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 13%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 60%, transparent) !important;
+}
+
+:root .apps-menu .media-voicepe-note[data-configured] {
+  border-color: color-mix(in oklab, var(--nai-solaris-turquoise) 26%, transparent) !important;
+}
+
+// Conventional form controls inside the tab content. The global Copilot+
+// search shell lives outside .nai-pane and is not touched.
+:root .apps-menu .nai-pane input[data-skin="default"],
+:root .apps-menu .nai-pane select[data-skin="default"],
+:root .apps-menu .nai-pane textarea {
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 82%, transparent) !important;
+  color: #d7dbe3 !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-pane input[data-skin="default"]:focus,
+:root .apps-menu .nai-pane select[data-skin="default"]:focus,
+:root .apps-menu .nai-pane textarea:focus {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 48%, transparent) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+}
+
+// The Copilot+ search shell is deliberately not targeted: its purple border,
+// rainbow focus underline and glow remain the premium AI signature.
+
+// ---------------------------------------------------------------------------
+// Media → Audio: the conventional audio console follows the workstation.
+// The legacy widget palette (lavender/teal decoration, 999px pills, nested
+// 14-22px cards) is replaced by graphite plates, squared gold rules and one
+// dense row per endpoint. Semantic state colours remain: turquoise = default
+// route, coral = unavailable/error. Brand consoles (JBL/RME/Realtek) keep
+// their own product artwork and controls.
+// ---------------------------------------------------------------------------
+:root .apps-menu .media-audio {
+  gap: 12px !important;
+}
+
+:root .apps-menu .media-active-item {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 72%, transparent) !important;
+}
+
+:root .apps-menu .media-active-item:not(:disabled):hover {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 46%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 6%, var(--nai-solaris-graphite)) !important;
+}
+
+:root .apps-menu .media-active-label {
+  color: var(--nai-solaris-gold) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .media-active-value {
+  color: var(--nai-solaris-silver) !important;
+}
+
+// Hardware picker rail.
+:root .apps-menu .audio-device-picker {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)) !important;
+}
+
+:root .apps-menu .audio-picker-card {
+  /* The component sets --brand inline per vendor; the theme re-points it so
+     every decorative brand tint resolves to the one Solaris accent. */
+  --brand: var(--nai-solaris-gold) !important;
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 68%, transparent) !important;
+  transform: none !important;
+}
+
+:root .apps-menu .audio-picker-card:hover,
+:root .apps-menu .audio-picker-card:focus-visible {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 46%, transparent) !important;
+}
+
+:root .apps-menu .audio-picker-icon {
+  border-radius: 2px !important;
+}
+
+:root .apps-menu .audio-picker-name {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .audio-picker-meta {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-picker-pin {
+  color: var(--nai-solaris-gold) !important;
+}
+
+// Device tiles on the audio landing.
+:root .apps-menu .media-audio-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)) !important;
+}
+
+:root .apps-menu .media-device-tile {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 66%, transparent) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+:root .apps-menu .media-device-tile:hover,
+:root .apps-menu .media-device-tile:focus-visible {
+  transform: none !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 48%, transparent) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--nai-solaris-gold) 26%, transparent) !important;
+}
+
+:root .apps-menu .media-device-tile-icon[data-kind] {
+  border-radius: 2px !important;
+  color: var(--nai-solaris-gold) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 8%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 22%, transparent) !important;
+}
+
+:root .apps-menu .media-device-tile-name {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .media-device-tile-kind,
+:root .apps-menu .media-device-tile-meters {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .media-device-pin {
+  color: var(--nai-solaris-gold) !important;
+}
+
+// Hardware hero shell (the product artwork itself is untouched).
+:root .apps-menu .audio-hero {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 78%, transparent) !important;
+}
+
+:root .apps-menu .audio-hero:hover,
+:root .apps-menu .audio-hero:focus-visible {
+  transform: none !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 48%, transparent) !important;
+}
+
+:root .apps-menu .audio-hero-brand {
+  color: var(--nai-solaris-gold) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-hero-title {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .audio-hero-subtitle {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-hero-glyph {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .audio-hero-open {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-hero-secondary {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)) !important;
+}
+
+// Device detail: a flat console, not a stack of nested cards.
+:root .apps-menu .audio-device-detail {
+  max-width: none !important;
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 80%, transparent) !important;
+  padding: 14px !important;
+  gap: 10px !important;
+}
+
+:root .apps-menu .audio-device-vendor,
+:root .apps-menu .audio-device-vendor[data-vendor="rme"] {
+  border-radius: 2px !important;
+  color: var(--nai-solaris-gold) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 8%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 24%, transparent) !important;
+}
+
+:root .apps-menu .audio-device-detail-names h3 {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .audio-device-detail-names p {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-capability-badge {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-capability-badge[data-state="ro"] {
+  color: var(--nai-solaris-silver-dim) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-silver-dim) 34%, transparent) !important;
+}
+
+:root .apps-menu .audio-capability-badge[data-state="on"] {
+  color: var(--nai-solaris-turquoise) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-turquoise) 38%, transparent) !important;
+}
+
+:root .apps-menu .audio-capability-badge[data-state="unavail"] {
+  color: var(--nai-hot-coral, #ff5d8f) !important;
+  border-color: color-mix(in oklab, var(--nai-hot-coral, #ff5d8f) 34%, transparent) !important;
+}
+
+// Endpoint rows: hairline-separated, no nested box.
+:root .apps-menu .audio-endpoint {
+  border: 0 !important;
+  border-top: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 12%, transparent) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  padding: 10px 0 0 !important;
+  gap: 6px !important;
+}
+
+:root .apps-menu .audio-endpoint-role {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .audio-endpoint-name {
+  color: var(--nai-solaris-silver) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-badge {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-silver-dim) 26%, transparent) !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .audio-badge-default {
+  color: var(--nai-solaris-turquoise) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-turquoise) 40%, transparent) !important;
+}
+
+:root .apps-menu .media-volume {
+  height: 6px !important;
+  border-radius: 0 !important;
+}
+
+:root .apps-menu .media-volume::-webkit-slider-thumb {
+  border-radius: 0 !important;
+  background: var(--nai-solaris-gold) !important;
+  border: 1px solid var(--nai-solaris-graphite) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .audio-percent {
+  color: var(--nai-solaris-silver) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .media-audio-mute {
+  border-radius: 2px !important;
+}
+
+// Actions: primary button + FX toggle stay on one line; the spatial selector
+// becomes a full-width engine strip under a gold rule instead of a bordered
+// card squeezed between the buttons.
+:root .apps-menu .audio-endpoint-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+:root .apps-menu .audio-spatial-panel {
+  flex: 1 1 100% !important;
+  display: grid !important;
+  gap: 6px !important;
+  padding: 9px 0 0 !important;
+  border: 0 !important;
+  border-top: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 14%, transparent) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+:root .apps-menu .spatial-label {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .spatial-active-brand,
+:root .apps-menu .spatial-active-brand[data-brand="dolby"] {
+  border-radius: 2px !important;
+  color: var(--nai-solaris-gold) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 44%, transparent) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .spatial-active-brand[data-brand="dts"] {
+  color: var(--nai-solaris-silver) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-silver) 44%, transparent) !important;
+}
+
+:root .apps-menu .spatial-active-brand[data-brand="sonic"] {
+  color: var(--nai-solaris-turquoise) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-turquoise) 44%, transparent) !important;
+}
+
+:root .apps-menu .spatial-active-brand[data-brand="off"] {
+  color: var(--nai-solaris-silver-dim) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-silver-dim) 26%, transparent) !important;
+}
+
+:root .apps-menu .spatial-options {
+  gap: 4px !important;
+}
+
+:root .apps-menu .spatial-option {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  background: transparent !important;
+  color: var(--nai-solaris-silver) !important;
+  padding: 5px 10px !important;
+}
+
+:root .apps-menu .spatial-option:not(:disabled):hover {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 48%, transparent) !important;
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .spatial-option.active,
+:root .apps-menu .spatial-option.active[data-brand="dolby"],
+:root .apps-menu .spatial-option.active[data-brand="dts"],
+:root .apps-menu .spatial-option.active[data-brand="sonic"] {
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 62%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 6%, transparent) !important;
+  color: var(--nai-solaris-yellow) !important;
+  box-shadow: inset 0 -2px 0 var(--nai-solaris-gold) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .spatial-check {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .spatial-entitlement {
+  color: var(--nai-solaris-gold) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .spatial-empty {
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+// APO / enhancements strip.
+:root .apps-menu .audio-fx-panel {
+  gap: 10px !important;
+}
+
+:root .apps-menu .fx-toggle {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .fx-checkbox {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-silver-dim) 26%, transparent) !important;
+}
+
+:root .apps-menu .fx-checkbox::after {
+  border-radius: 0 !important;
+  background: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .fx-toggle input:checked + .fx-checkbox {
+  background: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .fx-toggle input:checked + .fx-checkbox::after {
+  background: var(--nai-solaris-graphite) !important;
+}
+
+:root .apps-menu .fx-evidence,
+:root .apps-menu .fx-note {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .fx-readonly {
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+:root .apps-menu .fx-effects {
+  gap: 2px !important;
+  padding-top: 6px !important;
+  border-top: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 10%, transparent) !important;
+}
+
+:root .apps-menu .fx-effect-row {
+  padding: 2px 0 !important;
+  border-radius: 2px !important;
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+// ---------------------------------------------------------------------------
+// Store CTA: the app name is the hero. The primary action is a dim graphite
+// control with a gold hairline, not a full-brightness gold bar.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-store-card .nai-store-actions button[data-skin="solid"] {
+  background: color-mix(in oklab, var(--nai-solaris-gold) 12%, var(--nai-solaris-graphite)) !important;
+  color: color-mix(in oklab, var(--nai-solaris-gold) 82%, white) !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 32%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-store-card .nai-store-actions button[data-skin="solid"]:hover:not(:disabled) {
+  background: color-mix(in oklab, var(--nai-solaris-gold) 22%, var(--nai-solaris-graphite)) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 56%, transparent) !important;
+}
+
+// ---------------------------------------------------------------------------
+// One form-control height across every launcher pane. Inputs, selects and
+// data-skin buttons are 34px; a checkbox row is the same 34px hit area. This
+// removes the store/agentic/activities drift where one control was 28px and
+// the next 40px.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-pane input[data-skin],
+:root .apps-menu .nai-pane select[data-skin],
+:root .apps-menu .nai-pane button[data-skin],
+:root .apps-menu .nai-store-header input,
+:root .apps-menu .nai-store-header select,
+:root .apps-menu .nai-store-header button,
+:root .apps-menu .nai-agentic-filters input,
+:root .apps-menu .nai-agentic-filters select,
+:root .apps-menu .nai-agentic-filters button,
+:root .apps-menu .nai-inline input[data-skin],
+:root .apps-menu .nai-inline select[data-skin],
+:root .apps-menu .nai-inline button[data-skin] {
+  height: 34px !important;
+  min-height: 34px !important;
+  box-sizing: border-box !important;
+}
+
+:root .apps-menu .nai-pane .nai-agentic-filter-check,
+:root .apps-menu .nai-pane .nai-inline > label,
+:root .apps-menu .nai-agentic-filters label {
+  min-height: 34px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+// ---------------------------------------------------------------------------
+// Activities (installed 2.8.174 fallback). The installed bundle predates the
+// .nai-activity-* markup and renders one long .nai-caption per card. Give the
+// grid a readable width and clamp that caption to four lines so window titles
+// can never overlap the neighbouring card.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-pane > .nai-inline + .nai-card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch !important;
+}
+
+:root .apps-menu .nai-pane > .nai-inline + .nai-card-grid > .nai-card {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: 132px !important;
+  overflow: hidden !important;
+  align-content: start !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 13%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 58%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-pane > .nai-inline + .nai-card-grid > .nai-card .nai-card-name {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  color: var(--nai-solaris-silver) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+:root .apps-menu .nai-pane > .nai-inline + .nai-card-grid > .nai-card .nai-caption {
+  display: -webkit-box !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  overflow-wrap: anywhere !important;
+  -webkit-line-clamp: 4 !important;
+  line-clamp: 4 !important;
+  -webkit-box-orient: vertical !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+// The new Activities markup uses .nai-activity-*; make its grid readable too.
+:root .apps-menu .nai-activity-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)) !important;
+}
+
+// Audio probe spinners must visibly move even when the OS asks for reduced
+// motion: they are status feedback, not decoration.
+:root .apps-menu .fx-spinner,
+:root .apps-menu .spatial-note {
+  display: inline-flex !important;
+  animation: nai-audio-spin 900ms linear infinite !important;
+  transform-origin: center !important;
+}
+
+@keyframes nai-audio-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Store card hierarchy: the app name is the hero. It comes first and is
+// larger/brighter; the distribution badge and state chip move below the
+// description as small metadata, never above the name.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-store-head > div {
+  display: grid !important;
+  gap: 4px !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+:root .apps-menu .nai-store-head .nai-card-name {
+  order: 1 !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  font-size: 1.28rem !important;
+  font-weight: 700 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.015em !important;
+  color: #f4f6fa !important;
+}
+
+:root .apps-menu .nai-store-head .nai-caption {
+  order: 2 !important;
+}
+
+:root .apps-menu .nai-store-head .nai-kicker {
+  order: 3 !important;
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-top: 2px !important;
+  padding: 1px 5px !important;
+  font-size: 0.58rem !important;
+  letter-spacing: 0.12em !important;
+  opacity: 0.8 !important;
+}
+
+:root .apps-menu .nai-store-head .nai-state {
+  order: 4 !important;
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+}
+
+// ---------------------------------------------------------------------------
+// Form-control inner rhythm: 34px is the outer height; the default theme's
+// 0.25em/0.5em padding was too tight for that height ("cramped" text). Keep
+// the content vertically centered with a 14px inline inset.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-pane input[data-skin],
+:root .apps-menu .nai-pane select[data-skin],
+:root .apps-menu .nai-store-header input,
+:root .apps-menu .nai-store-header select,
+:root .apps-menu .nai-agentic-filters input,
+:root .apps-menu .nai-agentic-filters select,
+:root .apps-menu .nai-inline input[data-skin],
+:root .apps-menu .nai-inline select[data-skin] {
+  padding: 0 14px !important;
+  line-height: normal !important;
+}
+
+// ---------------------------------------------------------------------------
+// Agentic Apps: same hierarchy as AI Apps. Artwork left, name first and large,
+// license + category chips below it, description, squared semantic badges,
+// and the same dim graphite CTA.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-agentic-hero {
+  grid-template-columns: auto 1fr !important;
+  justify-items: start !important;
+  align-items: center !important;
+  text-align: left !important;
+  gap: 12px !important;
+}
+
+:root .apps-menu .nai-agentic-icon {
+  width: 64px !important;
+  height: 64px !important;
+  border-radius: 2px !important;
+}
+
+:root .apps-menu .nai-agentic-icon > * {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+:root .apps-menu .nai-agentic-id {
+  display: grid !important;
+  justify-items: start !important;
+  text-align: left !important;
+  gap: 3px !important;
+  width: 100% !important;
+}
+
+:root .apps-menu .nai-agentic-id .nai-card-name {
+  order: 1 !important;
+  display: block !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  font-size: 1.28rem !important;
+  font-weight: 700 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.015em !important;
+  color: #f4f6fa !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+:root .apps-menu .nai-agentic-id .nai-caption {
+  order: 2 !important;
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  padding: 1px 5px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 78%, transparent) !important;
+  color: var(--nai-solaris-silver-dim) !important;
+  font-size: 0.6rem !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .nai-agentic-id .nai-kicker {
+  order: 3 !important;
+  justify-self: start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-top: 1px !important;
+  padding: 1px 5px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 82%, transparent) !important;
+  color: var(--nai-solaris-silver) !important;
+  font-size: 0.56rem !important;
+  letter-spacing: 0.12em !important;
+  opacity: 0.85 !important;
+}
+
+:root .apps-menu .nai-agentic-desc {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .nai-agentic-badges .nai-badge {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 76%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-agentic-card .nai-agentic-actions .nai-install,
+:root .apps-menu .nai-agentic-card .nai-agentic-actions button[data-skin="solid"] {
+  background: color-mix(in oklab, var(--nai-solaris-gold) 12%, var(--nai-solaris-graphite)) !important;
+  color: color-mix(in oklab, var(--nai-solaris-gold) 82%, white) !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 32%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-agentic-card .nai-agentic-actions .nai-install:hover:enabled,
+:root .apps-menu .nai-agentic-card .nai-agentic-actions button[data-skin="solid"]:hover:not(:disabled) {
+  background: color-mix(in oklab, var(--nai-solaris-gold) 22%, var(--nai-solaris-graphite)) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 56%, transparent) !important;
+}
+
+// ---------------------------------------------------------------------------
+// Featured strip: 33% smaller than the current stretched rail. Fixed 112px
+// columns (the original 112px design) instead of auto-fit 1fr, which was
+// inflating the tiles to ~170px on a 950px pane. Left-aligned, no stretch.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-featured-grid {
+  grid-template-columns: repeat(auto-fill, 112px) !important;
+  gap: 8px !important;
+  justify-content: start !important;
+}
+
+:root .apps-menu .nai-featured-card {
+  width: 112px !important;
+  max-width: 112px !important;
+}
+
+:root .apps-menu .nai-featured-tile {
+  width: 112px !important;
+  max-width: 112px !important;
+}
+
+:root .apps-menu .nai-featured-name {
+  font-size: 0.68rem !important;
+  line-height: 1.15 !important;
+}
+
+:root .apps-menu .nai-featured-badge {
+  font-size: 0.5rem !important;
+  padding: 1px 5px !important;
+}
+
+// ---------------------------------------------------------------------------
+// Agents tab (Agents & Autonomous Runtime). The hub header, counter, empty
+// state and LUSI cards use the same graphite/gold language as every other
+// Solaris surface; the legacy lavender radial box is gone.
+// ---------------------------------------------------------------------------
+:root .apps-menu .nai-agents-header {
+  border-radius: 2px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 74%, transparent) !important;
+  box-shadow: none !important;
+}
+
+:root .apps-menu .nai-agents-header-info h3 {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .nai-agents-header-info .nai-caption {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .nai-agents-header-actions button[data-skin="default"] {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 18%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 70%, transparent) !important;
+}
+
+:root .apps-menu .nai-counter {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 10%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 32%, transparent) !important;
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .nai-agents-empty-card {
+  border-radius: 2px !important;
+  border: 1px dashed color-mix(in oklab, var(--nai-solaris-gold) 22%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 58%, transparent) !important;
+}
+
+:root .apps-menu .nai-agents-empty-icon {
+  border-radius: 2px !important;
+  color: var(--nai-solaris-gold) !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 10%, transparent) !important;
+}
+
+:root .apps-menu .nai-agents-empty-text .nai-caption {
+  color: var(--nai-solaris-silver-dim) !important;
+  opacity: 1 !important;
+}
+
+:root .apps-menu .nai-lusi-card {
+  border-radius: 2px !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 16%, transparent) !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 70%, transparent) !important;
+}
+
+:root .apps-menu .nai-agents-view .nai-section-title {
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .nai-agents-view .nai-inline button[data-skin="transparent"] {
+  color: var(--nai-solaris-silver-dim) !important;
+}
+
+// LUSI control-plane accents and local-service cards inside the Agents tab.
+:root .apps-menu .nai-lusi-detail,
+:root .apps-menu .nai-lusi-lane-icon,
+:root .apps-menu .nai-lusi-model-caps {
+  color: var(--nai-solaris-gold) !important;
+}
+
+:root .apps-menu .nai-lusi-lane {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 55%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 12%, transparent) !important;
+}
+
+:root .apps-menu .nai-lusi-model-tag {
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-gold) 8%, transparent) !important;
+  border-color: color-mix(in oklab, var(--nai-solaris-gold) 24%, transparent) !important;
+  color: var(--nai-solaris-silver) !important;
+}
+
+:root .apps-menu .nai-agents-view .nai-agents-grid > .nai-card {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  padding: 14px !important;
+  border: 1px solid color-mix(in oklab, var(--nai-solaris-gold) 13%, transparent) !important;
+  border-radius: 2px !important;
+  background: color-mix(in oklab, var(--nai-solaris-graphite) 58%, transparent) !important;
+}
+
+/* NAI_SOLARIS_MONOGRAM_OVERRIDE */
+:root img[src*="logo_nai_wordmark"] {
+  content: url("data:image/webp;base64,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");
+  object-fit: contain;
+}

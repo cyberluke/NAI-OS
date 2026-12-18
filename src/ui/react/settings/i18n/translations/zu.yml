@@ -1,0 +1,726 @@
+action:
+  confirm: Uqinisekile?
+  confirm_body: Lesi senzo asinakungcola.
+apps_configurations:
+  app:
+    bindings: Ukubopha (inothi zombili izinketho ziyadingeka)
+    category: Uhlobo
+    category_placeholder: Namunye
+    monitor: Qapha
+    monitor_placeholder: Namunye
+    name: Ibizo
+    ok_create: Dala
+    ok_edit: Buyekeza
+    ok_readonly: Hlela njengomusha
+    options:
+      NoInteractive: Akukho okusebenzayo
+      VdPinned: Khombisa kuzo zonke izindawo zokusebenza
+      WmFloat: I-TWM - Qala ukuntanta
+      WmForce: I-TWM - Force Phatha
+      WmUnmanage: I-TWM - UNANMARAGE
+    options_label: Izinketho Ezengeziwe
+    title_create: Ukudala {{igama}}
+    title_edit: Ukuhlela {{igama}}
+    title_readonly: Ukubuka {{igama}}
+    weg_options_label: Izinketho ze-Dock / Taskbar
+    wm_options_label: Izinketho ze-Window Manager
+    workspace: Indawo
+    workspace_placeholder: Namunye
+  bundled_msg: >-
+    Lokhu kulungiswa okuhlanganisiwe akuhlelekile futhi kuklanyelwe ukukunikeza
+    okuhlangenwe nakho okuhle kakhulu ngaphandle kokwenza ngokwezifiso.
+    Balungiselela ngokuzenzakalelayo izicelo ezivame kakhulu kuwe.
+  bundled_title: I-App Config ehlanganiswe ne-Seleen
+  confirm_delete: Uqinisekile ukuthi ufuna ukususa lolu hlelo / s?
+  confirm_delete_title: Qinisekisa ukususa
+  delete: Cisha
+  export: Thumela kwamanye amazwe
+  export_full: Thumela Amasethingi okuthumela ngaphandle ngesicelo
+  extra_info: >-
+    I-NAI OS isebenzisa kuphela isikhombi esisodwa sohlelo lokusebenza
+    ngalunye (umdlalo wokuqala otholakala) ngakho-ke i-oda lokuthi libalulekile
+    kanjani, njengoba itafula lakamuva lizobekwa phambili, njengoba inothi
+    lihlelwe ngokuzenzakalela kusuka kwakamuva kuya kwakamuva kuya kwakamuva.
+  identifier:
+    add_block: Faka ibhlokhi
+    and: Na-
+    id: Isithombe esithi
+    kind: Khomba ngu
+    matching_strategy: Isu lokuqondanisa
+    matching_strategy_option:
+      contains: Iqukethe
+      ends_with: Iphetha ngokuthi
+      equals: Kuyalingana
+      regex: Inkulumo evamile
+      starts_with: Iqala ngokuthi
+    negation: Hlukana nokufanisa
+    or: Noma
+    remove: Susa ibhulokhi
+    type:
+      class: Ikilasi
+      exe: Exe
+      path: Indlela
+      title: Isihloko
+  import: Ngenisa ezweni
+  import_full: Ngenisa amasethingi ngohlelo lokusebenza
+  new: '-Kwanamuhla'
+  search: Sesha
+  swap: Shintshela
+cancel: Hlikihla
+close: Ngokuminyanisa
+delete: Cisha
+devtools:
+  app_folders: Amafolda wohlelo lokusebenza
+  color_palette: Iphalethi yombala
+  color_palette_note: >-
+    Le mibala ijwayela ngokuzenzakalelayo kumodi yokukhanya/emnyama — umthunzi
+    ngamunye uhlukile-uhlobene nengemuva lamanje, hhayi inani elingashintshi.
+    Wasebenzise esikhundleni semibala enekhodi eqinile ukuze uthole ukusekelwa
+    kwetimu okuzenzakalelayo.
+  custom_config_file: Layisha ifayela le-config yangokwezifiso
+  data_folder: Ifolda yedatha
+  enable: Nika amandla amathuluzi onjiniyela
+  enable_description: >-
+    Ivula amathuluzi athuthukile okuhlola nokulungisa amaphutha abangaphakathi
+    kwe-NAI OS. Ayihloselwe ukusetshenziswa njalo.
+  icons: Izithonjana Ezigciniwe
+  install_folder: Ifolda yokufaka
+  load: Thwala
+  settings_file: Ifayela lezilungiselelo
+  shared_components: Izingxenye Ezijwayelekile ze-SLU
+  simulate_dialog:
+    label: Lingisa Ibhokisi
+    trigger: Qalisa
+  simulate_perm:
+    label: Lingisa Isicelo Semvume Yewijethi
+    result_allowed: ✓ Imvume inikiwe
+    result_denied: ✗ Imvume inqatshiwe
+    trigger: Lingisa
+    widget_id_placeholder: '@author/widget-name'
+  tools: Amathuluzi
+  unlock_shortcuts: Vula Izinqamuleli Zokufunda Kuphela
+  unlock_shortcuts_description: >-
+    Vumela izinqamuleli zokuhlela ezivame ukufunda kuphela (isb. ukukhishwa
+    kwesistimu).
+  unstable_optimizations: Ukulungiselelwa Okungazinzile
+  unstable_optimizations_description: >-
+    Nika amandla amafulegi e-Chromium okuhlola anciphisa ukusetshenziswa
+    kwe-RAM. 
+
+    Isexwayiso: uma iwijethi iphahlazeka, wonke amawijethi abelana ngesilayishi
+    esifanayo azophahlazeka ndawonye.
+  widgets_debug:
+    actions: Izenzo
+    empty: Awekho amawijethi alayishiwe. Chofoza okuthi Vuselela.
+    instance_id: I-ID yesimo
+    monitor_id: I-ID yokuqapha
+    open_devtools: I-DevTools
+    refresh: Vuselela
+    status: Isimo
+    tab: Amawijethi
+    widget_id: I-ID Yewijethi
+discord_banner:
+  message: >-
+    Xhumana nabanye abasebenzisi be-NAI OS, thola usizo, yabelana
+    ngezindikimba, futhi uhlale unolwazi lwakamuva ngezindaba zakamuva.
+  title: Joyina umphakathi wethu
+extras:
+  backup_group: I-Cloud Backup
+  backup_last_sync: Ukuvumelanisa kokugcina
+  backup_never_synced: Ayikaze ivumelaniswe
+  backup_sync: Vumelanisa izilungiselelo kumafu
+  backup_sync_description: Yenza isipele ngokuzenzakalelayo futhi ubuyisele izilungiselelo zakho ngefu.
+  clear_icons: Sula i-Cold yesistimu ye-System
+  clear_icons_tooltip: >-
+    Ukuqalisa kabusha kungadingeka ukuthi kusebenze ngokuphelele kuwo wonke
+    amawijethi
+  discord_rpc: Hlukanisa ubukhona obucebile
+  discord_rpc_description: Bonisa wonke umuntu onesitayela!
+  exit: Quit / Phuma
+  relaunch: Qondisa amandla ehlehliseyo
+  streaming_mode: Imodi yokusakaza
+  streaming_mode_description: >-
+    Ishintsha ulwazi olubucayi (isb. ama-imeyili) ngezibambi-ndawo ukuze
+    kuvikelwe ubumfihlo ngesikhathi sokurekhoda noma izithombe-skrini.
+  version: Ukuhumushela
+  version_fixed: >-
+    Uhlelo lokusebenza kanye nezinguqulo ze-WebView2 Runtime zilungisiwe. Lokhu
+    kusho ukuthi uhlelo lokusebenza ngeke luthole ukubuyekezwa futhi Isikhathi
+    sokusebenza seWebView2 ngeke sibuyekezwe ngokuzenzakalelayo ngezibuyekezo
+    ze-Windows.
+general:
+  accent_color: Umbala we-Accent
+  date_format: Ifomethi yosuku
+  date_format_how_to: Ibhalwa kanjani ifomethi yedethi?
+  hardware_acceleration: I-Hardware Acceleration
+  hardware_acceleration_description: >-
+    Ukukhubaza ukusheshisa kwehadiwe kuzonciphisa ukusetshenziswa kwememori.
+    Kuphephile ukukhubaza uma ungasebenzisi ukugqwayiza okusindayo, noma
+    amawijethi angawodwana asengaphoqa ukusetshenziswa kwe-GPU ngaphandle
+    kwalokhu kulungiselelwa.
+  icon_pack:
+    available: Amaphekhi esithonjana atholakalayo
+    selected: Amaphekhi Wesithonjana Asebenzayo
+  language: Ulimi
+  monday: UMsombuluko
+  performance_mode:
+    label: Ukuthuthukisa
+    on_battery: Ebhethri
+    on_energy_saver: Ku-Sergy Saver
+    options:
+      disabled: '-Gogekile'
+      extreme: '-Dlulele'
+      minimal: '-Ncilula'
+    plugged: Ixhunyiwe noma ishaja
+  polling_interval: Isikhathi sokuvota sesistimu
+  polling_interval_description: >-
+    Kukangaki (ngemizuzwana) i-NAI OS ihlola izinsiza zesistimu njenge-CPU,
+    i-RAM, inethiwekhi, nomsebenzi wediski. Inombolo encane isho izibuyekezo
+    ezivame kakhulu, kodwa ukusetshenziswa kwensiza ephakeme kancane.
+  saturday: NgoMgqibelo
+  start_of_week: Ukuqala Kweviki
+  startup: Gijima ekuqaleni?
+  sunday: NgeSonto
+  suspend_on_game_mode: Misa amawijethi kumodi yegeyimu
+  suspend_on_game_mode_description: >-
+    Uma i-Windows Game Mode isebenza, wonke ama-webview ewijethi ayachithwa
+    ukuze akhulule i-CPU nenkumbulo yomdlalo. Amawijethi abuyiselwa
+    ngokuzenzakalela uma i-Game Mode iphela.
+  theme:
+    available: Izingqikithi Ezitholakalayo
+    selected: Izindikimba ezisebenzayo
+global: Umhlaba jikelele
+header:
+  labels:
+    config: Ukulungiswa
+    developer: Obathuthukisi
+    extras: Okungatha
+    general: Jwayelekile
+    home: Ikhaya
+    iconpack: I-Icon Packs
+    monitors: Ukuqapha
+    plugin: Amaplithi
+    resources: Izinsizakusebenza
+    session: I-akhawunti
+    shortcuts: Amashoshothi
+    soundpack: Amaphakethe omsindo
+    specific_apps: Izilungiselelo ngesicelo
+    theme: Izingqizi
+    virtual_desk: Ama-Virtual Desktops
+    wallpaper: Ama-Wallpaper
+    widget: Amawijethi
+home:
+  new_resources: Izinsizakusebenza ezintsha
+inherit: Dla ifa
+inProgress: Kuyaqhubeka...
+insert: Faka
+join_us: Sijoyine!
+loading: Iyalayisha ...
+miscellaneous: '-Nhlobonhlobo'
+monitors_configurations:
+  label: Qapha {{inkomba}}
+more: Okuningi
+'no': '-Nokuba'
+open: Vula
+quit: Yeka
+remove: Susa
+reset_all_to_default: Setha kabusha konke kumanani azenzakalelayo
+reset_configurations: Setha kabusha ukucupha
+reset_to_default: Setha kabusha ngenani elizenzakalelayo
+resources:
+  affected_widgets: Amawijethi Athintekile
+  app_outdated: Lesi sisetshenziswa sidinga uhlobo olusha lweNAI OS ukusebenza kahle.
+  coming_soon: Kuyeza maduze
+  corrupted_wallpaper: >-
+    Yehlulekile ukukhipha isithonjana - ifomethi yevidiyo eyonakele noma
+    engasekelwe
+  delete: Susa insiza
+  discover: Thola izinsiza ezengeziwe
+  has_update: Isibuyekezo siyatholakala
+  high_impact: Umthelela ophezulu ekusebenzeni
+  import_wallpapers: Ngenisa amaphephadonga endawo
+  included_plugins: Kufakwe ama-plugin
+  modified: Kushintshiwe
+  open_folder: Ifolda Yezisetshenziswa
+  outdated: >-
+    Lo mthombo wenzelwe inguqulo endala yeNAI OS futhi ingahle isebenze
+    kahle.
+  see_on_website: Bona kuwebhusayithi
+  update_now: Buyekeza
+  updates_available: Izibuyekezo Ziyatholakala
+  updates_available_description: Izinsiza ezilandelayo zinezibuyekezo ezitholakalayo.
+review_request:
+  not_now: Hhayi manje
+  sure: Impela!
+  title: Ujabulela i-NAI OS?
+save: Hlenga
+save_and_restart: Gcina futhi Qalisa kabusha
+search: Sesha
+see_more: Buka Okuningi
+session:
+  logout: Phuma ngemvume
+  plan: Hlela
+  sign_in: Ngena ngemvume
+  sign_in_hint: Isiphequluli sakho sizovuleka ukuze ungene ngemvume ngokuphephile.
+  upgrade_to: Thuthukela ku
+shortcuts:
+  disabled_tooltip: Iwijethi kanye nezinqamuleli zayo kukhutshaziwe
+  duplicate_error: Kutholwe izinqamuleli ezishayisanayo
+  duplicate_error_hint: >-
+    Ezinye izinqamuleli zabelwe izenzo eziningi. Khubaza eyodwa yamawijethi
+    angqubuzanayo noma yabela kabusha ukhiye oyimpinda obophezelayo ukuze
+    uxazulule.
+  enable: Nika amandla uhlelo lwezinqamuleli ezakhelwe ngaphakathi
+  enable_tooltip: >-
+    Khubaza uma uzosebenzisa uhlelo lwakho lwezinqamuleli usebenzisa iklayenti
+    le-NAI OS
+  labels:
+    create_new_workspace: Dala indawo yokusebenza entsha
+    create_new_workspace_row: Dala Umugqa Wendawo Yokusebenzela Entsha
+    destroy_current_workspace: Ukubhubhisa indawo yokusebenza yamanje
+    misc_force_quit: Amandla ayeke
+    misc_force_restart: Force Qala kabusha
+    move_to_workspace: Hambisa ku-Workpace {{0}}
+    pause_toggle: Misa isikhashana/Qalisa kabusha Izinqamuleli
+    send_to_next_workspace: Thumela Iwindi Endaweni Yokusebenzela Elandelayo
+    send_to_previous_workspace: Thumela Iwindi Endaweni Yokusebenzela Yangaphambilini
+    send_to_workspace: Thumela kwi-Workpace {{0}}
+    send_to_workspace_down: Thumela Iwindi Endaweni Yokusebenzela Ngezansi
+    send_to_workspace_up: Thumela Iwindi Endaweni Yokusebenzela Ngenhla
+    switch_to_next_workspace: Shintshela endaweni yokusebenzela elandelayo
+    switch_to_previous_workspace: Shintshela endaweni yokusebenza edlule
+    switch_to_workspace_down: Shintshela Endaweni Yokusebenzela Ngezansi
+    switch_to_workspace_up: Shintshela Endaweni Yokusebenzela Ngenhla
+    switch_workspace: Shintshela endaweni yokusebenza {{0}}
+  readonly_tooltip: Lesi isinqamuleli esifundwayo kuphela
+  reset: Setha kabusha okuzenzakalelayo
+sides:
+  bottom: Esinqeni
+  left: '-Bunxele'
+  right: Ngakwesokudla
+  top: Isihloko
+toolbar:
+  auto_hide: Fihla okuzenzakalelayo
+  auto_hide_touch_disabled: Ukufihla ngokuzenzakalela akutholakali kumadivayisi wesikrini esithintwayo
+  delay_to_hide: Libazise ukucasha
+  delay_to_show: Libazisa ukubonisa
+  dock_side: Ukuma
+  enable: Nika amandla amathuluzi e-fancy
+  hide_mode:
+    always: Njalo
+    never: Ungalokothi
+    on_overlap: Ngokugqagqana
+  item_size: Usayizi Wento
+  label: Indawo yamathuluzi
+  margin: Usayizi Wemajini
+  padding: Usayizi wePadding
+  placeholder: {}
+update:
+  available: Ukuvuselelwa Kuyatholakala!
+  channel: Isiteshi sokuvuselela
+  downloading: Ukulanda ...
+wall:
+  blur: Impumpula
+  cancel: Khansela
+  close: Vala
+  collection_name: Igama Leqoqo
+  collections: Amaqoqo
+  contrast: Ukuqhathanisa
+  corrupted_wallpapers_message: 'Izithombe zangemuva ezonakele, cabanga ukususa lezi:'
+  coverage_pause_threshold: Misa isikhashana umkhawulo (ukufakwa kwewindi)
+  create: Dala
+  create_collection: Dala Iqoqo
+  default_collection: Iphephadonga elizenzakalelayo noma iqoqo
+  default_collection_description: >-
+    Kusetshenziswa kuwo wonke amamonitha nezindawo zokusebenza ezingenayo isethi
+    ethile yokukhipha.
+  delete_collection: Susa Iqoqo
+  edit_collection: Hlela Iqoqo
+  extend: Nweba okuyinhloko
+  fit:
+    contain: Qukethe
+    cover: Mbathisa
+    fill: Gcwalisa
+  flipHorizontal: Flip ovundlile
+  flipVertical: Flip mpo
+  generating_thumbnails: Ikhiqiza Izithonjana zangemuva
+  hours: amahora
+  interval: Shintsha iphepha lokunamathisela odongeni
+  minutes: imizuzu
+  monitor_collection: Gada Iqoqo
+  multimonitor_behaviour: Ukuziphatha kwe-Multimonitor
+  muted: Thulisa Video Audio
+  no_background: >-
+    Umbukiso wesilayidi esingenalutho, usebenzisa ingemuva le-theme
+    esikhundleni.
+  no_collections: >-
+    Awekho amaqoqo adaliwe okwamanje. Chofoza inkinobho ethi + ukuze udale
+    eyodwa.
+  objectFit: Isendlalelo semuva
+  objectPosition: Isikhundla sangemuva
+  overlayColor: Umbala obheke phambili
+  overlayMixBlendMode: Hlanganisa imodi ehlanganisiwe
+  per_monitor: Ngemonitha ngayinye
+  per_monitor_config: Ukucushwa kwe-Monitor ngayinye
+  playback: Ijubane lokudlala
+  position:
+    bottom: Esinqeni
+    center: Indawo yangaphakathi impela
+    left: '-Bunxele'
+    right: Ngakwesokudla
+    top: Isihloko
+  processing_video: Icubungula ividiyo
+  random: Nge-slideshow engahleliwe
+  saturation: Ukutacwaba
+  seconds: imisa
+  select_collection: Khetha Iqoqo
+  thumbnail_generation_complete: Ukukhiqizwa Kwesithonjana Kuqediwe
+  thumbnail_generation_finished: Ukwenziwa kwezithonjana kuqede ngempumelelo
+  use_accent_color: Sebenzisa umbala wokugcizelela isithombe sangemuva
+  wallpaper_collection: Ukuqoqwa kwamaphephadonga
+  wallpaper_settings: Izilungiselelo zangemuva
+  wallpapers: Izithombe zangemuva
+  wallpapers_and_collections: Izithombe zangemuva namaqoqo
+  withOverlay: Ngokumbondelana
+  workspace_collections: Amaqoqo wendawo yokusebenza
+weg:
+  auto_hide: Fihla okuzenzakalelayo
+  auto_hide_touch_disabled: Ukufihla ngokuzenzakalela akutholakali kumadivayisi wesikrini esithintwayo
+  delay_to_hide: Libazise ukucasha
+  delay_to_show: Libazisa ukubonisa
+  dock_side: Ukuma
+  filtering: Ukuhlunga kwento
+  gap: Insungubezi
+  hide_mode:
+    always: Njalo
+    never: Ungalokothi
+    on_overlap: Ngokugqagqana
+  import_error: Yehlulekile ukungenisa izinto zebha yomsebenzi
+  import_from_taskbar:
+    button: Ngenisa usuka kubha yomsebenzi weWindows
+    label: Ngenisa Izinto Eziphiniwe
+  import_no_items: Azikho izinto eziphiniwe ezitholakele kubha yomsebenzi ye-Windows
+  import_success: >-
+    Ingenise ngempumelelo izinto ezingu-{{count}} ukusuka kubha yomsebenzi
+    ye-Windows
+  items:
+    gap: Isikhala phakathi kwezinto
+    label: Into
+    middle_click_action:
+      close_app: Vala Uhlelo Lokusebenza
+      label: Isenzo Sokuchofoza Phakathi
+      open_new_instance: Vula Isimo Esisha
+    pinned_visibility:
+      always: Njalo
+      label: Ukubonakala Kwezinto Eziphiniwe
+      when_primary: Lapho imonitha iyinhloko
+    show_instance_counter: Khombisa i-Windows Counter
+    show_window_title: Khombisa isihloko esivulekile sewindi (okuvundlile)
+    size: Usayizi wento
+    split_windows: Hlukanisa iWindows (into eyodwa ngewindi ngalinye)
+    temporal_visibility:
+      all: Konke
+      label: Ukubonakala Kwezinto Ezingaphiniwe
+      on_monitor: Ku-Monitor
+  label: Dock / taskbar
+  margin: Image
+  mode:
+    full_width: Ububanzi besikrini esigcwele
+    min_content: Kuncane njengoba kungaba
+  padding: Idilidi
+  show_end_task: Khombisa umsebenzi wokugcina kubha yomsebenzi
+  width: Ububanzi
+  predictiveDock:
+    browser_title_change_features: Qagela namathebhu esiphequluli
+    browser_title_change_features_desc: >-
+      Isebenzisa isihloko sethebhu yesiphequluli esisebenzayo njengethagethi
+      yokubikezela (Chrome / Firefox / Edge). VILA ngokuzenzakalelayo: izihloko
+      zamathebhu esiphequluli ziyashintsha kukho konke ukushintshwa kwethebhu,
+      ngakho ukunika amandla lokhu kubikezela amathebhu esikhundleni samawindi,
+      okunikeza amamethrikhi angcono kodwa anomsindo. Idinga ukuqagela kweleveli
+      yewindi ukuthi kuvulwe.
+    clipboard_change_feature: Isici sokushintsha ibhodi lokunamathisela
+    clipboard_change_feature_desc: >-
+      Yengeza isignali "yebhodi lokunamathisela eshintshiwe" njengesu
+      lokubikezela. Kusetshenziswa kuphela iqiniso lokuthi ibhodi lokunamathisela
+      lishintshiwe - okuqukethwe kulo akufundiwe noma kugcinwe.
+    debug_overlay: Imbondela yokususa iphutha
+    debug_overlay_desc: >-
+      Idweba imbondela ebonisa izibikezelo eziphezulu nezikolo zazo ukuze ukwazi
+      ukuhlola ukuthi isibikezeli senzani.
+    enabled: Nika amandla idokhi yokubikezela
+    enabled_desc: >-
+      Isebenzisa isiqoqi sokugxila futhi ibikezele iwindi lakho elilandelayo.
+      Azikho izinto ezibukwayo eziboniswayo kuze kube yilapho isibikezelo
+      sesifudumala futhi kufinyelelwa ukuguqulwa okuncane.
+    keyboard_rate_features: Izici zezinga lomsebenzi wekhibhodi
+    keyboard_rate_features_desc: >-
+      Isebenzisa ukuthi uthayipha ngokushesha kangakanani njengesibikezelo.
+      Kusetshenziswa amanani ahlanganisiwe kuphela - ubunikazi obuyinhloko
+      abuthwetshulwa.
+    label: I-Predictive Dock
+    neural_lusi: I-Neural prediction (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      I-Neural next-focus scoring isebenza njenge-CLIENT ye-LUSI Engine eyabiwe
+      (Qwen3-Reranker reran lane, NPU-first). I-NAI OS ayilokothi ilayishe
+      amamodeli ngokuqhubekayo — umenzeli wamamodeli ungumnikazi we-NPU. Nika
+      amandla okuthi "Phromotha i-neural" ngenhla ukuze uhlanganise isikolo
+      se-LUSI kabusha sibe isibikezelo esiyinhloko uma isango lendawo selisebenza;
+      uma kungenjalo isisekelo se-CPU Markov sihlala siyinhloko.
+    neural_lusi_status: >-
+      Isebenza ku-LUSI Engine rerank lane (NPU → GPU → CPU). Asikho isikhethi
+      sedivayisi esihlukile: isango elabiwe liphethe umzila wedivayisi.
+    min_transitions_for_visuals: Izinguquko ezincane ngaphambi kokubonwayo
+    min_transitions_for_visuals_desc: >-
+      Zingaki izinguquko zokugxilisa ingqondo okufanele zibonwe isibikezelo
+      ngaphambi kokuthi siqale ukubonisa izibikezelo ezibonakalayo. Amanani
+      aphezulu ayenza igcineke kakhulu.
+    neural_primary: Nyusa i-neural (sebenzisa i-LUSI NPU)
+    neural_primary_desc: >-
+      Ihlanganisa LUSI isikolo se-Engine's (NPU renk) sibe isibikezelo
+      esiyinhloko. Uma isango lasendaweni lingasebenzi, isisekelo esithembekile
+      se-CPU Markov sihlala siyinhloko futhi lokhu akunawo umthelela.
+    pointer_features: Izici ze-Pointer trajectory
+    pointer_features_desc: >-
+      Isebenzisa i-pointer trajectory kanye namasignali ebanga ukuya kudokhi ukuze
+      icwenge izibikezelo ngenkathi uhambisa igundane.
+    shadow_only: Imodi yesithunzi (ukubikezela, akukho okubonakalayo)
+    shadow_only_desc: >-
+      Isebenzisa ukuqagela ngemuva ukuze kuqoqwe idatha ngaphandle kokubonisa
+      okubonakalayo. Vula lokhu ukuze uvumele isibikezelo sifudumale buthule.
+    surface_predicted_window: Bonisa iwindi elibikezelwe kudokhi
+    surface_predicted_window_desc: >-
+      Ibhekana ne-WINDOW ebikezelwe njenge-chip yesikhashana echofozekayo eduze
+      kwesithonjana seqembu layo (ukuchofoza kugxile kulelo windi ngqo). VALA
+      ukuze uthole umkhondo obonakalayo kuphela: isithonjana sohlelo lokusebenza
+      lwe-halo / ukukhanya kwangaphandle sisabonisa ukubikezela, kodwa akukho
+      okungeziwe okujovwe kudokhi noma okugxilile.
+    strength_band_breath: Ubuncane bebhande lokuphefumula (0-1)
+    strength_band_breath_desc: >-
+      Amandla amancane okugqamisa akhiqiza ibhendi yokubuka yokuqala
+      (ephefumulayo). Okuphansi = idokhu isabela ekuqaguleni okubuthakathaka.
+    strength_band_halo: Ubuncane bebhendi ye-Halo (0-1)
+    strength_band_halo_desc: >-
+      Amandla amancane okugqamisa ebhendi ye-halo. Kufanele uhlale ngaphezu
+      kwebhande lokuphefumula elincane.
+    strength_band_strong: Ubuncane bebhendi obuqinile (0-1)
+    strength_band_strong_desc: >-
+      Amandla amancane okugqamisa ebhendi eqinile. Kufanele ihlale ngaphezu
+      kwenani eliphansi lebhendi ye-halo.
+    strength_band_pulse: Ubuncane bebhendi ye-Pulse (0-1)
+    strength_band_pulse_desc: >-
+      Amandla amancane okugqamisa ebhendi eqine kakhulu (i-pulse). Kufanele ihlale
+      ngaphezu kwenani eliphansi lebhendi eliqinile.
+    activation_threshold: Gqamisa umkhawulo wokwenza kusebenze (0-1)
+    activation_threshold_desc: >-
+      Ukuzethemba kokubikezela (0-1, isb. 0.38 = 38%) kuyadingeka ukuze UQALE
+      ugqamise iwindi elibikezelwe. Iphakamisa/yehlisa ibha uma idokhi isabela
+      ngokushesha. Kusetshenziswa bukhoma kuwo wonke ama-recompute.
+    deactivation_threshold: Gqamisa umkhawulo wokuvala (0-1)
+    deactivation_threshold_desc: >-
+      Ukuzethemba kokubikezela ngezansi lapho okuvelele okusebenzayo kuyehliswa
+      (okuzenzakalelayo 0.18). Kugcine kucacile ngaphansi komkhawulo wokwenza
+      kusebenze i-hysteresis ezinzile.
+    window_level: Ukubikezela kwezinga lewindi
+    window_level_desc: >-
+      Ibikezela amawindi aphathekayo ngaphakathi kwezinhlelo zokusebenza
+      esikhundleni sokubikezela uhlelo lokusebenza ngokwalo.
+    profiles: Amaphrofayili wokubikezela
+    active_profile: Iphrofayela esebenzayo
+    active_profile_desc: >-
+      Amaphrofayili ayizifanekiso. Ukukhetha eyodwa kusebenzisa imingcele yayo,
+      ubumbudumbudu obuphokophelwe, ukukhethwa kwemodeli kanye nenqubomgomo
+      yokugxila okuzenzakalelayo ekucushweni okubukhoma.
+    profile_actions: Phatha amaphrofayili
+    profile_edit: Hlela iphrofayela
+    profile_duplicate: Impinda
+    profile_delete: Susa
+    profile_delete_confirm: Susa le phrofayela yangokwezifiso? Iphrofayela esebenzayo ayikwazi ukususwa.
+    profile_saved: Iphrofayela ilondoloziwe.
+    profile_duplicated: Iphrofayela iphindiwe.
+    profile_applied: Iphrofayela isetshenzisiwe.
+    profile_builtin: >-
+      Amaphrofayili akhelwe ngaphakathi afundwa kuphela. Phinda okukodwa ukuze
+      udale iphrofayela yangokwezifiso.
+    profile_modified_hint: >-
+      Ukushintsha amanani alawulwa yiphrofayili kudala/buyekeza iphrofayili
+      Ngokwezifiso ukuze ukumisa kwakho kungalokothi kubhalwe phezu buthule.
+    profile_export: Thekelisa
+    profile_import: Ngenisa
+    profile_import_hint: >-
+      Namathisela inqwaba yephrofayela ethunyelwe isuka kokunye ukufakwa kwe-NAI
+      OS. Ama-id akhelwe ngaphakathi anqatshiwe; zingenise njengamaphrofayili
+      angokwezifiso esikhundleni salokho.
+    profile_imported: Amaphrofayili angenisiwe.
+    profile_export_hint: >-
+      Kopisha le nqwaba ukuze wenze isipele noma uhambise amaphrofayela akho
+      angokwezifiso.
+    profile_copy: Kopisha
+    profile_reset: Setha kabusha njengasekuqaleni
+    profile_reset_confirm: >-
+      Buyisela amaphrofayili akhelwe ngaphakathi futhi usebenzise i-Balanced?
+      Amaphrofayela ngokwezifiso azosuswa.
+    profile_reset_done: Amaphrofayili asethwe kabusha abe okumisiwe kwasembonini.
+    profile_name: Igama lephrofayela
+    profile_save: Londoloza
+    profile_cancel: Khansela
+    target_label: Ithagethi yokubikezela
+    browser_tab_granularity: Imbudumbudu eqondisiwe
+    browser_tab_granularity_desc: >-
+      Uhlelo lokusebenza lugoqa wonke amawindi; Iwindi libikezela izindawo
+      zokusebenza namafasitela angewona awesiphequluli; Ithebhu iphinda ibikezele
+      ithokheni yesayithi yethebhu yesiphequluli esebenzayo. Amawindi
+      ayimfihlo/e-incognito awabaliwe njalo.
+    browser_tab_granularity_app: Isicelo
+    browser_tab_granularity_window: Iwindi / indawo yokusebenza
+    browser_tab_granularity_tab: Ithebhu yesiphequluli / isayithi
+    shadow_models: NAI Multi-Hop nokuhlola
+    shadow_model_enabled: Yenza ukuhlolwa kwesithunzi
+    shadow_model_enabled_desc: >-
+      Ihlola imodeli yombangi kulo lonke ushintsho ngaphandle kwemodeli
+      yokukhiqiza. Amamethrikhi avela Kumhloli.
+    shadow_model: Umbangi wethunzi
+    shadow_model_desc: >-
+      Isebenzisa NAI Multi-Hop injini (Multi-Hop-1) ngokuhambisana
+      nesibikezelo sokukhiqiza. Ayishintshi ukugxila kwayo ngokwayo.
+    shadow_model_none: Lutho
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + izisekelo
+    multi_hop_enabled: Nika amandla i-NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Isebenzisa NAI Multi-Hop injini (imodeli Multi-Hop-1, Multi-Hop amagrafu
+      enhloso ye-multi-hop, arXiv 2603.21653) njengesithunzi kanye/noma
+      esiyinhloko. Indawo yokuhlola ehlanganisiwe isebenza ngaphandle
+      kokuhlinzekwa.
+    multi_hop_hops: Multi-Hop ama-hops (1-3)
+    multi_hop_hops_desc: >-
+      Inombolo yamagrafu esikhathi se-multi-hop asetshenziswa ekuqondeni. I-3
+      iyisakhiwo Multi-Hop-1 esigcwele; 1 isisekelo sokukhishwa kwe-hop.
+    multi_hop_eta: Ikhanda le-ETA elifundiwe (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Isebenzisa ikhanda lesikhashana eliqeqeshwe ngokuhlukene le-Multi-Hop-1 ukuze
+      kube nesikhathi sokushintsha. Ngaphandle kwayo ayikho i-ETA eboniswayo —
+      akukaze kube isimeli esingaguquki.
+    multi_hop_device: Multi-Hop idivayisi yokwenza (LUSI)
+    multi_hop_device_desc: >-
+      I-CPU isebenzisa Multi-Hop-1 igrafu lapho kucutshungulwa khona (umzila LUSI
+      awukakathuthwanga okwamanje). Imizila yokukhetha ye-NPU/GPU ngomzila
+      okwabelwana ngawo LUSI/OpenVINO uma isitholakala; uma kungenjalo isikhathi
+      sokusebenza sibika isizathu sokubuyela emuva se-CPU.
+    multi_hop_device_cpu: I-CPU (in-process Rust)
+    multi_hop_device_xe: I-Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: I-Discrete GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: I-Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Sebenzisa NAI Multi-Hop (Multi-Hop-1) njengemodeli eyinhloko
+    multi_hop_primary_desc: >-
+      Vala ngokuzenzakalelayo. Nika amandla kuphela ngemva kokuthi Umhloli ebonise
+      i-Multi-Hop-1 ishaya izisekelo zewindi langaphambili/i-Markov kudatha
+      yangempela. Amasango okulinganisa agxila ngokuzenzakalelayo ngokuzimela.
+    multi_hop_tagline: Ama-hops amathathu ngaphambi kwakho. 🐇
+    model_status: Isimo semodeli
+    model_checkpoint: Indawo yokuhlola
+    model_train: Qeqesha imodeli yendawo
+    model_promote: Vula indawo yokuhlola
+    model_rollback: I-Rollback
+    model_training_started: Ukuqeqeshwa kwaqala ngemuva; inqubekelaphambili ivela kuMhloli.
+    model_promoted: Indawo yokuhlola yenziwe yasebenza.
+    model_rolled_back: Indawo yokuhlola yangaphambilini ibuyiselwe.
+    training_ready: >-
+      Umqeqeshi wendawo we-PyTorch kanye Multi-Hop-amathuluzi okuqeqesha ezakhiwo
+      ayatholakala.
+    training_unavailable: 'Ukuqeqeshwa akutholakali: {{reason}}'
+    offline_metrics: >-
+      Ukudlala futhi ungaxhunyiwe ku-inthanethi · ukuhlola acc@1 {{acc1}}% · acc@3
+      {{acc3}}% · walk-fwd {{walk}}% · n={{n}}
+    calibration_label: Ukulinganisa nokuzithiba
+    abstain_threshold: Yeka ukuzethemba okungaphansi
+    abstain_threshold_desc: >-
+      Ngaphansi kwaleli thuba elingahluziwe isikhathi sokusebenza asibonisi
+      ukubikezela (ukwehla kokufakwayo, ukuvinjelwa kuyenyuka). Ukulinganisa
+      kusasebenzisa uhlu oluphelele lwekhandidethi.
+    min_calibration_samples: Amasampula amancane ngomgqomo wokulinganisa ngamunye
+    min_calibration_samples_desc: >-
+      Amathuba alinganiselwe akhishwa kuphela uma umgqomo wawo wamathuba unale
+      miphumela eminingi ebhekiwe. Kuze kube yileso sikhathi isikolo sezinga
+      esingahluziwe siboniswa singalinganisiwe.
+    activation_requires_calibration: Idinga ukulinganisa kokugxila okuzenzakalelayo
+    activation_requires_calibration_desc: >-
+      Ukugxila okuzenzakalelayo kwenqatshwa kuze kube yilapho umgqomo wamathuba
+      ulinganiswa, ngisho nalapho umkhawulo wehliswa.
+    auto_focus_label: Izivikelo zokugxila ezizenzakalelayo
+    automatic_focus_enabled: Vumela ukugxila okuzenzakalelayo
+    automatic_focus_enabled_desc: >-
+      Ikhutshazwe ngokuzenzakalela. Idinga imodi ye-WM AutoFocus nayo. Ungalokothi
+      uvuse ngenkathi uthayipha/uhudula, phakathi nokuqukethwe kwesikrini
+      esigcwele/semodali/ukukhiya, ngesikhathi sokupholisa, noma ngenkathi
+      imisiwe.
+    automatic_focus_min_confidence: Ukuzethemba okulinganiselwe okulinganiselwe
+    automatic_focus_min_confidence_desc: >-
+      Ukugxila okuzenzakalelayo kudinga okungenani lokhu ukuzethemba
+      okulinganiselwe. Kugcine kuphezulu.
+    automatic_focus_cooldown_ms: Ukuphola phakathi kokwenza kusebenze (ms)
+    automatic_focus_cooldown_ms_desc: Isikhathi esincane phakathi kwezenzo ezimbili zokugxila kohlelo.
+    automatic_focus_max_false_streak: Misa isikhashana ngemva kokwenza kusebenze okungalungile kuka-N
+    automatic_focus_max_false_streak_desc: >-
+      Ukwenza kusebenze okulandelanayo umsebenzisi akususe ngokushesha.
+      Ukufinyelela lokhu kumisa ukugxila okuzenzakalelayo.
+    automatic_focus_suspend_ms: Ubude besikhathi sokumiswa (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Ukugxila okuzenzakalelayo kuhlala isikhathi eside kangakanani ngemva
+      kokufinyelelwa kochungechunge lwamanga.
+    prediction_horizon_ms: Umkhathizwe wokubikezela (ms)
+    prediction_horizon_ms_desc: >-
+      Iwindi lesikhathi elisetshenziselwa ukulinganisa okuseduze kanye nokwethulwa
+      kwe-ETA. Amathuba okushintsha angaphakathi kwe-Markov ahlala engamasiginali
+      ahlukile.
+    legacy_neural_label: Ifa le-neural renk
+welcome:
+  give_a_review: Nikeza Isibuyekezo
+  message: >-
+    I-NAI OS iyindawo yamahhala nevulekile yedeskithophu yeWindows. Lapha
+    unokulawula okugcwele kokuthi ideskithophu yakho ibukeka futhi iziphatha
+    kanjani, okukuvumela ukuthi wenze ngendlela oyifisayo yonke imininingwane
+    ukuze ihambisane nokuhamba komsebenzi wakho nesitayela.
+  ok: Ake siqale!
+  review: >-
+    Uma uthanda ukusebenzisa i-NAI OS, cabanga ukushiya isibuyekezo esitolo —
+    impendulo yakho isiza iphrojekthi ukuthi ikhule futhi ithuthuke.
+  title: Siyakwamukela ku-NAI OS!
+widget:
+  default_instance: Isimo Esizenzakalelayo
+  default_instance_hint: Ihlala isebenza, isebenzisa ukulungiselelwa kwewijethi yempande
+  enable: Nika amandla lewijethi
+  enable_for_monitor: Nika amandla kulo mqaphi
+  extra_instances: Izimo Ezengeziwe
+  instance: Isibonelo
+  instances: Izimo
+wm:
+  animations:
+    duration: Isikhathi se-animation (MS)
+    ease_function: Ukugqwayiza kwe-animation function
+    enable: Nika amandla izithombe zewindi
+  author: Umlobi
+  auto_stack: Isitaki esizenzakalelayo ngesigaba sohlelo lokusebenza
+  border:
+    enable: Nika amandla umngcele wewindi
+    offset: Umngcele we-Offset
+    width: Ububanzi bomngcele
+  description: Ukufanisa
+  drag_behavior: Hudula Ukuziphatha
+  drag_behavior_options:
+    sort: Hlunga (hlela kabusha amawindi ngenkathi uhudula)
+    swap: Shintsha (shintshanisa amawindi ekugcineni kokuhudula)
+  floating:
+    height: Ukuphakama kweWindows okuntantayo
+    title: Usayizi WeWindows Ontantayo
+    width: Ububanzi beWindows obuntantayo
+  layout: Isakhiwo
+  resize_delta: Shintsha usayizi DEDTA (%)
+  space_between_containers: Isikhala phakathi kweziqukathi
+  stack_bar_visibility: Ukubonakala Kwebha Yesitaki
+  stack_bar_visibility_options:
+    always: Njalo
+    as_needed: Njengoba kudingeka
+  workspace_offset: Izindawo zokusebenzela (Margins)
+  workspace_padding: I-Workespashe Padding
+'yes': Yebo

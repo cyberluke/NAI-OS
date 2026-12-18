@@ -1,0 +1,943 @@
+action:
+  confirm: Əminsən?
+  confirm_body: Bu hərəkət geri qaytarıla bilməz.
+apps_configurations:
+  app:
+    bindings: Bağlama (hər iki variant tələb olunur)
+    category: Kateqoriya
+    category_placeholder: Heç kim
+    monitor: Ekran
+    monitor_placeholder: Heç kim
+    name: Ad
+    ok_create: Yaratmaq
+    ok_edit: Aktuallaşdırmaq
+    ok_readonly: Yeni kimi redaktə edin
+    options:
+      NoInteractive: İnteraktiv yoxdur
+      VdPinned: Bütün iş yerlərində göstərin
+      WmFloat: TWM - üzənlərə başlayın
+      WmForce: TWM - Güc idarə edin
+      WmUnmanage: TWM - Unmanage
+    options_label: Əlavə seçimlər
+    title_create: Yaratmaq {{ad}}
+    title_edit: Redaktə {{ad}}
+    title_readonly: Bax {{ad}}
+    weg_options_label: Dock / tapşırıq çubuğu seçimləri
+    wm_options_label: Pəncərə meneceri variantları
+    workspace: İş sahəsi
+    workspace_placeholder: Heç kim
+  bundled_msg: >-
+    Bu paketlənmiş konfiqurasiya düzəliş deyil və özelleştirme olmadan ən yaxşı
+    təcrübəni təmin etmək üçün hazırlanmışdır. Avtomatik olaraq sizin üçün ən
+    çox yayılmış tətbiqləri konfiqurasiya edirlər.
+  bundled_title: Tətbiq Konfiqurasiyası NAI OS ilə birləşdirilmişdir
+  confirm_delete: Bu konfiqurasiya / s silmək istədiyinizə əminsiniz?
+  confirm_delete_title: Silmək təsdiqləyin
+  delete: Silmək
+  export: İxrac etmək
+  export_full: Tətbiq tərəfindən parametrləri ixrac edin
+  extra_info: >-
+    NAI ƏS hər bir proqram üçün yalnız bir identifikatordan istifadə edir (ilk
+    uyğunluq tapıldı) ona görə də necə dəqiqləşdirilmə sırası vacibdir, ən son
+    əlavə olunanlar prioritetləşdiriləcək, çünki cədvəlin defolt olaraq ən
+    sondan köhnəyə doğru çeşidləndiyini nəzərə alın.
+  identifier:
+    add_block: Blok əlavə edin
+    and: Və
+    id: Eyniləşdirici
+    kind: Tərəfindən müəyyənləşdirmək
+    matching_strategy: Uyğun strategiya
+    matching_strategy_option:
+      contains: ehtiva edir
+      ends_with: ilə bitir
+      equals: Bərabərdir
+      regex: Daimi ifadə
+      starts_with: ilə başlayır
+    negation: Uyğunlaşmanı rədd edin
+    or: Və ya
+    remove: Bloku silmək
+    type:
+      class: Sinif
+      exe: Exe
+      path: Yol
+      title: Başlıq
+  import: İdxal etmək
+  import_full: Tətbiqlə Parametrləri İdxal edin
+  new: Yeni
+  search: Axtarış
+  swap: Dəyişdirmək
+cancel: Ləğv etmək
+close: Yaxın
+connections:
+  cast:
+    reconnect: Yenidən qoşulun
+    service: Xidmət
+    start: Experimental Cast başlayın
+    title: Experimental Cast Rollarda
+  club:
+    connect: Qoşun
+    disconnect: Bağlantını kəsin
+    title: Sosial (club.v271.cz)
+  connected: Qoşuldu
+  kelvin:
+    description: >-
+      Söhbəti, yerləşdirmələri, yenidən sıralamasını, AI Visionunu, Pıçıltı
+      transkripsiyasını, Supertonik nitqi və Kelvin vasitəsilə semantik axtarışı
+      başlatmaq üçün NAI ƏS-ni cütləşdirin.
+    pair: Cütləşmə / təmir cütləşməsi
+    privacy: >-
+      Etibarnamələr Windows Credential Vault-da qalır. Kelvin yerli/bulud
+      marşrutunu idarə edir. Kelvin mövcud deyilsə, AI sorğuları açıq şəkildə
+      uğursuz olur; adi yerli axtarış mövcud olaraq qalır. Burada əlaqəni kəsmək
+      Kelvində şəxsiyyəti ləğv etmir.
+    title: Kelvin AI İş Stansiyası
+    unavailable: Cütlənmiş, lakin təsdiqlənməmişdir
+    unpair: NAI ilə əlaqəni kəsin
+    verify: Bağlantını yoxlayın
+  missing: İtkin
+  not_connected: Qoşulmayıb
+  present: təqdim
+  sign_out: Çıxın
+  youtube:
+    account: Hesab
+    api_key: API açarı
+    client_secret: Müştəri sirri
+    credentials: Etibarnamələr
+    oauth_status: OAuth statusu
+    reconnect: Yenidən qoşulun
+    scopes: Əhatə dairələri
+    title: YouTube
+delete: Silmək
+devtools:
+  app_folders: Tətbiq qovluqları
+  color_palette: Rəng Palitrası
+  color_palette_note: >-
+    Bu rənglər avtomatik olaraq işıq/qaranlıq rejiminə uyğunlaşır — hər bir
+    kölgə sabit dəyər deyil, cari fonla kontrast-nisbidir. Avtomatik mövzu
+    dəstəyi əldə etmək üçün sərt kodlu rənglər əvəzinə onlardan istifadə edin.
+  custom_config_file: Xüsusi konfiqurasiya faylını yükləyin
+  data_folder: Məlumat qovluğu
+  enable: Developer alətlərini aktivləşdirin
+  enable_description: >-
+    NAI OS daxili hissələrini yoxlamaq və sazlamaq üçün qabaqcıl alətləri açır.
+    Daimi istifadə üçün nəzərdə tutulmayıb.
+  icons: Keşlənmiş Nişanlar
+  install_folder: Quraşdırma qovluğu
+  load: Yükləmək
+  settings_file: Parametrlər faylı
+  shared_components: SLU Standart Komponentləri
+  simulate_dialog:
+    label: Dialoqu Simulyasiya edin
+    trigger: Tətik
+  simulate_perm:
+    label: Widget İcazə Sorğunu simulyasiya edin
+    result_allowed: ✓ İcazə verildi
+    result_denied: ✗ İcazə rədd edildi
+    trigger: Simulyasiya edin
+    widget_id_placeholder: '@author/widget-name'
+  tools: Alətlər
+  unlock_shortcuts: Yalnız oxumaq üçün qısayolları kiliddən çıxarın
+  unlock_shortcuts_description: >-
+    Normalda yalnız oxumaq üçün olan qısayolları redaktə etməyə icazə verin
+    (məsələn, sistem ləğvi).
+  unstable_optimizations: Qeyri-sabit optimallaşdırmalar
+  unstable_optimizations_description: >-
+    RAM istifadəsini azaldan eksperimental Chromium bayraqlarını aktiv edin.
+
+    Xəbərdarlıq: əgər vidcet qəzaya uğrayarsa, eyni yükləyicini paylaşan bütün
+    vidjetlər birlikdə çökəcək.
+  widgets_debug:
+    actions: Fəaliyyətlər
+    empty: Heç bir vidcet yüklənməmişdir. Yenilə klikləyin.
+    instance_id: Nümunə ID
+    monitor_id: Monitor ID
+    open_devtools: DevTools
+    refresh: Yeniləyin
+    status: Vəziyyət
+    tab: Vidjetlər
+    widget_id: Widget ID
+discord_banner:
+  message: >-
+    Digər NAI ƏS istifadəçiləri ilə əlaqə saxlayın, kömək alın, mövzuları
+    paylaşın və ən son xəbərlərdən xəbərdar olun.
+  title: İcmamıza qoşulun
+extras:
+  backup_export: NAI başlatma ehtiyat nüsxəsini ixrac edin
+  backup_group: Bulud Yedəkləmə
+  backup_import: NAI başlatma ehtiyat nüsxəsini idxal edin
+  backup_last_sync: Son sinxronizasiya
+  backup_never_synced: Heç vaxt sinxronlaşdırılmayıb
+  backup_sync: Parametrləri buludla sinxronlaşdırın
+  backup_sync_description: Bulud vasitəsilə parametrlərinizi avtomatik olaraq yedəkləyin və bərpa edin.
+  clear_icons: Sistem nişanlar önbelleği təmizləyin
+  clear_icons_tooltip: Bütün vidjetlərə tam təsir göstərmək üçün yenidən başlama tələb oluna bilər
+  discord_rpc: Zəngin varlığı ayırın
+  discord_rpc_description: Stiliniz olan hər kəsə göstərin!
+  exit: Çıxmaq / çıxmaq
+  relaunch: Başsız
+  streaming_mode: Yayım rejimi
+  streaming_mode_description: >-
+    Qeydlər və ya skrinşotlar zamanı məxfiliyi qorumaq üçün həssas məlumatları
+    (məsələn, e-poçtlar) yer tutucularla əvəz edir.
+  version: Versiya
+  version_fixed: >-
+    Proqram və WebView2 Runtime versiyaları sabitdir. Bu o deməkdir ki, proqram
+    yeniləmələri qəbul etməyəcək və WebView2 Runtime avtomatik olaraq Windows
+    yeniləmələri ilə yenilənməyəcək.
+general:
+  accent_color: Vurğu
+  autoplay_media: Medianı avtomatik oxutmaq
+  date_format: Tarix formatı
+  date_format_how_to: Tarix formatını necə yazmaq olar?
+  hardware_acceleration: Avadanlıq sürətləndirilməsi
+  hardware_acceleration_description: >-
+    Aparat sürətləndirilməsinin söndürülməsi yaddaş istifadəsini azaldacaq. Ağır
+    animasiyalardan istifadə etmirsinizsə, onu söndürmək təhlükəsizdir,
+    baxmayaraq ki, fərdi vidjetlər bu parametrdən asılı olmayaraq GPU
+    istifadəsini hələ də məcbur edə bilər.
+  high_contrast: Yüksək kontrast
+  icon_pack:
+    available: Mövcud İkon Paketləri
+    selected: Aktiv İkon Paketləri
+  language: Dil
+  launcher_accent: Vurğu
+  launcher_centered: Monitorda mərkəzləşdirilmişdir
+  launcher_cursor: Siçan kursorunun yanında
+  launcher_density: Başlatıcı sıxlığı
+  launcher_placement: Başlatıcının yerləşdirilməsi
+  monday: bazar ertəsi
+  nai_group: NAI başlatma cihazı və media
+  performance_mode:
+    label: Optimallaşdırmalar
+    on_battery: Batareyada
+    on_energy_saver: Enerji qənaətçisi haqqında
+    options:
+      disabled: Əlil
+      extreme: Ekstremal
+      minimal: Minimal
+    plugged: Qoşuldu və ya şarj
+  polling_interval: Sistem sorğu intervalı
+  polling_interval_description: >-
+    NAI ƏS nə qədər tez-tez (saniyələrlə) CPU, RAM, şəbəkə və disk fəaliyyəti
+    kimi sistem resurslarını yoxlayır. Daha kiçik rəqəm daha tez-tez
+    yeniləmələr, lakin bir qədər yüksək resurs istifadəsi deməkdir.
+  quiet_hours: Sakit saatlar
+  reduce_motion: Hərəkəti azaldın
+  saturday: şənbə
+  start_of_week: Həftənin başlanğıcı
+  startup: Başlanğıcda qaçırsınız?
+  sunday: bazar günü
+  suspend_on_game_mode: Oyun rejimində vidjetləri dayandırın
+  suspend_on_game_mode_description: >-
+    Windows Oyun Rejimi aktiv olduqda, oyun üçün CPU və yaddaşı boşaltmaq üçün
+    bütün vidjet veb görünüşləri məhv edilir. Oyun Rejimi bitdikdə vidjetlər
+    avtomatik bərpa olunur.
+  telemetry_opt_in: Anonim aparat telemetriyasını paylaşın
+  telemetry_opt_in_description: >-
+    Defolt olaraq söndürülür. Aktivləşdirildikdə, NAI ƏS yerli diaqnostika üçün
+    CPU/RAM/NPU rezidensiyasını seçə bilər.
+  theme:
+    available: Mövcud Mövzular
+    selected: Aktiv Mövzular
+  youtube_client_id: YouTube OAuth müştəri ID-si
+  youtube_client_id_description: >-
+    Könüllü. Boş saxlanılan dəyəri saxlayır və ya daxili NAI OS müştərisinə
+    qayıdır.
+  youtube_client_id_placeholder: OAuth müştəri ID-nizi yerləşdirin
+  youtube_client_secret: YouTube OAuth müştəri sirri
+  youtube_client_secret_description: >-
+    Daxil olmaq üçün tələb olunur. Boş saxlanan dəyəri saxlayır. Heç vaxt
+    prefs.json-da Windows Credential Manager-də saxlanılır.
+  youtube_client_secret_placeholder: OAuth müştəri sirrini yapışdırın
+  youtube_key: YouTube Data API açarı
+  youtube_key_description: >-
+    Könüllü. Paylaşılan NAI ƏS açarı standart olaraq istifadə olunur və hər bir
+    istifadəçi üçün əlçatandır. İş vaxtı onu ləğv etmək üçün öz YouTube Data API
+    v3 açarınızı yerləşdirin. Saxlanılan açar heç vaxt göstərilmir; ləğvinizi
+    silmək və paylaşılan açara qayıtmaq üçün sahəni boş buraxın.
+  youtube_key_placeholder: Öz açarınızı yapışdırın (boş = paylaşılan NAI OS açarı)
+  youtube_signed_in: YouTube daxil oldu
+  youtube_signin: YouTube-a daxil olun
+global: Qlobal
+header:
+  labels:
+    agent: Agent Runtime
+    config: Konfiqurasiya
+    connections: Əlaqələr
+    developer: Yaradıcılar üçün
+    extras: Əlavələr
+    general: General
+    home: NAI OS Launcher
+    iconpack: Icon paketləri
+    monitors: Monitorlar
+    platform: Tərtibatçı Platforması
+    plugin: Plaginlər
+    resources: Resurslar
+    session: Hesab
+    shortcuts: Qısaylıq
+    soundpack: Səs paketləri
+    specific_apps: Tətbiq tərəfindən parametrlər
+    store: AI Proqramlar Mağazası
+    theme: Mövzular
+    virtual_desk: Virtual masaüstü
+    wallpaper: Divar kağızları
+    widget: Vidjetlər
+home:
+  new_resources: Yeni mənbələr
+inherit: Varis olmaq
+inProgress: Davam edir ...
+insert: Daxil etmək
+install: Quraşdırın
+join_us: Bizə qoşulun!
+loading: Yükləmə ...
+miscellaneous: Müxtəlif
+monitors_configurations:
+  label: Monitor {{index}}
+more: Daha çox
+nai:
+  activities: Fəaliyyətlər
+  apps: NAI Proqramları
+  capabilities: Qabiliyyət reyestri
+  capsules: Kontekst kapsulları
+  control_planes: İdarəetmə təyyarələri
+  files_dialogs: Fayllar dialoqları
+  files_dialogs_desc: >-
+    Paketdəki Fayllar tətbiqinə sistem fayl seçicilərinə cavab verməyə icazə
+    verin. Dəyişdiricilər dərhal tətbiq olunur (istifadəçiyə görə, yüksəklik
+    yoxdur).
+  files_dialogs_folder: Qovluq seçici
+  files_dialogs_folder_desc: >-
+    Yalnız qovluq sorğularını (FOS_PICKFOLDERS) qovluq seçici kimi
+    qiymətləndirin
+  files_dialogs_legacy: Köhnə dialoqlar
+  files_dialogs_legacy_desc: >-
+    Köhnə GetOpenFileName / GetSaveFileName / SHBrowseForFolder seçicilərini
+    idxal masası çəngəl vasitəsilə kəsin. Daxil olun: çəngəl mesajların
+    ötürülməsi proseslərinə yüklənir (64-bit və 32-bit).
+  files_dialogs_open: Açıq dialoq
+  files_dialogs_open_desc: Açıq / yükləmə seçicisini dəyişdirin - brauzerlər daxildir
+  files_dialogs_save: Dialoq saxla
+  files_dialogs_save_desc: Saxla / Saxla seçicilərini dəyişdirin
+  gateway: Model Gateway
+  installed: Quraşdırılıb
+  nai_apps: NAI Proqramları
+  no_results: Semantik qrafikdə hələ heç bir obyekt yoxdur
+  not_installed: Quraşdırılmayıb
+  npilot: N-Pilotdan soruşun
+  npilot_desc: >-
+    Dock-da tapşırıq paneli bəstəkarı. Kelvin AI İş Stansiyanızdan soruşun,
+    tətbiqlərinizi axtarın və yerli cavablar alın.
+  npilot_enabled: Dock-da göstərin
+  npilot_kelvin_paired: Kelvin qoşalaşmış — {{count}} söhbət modeli mövcuddur
+  npilot_kelvin_unpaired: Cavabları aktivləşdirmək üçün Kelvini Əlaqələrdə cütləşdirin
+  npilot_model: Söhbət modeli
+  npilot_model_auto: Avtomatik
+  npilot_placeholder: Yertutan mətn
+  npilot_side: Dok mövqeyi
+  npilot_side_center: mərkəz
+  npilot_side_left: Sol (başlatıcı işarəsindən sonra)
+  npilot_side_right: Sağ
+  npilot_vision: Görmə düyməsi (şəkli yapışdırın)
+  npilot_voice: Səs düyməsi (Experimental Cast)
+  npilot_width: Sahənin eni (px)
+  open_cast_experimental: Experimental Cast
+  pinned: Saxlanmış
+  queue_history: Agent quraşdırma tarixçəsi
+  queue_history_clear: Tarixi təmizləyin
+  queue_history_desc: >-
+    Tamamlanmış quraşdırma növbəsi işləri yenidən başlatmalarda davam edir -
+    tətbiq, əhatə dairəsi, nəticə və vaxt işarələri.
+  queue_history_empty: >-
+    Hələ bitmiş quraşdırma işləri yoxdur. Gücləndirici sehrbazı və ya quraşdırma
+    növbəsi işini işə salın və nəticə buradadır.
+  queue_history_error: Xəta
+  queue_history_finished: Bitdi
+  queue_history_outcome: Nəticə
+  queue_history_scope: Əhatə dairəsi
+  recent: Son
+  restart: NAI ƏS-ni yenidən başladın
+  running: Qaçış
+  semantic_graph: Semantik masa üstü qrafiki
+  store: AI Proqramlar Mağazası
+  system: Sistem qısa yolları
+  tagline: AI-doğma Windows iş stansiyası
+  undo: Son əməliyyatı geri qaytarın
+  unknown: Naməlum
+  update: Yeniləyin
+'no': Yox
+open: Açıq-saçıq
+quit: Çıxmaq
+remove: Çıxarmaq
+reset_all_to_default: Hamısını standart dəyərlərə yenidən qurun
+reset_configurations: Konfiqurasiyaları sıfırlayın
+reset_to_default: Defolt dəyərinə yenidən qurun
+resources:
+  affected_widgets: Təsirə məruz qalan vidjetlər
+  app_outdated: Bu resurs düzgün işləməsi üçün NAI ƏS-nin daha yeni versiyasını tələb edir.
+  coming_soon: Tezliklə
+  corrupted_wallpaper: Miniatürü çıxarmaq alınmadı - zədələnmiş və ya dəstəklənməyən video formatı
+  delete: Resurs silmək
+  discover: Daha çox mənbəyi kəşf edin
+  has_update: Bir yeniləmə mövcuddur
+  high_impact: Performansa yüksək təsir
+  import_wallpapers: Yerli divar kağızları idxal edin
+  included_plugins: Daxil Pluginlər
+  modified: Dəyişdirilib
+  open_folder: Açıq Resurs qovluğu
+  outdated: >-
+    Bu resurs NAI ƏS-nin köhnə versiyası üçün nəzərdə tutulmuşdur və düzgün
+    işləməyə bilər.
+  see_on_website: Veb saytında baxın
+  update_now: Yeniləyin
+  updates_available: Yeniləmələr mövcuddur
+  updates_available_description: Aşağıdakı resurslarda yeniləmələr mövcuddur.
+review_request:
+  not_now: İndi yox
+  sure: Əlbəttə!
+  title: NAI OS-dən zövq alırsınız?
+save: Yadda saxla
+save_and_restart: Saxla və yenidən başladın
+search: Axtar
+see_more: Daha çoxuna baxın
+session:
+  logout: Çıxış
+  plan: Plan
+  sign_in: Daxil ol
+  sign_in_hint: Brauzeriniz açılacaq ki, təhlükəsiz daxil ola biləsiniz.
+  upgrade_to: '-ə yüksəldin'
+settings_search: Axtarış parametrləri
+shortcuts:
+  disabled_tooltip: Vidcet və onun qısa yolları deaktiv edilib
+  duplicate_error: Ziddiyyətli qısayollar aşkar edildi
+  duplicate_error_hint: >-
+    Bəzi qısayollar çoxlu hərəkətlərə təyin edilir. Ziddiyyətli vidcetlərdən
+    birini söndürün və ya həll etmək üçün dublikat açar bağlamasını yenidən
+    təyin edin.
+  enable: Quraşdırılmış qısa yol sistemini aktivləşdirin
+  enable_tooltip: >-
+    NAI OS Client-dən istifadə edərək öz qısa yollar sisteminizi tətbiq
+    edəcəksinizsə, söndürün
+  labels:
+    create_new_workspace: Yeni iş sahəsi yaradın
+    create_new_workspace_row: Yeni İş Sahəsi Sırası Yaradın
+    destroy_current_workspace: Cari iş sahəsini məhv edin
+    misc_force_quit: Çıxmaq
+    misc_force_restart: Güc yenidən başladın
+    move_to_workspace: İş sahəsinə keçin {{0}}
+    pause_toggle: Qısayolları dayandırın/davam edin
+    send_to_next_workspace: Pəncərəni Növbəti İş sahəsinə göndərin
+    send_to_previous_workspace: Pəncərəni Əvvəlki İş sahəsinə göndərin
+    send_to_workspace: İş sahəsinə göndərin {{0}}
+    send_to_workspace_down: Pəncərəni Aşağıdakı İş sahəsinə göndərin
+    send_to_workspace_up: Pəncərəni yuxarıdakı iş sahəsinə göndərin
+    switch_to_next_workspace: Növbəti iş sahəsinə keçin
+    switch_to_previous_workspace: Əvvəlki iş sahəsinə keçin
+    switch_to_workspace_down: Aşağıdakı İş sahəsinə keçin
+    switch_to_workspace_up: Yuxarıdakı İş sahəsinə keçin
+    switch_workspace: İş sahəsinə keçin {{0}}
+  readonly_tooltip: Bu yalnız bir oxu qısa yoldur
+  reset: Defoltlara yenidən qurun
+sides:
+  bottom: Dibli
+  left: Sol
+  right: Haqlı
+  top: Üst
+system_tray:
+  drag_reorder: Sürükle yenidən sıralamağa icazə verin
+  icon_size: Nişan ölçüsü
+  icon_spacing: Simge aralığı
+  label: Sistem Tablosu
+  offline_pinned: Oflayn bərkidilmiş nişanlar
+  offline_pinned.disabled: Göstər deaktivdir
+  offline_pinned.hide: Gizlət
+  overflow_arrow: Daşma oxu
+  pinned_position: Saplanmış nişanlar mövqeyi
+  pinned_position.after: Daşdıqdan sonra ox
+  pinned_position.before: Daşmaqdan əvvəl oxu
+  show_tooltips: Alət məsləhətlərini göstərin
+toolbar:
+  auto_hide: Avtomatik gizlətmək
+  auto_hide_touch_disabled: Avtomatik gizlətmə sensor ekranlı cihazlarda mövcud deyil
+  delay_to_hide: Gizlətmək üçün gecikmə
+  delay_to_show: Göstərmək üçün gecikmə
+  dock_side: Mövqe
+  enable: Zərif alət çubuğunu aktivləşdirin
+  hide_mode:
+    always: Həmişə
+    never: Heç vaxt
+    on_overlap: Üst-üstə düşür
+  item_size: Element Ölçüsü
+  label: Alət çubuğu
+  margin: Marja Ölçüsü
+  padding: Doldurma Ölçüsü
+  placeholder: {}
+update:
+  available: YENİLƏNİB!
+  downloading: Yükləmə ...
+  channel: Kanal yeniləmə
+wall:
+  blur: Sönük
+  cancel: Ləğv et
+  close: Bağlayın
+  collection_name: Kolleksiya Adı
+  collections: Kolleksiyalar
+  contrast: Əksinə
+  corrupted_wallpapers_message: 'Zədələnmiş divar kağızları, bunları silməyi düşünün:'
+  coverage_pause_threshold: Pauza həddi (pəncərə əhatəsi)
+  create: Yaradın
+  create_collection: Kolleksiya yaradın
+  default_collection: Defolt divar kağızı və ya kolleksiya
+  default_collection_description: >-
+    Xüsusi ləğvetmə dəsti olmayan bütün monitorlara və iş sahələrinə tətbiq
+    edilir.
+  delete_collection: Kolleksiyanı silin
+  edit_collection: Kolleksiyaya düzəliş edin
+  extend: Əsası genişləndirin
+  fit:
+    contain: Ehtiva etmək
+    cover: Örtük
+    fill: Doldurmaq
+  flipHorizontal: Üfüqi flip
+  flipVertical: Şaquli sürüşmək
+  generating_thumbnails: Divar kağızı miniatürlərinin yaradılması
+  hours: sair
+  interval: Divar kağızı hər birini dəyişdirin
+  minutes: dəqiqəlik
+  monitor_collection: Monitor kolleksiyası
+  multimonitor_behaviour: Multimonitor Davranışı
+  muted: Səssiz video audio
+  no_background: Bunun əvəzinə mövzunun fonundan istifadə edərək boş slayd şousu.
+  no_collections: Hələ kolleksiya yaradılmayıb. Yaratmaq üçün + düyməsini basın.
+  objectFit: Arxa plan
+  objectPosition: Fon mövqeyi
+  overlayColor: Örtük rəngi
+  overlayMixBlendMode: Qarışıq qarışığı rejimi
+  per_monitor: Monitor başına
+  per_monitor_config: Monitor başına konfiqurasiya
+  playback: Sürətini çalın
+  position:
+    bottom: Dibli
+    center: Mərkəzi
+    left: Sol
+    right: Haqlı
+    top: Üst
+  processing_video: Video işlənir
+  random: Slayd şousu
+  saturation: Doydurma
+  seconds: saniyə
+  select_collection: Kolleksiya seçin
+  thumbnail_generation_complete: Miniatürlərin yaradılması tamamlandı
+  thumbnail_generation_finished: Miniatür yaradılması uğurla tamamlandı
+  use_accent_color: Divar kağızı vurğu rəngindən istifadə edin
+  wallpaper_collection: Divar kağızı Kolleksiyası
+  wallpaper_settings: Divar kağızı Parametrləri
+  wallpapers: Divar kağızları
+  wallpapers_and_collections: Divar kağızları və kolleksiyalar
+  withOverlay: Örtülü ilə
+  workspace_collections: İş sahəsi kolleksiyaları
+weg:
+  auto_hide: Avtomatik gizlətmək
+  auto_hide_touch_disabled: Avtomatik gizlətmə sensor ekranlı cihazlarda mövcud deyil
+  automation:
+    enabled: İdarəetmə təyyarələrini aktivləşdirin
+    flight_recorder: Uçuş yazıcısı
+    label: Avtomatlaşdırma (MCP / REST / CLI)
+    mcp_enabled: MCP server
+    rest_enabled: REST adapteri
+    rest_port: REST portu (0 = avtomatik)
+  delay_to_hide: Gizlətmək üçün gecikmə
+  delay_to_show: Göstərmək üçün gecikmə
+  dock_side: Mövqe
+  filtering: Element süzgəci
+  gap: Gap
+  hide_mode:
+    always: Həmişə
+    never: Heç vaxt
+    on_overlap: Üst-üstə düşür
+  import_error: Tapşırıq paneli elementlərini idxal etmək alınmadı
+  import_from_taskbar:
+    button: Windows tapşırıq çubuğundan idxal edin
+    label: Saxlanmış elementləri idxal edin
+  import_no_items: Windows tapşırıqlar panelində bərkidilmiş element tapılmadı
+  import_success: Windows tapşırıqlar panelindən {{count}} element (lər) uğurla import edildi
+  items:
+    gap: Əşyalar arasındakı boşluq
+    label: Maddələr
+    middle_click_action:
+      close_app: Proqramı bağlayın
+      label: Orta Klik Fəaliyyəti
+      open_new_instance: Yeni Nümunəni açın
+    pinned_visibility:
+      always: Həmişə
+      label: Saxlanmış Elementlərin Görünüşü
+      when_primary: Monitor əsas olduqda
+    show_instance_counter: Açıq pəncərələrin sayğacını göstərin
+    show_window_title: Açıq pəncərə başlığını göstər (yalnız üfüqi)
+    size: Maddə ölçüsü
+    split_windows: Pəncərələri bölün (hər pəncərədə bir element)
+    temporal_visibility:
+      all: Hamısı
+      label: Saxlanmamış Elementlərin Görünüşü
+      on_monitor: Monitorda
+  label: Dock / tapşırıq çubuğu
+  margin: Kənarə
+  mode:
+    full_width: Tam ekran eni
+    min_content: Ola bildiyi qədər kiçik
+  padding: Paddend
+  predictiveDock:
+    browser_title_change_features: Brauzer nişanlarını da proqnozlaşdırın
+    browser_title_change_features_desc: >-
+      Proqnoz hədəfi kimi aktiv brauzer tab başlığından istifadə edir (Chrome /
+      Firefox / Edge). Defolt olaraq QEYDİ: brauzer tab başlıqları hər tab
+      keçidində dəyişir, buna görə də bunu aktivləşdirmək pəncərələrdən daha çox
+      nişanları proqnozlaşdırır və bu, daha incə, lakin daha səs-küylü ölçülər
+      verir. Pəncərə səviyyəsində proqnozun aktiv olmasını tələb edir.
+    clipboard_change_feature: Panoya dəyişdirmə xüsusiyyəti
+    clipboard_change_feature_desc: >-
+      Proqnoz işarəsi kimi "mübadilə buferi dəyişdirildi" siqnalını əlavə edir.
+      Yalnız buferin dəyişdirilməsi faktı istifadə olunur - onun məzmunu heç vaxt
+      oxunmur və saxlanılmır.
+    debug_overlay: Debug overlay
+    debug_overlay_desc: >-
+      Ən yaxşı proqnozları və onların xallarını göstərən örtük çəkir ki, siz
+      proqnozlaşdıranın nə etdiyini yoxlayasınız.
+    enabled: Proqnozlaşdırma dokunu aktivləşdirin
+    enabled_desc: >-
+      Fokus kollektorunu işə salır və növbəti pəncərənizi proqnozlaşdırır.
+      Proqnozlaşdırıcı qızdırılana və minimum keçidlərə çatana qədər heç bir
+      görüntü göstərilmir.
+    keyboard_rate_features: Klaviatura fəaliyyət dərəcəsi xüsusiyyətləri
+    keyboard_rate_features_desc: >-
+      Nə qədər sürətli yazmağınızdan proqnoz göstərişi kimi istifadə edir. Yalnız
+      məcmu dərəcələr istifadə olunur - əsas şəxsiyyət heç vaxt tutulmur.
+    label: Proqnozlaşdırma Dok
+    neural_lusi: Sinir proqnozu (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Neyral növbəti fokuslu qiymətləndirmə paylaşılan LUSI Mühərrikinin MÜŞTƏRİSİ
+      kimi işləyir (Qwen3-Reranker rerank zolağı, NPU-birinci). NAI ƏS heç vaxt
+      prosesdə olan modelləri yükləmir — Modellər agenti NPU-nun sahibidir. Yerli
+      şlüz işlək olduqdan sonra LUSI yenidən sıralama xalını əsas proqnoza
+      qarışdırmaq üçün yuxarıda "Neyron təşviq et" funksiyasını aktiv edin; əks
+      halda CPU Markov bazası əsas olaraq qalır.
+    neural_lusi_status: >-
+      LUSI Engine rerank zolağında işləyir (NPU → GPU → CPU). Ayrı-ayrı cihaz
+      seçicisi yoxdur: paylaşılan şlüz cihaz marşrutlaşdırmasına malikdir.
+    min_transitions_for_visuals: Vizualdan əvvəl minimum keçidlər
+    min_transitions_for_visuals_desc: >-
+      Görünən proqnozları göstərməyə başlamazdan əvvəl proqnozlaşdırıcının
+      müşahidə etməli olduğu nə qədər diqqət dəyişikliyi. Yüksək dəyərlər onu daha
+      mühafizəkar edir.
+    neural_primary: Sinirləri təşviq edin (LUSI NPU istifadə edin)
+    neural_primary_desc: >-
+      LUSI Mühərrikin (NPU yenidən sıralanması) növbəti hədəf xalını əsas proqnoza
+      qarışdırır. Yerli şlüz işləmədikdə, etibarlı CPU Markov bazası əsas olaraq
+      qalır və bunun heç bir təsiri yoxdur.
+    pointer_features: Göstəricinin trayektoriya xüsusiyyətləri
+    pointer_features_desc: >-
+      Siçanı hərəkət etdirərkən proqnozları dəqiqləşdirmək üçün göstərici
+      trayektoriyasından və dok-dok siqnallarından istifadə edir.
+    shadow_only: Kölgə rejimi (təxmin et, vizual yoxdur)
+    shadow_only_desc: >-
+      Heç bir vizual görüntü göstərmədən məlumatların toplanması üçün fonda
+      proqnozlaşdırır. Proqnozedicinin sakitcə isinməsinə imkan vermək üçün bunu
+      yandırın.
+    surface_predicted_window: Dokda proqnozlaşdırılan pəncərəni göstərin
+    surface_predicted_window_desc: >-
+      Proqnozlaşdırılan PƏNCƏRƏNİ onun qrup ikonasının yanında müvəqqəti kliklənən
+      çip kimi təqdim edir (klikləmək həmin pəncərəni fokuslayır). Sırf vizual
+      ipucu üçün Söndürün: tətbiq ikonu halo / xarici parıltı hələ də proqnozu
+      göstərir, lakin doka əlavə heç nə vurulmur və ya fokuslanmır.
+    strength_band_breath: Minimum nəfəs bandı (0-1)
+    strength_band_breath_desc: >-
+      İlk (nəfəs alma) vizual bandı yaradan minimum vurğu gücü. Aşağı = dok daha
+      zəif proqnozlara reaksiya verir.
+    strength_band_halo: Halo bandı minimumu (0-1)
+    strength_band_halo_desc: >-
+      Halo bandı üçün minimum vurğu gücü. Minimum nəfəs zolağının üstündə
+      olmalıdır.
+    strength_band_strong: Minimum güclü bant (0-1)
+    strength_band_strong_desc: >-
+      Güclü bant üçün minimum vurğu gücü. Minimum halo bandından yuxarı
+      qalmalıdır.
+    strength_band_pulse: Minimum impuls diapazonu (0-1)
+    strength_band_pulse_desc: >-
+      Ən güclü (nəbz) bant üçün minimum vurğu gücü. Güclü bant minimumundan yuxarı
+      qalmalıdır.
+    activation_threshold: Aktivləşdirmə həddini vurğulayın (0-1)
+    activation_threshold_desc: >-
+      Proqnozlaşdırılan pəncərəni vurğulamağa BAŞLAMAQ üçün proqnozlaşdırma inamı
+      (0-1, məs. 0,38 = 38%) tələb olunur. Dok dərhal reaksiya verdikdə barı
+      qaldırır/azaldır. Hər bir təkrar hesablamada canlı tətbiq edilir.
+    deactivation_threshold: Deaktivasiya həddini vurğulayın (0-1)
+    deactivation_threshold_desc: >-
+      Aktiv vurğulamanın aşağı düşdüyü proqnozlaşdırma etibarlılığı (defolt 0.18).
+      Stabil histerezis üçün onu aktivləşdirmə həddinin altında saxlayın.
+    window_level: Pəncərə səviyyəsində proqnoz
+    window_level_desc: >-
+      Yalnız proqramın özünü proqnozlaşdırmaq əvəzinə proqramlar daxilində konkret
+      pəncərələri proqnozlaşdırır.
+    profiles: Proqnoz profilləri
+    active_profile: Aktiv profil
+    active_profile_desc: >-
+      Profillər şablonlardır. Birinin seçilməsi onun hədlərini, hədəf detallarını,
+      model seçimini və avtomatik fokus siyasətini canlı konfiqurasiyaya tətbiq
+      edir.
+    profile_actions: Profilləri idarə edin
+    profile_edit: Profili redaktə edin
+    profile_duplicate: Dublikat
+    profile_delete: Sil
+    profile_delete_confirm: Bu fərdi profil silinsin? Aktiv profili silmək mümkün deyil.
+    profile_saved: Profil yadda saxlandı.
+    profile_duplicated: Profil təkrarlandı.
+    profile_applied: Profil tətbiq olundu.
+    profile_builtin: >-
+      Daxili profillər yalnız oxunur. Fərdi profil yaratmaq üçün birinin
+      dublikatını çıxarın.
+    profile_modified_hint: >-
+      Profillə idarə olunan dəyərlərin dəyişdirilməsi Fərdi profili əl ilə
+      yaradır/yeniləyir, beləliklə konfiqurasiyanız heç vaxt səssizcə üzərinə
+      yazılmır.
+    profile_export: İxrac
+    profile_import: İdxal
+    profile_import_hint: >-
+      Başqa NAI ƏS quraşdırmasından ixrac edilmiş profil paketini yapışdırın.
+      Daxili idlər rədd edilir; əvəzinə onları xüsusi profillər kimi idxal edin.
+    profile_imported: Profillər idxal edildi.
+    profile_export_hint: Fərdi profillərinizi yedəkləmək və ya köçürmək üçün bu paketi kopyalayın.
+    profile_copy: Kopyalayın
+    profile_reset: Zavod parametrlərinə sıfırlama
+    profile_reset_confirm: >-
+      Daxili profilləri bərpa edin və Balans tətbiq edilsin? Fərdi profillər
+      silinəcək.
+    profile_reset_done: Profillər zavod parametrlərinə sıfırlanır.
+    profile_name: Profil adı
+    profile_save: Saxla
+    profile_cancel: Ləğv et
+    target_label: Proqnoz hədəfi
+    browser_tab_granularity: Hədəf dənəvərliyi
+    browser_tab_granularity_desc: >-
+      Tətbiq bütün pəncərələri yıxır; Pəncərə iş yerlərini və brauzer olmayan
+      pəncərələri proqnozlaşdırır; Tab əlavə olaraq aktiv brauzer nişanının stabil
+      sayt işarəsini proqnozlaşdırır. Şəxsi/inkoqnito pəncərələri həmişə istisna
+      olunur.
+    browser_tab_granularity_app: Ərizə
+    browser_tab_granularity_window: Pəncərə / iş sahəsi
+    browser_tab_granularity_tab: Brauzer nişanı / saytı
+    shadow_models: NAI Multi-Hop və qiymətləndirmə
+    shadow_model_enabled: Kölgə qiymətləndirməsini həyata keçirin
+    shadow_model_enabled_desc: >-
+      İstehsal modelindən asılı olmayaraq hər keçiddə rəqib modelini
+      qiymətləndirir. Metriklər Müfəttişdə görünür.
+    shadow_model: Kölgə rəqibi
+    shadow_model_desc: >-
+      İstehsal proqnozlaşdırıcısı ilə paralel olaraq NAI Multi-Hop
+      mühərrikini (Multi-Hop-1) işlədir. Heç vaxt öz-özünə diqqəti dəyişdirmir.
+    shadow_model_none: Heç biri
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + əsas göstəricilər
+    multi_hop_enabled: NAI Multi-Hop (Multi-Hop-1) aktivləşdirin
+    multi_hop_enabled_desc: >-
+      NAI Multi-Hop mühərrikini (model Multi-Hop-1, Multi-Hop multi-hop niyyət
+      qrafikləri, arXiv 2603.21653) kölgə və/yaxud əsas kimi işlədir.
+      Birləşdirilmiş keçid məntəqəsi təchizat olmadan işləyir.
+    multi_hop_hops: Multi-Hop hops (1-3)
+    multi_hop_hops_desc: >-
+      Nəticədə istifadə olunan çox-hop seans qrafiklərinin sayı. 3 tam Multi-Hop-1
+      arxitekturasıdır; 1 hop ablasyon əsas xəttidir.
+    multi_hop_eta: Öyrənilmiş ETA rəhbəri (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Vaxt keçidi üçün Multi-Hop-1-nin ayrıca öyrədilmiş temporal başını istifadə
+      edir. Onsuz heç bir ETA göstərilmir - heç vaxt daimi yer tutucu.
+    multi_hop_device: Multi-Hop icra cihazı (LUSI)
+    multi_hop_device_desc: >-
+      CPU prosesdə olan dəqiq Multi-Hop-1 qrafiki işlədir (LUSI zolağı hələ
+      yönləndirilməyib). Mövcud olduqda paylaşılan LUSI/OpenVINO zolağı vasitəsilə
+      NPU/GPU seçim marşrutları; əks halda iş vaxtı CPU-nun geri qalma səbəbini
+      bildirir.
+    multi_hop_device_cpu: CPU (prosesdə olan Rust)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Diskret GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Əsas model kimi NAI Multi-Hop (Multi-Hop-1) istifadə edin
+    multi_hop_primary_desc: >-
+      Defolt olaraq söndürülür. Yalnız Müfəttiş Multi-Hop-1 əvvəlki pəncərə/Markov
+      əsas göstəricilərini real məlumatda göstərdikdən sonra aktivləşdirin.
+      Kalibrləmə qapıları müstəqil olaraq avtomatik fokuslanır.
+    multi_hop_tagline: Sizdən üç hop qabaqda. 🐇
+    model_status: Model statusu
+    model_checkpoint: Yoxlama məntəqəsi
+    model_train: Yerli modeli hazırlayın
+    model_promote: Yoxlama məntəqəsini aktivləşdirin
+    model_rollback: Geriyə qayıt
+    model_training_started: Təlim arxa planda başladı; tərəqqi Müfəttişdə görünür.
+    model_promoted: Yoxlama məntəqəsi aktivləşdirildi.
+    model_rolled_back: Əvvəlki keçid məntəqəsi bərpa edilib.
+    training_ready: Yerli PyTorch təlimçisi və Multi-Hop-arxitektura təlim alətləri mövcuddur.
+    training_unavailable: 'Təlim mümkün deyil: {{reason}}'
+    offline_metrics: >-
+      Oflayn təkrar oxutma · test acc@1 {{acc1}}% · acc@3 {{acc3}}% ·
+      gediş-hərəkət {{walk}}% · n={{n}}
+    calibration_label: Kalibrləmə və bitərəflik
+    abstain_threshold: Güvəndən aşağı çəkin
+    abstain_threshold_desc: >-
+      Bu xam ehtimalın altında iş vaxtı heç bir proqnoz göstərmir (əhatə dairəsi
+      azalır, bitərəflik yüksəlir). Sıralama hələ də tam namizəd siyahısından
+      istifadə edir.
+    min_calibration_samples: Kalibrləmə qutusuna minimum nümunələr
+    min_calibration_samples_desc: >-
+      Kalibrlənmiş ehtimal yalnız ehtimal qutusunda bu qədər müşahidə edilmiş
+      nəticələr olduqda buraxılır. O vaxta qədər xam sıralama balı kalibrlənməmiş
+      kimi göstərilir.
+    activation_requires_calibration: Avtomatik fokus üçün kalibrləmə tələb olunur
+    activation_requires_calibration_desc: >-
+      Ehtimal qutusu kalibrlənənə qədər, hətta hədd aşağı salınsa belə, avtomatik
+      fokusdan imtina edilir.
+    auto_focus_label: Avtomatik fokus qoruyucuları
+    automatic_focus_enabled: Avtomatik fokuslanmaya icazə verin
+    automatic_focus_enabled_desc: >-
+      Defolt olaraq deaktivdir. WM Avtofokus rejimini də tələb edir.
+      Yazarkən/sürüyərkən, tam ekran/modal/kilid kontekstləri zamanı, soyutma
+      zamanı və ya dayandırıldıqda heç vaxt yanmasın.
+    automatic_focus_min_confidence: Minimum kalibrlənmiş etibarlılıq
+    automatic_focus_min_confidence_desc: Avtomatik fokus ən azı bu kalibrlənmiş inamı tələb edir. Yüksək saxlayın.
+    automatic_focus_cooldown_ms: Aktivləşdirmələr arasında soyuma (ms)
+    automatic_focus_cooldown_ms_desc: İki proqramlı fokus əməliyyatı arasında minimum vaxt.
+    automatic_focus_max_false_streak: N səhv aktivləşdirmədən sonra dayandırın
+    automatic_focus_max_false_streak_desc: >-
+      Ardıcıl aktivləşdirmələr istifadəçi dərhal ləğv etdi. Buna nail olmaq
+      avtomatik fokusunu dayandırır.
+    automatic_focus_suspend_ms: Dayanma müddəti (ms)
+    automatic_focus_suspend_ms_desc: Yanlış zolağa çatdıqdan sonra avtomatik fokus nə qədər müddət sönür.
+    prediction_horizon_ms: Proqnoz üfüqü (ms)
+    prediction_horizon_ms_desc: >-
+      Təxminən ölçmə və ETA təqdimatı üçün istifadə olunan vaxt pəncərəsi.
+      Ehtimallar daxilində Markov keçidi ayrı empirik siqnallar olaraq qalır.
+    legacy_neural_label: Köhnə sinir rütbəsi
+  preview:
+    anchor_to_icon: Açılan pəncərəni yuxarı qaldırılmış dok ikonasına uyğunlaşdırın
+    animated: Animasiya
+    animation_duration: Animasiya müddəti (ms)
+    app_aware_titles: Tətbiqdən xəbərdar başlıqlar
+    aspect_fixed: Sabit
+    aspect_mode: Aspekt nisbəti rejimi
+    aspect_ratio: Sabit nisbət (əmsal)
+    aspect_source: Mənbə pəncərəsi
+    auto_grid: Avtomatik şəbəkə
+    cache_enabled: Önbelleğe baxın
+    card_height: Kartın hündürlüyü (px, 0 = avtomatik)
+    card_width: Kartın eni (px)
+    columns: Sütunlar
+    compact_titles: Kompakt başlıqlar
+    gap: Kartlar arasındakı boşluq (px)
+    grouped_click_label: Qruplaşdırılmış ikona klikləyin
+    grouped_click_last_used: Son istifadəni aktivləşdirin
+    grouped_click_minimize_restore: Qrupu minimuma endir/bərpa edin
+    grouped_click_preview: Önizləməni açın
+    hover_open_delay: Açıq gecikmə (ms)
+    label: Pəncərə Ön Baxışı
+    max_columns: Maksimum sütunlar
+    max_height: Maksimum popup hündürlüyü (px)
+    max_rows: Sürüşdürmədən əvvəl maksimum sıralar
+    max_width: Maksimum popup eni (px)
+    min_columns: Min sütun
+    nearest_first: Ən yaxın-birinci proyeksiya
+    ordering: Sifariş vermək
+    ordering_alphabetical: Əlifba sırası ilə
+    ordering_alphabetical_desc: >-
+      Windows başlıqlarına görə sıralanır. Sifariş klik və ya fokusla deyil,
+      başlıqlar dəyişdikdə yenilənir.
+    ordering_application_defined: Tətbiq müəyyən edilmişdir
+    ordering_application_defined_desc: >-
+      Windows proqramın özünün hesabat verdiyi sıraya əməl edir (doğma pəncərə
+      sırası). Yaradılma qaydasından nadir hallarda fərqlənir.
+    ordering_hybrid: Hibrid (əvvəlcə əl ilə)
+    ordering_hybrid_desc: >-
+      Sürüklənmiş sifarişiniz saxlanılır; heç vaxt sürükləmədiyiniz pəncərələrə
+      ən son istifadə edilənlər əlavə olunur.
+    ordering_manual: Manual
+    ordering_manual_desc: >-
+      Pəncərələri sürükləyərək təşkil edirsiniz. Saxlanılan sifariş saxlanılır
+      və onlardan sonra yeni pəncərələr görünür; kliklər və diqqət onları heç
+      vaxt hərəkət etdirmir.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      Ən son istifadə olunan pəncərə birinci gəlir. Sifariş hər klik və ya
+      diqqət dəyişikliyi ilə dəyişir, beləliklə, kartlar hərəkət etməyə davam
+      edir.
+    ordering_stable: Stabil
+    ordering_stable_desc: >-
+      Windows yaradılış ardıcıllığını saxlayır. Pəncərə kliklədikdə və ya fokus
+      dəyişdikdə mövqelər heç vaxt dəyişməz - yalnız pəncərələrin
+      bağlanması/yenidən açılması onları dəyişdirir.
+    padding: Popup doldurulması (px)
+    prepared_entries: Yaddaş büdcəsi (KiB)
+    prewarm: Əvvəlcədən isti görünüş
+    radius: Sərhəd radiusu (px)
+    single_row: Dok istiqamətinə görə tək cərgə/sütun
+    stale_while_refresh: Təzələnərkən köhnəlir
+    titles: Başlıqlar
+    titles_hidden: Gizli
+    titles_one_line: Bir xətt
+    titles_two_lines: İki xətt
+    trigger: Tətiyi önizləmə
+    trigger_click: klikləyin
+    trigger_hover: Hover
+    trigger_hover_and_click: Üzərinə gətirin + Klikləyin
+  reveal_on_attention:
+    label: Tətbiq diqqət tələb etdikdə göstərin
+    never: Heç vaxt
+    until_activated: Proqram açılana qədər
+    while_flashing: Yanıb-sönərkən
+  show_end_task: Tapşırıq çubuğunda son tapşırığı göstərin
+  width: Geniştəhər
+welcome:
+  give_a_review: Rəy verin
+  message: >-
+    NAI OS Windows üçün pulsuz və açıq mənbəli iş masası mühitidir. Burada iş
+    masanızın necə göründüyünə və davranışına tam nəzarət edirsiniz, bu da sizə
+    hər bir detalı iş axınınıza və üslubunuza uyğunlaşdırmağa imkan verir.
+  ok: Başlayaq!
+  review: >-
+    Əgər NAI ƏS-dən istifadə etməyi sevirsinizsə, mağazada rəy yazmağı düşünün –
+    rəyiniz layihənin böyüməsinə və təkmilləşdirilməsinə kömək edir.
+  title: NAI ƏS-ə xoş gəlmisiniz!
+widget:
+  default_instance: Defolt Nümunə
+  default_instance_hint: Həmişə aktivdir, kök vidcet konfiqurasiyasından istifadə edir
+  enable: Bu widgetı aktivləşdirin
+  enable_for_monitor: Bu monitorda aktivləşdirin
+  extra_instances: Əlavə Nümunələr
+  instance: Nümunə
+  instances: Hal
+wm:
+  animations:
+    duration: Animasiya müddəti (MS)
+    ease_function: Animasiya asanlaşdırma funksiyası
+    enable: Pəncərənin animasiyalarını aktivləşdirin
+  author: Müəllif
+  auto_stack: Proqram kateqoriyasına görə avtomatik yığın
+  border:
+    enable: Pəncərənin sərhədini aktivləşdirin
+    offset: Sərhəd əvəzinə
+    width: Sərhəd eni
+  description: Təsvir
+  drag_behavior: Sürükləmə Davranışı
+  drag_behavior_options:
+    sort: Sırala (sürükləyərkən pəncərələri yenidən sırala)
+    swap: Swap (sürük sonunda pəncərələri dəyişdirin)
+  floating:
+    height: Üzən Windows Hündürlüyü
+    title: Üzən Windows Ölçüsü
+    width: Üzən Windows Genişliyi
+  keep_stack_bar_when_unfocused: Fokuslanmadıqda Stack Barını saxlayın
+  layout: Sxem
+  resize_delta: Delta'nın ölçüsünü (%)
+  space_between_containers: Konteynerlər arasındakı boşluq
+  stack_bar_visibility: Stack Bar Görünüşü
+  stack_bar_visibility_options:
+    always: Həmişə
+    as_needed: Lazım olduğu kimi
+  workspace_offset: İş yerləri ofset (kənarları)
+  workspace_padding: İş sahələri padding
+'yes': Bəli

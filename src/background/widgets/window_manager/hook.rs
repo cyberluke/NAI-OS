@@ -1,0 +1,260 @@
+use seelen_core::{
+    resource::WidgetId,
+    state::WmDragBehavior,
+};
+use windows::Win32::{
+    Foundation::HWND,
+    UI::WindowsAndMessaging::{HWND_TOP, IsWindow},
+};
+
+use crate::{
+    error::{Result, ResultLogExt},
+    state::application::FULL_STATE,
+    virtual_desktops::{MINIMIZED_BY_WORKSPACES, events::VirtualDesktopEvent},
+    widgets::{
+        manager::WIDGET_MANAGER,
+        window_manager::state_v2::{MINIMIZED_BY_STACK, TwmState, TwmStateEvent, WM_STATE},
+    },
+    windows_api::{
+        WindowsApi,
+        window::{Window, event::WinEvent},
+    },
+};
+
+use super::{WindowManagerV2, cli::Axis};
+
+impl WindowManagerV2 {
+    fn system_move_size_end(window: &Window) -> Result<()> {
+        let mut state = WM_STATE.lock();
+        if !state.is_tiled(window) {
+            return Ok(());
+        }
+
+        let initial_rect = window.get_rect_before_dragging()?;
+        let end_rect = window.inner_rect()?;
+
+        let initial_width = (initial_rect.right - initial_rect.left) as f32;
+        let initial_height = (initial_rect.bottom - initial_rect.top) as f32;
+        let new_width = (end_rect.right - end_rect.left) as f32;
+        let new_height = (end_rect.bottom - end_rect.top) as f32;
+
+        // not resized — only dragged/moved
+        if initial_width == new_width && initial_height == new_height {
+            let drag_behavior = FULL_STATE.load().settings.by_widget.wm.drag_behavior;
+            if drag_behavior == WmDragBehavior::Swap {
+                let current_rect = window.inner_rect()?;
+                let Some((workspace_id, _)) = state.get_tree_for_window_mut(window) else {
+                    return Ok(());
+                };
+                if let Some(face_id) =
+                    state.get_nearest_tiled_window_to_rect(&current_rect, &workspace_id)
+                {
+                    let face = Window::from(face_id);
+                    if &face != window && current_rect.intersection(&face.inner_rect()?).is_some() {
+                        state.swap_tiled_windows(window, &face, &workspace_id)?;
+                    }
+                }
+            }
+            return Ok(());
+        }
+
+        if initial_width != new_width {
+            let percentage_diff = (new_width - initial_width) / initial_width * 100.0;
+            let axis = if end_rect.left == initial_rect.left {
+                Axis::Right
+            } else {
+                Axis::Left
+            };
+            state.update_size(window, axis, percentage_diff, true)?;
+            log::trace!("window width changed by: {percentage_diff}%");
+        }
+
+        if initial_height != new_height {
+            let percentage_diff = (new_height - initial_height) / initial_height * 100.0;
+            let axis = if end_rect.top == initial_rect.top {
+                Axis::Bottom
+            } else {
+                Axis::Top
+            };
+            state.update_size(window, axis, percentage_diff, true)?;
+            log::trace!("window height changed by: {percentage_diff}%");
+        }
+        Ok(())
+    }
+
+    fn synthetic_foreground_location_change(window: &Window) -> Result<()> {
+        let drag_behavior = FULL_STATE.load().settings.by_widget.wm.drag_behavior;
+        if drag_behavior != WmDragBehavior::Sort || !window.is_dragging() {
+            return Ok(());
+        }
+
+        let mut state = WM_STATE.lock();
+        if !state.is_tiled(window) {
+            return Ok(());
+        }
+
+        let current_rect = window.inner_rect()?;
+        let Some((workspace_id, _)) = state.get_tree_for_window_mut(window) else {
+            return Ok(());
+        };
+        if let Some(face_id) = state.get_nearest_tiled_window_to_rect(&current_rect, &workspace_id)
+        {
+            let face = Window::from(face_id);
+            if &face != window && current_rect.intersection(&face.inner_rect()?).is_some() {
+                state.swap_tiled_windows(window, &face, &workspace_id)?;
+            }
+        }
+
+        Ok(())
+    }
+
+    /// Moves the visible tiled windows of the workspace just below the focused one,
+    /// and then the overlay webviews to the top so they are drawn above the layout.
+    fn bring_layout_to_front(focused: &Window, tiled: &[isize]) {
+        if !unsafe { IsWindow(Some(focused.hwnd())) }.as_bool() {
+            return;
+        }
+        for &hwnd_addr in tiled {
+            if hwnd_addr != focused.address() {
+                let hwnd = HWND(hwnd_addr as _);
+                if unsafe { IsWindow(Some(hwnd)) }.as_bool() {
+                    WindowsApi::set_z_order(hwnd, focused.hwnd()).log_error();
+                }
+            }
+        }
+
+        let mut overlays = Vec::new();
+        WIDGET_MANAGER
+            .deployments
+            .get(&WidgetId::known_wm(), |deploy| {
+                deploy.pods.for_each(|(_, pod)| {
+                    if let Some(hwnd) = pod.hwnd() {
+                        overlays.push(hwnd);
+                    }
+                });
+            });
+
+        for hwnd_addr in overlays {
+            let hwnd = HWND(hwnd_addr as _);
+            if unsafe { IsWindow(Some(hwnd)) }.as_bool() {
+                WindowsApi::set_z_order(hwnd, HWND_TOP).log_error();
+            }
+        }
+    }
+
+    pub fn process_win_event(event: WinEvent, window: Window) -> Result<()> {
+        let wm_enabled = FULL_STATE.load().is_widget_enabled(&WidgetId::known_wm());
+        match event {
+            WinEvent::SystemForeground if wm_enabled => {
+                let mut state = WM_STATE.lock();
+                if state.pending_reservation.is_some() {
+                    state.cancel_reservation();
+                }
+
+                if !state.is_managed(&window) {
+                    return Ok(());
+                }
+
+                // MRU succession: remember the window the user actually focused,
+                // so that minimizing the Monocle window can restore the previous one.
+                state.record_focus(window.address());
+
+                let tiled = if state.is_tiled(&window) {
+                    state
+                        .get_tree_for_window_mut(&window)
+                        .map(|(_, tree)| tree.iter().filter_map(|n| n.active_window).collect())
+                        .unwrap_or_default()
+                } else {
+                    Vec::new()
+                };
+                drop(state);
+
+                Self::bring_layout_to_front(&window, &tiled);
+            }
+            WinEvent::SynThrottledForegroundRectChange if wm_enabled => {
+                Self::synthetic_foreground_location_change(&window)?;
+            }
+            WinEvent::SystemMoveSizeEnd if wm_enabled => {
+                Self::system_move_size_end(&window)?;
+                Self::force_retiling()?;
+            }
+            WinEvent::SystemMinimizeStart => {
+                if MINIMIZED_BY_WORKSPACES.contains_sync(&window.address()) {
+                    return Ok(());
+                }
+
+                if MINIMIZED_BY_STACK.contains_sync(&window.address()) {
+                    return Ok(());
+                }
+
+                {
+                    let mut state = WM_STATE.lock();
+                    if !state.is_managed(&window) {
+                        return Ok(());
+                    }
+                    let workspace_id = state.workspace_id_of(window.address());
+                    state.remove(&window);
+                    state.drop_from_mru(window.address());
+                    if let Some(ws) = workspace_id.filter(|ws| state.maintains_mru(ws)) {
+                        let _ = state.most_recent_tiled_sibling(&ws, window.address());
+                    }
+                    TwmState::send(TwmStateEvent::Changed);
+                }
+            }
+            _ => {}
+        };
+        Ok(())
+    }
+
+    pub fn process_vd_event(event: VirtualDesktopEvent) -> Result<()> {
+        let mut state = WM_STATE.lock();
+        match event {
+            VirtualDesktopEvent::DesktopChanged { .. } => {
+                state.cancel_reservation();
+                TwmState::send(TwmStateEvent::Changed);
+            }
+            VirtualDesktopEvent::DesktopDestroyed(workspace_id) => {
+                state.remove_workspace(&workspace_id);
+                TwmState::send(TwmStateEvent::Changed);
+            }
+            VirtualDesktopEvent::WindowAdded { window, desktop } => {
+                let window = &Window::from(window);
+                if !state.is_managed(window) && Self::should_be_managed(window.hwnd()) {
+                    state.add_to_layout(window, &desktop);
+                    TwmState::send(TwmStateEvent::Changed);
+                }
+            }
+            VirtualDesktopEvent::WindowMoved { window, desktop } => {
+                let window = &Window::from(window);
+                if state.is_managed(window) {
+                    state.remove(window);
+                    state.add_to_layout(window, &desktop);
+                    TwmState::send(TwmStateEvent::Changed);
+                }
+            }
+            VirtualDesktopEvent::WindowRemoved { window } => {
+                let window = &Window::from(window);
+                if state.is_managed(window) {
+                    state.remove(window);
+                    TwmState::send(TwmStateEvent::Changed);
+                }
+            }
+            VirtualDesktopEvent::WindowUnminimizedByUser { window } => {
+                let window = &Window::from(window);
+                if state.is_managed(window) {
+                    state.set_stack_active_window(window)?;
+                } else if Self::should_be_managed(window.hwnd()) {
+                    // A window that should be managed but has no workspace binding yet is a
+                    // transient (not-manified preview/tooltip or mid-bind race); skip it this
+                    // pass rather than surfacing a spurious ERROR.
+                    if let Some(desktop) = window.workspace_id() {
+                        state.add_to_layout(window, &desktop);
+                        TwmState::send(TwmStateEvent::Changed);
+                    }
+                }
+            }
+            _ => {}
+        }
+        Ok(())
+    }
+}

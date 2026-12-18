@@ -1,0 +1,944 @@
+action:
+  confirm: Jeste li sigurni?
+  confirm_body: Ova akcija se ne može poništiti.
+apps_configurations:
+  app:
+    bindings: Vezanje (napominje su obavezne opcije)
+    category: Kategorija
+    category_placeholder: Nijedan
+    monitor: Monitor
+    monitor_placeholder: Nijedan
+    name: Ime
+    ok_create: Stvoriti
+    ok_edit: Ažurirati
+    ok_readonly: Uredi kao novo
+    options:
+      NoInteractive: No Interactive
+      VdPinned: Prikaži u svim radnim prostorima
+      WmFloat: Twm - Počnite plutati
+      WmForce: Twm - Force Manage
+      WmUnmanage: Twm - Unmanage
+    options_label: Dodatne opcije
+    title_create: Stvarajući {{ime}}
+    title_edit: Uređivanje {{ime}}
+    title_readonly: Gledanje {{ime}}
+    weg_options_label: Opcije pristaništa / trake zadataka
+    wm_options_label: Opcije prozora upravitelja
+    workspace: Radni prostor
+    workspace_placeholder: Nijedan
+  bundled_msg: >-
+    Ove uleteljene konfiguracije nisu uređivanje i dizajnirane su da vam pruže
+    najbolje iskustvo bez prilagodbe. Oni automatski konfiguriraju najčešće
+    aplikacije za vas.
+  bundled_title: Konfiguracija aplikacije u paketu s NAI OS-om
+  confirm_delete: Jeste li sigurni da želite izbrisati ovu konfiguraciju / s?
+  confirm_delete_title: Potvrdite Izbriši
+  delete: Izbrisati
+  export: Izvoz
+  export_full: Izvoz postavki po nanosu
+  extra_info: >-
+    NAI OS koristi samo jedan identifikator po aplikaciji (pronađeno prvo
+    podudaranje) tako da je redoslijed na koji su specificirani važan,
+    posljednji dodani će imati prioritet, imajte na umu da je tabela sortirana
+    prema zadanim postavkama od najnovije do stare.
+  identifier:
+    add_block: Dodajte blok
+    and: I
+    id: Identifikator
+    kind: Identificirati
+    matching_strategy: Strategija podudaranja
+    matching_strategy_option:
+      contains: Sadrži
+      ends_with: Završava sa
+      equals: Jednako
+      regex: Regularni izraz
+      starts_with: Počinje sa
+    negation: Negirati podudaranje
+    or: Ili
+    remove: Obriši blok
+    type:
+      class: Klasa
+      exe: Exe
+      path: Put
+      title: Naslov
+  import: Uvoz
+  import_full: Uvoz postavki po nanosu
+  new: Novo
+  search: Pretražiti
+  swap: Swap
+cancel: Otkazati
+close: Zatvoriti
+connections:
+  cast:
+    reconnect: Ponovo se povežite
+    service: Servis
+    start: Pokrenite Experimental Cast
+    title: Experimental Cast Cast
+  club:
+    connect: Povežite se
+    disconnect: Prekini vezu
+    title: Društveno (club.v271.cz)
+  connected: Povezano
+  kelvin:
+    description: >-
+      Uparite NAI OS za rutiranje razgovora, ugrađivanja, ponovnog rangiranja,
+      AI Vision, Whisper transkripcije, Supertonic govora i semantičke pretrage
+      pokretača putem Kelvina.
+    pair: Uparivanje / popravka uparivanja
+    privacy: >-
+      Akreditivi ostaju u Windows trezoru vjerodajnica. Kelvin kontrolira
+      lokalno/oblačno usmjeravanje. Ako Kelvin nije dostupan, zahtjevi AI
+      eksplicitno ne uspijevaju; obična lokalna pretraga ostaje dostupna.
+      Prekidanje veze ovdje ne opoziva identitet u Kelvinu.
+    title: Kelvin AI radna stanica
+    unavailable: Upareno, ali nije potvrđeno
+    unpair: Prekini vezu sa NAI
+    verify: Potvrdite vezu
+  missing: Nedostaje
+  not_connected: Nije povezan
+  present: Present
+  sign_out: Odjavi se
+  youtube:
+    account: Račun
+    api_key: API ključ
+    client_secret: Tajna klijenta
+    credentials: Akreditivi
+    oauth_status: OAuth status
+    reconnect: Ponovo se povežite
+    scopes: Opsegovi
+    title: YouTube
+delete: Izbrisati
+devtools:
+  app_folders: App Mape
+  color_palette: Paleta boja
+  color_palette_note: >-
+    Ove boje se automatski prilagođavaju načinu rada svijetlo/tamno — svaka
+    nijansa je kontrastna u odnosu na trenutnu pozadinu, a ne fiksnu vrijednost.
+    Koristite ih umjesto tvrdo kodiranih boja da dobijete automatsku podršku za
+    teme.
+  custom_config_file: Učitajte prilagođenu datoteku config config
+  data_folder: Mapa podataka
+  enable: Omogućite alate za programere
+  enable_description: >-
+    Otključava napredne alate za inspekciju i otklanjanje grešaka u
+    unutrašnjosti NAI OS-a. Nije predviđeno za redovnu upotrebu.
+  icons: Keširane ikone
+  install_folder: Instalacijska mapa
+  load: Opteretiti
+  settings_file: Datoteka postavki
+  shared_components: SLU standardne komponente
+  simulate_dialog:
+    label: Simuliraj dijalog
+    trigger: Trigger
+  simulate_perm:
+    label: Simulirajte zahtjev za dozvolu za widget
+    result_allowed: ✓ Dozvola data
+    result_denied: ✗ Dozvola odbijena
+    trigger: Simuliraj
+    widget_id_placeholder: '@autor/ime-widgeta'
+  tools: Alati
+  unlock_shortcuts: Otključajte prečice samo za čitanje
+  unlock_shortcuts_description: >-
+    Dozvolite prečice za uređivanje koje su obično samo za čitanje (npr.
+    sistemska poništavanja).
+  unstable_optimizations: Nestabilne optimizacije
+  unstable_optimizations_description: >-
+    Omogućite eksperimentalne Chromium zastavice koje smanjuju korištenje RAM-a.
+
+    Upozorenje: ako se widget sruši, svi widgeti koji dijele isti loader će se
+    zajedno srušiti.
+  widgets_debug:
+    actions: Akcije
+    empty: Nema učitanih vidžeta. Kliknite na Osvježi.
+    instance_id: ID instance
+    monitor_id: ID monitora
+    open_devtools: DevTools
+    refresh: Osvježi
+    status: Status
+    tab: Widgeti
+    widget_id: ID vidžeta
+discord_banner:
+  message: >-
+    Povežite se s drugim korisnicima NAI OS-a, potražite pomoć, dijelite teme i
+    budite u toku s najnovijim vijestima.
+  title: Pridružite se našoj zajednici
+extras:
+  backup_export: Izvezite rezervnu kopiju NAI pokretača
+  backup_group: Cloud Backup
+  backup_import: Uvezite sigurnosnu kopiju NAI pokretača
+  backup_last_sync: Zadnja sinhronizacija
+  backup_never_synced: Nikad sinhronizovano
+  backup_sync: Sinhronizacija postavki sa oblakom
+  backup_sync_description: Automatski napravite rezervnu kopiju i vratite svoje postavke putem oblaka.
+  clear_icons: Clear System Icons predmemorija
+  clear_icons_tooltip: Može se ponovo pokrenuti za u potpunosti stupiti na snagu na svim widgetima
+  discord_rpc: Discord bogato prisustvo
+  discord_rpc_description: Pokažite svima da imate stila!
+  exit: Prestanite / izlaz
+  relaunch: Ponovno pokretanje
+  streaming_mode: Streaming Mode
+  streaming_mode_description: >-
+    Zamjenjuje osjetljive informacije (npr. e-poruke) čuvarima mjesta radi
+    zaštite privatnosti tokom snimanja ili snimaka ekrana.
+  version: Verzija
+  version_fixed: >-
+    Popravljene su verzije aplikacije i WebView2 Runtime. To znači da aplikacija
+    neće primati ažuriranja i da WebView2 Runtime neće biti automatski ažuriran
+    Windows ažuriranjima.
+general:
+  accent_color: Akcentna boja
+  autoplay_media: Automatska reprodukcija medija
+  date_format: Format datuma
+  date_format_how_to: Kako napisati format datuma?
+  hardware_acceleration: Hardversko ubrzanje
+  hardware_acceleration_description: >-
+    Onemogućavanje hardverskog ubrzanja će smanjiti upotrebu memorije. Sigurno
+    je onemogućiti ako ne koristite teške animacije, iako pojedinačni widgeti i
+    dalje mogu prisiliti korištenje GPU-a bez obzira na ovu postavku.
+  high_contrast: Visok kontrast
+  icon_pack:
+    available: Dostupni paketi ikona
+    selected: Aktivni paketi ikona
+  language: Jezik
+  launcher_accent: Akcent
+  launcher_centered: Centrirano na monitoru
+  launcher_cursor: Blizu kursora miša
+  launcher_density: Gustoća lansera
+  launcher_placement: Postavljanje lansera
+  monday: ponedjeljak
+  nai_group: NAI pokretač i mediji
+  performance_mode:
+    label: Optimizacije
+    on_battery: Na bateriji
+    on_energy_saver: Na uštedu energije
+    options:
+      disabled: Invalid
+      extreme: Ekstremno
+      minimal: Minimalan
+    plugged: Uključen ili punjenje
+  polling_interval: Sistemski interval anketiranja
+  polling_interval_description: >-
+    Koliko često (u sekundama) NAI OS provjerava sistemske resurse kao što su
+    CPU, RAM, mreža i aktivnost diska. Manji broj znači češća ažuriranja, ali
+    nešto veću upotrebu resursa.
+  quiet_hours: Tihi sati
+  reduce_motion: Smanjite kretanje
+  saturday: Subota
+  start_of_week: Početak sedmice
+  startup: Trčite na pokretanju?
+  sunday: Nedjelja
+  suspend_on_game_mode: Obustavite widgete u načinu igre
+  suspend_on_game_mode_description: >-
+    Kada je Windows Game Mode aktivan, svi web prikazi widgeta se uništavaju
+    kako bi se oslobodili CPU i memorija za igru. Widgeti se automatski vraćaju
+    kada se Game Mode završi.
+  telemetry_opt_in: Dijelite anonimnu hardversku telemetriju
+  telemetry_opt_in_description: >-
+    Podrazumevano isključeno. Kada je omogućen, NAI OS može uzorkovati
+    CPU/RAM/NPU rezidenciju za lokalnu dijagnostiku.
+  theme:
+    available: Dostupne teme
+    selected: Aktivne teme
+  youtube_client_id: ID YouTube OAuth klijenta
+  youtube_client_id_description: >-
+    Opciono. Empty zadržava pohranjenu vrijednost ili se vraća na ugrađeni NAI
+    OS klijent.
+  youtube_client_id_placeholder: Zalijepite ID svog OAuth klijenta
+  youtube_client_secret: Tajna YouTube OAuth klijenta
+  youtube_client_secret_description: >-
+    Potrebno za prijavu. Prazno zadržava pohranjenu vrijednost. Pohranjeno u
+    Windows Credential Manager-u, nikada u prefs.json.
+  youtube_client_secret_placeholder: Zalijepite svoju tajnu OAuth klijenta
+  youtube_key: YouTube Data API ključ
+  youtube_key_description: >-
+    Opciono. Zajednički NAI OS ključ se koristi po defaultu i dostupan je svakom
+    korisniku. Zalijepite svoj vlastiti YouTube Data API v3 ključ da ga
+    nadjačate u toku rada. Pohranjeni ključ se nikada ne prikazuje; ostavite
+    polje praznim da obrišete svoje zaobilaženje i vratite se na zajednički
+    ključ.
+  youtube_key_placeholder: Zalijepite vlastiti ključ (prazno = zajednički NAI OS ključ)
+  youtube_signed_in: YouTube se prijavio
+  youtube_signin: Prijavite se na YouTube
+global: Global
+header:
+  labels:
+    agent: Agent Runtime
+    config: Konfiguracija
+    connections: Veze
+    developer: Za programere
+    extras: Dodaci
+    general: Opći
+    home: NAI OS Launcher
+    iconpack: Paketa ikona
+    monitors: Monitori
+    platform: Developer Platform
+    plugin: Dodaci
+    resources: Resursi
+    session: Račun
+    shortcuts: Prečice
+    soundpack: Zvučni paketi
+    specific_apps: Podešavanja po nanosu
+    store: Prodavnica AI aplikacija
+    theme: Tema
+    virtual_desk: Virtualne radne površine
+    wallpaper: Pozadine
+    widget: Widgeti
+home:
+  new_resources: Novi resursi
+inherit: Nasljediti
+inProgress: U toku...
+insert: Umetnuti
+install: Instaliraj
+join_us: Pridružite nam se!
+loading: Učitavanje...
+miscellaneous: Ostalo
+monitors_configurations:
+  label: Monitor {{index}}
+more: Više
+nai:
+  activities: Aktivnosti
+  apps: NAI aplikacije
+  capabilities: Registar sposobnosti
+  capsules: Kontekst Capsules
+  control_planes: Kontrolni avioni
+  files_dialogs: Dijalozi za datoteke
+  files_dialogs_desc: >-
+    Neka priložena aplikacija Files odgovori na sistemske birače datoteka.
+    Prebacivanja se primjenjuju odmah (po korisniku, bez nadmorske visine).
+  files_dialogs_folder: Birač foldera
+  files_dialogs_folder_desc: Poštujte zahtjeve samo za foldere (FOS_PICKFOLDERS) kao birač foldera
+  files_dialogs_legacy: Naslijeđeni dijalozi
+  files_dialogs_legacy_desc: >-
+    Presretnite stare birače GetOpenFileName / GetSaveFileName /
+    SHBrowseForFolder putem kuke za uvoz tablice. Opt-in: kuka se učitava u
+    procese pumpanja poruka (64-bitni i 32-bitni).
+  files_dialogs_open: Otvori dijalog
+  files_dialogs_open_desc: Zamijenite birač za otvaranje / otpremanje — uključeni su pretraživači
+  files_dialogs_save: Dijalog za spremanje
+  files_dialogs_save_desc: Zamijenite Spremi / Sačuvaj kao birače
+  gateway: Model Gateway
+  installed: Instalirano
+  nai_apps: NAI aplikacije
+  no_results: Još nema objekata u semantičkom grafu
+  not_installed: Nije instalirano
+  npilot: Pitajte N-Pilota
+  npilot_desc: >-
+    Kompozitor trake zadataka u Dock-u. Pitajte, pretražujte svoje aplikacije i
+    dobijte lokalne odgovore sa svoje Kelvin AI radne stanice.
+  npilot_enabled: Prikaži u Docku
+  npilot_kelvin_paired: Kelvin uparen — {{count}} modela chata je dostupno
+  npilot_kelvin_unpaired: Uparite Kelvina u Connections da omogućite odgovore
+  npilot_model: Chat model
+  npilot_model_auto: Auto
+  npilot_placeholder: Tekst čuvara mjesta
+  npilot_side: Dock position
+  npilot_side_center: Centar
+  npilot_side_left: Lijevo (nakon ikone pokretača)
+  npilot_side_right: U redu
+  npilot_vision: Dugme za vid (zalijepi sliku)
+  npilot_voice: Glasovno dugme (Experimental Cast)
+  npilot_width: Širina polja (px)
+  open_cast_experimental: Experimental Cast
+  pinned: Zakačen
+  queue_history: Agentska istorija instalacije
+  queue_history_clear: Obriši historiju
+  queue_history_desc: >-
+    Završeni poslovi reda za instalaciju traju tijekom ponovnih pokretanja —
+    aplikacija, opseg, ishod i vremenske oznake.
+  queue_history_empty: >-
+    Još nema završenih instalacijskih poslova. Pokrenite čarobnjaka Enhancer ili
+    zadatak reda za instalaciju i rezultat će doći ovdje.
+  queue_history_error: Greška
+  queue_history_finished: Završeno
+  queue_history_outcome: Ishod
+  queue_history_scope: Obim
+  recent: Nedavno
+  restart: Ponovo pokrenite NAI OS
+  running: Trčanje
+  semantic_graph: Semantički desktop graf
+  store: Prodavnica AI aplikacija
+  system: Sistemske prečice
+  tagline: Windows radna stanica sa AI-om
+  undo: Poništi posljednju radnju
+  unknown: Nepoznato
+  update: Ažuriraj
+'no': Ne
+open: Otvoren
+quit: Prestati
+remove: Ukloniti
+reset_all_to_default: Poništite sve na zadane vrijednosti
+reset_configurations: Resetujte konfiguracije
+reset_to_default: Resetiranje na zadanu vrijednost
+resources:
+  affected_widgets: Pogođeni vidžeti
+  app_outdated: Ovaj resurs zahtijeva noviju verziju NAI OS-a da bi ispravno radio.
+  coming_soon: Uskoro
+  corrupted_wallpaper: Ekstrahiranje sličice nije uspjelo - oštećen ili nepodržan video format
+  delete: Izbriši resurs
+  discover: Otkrijte više resursa
+  has_update: Dostupno je ažuriranje
+  high_impact: Veliki uticaj na performanse
+  import_wallpapers: Uvoz lokalnih pozadina
+  included_plugins: Uključeni dodaci
+  modified: Izmijenjeno
+  open_folder: Otvorite mapu resursa
+  outdated: >-
+    Ovaj resurs je dizajniran za stariju verziju NAI OS-a i možda neće raditi
+    ispravno.
+  see_on_website: Vidi na web stranici
+  update_now: Ažuriraj
+  updates_available: Dostupna ažuriranja
+  updates_available_description: Sljedeći resursi imaju dostupna ažuriranja.
+review_request:
+  not_now: Ne sada
+  sure: Naravno!
+  title: Uživate u NAI OS-u?
+save: Sačuvati
+save_and_restart: Spremi i ponovno pokretanje
+search: Traži
+see_more: Pogledajte više
+session:
+  logout: Odjavi se
+  plan: Plan
+  sign_in: Prijavite se
+  sign_in_hint: Vaš pretraživač će se otvoriti tako da se možete bezbedno prijaviti.
+  upgrade_to: Nadogradite na
+settings_search: Postavke pretrage
+shortcuts:
+  disabled_tooltip: Vidžet i njegove prečice su onemogućeni
+  duplicate_error: Otkrivene su konfliktne prečice
+  duplicate_error_hint: >-
+    Neke prečice su dodijeljene višestrukim radnjama. Onemogućite jedan od
+    konfliktnih vidžeta ili ponovo dodijelite duplicirano povezivanje ključa za
+    rješavanje.
+  enable: Omogući ugrađene sistem prečaca
+  enable_tooltip: >-
+    Onemogućite ako ćete implementirati svoj vlastiti sistem prečica koristeći
+    NAI OS Client
+  labels:
+    create_new_workspace: Kreirajte novi radni prostor
+    create_new_workspace_row: Kreirajte novi red radnog prostora
+    destroy_current_workspace: Uništite trenutni radni prostor
+    misc_force_quit: Prisiliti
+    misc_force_restart: Restart sile
+    move_to_workspace: Pređite na radni prostor {{0}}
+    pause_toggle: Prečice za pauzu/nastavljanje
+    send_to_next_workspace: Pošalji prozor na sljedeći radni prostor
+    send_to_previous_workspace: Pošalji prozor u prethodni radni prostor
+    send_to_workspace: Pošaljite u radni prostor {{0}}
+    send_to_workspace_down: Pošalji prozor u radni prostor ispod
+    send_to_workspace_up: Pošalji prozor u radni prostor iznad
+    switch_to_next_workspace: Prebacite se na sljedeći radni prostor
+    switch_to_previous_workspace: Prebacite se na prethodni radni prostor
+    switch_to_workspace_down: Prebacite se na radni prostor ispod
+    switch_to_workspace_up: Prebacite se na radni prostor iznad
+    switch_workspace: Prebacite se na radni prostor {{0}}
+  readonly_tooltip: Ovo je prečica za čitanje
+  reset: Resetiranje na zadane vrijednosti
+sides:
+  bottom: Dno
+  left: Lijevo
+  right: Pravo
+  top: Vrh
+system_tray:
+  drag_reorder: Omogući promjenu redoslijeda povlačenja
+  icon_size: Veličina ikone
+  icon_spacing: Razmak ikona
+  label: Sistemska traka
+  offline_pinned: Ikone zakačene van mreže
+  offline_pinned.disabled: Prikaži onemogućeno
+  offline_pinned.hide: Sakrij se
+  overflow_arrow: Strelica za prelivanje
+  pinned_position: Položaj zakačenih ikona
+  pinned_position.after: Strelica nakon prelivanja
+  pinned_position.before: Strelica pre prelivanja
+  show_tooltips: Prikaži opise alata
+toolbar:
+  auto_hide: Auto se sakrio
+  auto_hide_touch_disabled: >-
+    Automatsko skrivanje nije dostupno na uređajima sa ekranom osjetljivim na
+    dodir
+  delay_to_hide: Odložite da se sakrijete
+  delay_to_show: Kašnjenje za prikaz
+  dock_side: Položaj
+  enable: Omogući fantastičnu alatnu traku
+  hide_mode:
+    always: Uvijek
+    never: Nikad
+    on_overlap: Na preklapanje
+  item_size: Veličina artikla
+  label: Alatna traka
+  margin: Veličina margine
+  padding: Padding Size
+  placeholder: {}
+update:
+  available: Ažuriraj dostupno!
+  downloading: Preuzimanje ...
+  channel: Ažuriraj kanal
+wall:
+  blur: Zamutiti
+  cancel: Otkaži
+  close: Zatvori
+  collection_name: Naziv kolekcije
+  collections: Zbirke
+  contrast: Kontrast
+  corrupted_wallpapers_message: 'Oštećene pozadine, razmislite o brisanju ovih:'
+  coverage_pause_threshold: Prag pauze (pokrivenost prozora)
+  create: Kreiraj
+  create_collection: Kreiraj kolekciju
+  default_collection: Zadana pozadina ili kolekcija
+  default_collection_description: >-
+    Primjenjuje se na sve monitore i radne prostore koji nemaju određeni skup
+    zaobilaženja.
+  delete_collection: Izbriši kolekciju
+  edit_collection: Uredi kolekciju
+  extend: Produžite primarni
+  fit:
+    contain: Sadržiti
+    cover: Pokriti
+    fill: Ispuniti
+  flipHorizontal: Flip horizontalni
+  flipVertical: Okrenuti vertikalu
+  generating_thumbnails: Generiranje sličica pozadine
+  hours: sati
+  interval: Promijenite pozadinu svake
+  minutes: minuta
+  monitor_collection: Monitor Collection
+  multimonitor_behaviour: Multimonitor Behavior
+  muted: Isključite zvuk video zapisa
+  no_background: Prazno prezentacija, koristeći temu, umjesto toga.
+  no_collections: Još nema kreiranih kolekcija. Kliknite na dugme + da ga kreirate.
+  objectFit: Pozadina fit
+  objectPosition: Pozadinsko pozicija
+  overlayColor: Boja prekrivanja
+  overlayMixBlendMode: Prekrivač miks mod mješavine
+  per_monitor: Po monitoru
+  per_monitor_config: Konfiguracija po monitoru
+  playback: Brzina reprodukcije
+  position:
+    bottom: Dno
+    center: Centar
+    left: Lijevo
+    right: Pravo
+    top: Vrh
+  processing_video: Obrada videa
+  random: Randomizirajte prezentaciju
+  saturation: Zasićenje
+  seconds: sekundi
+  select_collection: Odaberite Kolekcija
+  thumbnail_generation_complete: Generacija sličica je završena
+  thumbnail_generation_finished: Generiranje sličica je uspješno završeno
+  use_accent_color: Koristite akcentnu boju pozadine
+  wallpaper_collection: Kolekcija tapeta
+  wallpaper_settings: Postavke pozadine
+  wallpapers: Pozadine
+  wallpapers_and_collections: Pozadine i kolekcije
+  withOverlay: Sa prekrivanjem
+  workspace_collections: Zbirke radnog prostora
+weg:
+  auto_hide: Auto se sakrio
+  auto_hide_touch_disabled: >-
+    Automatsko skrivanje nije dostupno na uređajima sa ekranom osjetljivim na
+    dodir
+  automation:
+    enabled: Omogući kontrolne ravni
+    flight_recorder: Rekorder leta
+    label: Automatizacija (MCP / REST / CLI)
+    mcp_enabled: MCP server
+    rest_enabled: REST adapter
+    rest_port: REST port (0 = automatski)
+  delay_to_hide: Odložite da se sakrijete
+  delay_to_show: Kašnjenje za prikaz
+  dock_side: Položaj
+  filtering: Filtriranje predmeta
+  gap: Jaz
+  hide_mode:
+    always: Uvijek
+    never: Nikad
+    on_overlap: Na preklapanje
+  import_error: Uvoz stavki trake zadataka nije uspio
+  import_from_taskbar:
+    button: Uvoz sa Windows trake zadataka
+    label: Uvezite zakačene stavke
+  import_no_items: Nema zakačenih stavki na Windows traci zadataka
+  import_success: Uspješno uvezeno {{count}} stavki sa Windows trake zadataka
+  items:
+    gap: Prostor između predmeta
+    label: Predmeti
+    middle_click_action:
+      close_app: Zatvorite aplikaciju
+      label: Akcija srednjeg klika
+      open_new_instance: Otvorite novu instancu
+    pinned_visibility:
+      always: Uvijek
+      label: Vidljivost zakačenih stavki
+      when_primary: Kada je monitor primarni
+    show_instance_counter: Pokaži otvoriti brojač Windows
+    show_window_title: Prikaži naziv otvorenog prozora (samo horizontalno)
+    size: Veličina predmeta
+    split_windows: Podijeljeni prozori (jedna stavka po prozoru)
+    temporal_visibility:
+      all: Sve
+      label: Vidljivost nezakačenih stavki
+      on_monitor: Na monitoru
+  label: Dock / programska traka
+  margin: Marža
+  mode:
+    full_width: Cijela širina ekrana
+    min_content: Manji koliko može
+  padding: Obloga
+  predictiveDock:
+    browser_title_change_features: Predvidite i kartice pretraživača
+    browser_title_change_features_desc: >-
+      Koristi naslov aktivne kartice pretraživača kao cilj predviđanja (Chrome /
+      Firefox / Edge). ISKLJUČENO prema zadanim postavkama: naslovi kartica u
+      pretraživaču se mijenjaju pri svakom prebacivanju kartica, tako da
+      omogućavanje ovog predviđa kartice umjesto prozora, što daje finije, ali
+      bučnije metrike. Zahtijeva da bude uključeno predviđanje na nivou prozora.
+    clipboard_change_feature: Funkcija promjene međuspremnika
+    clipboard_change_feature_desc: >-
+      Dodaje signal "promijenjen međuspremnik" kao savjet za predviđanje. Koristi
+      se samo činjenica da je međuspremnik promijenjen - njegov sadržaj se nikada
+      ne čita niti pohranjuje.
+    debug_overlay: Debug overlay
+    debug_overlay_desc: >-
+      Crta preklapanje koje prikazuje najbolja predviđanja i njihove rezultate
+      kako biste mogli provjeriti šta prediktor radi.
+    enabled: Omogući pristajanje za predviđanje
+    enabled_desc: >-
+      Pokreće kolektor fokusa i predviđa vaš sljedeći prozor. Vizuelni prikazi se
+      ne prikazuju dok se prediktor ne zagrije i dok se ne dostignu minimalni
+      prijelazi.
+    keyboard_rate_features: Funkcije stope aktivnosti tastature
+    keyboard_rate_features_desc: >-
+      Koristi brzinu kucanja kao savjet za predviđanje. Koriste se samo zbirne
+      stope - identitet ključa se nikada ne bilježi.
+    label: Predictive Dock
+    neural_lusi: Neuralno predviđanje (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Neuralni sljedeći fokus bodovanja radi kao KLIJENT zajedničkog LUSI Engine-a
+      (Qwen3-Reranker rerank lane, NPU-first). NAI OS nikada ne učitava modele u
+      procesu - Models agent posjeduje NPU. Omogućite "Promote neural" iznad da
+      spojite LUSI rezultat ponovnog ranga u primarno predviđanje kada se lokalni
+      pristupnik pokrene; inače CPU Markov osnovna linija ostaje primarna.
+    neural_lusi_status: >-
+      Radi na LUSI Engine rerank traci (NPU → GPU → CPU). Nema zasebnog birača
+      uređaja: dijeljeni gateway posjeduje usmjeravanje uređaja.
+    min_transitions_for_visuals: Minimalni prijelazi prije vizuala
+    min_transitions_for_visuals_desc: >-
+      Koliko promena fokusa prediktor treba da uoči pre nego što počne da pokazuje
+      vidljiva predviđanja. Veće vrijednosti ga čine konzervativnijim.
+    neural_primary: Promovirajte neuronske (koristite LUSI NPU)
+    neural_primary_desc: >-
+      Kombinira LUSI Engine-ov (NPU rerank) rezultat sljedeće mete u primarno
+      predviđanje. Kada lokalni gateway nije pokrenut, pouzdana CPU Markov osnovna
+      linija ostaje primarna i to nema efekta.
+    pointer_features: Karakteristike putanje pokazivača
+    pointer_features_desc: >-
+      Koristi putanju pokazivača i signale udaljenosti do priključka za
+      preciziranje predviđanja dok pomičete miš.
+    shadow_only: Način rada u sjeni (predvidi, bez vizualnih prikaza)
+    shadow_only_desc: >-
+      Pokreće predviđanje u pozadini za prikupljanje podataka bez prikazivanja
+      vizualnih prikaza. Uključite ovo da bi se prediktor tiho zagrijao.
+    surface_predicted_window: Prikaži predviđeni prozor u doku
+    surface_predicted_window_desc: >-
+      Pojavljuje predviđeni PROZOR kao privremeni čip na koji se može kliknuti
+      pored ikone svoje grupe (klikom na njega fokusira se upravo taj prozor).
+      ISKLJUČITE za čisto vizuelni trag: oreol ikone aplikacije/spoljni sjaj i
+      dalje prikazuje predviđanje, ali ništa dodatno se ne ubrizgava u dock ili
+      fokusira.
+    strength_band_breath: Minimum disajnog pojasa (0-1)
+    strength_band_breath_desc: >-
+      Minimalna snaga isticanja koja proizvodi prvi (dišući) vizuelni pojas. Niže
+      = dok reaguje na slabija predviđanja.
+    strength_band_halo: Minimum halo pojasa (0-1)
+    strength_band_halo_desc: Minimalna jačina isticanja za halo traku. Mora ostati iznad minimuma daha.
+    strength_band_strong: Minimum jakog opsega (0-1)
+    strength_band_strong_desc: >-
+      Minimalna jačina isticanja za jaku traku. Mora ostati iznad minimuma halo
+      pojasa.
+    strength_band_pulse: Minimalni opseg pulsa (0-1)
+    strength_band_pulse_desc: >-
+      Minimalna jačina isticanja za najjači (pulsni) opseg. Mora ostati iznad
+      minimuma jakog opsega.
+    activation_threshold: Istaknite prag aktivacije (0-1)
+    activation_threshold_desc: >-
+      Pouzdanost predviđanja (0-1, npr. 0,38 = 38%) je potrebna da bi se POČELO
+      isticati predviđeni prozor. Podiže/spušta šipku za vrijeme kada dock odmah
+      reagira. Primijenjeno uživo na svakom ponovnom izračunavanju.
+    deactivation_threshold: Označite prag deaktivacije (0-1)
+    deactivation_threshold_desc: >-
+      Pouzdanost predviđanja ispod koje se spušta aktivno istaknuto (podrazumevano
+      0,18). Držite ga jasno ispod praga aktivacije za stabilnu histerezu.
+    window_level: Predviđanje na nivou prozora
+    window_level_desc: >-
+      Predviđa konkretne prozore unutar aplikacija umjesto da predviđa samo samu
+      aplikaciju.
+    profiles: Profili predviđanja
+    active_profile: Aktivan profil
+    active_profile_desc: >-
+      Profili su šabloni. Odabirom jednog primjenjuju se njegovi pragovi,
+      granularnost cilja, odabir modela i politika automatskog fokusiranja na
+      konfiguraciju uživo.
+    profile_actions: Upravljajte profilima
+    profile_edit: Uredi profil
+    profile_duplicate: Duplikat
+    profile_delete: Izbriši
+    profile_delete_confirm: Izbrisati ovaj prilagođeni profil? Aktivni profil se ne može izbrisati.
+    profile_saved: Profil je sačuvan.
+    profile_duplicated: Profil je dupliran.
+    profile_applied: Profil je primijenjen.
+    profile_builtin: >-
+      Ugrađeni profili su samo za čitanje. Duplirajte jedan da kreirate
+      prilagođeni profil.
+    profile_modified_hint: >-
+      Promjena vrijednosti kontroliranih profilom ručno kreira/ažurira prilagođeni
+      profil tako da se vaša konfiguracija nikada ne prepisuje tiho.
+    profile_export: Izvoz
+    profile_import: Uvoz
+    profile_import_hint: >-
+      Zalijepite skup profila izvezen iz druge instalacije NAI OS-a. Ugrađeni
+      ID-ovi se odbijaju; umjesto toga uvezite ih kao prilagođene profile.
+    profile_imported: Profili uvezeni.
+    profile_export_hint: >-
+      Kopirajte ovaj paket da napravite sigurnosnu kopiju ili premjestite svoje
+      prilagođene profile.
+    profile_copy: Kopiraj
+    profile_reset: Factory reset
+    profile_reset_confirm: >-
+      Vratiti ugrađene profile i primijeniti Balanced? Prilagođeni profili će biti
+      uklonjeni.
+    profile_reset_done: Profili se vraćaju na fabričke postavke.
+    profile_name: Ime profila
+    profile_save: Sačuvaj
+    profile_cancel: Otkaži
+    target_label: Cilj predviđanja
+    browser_tab_granularity: Ciljna granularnost
+    browser_tab_granularity_desc: >-
+      Aplikacija sažima sve prozore; Prozor predviđa radne prostore i prozore koji
+      nisu pretraživači; Tab dodatno predviđa stabilni token stranice aktivne
+      kartice pretraživača. Privatni/inkognito prozori su uvijek isključeni.
+    browser_tab_granularity_app: Aplikacija
+    browser_tab_granularity_window: Prozor / radni prostor
+    browser_tab_granularity_tab: Kartica/stranica preglednika
+    shadow_models: NAI Multi-Hop i evaluacija
+    shadow_model_enabled: Pokrenite evaluaciju sjene
+    shadow_model_enabled_desc: >-
+      Procjenjuje izazovni model na svakom prijelazu neovisno o proizvodnom
+      modelu. metrika se pojavljuje u Inspektoru.
+    shadow_model: Shadow challenger
+    shadow_model_desc: >-
+      Pokreće NAI Multi-Hop motor (Multi-Hop-1) paralelno sa prediktorom
+      proizvodnje. Nikada sam po sebi ne mijenja fokus.
+    shadow_model_none: Nema
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + osnovne linije
+    multi_hop_enabled: Omogući NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Pokreće NAI Multi-Hop motor (model Multi-Hop-1, Multi-Hop multi-hop
+      grafovi namjere, arXiv 2603.21653) kao sjena i/ili primarni. Ukupni
+      kontrolni punkt radi bez opskrbe.
+    multi_hop_hops: Multi-Hop hmelj (1-3)
+    multi_hop_hops_desc: >-
+      Broj grafova sesije s više skokova korištenih pri zaključivanju. 3 je
+      potpuna Multi-Hop-1 arhitektura; 1 je osnovna linija ablacije hmelja.
+    multi_hop_eta: Naučeni ETA voditelj (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Koristi Multi-Hop-1 zasebno obučenu temporalnu glavu za promjenu vremena. Bez
+      toga se ETA ne prikazuje — nikada nije konstantan čuvar mjesta.
+    multi_hop_device: Multi-Hop izvršni uređaj (LUSI)
+    multi_hop_device_desc: >-
+      CPU pokreće tačan Multi-Hop-1 graf u procesu (traka LUSI još nije rutirana).
+      NPU/GPU odabir rute kroz zajedničku LUSI/OpenVINO traku kada je dostupna;
+      inače runtime prijavljuje razlog za zamjenu CPU-a.
+    multi_hop_device_cpu: CPU (Rust u procesu)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Diskretni GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: Koristite NAI Multi-Hop (Multi-Hop-1) kao primarni model
+    multi_hop_primary_desc: >-
+      Podrazumevano isključeno. Omogućite samo nakon što Inspektor pokaže da
+      Multi-Hop-1 nadmašuje prethodni prozor/Markovljeve osnovne linije na stvarnim
+      podacima. Kalibracione kapije automatski fokusiraju nezavisno.
+    multi_hop_tagline: Tri skoka ispred tebe. 🐇
+    model_status: Status modela
+    model_checkpoint: Checkpoint
+    model_train: Obučite lokalni model
+    model_promote: Aktivirajte kontrolnu tačku
+    model_rollback: Rollback
+    model_training_started: Obuka je počela u pozadini; napredak se pojavljuje u Inspektoru.
+    model_promoted: Kontrolna tačka je aktivirana.
+    model_rolled_back: Prethodna kontrolna tačka je vraćena.
+    training_ready: Dostupni su lokalni PyTorch trener i alati za obuku Multi-Hop-arhitekture.
+    training_unavailable: 'Obuka nedostupna: {{reason}}'
+    offline_metrics: >-
+      Repriza van mreže · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · hoda naprijed
+      {{walk}}% · n={{n}}
+    calibration_label: Kalibracija i apstinencija
+    abstain_threshold: Uzdržavajte se ispod samopouzdanja
+    abstain_threshold_desc: >-
+      Ispod ove sirove vjerovatnoće vrijeme izvođenja ne pokazuje nikakvo
+      predviđanje (pokriće pada, apstinencija raste). Za rangiranje se i dalje
+      koristi puna lista kandidata.
+    min_calibration_samples: Minimalni uzorci po kalibracionoj posudi
+    min_calibration_samples_desc: >-
+      Kalibrirana vjerovatnoća se emituje samo kada njena posuda za vjerovatnoću
+      ima ovoliko uočenih ishoda. Do tada je neobrađeni rezultat rangiranja
+      prikazan kao nekalibriran.
+    activation_requires_calibration: Zahtijeva kalibraciju za automatsko fokusiranje
+    activation_requires_calibration_desc: >-
+      Automatsko fokusiranje se odbija sve dok se posuda za vjerovatnoću ne
+      kalibrira, čak i kada se prag spusti.
+    auto_focus_label: Zaštita automatskog fokusa
+    automatic_focus_enabled: Dozvoli automatsko fokusiranje
+    automatic_focus_enabled_desc: >-
+      Podrazumevano onemogućeno. Zahtijeva i WM režim autofokusa. Nikada ne pali
+      dok kucate/prevlačite, tokom celog ekrana/modalnog/zaključanog konteksta,
+      tokom hlađenja ili dok je suspendovan.
+    automatic_focus_min_confidence: Minimalno kalibrirano povjerenje
+    automatic_focus_min_confidence_desc: >-
+      Automatsko fokusiranje zahtijeva barem ovo kalibrirano samopouzdanje. Neka
+      bude visoko.
+    automatic_focus_cooldown_ms: Hlađenje između aktivacija (ms)
+    automatic_focus_cooldown_ms_desc: Minimalno vrijeme između dvije programske akcije fokusa.
+    automatic_focus_max_false_streak: Obustavi nakon N pogrešnih aktivacija
+    automatic_focus_max_false_streak_desc: >-
+      Uzastopne aktivacije korisnik je odmah poništio. Postizanjem ovoga
+      obustavlja se automatski fokus.
+    automatic_focus_suspend_ms: Trajanje obustave (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Koliko dugo automatski fokus ostaje isključen nakon što se postigne lažna
+      linija.
+    prediction_horizon_ms: Horizont predviđanja (ms)
+    prediction_horizon_ms_desc: >-
+      Vremenski okvir koji se koristi za ponderiranje neizbježnosti i ETA
+      prezentaciju. Markovljevi prekidač-unutar vjerovatnoće ostaju zasebni
+      empirijski signali.
+    legacy_neural_label: Naslijeđeni neuronski rerank
+  preview:
+    anchor_to_icon: Poravnajte iskačući prozor sa ikonom dok lebdi
+    animated: Animirani
+    animation_duration: Trajanje animacije (ms)
+    app_aware_titles: Naslovi svjesni aplikacija
+    aspect_fixed: Popravljeno
+    aspect_mode: Način omjera širine i visine
+    aspect_ratio: Fiksni omjer (brojilac)
+    aspect_source: Izvorni prozor
+    auto_grid: Auto grid
+    cache_enabled: Predmemorija za pregled
+    card_height: Visina kartice (px, 0 = auto)
+    card_width: Širina kartice (px)
+    columns: Kolone
+    compact_titles: Zbijeni naslovi
+    gap: Razmak između kartica (px)
+    grouped_click_label: Klik na grupiranu ikonu
+    grouped_click_last_used: Aktivirajte posljednje korišteno
+    grouped_click_minimize_restore: Minimiziraj/vrati grupu
+    grouped_click_preview: Otvorite pregled
+    hover_open_delay: Kašnjenje otvaranja pokazivača (ms)
+    label: Pregled prozora
+    max_columns: Max kolone
+    max_height: Maksimalna visina skočnog prozora (px)
+    max_rows: Maksimalni broj redova prije pomicanja
+    max_width: Maksimalna širina skočnog prozora (px)
+    min_columns: Min kolona
+    nearest_first: Najbliža prva projekcija
+    ordering: Naručivanje
+    ordering_alphabetical: Abecedno
+    ordering_alphabetical_desc: >-
+      Prozori su razvrstani po nazivu. Redoslijed se ažurira kada se naslovi
+      mijenjaju, a ne na klik ili fokus.
+    ordering_application_defined: Definisana aplikacija
+    ordering_application_defined_desc: >-
+      Windows prati redoslijed koji sama aplikacija prijavljuje (nativni
+      redoslijed prozora). Rijetko se razlikuje od redoslijeda stvaranja.
+    ordering_hybrid: Hibrid (prvo ručno)
+    ordering_hybrid_desc: >-
+      Vaš prevučeni nalog se čuva; prozori koje nikada niste prevukli dodaju se
+      najskorije korištenim.
+    ordering_manual: Manual
+    ordering_manual_desc: >-
+      Prozore raspoređujete prevlačenjem. Sačuvani redosled se čuva i nakon njih
+      se pojavljuju novi prozori; klikovi i fokus ih nikada ne pomeraju.
+    ordering_mru: MRU
+    ordering_mru_desc: >-
+      Najskorije korišteni prozor je prvi. The order changes with every click or
+      focus change, so cards keep moving.
+    ordering_stable: Stabilno
+    ordering_stable_desc: >-
+      Windows zadržava svoj redoslijed kreiranja. Positions never change on
+      window click or focus change - only closing/reopening windows shifts them.
+    padding: Popup padding (px)
+    prepared_entries: Budžet memorije (KiB)
+    prewarm: Pretopli pogled
+    radius: Granični radijus (px)
+    single_row: Jedan red/kolona prema orijentaciji doka
+    stale_while_refresh: Stale-dok-osvježi
+    titles: Naslovi
+    titles_hidden: Skriveno
+    titles_one_line: Jedna linija
+    titles_two_lines: Dvije linije
+    trigger: Okidač za pregled
+    trigger_click: Kliknite
+    trigger_hover: Hover
+    trigger_hover_and_click: Zadržite pokazivač miša + kliknite
+  reveal_on_attention:
+    label: Prikaži kada aplikacija traži pažnju
+    never: Nikad
+    until_activated: Dok se aplikacija ne otvori
+    while_flashing: Dok treperi
+  show_end_task: Prikaži krajnji zadatak u traci zadataka
+  width: Širina
+welcome:
+  give_a_review: Dajte recenziju
+  message: >-
+    NAI OS je besplatno desktop okruženje otvorenog koda za Windows. Ovdje imate
+    potpunu kontrolu nad načinom na koji vaš desktop izgleda i kako se ponaša,
+    što vam omogućava da prilagodite svaki detalj kako bi odgovarao vašem toku
+    rada i stilu.
+  ok: Počnimo!
+  review: >-
+    Ako uživate u korištenju NAI OS-a, razmislite o tome da ostavite recenziju u
+    prodavnici – vaše povratne informacije pomažu projektu da raste i unapređuje
+    se.
+  title: Dobrodošli u NAI OS!
+widget:
+  default_instance: Zadana instanca
+  default_instance_hint: Uvijek aktivan, koristi konfiguraciju root widgeta
+  enable: Omogući ovaj widget
+  enable_for_monitor: Omogući na ovom monitoru
+  extra_instances: Extra Instances
+  instance: Instance
+  instances: Slučajevi
+wm:
+  animations:
+    duration: Trajanje animacije (MS)
+    ease_function: Funkcija olakšavanja animacije
+    enable: Omogući animacije prozora
+  author: Autor
+  auto_stack: Automatsko slaganje po kategoriji aplikacije
+  border:
+    enable: Omogući granicu prozora
+    offset: Offset granice
+    width: Širina granice
+  description: Opis
+  drag_behavior: Drag Behavior
+  drag_behavior_options:
+    sort: Sortiraj (promijeni redoslijed prozora tokom prevlačenja)
+    swap: Zamijeni (zamijeni prozore na kraju povlačenja)
+  floating:
+    height: Plutajuća visina prozora
+    title: Plutajuća veličina Windowsa
+    width: Plutajuća širina prozora
+  keep_stack_bar_when_unfocused: Držite traku steka kada nije fokusirana
+  layout: Izgled
+  resize_delta: Promijenite veličinu Delta (%)
+  space_between_containers: Prostor između kontejnera
+  stack_bar_visibility: Vidljivost trake steka
+  stack_bar_visibility_options:
+    always: Uvijek
+    as_needed: Po potrebi
+  workspace_offset: Offset radne prostore (margine)
+  workspace_padding: Djelatna površina obloga
+'yes': Da

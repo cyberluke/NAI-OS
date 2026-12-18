@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AI Apps store layout harness</title>
+<style>
+  /* Faithful mirror of the AI Apps store geometry after the 2.8.147 rework:
+     - a FIXED header (filter row + featured strip pinned, clipped),
+     - a DEDICATED grid scroll pane with a stable gutter,
+     - cards with a fixed 32px transient slot and a single-line state chip.
+     The harness proves the CTA cannot move when status content changes, that
+     score loading never empties the grid, and that header content changes can
+     never move the pane's scroll position or the cards inside it. */
+  body { margin: 0; background: #0b0b12; color: #ecebf4; font: 14px/1.4 "Segoe UI", sans-serif; }
+  .shell { width: 900px; margin: 0 auto; }
+  .store { display: flex; flex-direction: column; height: 620px; min-height: 0; gap: 10px; }
+  .header { display: flex; flex-direction: column; gap: 10px; flex: 0 0 auto; }
+  .inline { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; min-height: 29px; }
+  .inline input { flex: 1 1 auto; height: 29px; min-width: 0; }
+  .featured { height: 120px; overflow: hidden; border: 1px solid #333; border-radius: 12px; padding: 8px; box-sizing: border-box; }
+  .featured-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 6px; height: 100%; }
+  .featured-grid span { background: #1d1d2b; border-radius: 8px; }
+  .pane { flex: 1 1 auto; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; border: 1px solid #333; border-radius: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 12px; }
+  .card { display: grid; grid-template-rows: auto 32px 1fr; padding: 16px; border: 1px solid #333; border-radius: 12px; background: #15151f; }
+  .head { display: grid; gap: 2px; }
+  .name { font: 650 1rem/1.15 "Segoe UI", sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .caption { font: 500 .75rem/1.3 "Segoe UI", sans-serif; opacity: .75; }
+  .state { display: inline-flex; align-items: center; width: fit-content; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 2px 10px; border-radius: 999px; border: 1px solid #555; font: 500 .75rem/1.3 "Segoe UI", sans-serif; }
+  .status { display: flex; align-items: flex-start; height: 32px; overflow: hidden; }
+  .status > * { min-width: 0; max-width: 100%; }
+  .status .report { margin: 0; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; font-size: .75rem; }
+  .actions { margin-top: 0; align-self: end; display: flex; flex-wrap: nowrap; gap: 8px; min-width: 0; }
+  .actions button { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; height: 34px; }
+  #report { margin: 12px 0; padding: 10px; border: 1px solid #444; border-radius: 8px; white-space: pre-wrap; font: 12px/1.4 Consolas, monospace; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="store" id="store">
+    <div class="header" id="header">
+      <div class="inline"><input id="search" placeholder="Filter AI apps" /><button>Refresh</button></div>
+      <div class="featured"><div class="featured-grid" id="featured"></div></div>
+    </div>
+    <div class="pane" id="pane"><div class="grid" id="grid"></div></div>
+  </div>
+  <pre id="report" data-status="running">running…</pre>
+</div>
+<script>
+  const CARD_COUNT = 24;
+  const grid = document.getElementById("grid");
+  const featured = document.getElementById("featured");
+  const pane = document.getElementById("pane");
+  const header = document.getElementById("header");
+  const search = document.getElementById("search");
+  const report = document.getElementById("report");
+
+  function makeCard(index) {
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <div class="head">
+        <span class="name">Card ${index}</span>
+        <span class="caption">A catalog entry used by the layout harness.</span>
+        <span class="state" data-state="Unchecked">Unchecked</span>
+      </div>
+      <div class="status" role="status"></div>
+      <div class="actions"><button class="open">Open</button></div>`;
+    return card;
+  }
+  for (let i = 0; i < CARD_COUNT; i++) grid.appendChild(makeCard(i));
+
+  const results = [];
+  const check = (name, ok, detail) => results.push({ name, ok: !!ok, detail });
+  const frame = () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+
+  function storeVisible(entries, query, scores, scoresFor, storeFilter, semantic) {
+    const q = query.trim();
+    const ready = !q || scoresFor === q;
+    return entries.filter((entry) => {
+      const id = `catalog:${entry.id}`;
+      if (!ready) return true;
+      return (!storeFilter && semantic.has(id)) || (!q ? true : (scores[id] ?? -1) >= 0);
+    });
+  }
+
+  (async () => {
+    // A. The fixed status slot absorbs every status content change.
+    const firstCard = grid.children[0];
+    const firstButton = firstCard.querySelector("button");
+    const heightBefore = firstCard.getBoundingClientRect().height;
+    const buttonTopBefore = firstButton.getBoundingClientRect().top;
+    firstCard.querySelector(".state").textContent = "Unchecked · Installing";
+    firstCard.querySelector(".status").innerHTML =
+      '<p class="report">Unreachable · https://www.nai-haus.com — connection refused after 12000 ms</p>';
+    await frame();
+    check(
+      "A: status content never moves the CTA",
+      Math.abs(firstCard.getBoundingClientRect().height - heightBefore) <= 0.5 &&
+        Math.abs(firstButton.getBoundingClientRect().top - buttonTopBefore) <= 0.5,
+      `height ${heightBefore} -> ${firstCard.getBoundingClientRect().height}, CTA y ${buttonTopBefore} -> ${firstButton.getBoundingClientRect().top}`,
+    );
+
+    // A2. Score loading never empties the store grid.
+    const sample = [{ id: "a" }, { id: "b" }, { id: "c" }, { id: "d" }];
+    const loading = storeVisible(sample, "pulse", {}, "", "", new Set());
+    const ready = storeVisible(sample, "pulse", { "catalog:b": 12 }, "pulse", "", new Set());
+    const none = storeVisible(sample, "pulse", {}, "pulse", "", new Set());
+    check(
+      "A2: score loading never empties the grid",
+      loading.length === 4 && ready.length === 1 && none.length === 0,
+      `loading=${loading.length} ready=${ready.length} no-matches=${none.length}`,
+    );
+
+    // B. Sticky-header focus does not scroll the pane.
+    const targetCard = grid.children[10];
+    pane.scrollTop = targetCard.offsetTop - 40;
+    await frame();
+    const scrolled = pane.scrollTop;
+    search.focus();
+    await frame();
+    check(
+      "B1: sticky-header focus does not scroll the pane",
+      Math.abs(pane.scrollTop - scrolled) <= 2,
+      `scrollTop ${scrolled} -> ${pane.scrollTop}`,
+    );
+    search.blur();
+
+    // D. Fixed header + isolated pane: an app-list refresh changing the featured
+    // content can never move the pane or the cards inside it.
+    const paneStyle = getComputedStyle(pane);
+    pane.scrollTop = targetCard.offsetTop - 40;
+    await frame();
+    const paneTopBefore = pane.getBoundingClientRect().top;
+    const headerHeightBefore = header.getBoundingClientRect().height;
+    const scrollBefore = pane.scrollTop;
+    const cardTopBefore = targetCard.getBoundingClientRect().top - pane.getBoundingClientRect().top;
+    for (let i = 0; i < 12; i++) {
+      const tile = document.createElement("span");
+      featured.appendChild(tile);
+    }
+    await frame();
+    const paneTopAfter = pane.getBoundingClientRect().top;
+    const headerHeightAfter = header.getBoundingClientRect().height;
+    const cardTopAfter = targetCard.getBoundingClientRect().top - pane.getBoundingClientRect().top;
+    check(
+      "D1: header content cannot resize the fixed header",
+      Math.abs(headerHeightAfter - headerHeightBefore) <= 0.5 && Math.abs(paneTopAfter - paneTopBefore) <= 0.5,
+      `header ${headerHeightBefore} -> ${headerHeightAfter}, pane top ${paneTopBefore} -> ${paneTopAfter}`,
+    );
+    check(
+      "D2: pane scroll and card offset survive the header change",
+      Math.abs(pane.scrollTop - scrollBefore) <= 2 && Math.abs(cardTopAfter - cardTopBefore) <= 2,
+      `scroll ${scrollBefore} -> ${pane.scrollTop}, card ${cardTopBefore} -> ${cardTopAfter}`,
+    );
+    check(
+      "D3: the pane reserves a stable scrollbar gutter",
+      paneStyle.scrollbarGutter === "stable",
+      `scrollbar-gutter: ${paneStyle.scrollbarGutter}`,
+    );
+
+    const passed = results.every((entry) => entry.ok);
+    report.dataset.status = passed ? "passed" : "failed";
+    report.textContent = results
+      .map((entry) => `${entry.ok ? "PASS" : "FAIL"} — ${entry.name}\n        ${entry.detail}`)
+      .join("\n");
+    window.__HARNESS_REPORT__ = { status: passed ? "passed" : "failed", results };
+  })();
+</script>
+</body>
+</html>

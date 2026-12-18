@@ -1,0 +1,752 @@
+action:
+  confirm: Piştrastin?
+  confirm_body: Ev çalakî nikare were paşguh kirin.
+apps_configurations:
+  app:
+    bindings: Binding (Nîşe her du vebijark hewce ne)
+    category: Liq
+    category_placeholder: Netû
+    monitor: Lê gûhdarkirin
+    monitor_placeholder: Netû
+    name: Nav
+    ok_create: Xûliqandin
+    ok_edit: UDÛDEPATE
+    ok_readonly: Wekî nû biguherînin
+    options:
+      NoInteractive: No Interactive
+      VdPinned: Di hemî cîhên xebatê de nîşan bide
+      WmFloat: Twm - Destpêkirina Floating
+      WmForce: Twm - Birêvebirina Hêzê
+      WmUnmanage: Twm - Birêvebirin
+    options_label: Vebijarkên zêde
+    title_create: Afirandina {NAME}
+    title_edit: Verastkirin {{name}}
+    title_readonly: Dîtin {{NAVEN}
+    weg_options_label: Vebijarkên Dock / Taskbar
+    wm_options_label: Vebijarkên rêveberê pencereyê
+    workspace: Workspace
+    workspace_placeholder: Netû
+  bundled_msg: >-
+    Van konfigurasyonên bundled ne edîtor in û têne çêkirin ku ji we re ezmûna
+    çêtirîn bêyî adetbûnê peyda bikin. Ew bixweber ji bo we serlêdanên herî
+    gelemperî mîheng dikin.
+  bundled_title: App Confic bi NAI OS
+  confirm_delete: Ma hûn guman dikin ku hûn dixwazin vê konfigurasyonê / s jêbirin?
+  confirm_delete_title: DELETE piştrast bikin
+  delete: Lûleêkirin
+  export: Eksport
+  export_full: Mîhengên bi serîlêdanê re bikin
+  extra_info: >-
+    Selen UI tenê yek nasnameyê bikar tînin (yekem maça ku tê dîtin) ji ber vê
+    yekê fermanê girîng e.
+  identifier:
+    add_block: Blok zêde bikin
+    and: Û
+    id: Nasî
+    kind: Ji hêla nas kirin
+    matching_strategy: Stratejiya hevberdanê
+    matching_strategy_option:
+      contains: Dihewîne
+      ends_with: Bi dawî dibe
+      equals: Wekhevî
+      regex: îfadeya bi rêkûpêk
+      starts_with: Bi dest pê dike
+    negation: Lihevhatina negotî
+    or: AN
+    remove: Blokê jêbirin
+    type:
+      class: Sinif
+      exe: Exe
+      path: Şop
+      title: Nav
+  import: Anîn
+  import_full: Mîhengên Import bi serîlêdanê
+  new: Nşh
+  search: Gerr
+  swap: Sofet
+cancel: Bişûndekirin
+close: Nêzîkî
+delete: Lûleêkirin
+devtools:
+  app_folders: Pelên App
+  color_palette: Paleta Rengê
+  color_palette_note: >-
+    Van rengan bixweber bi moda ronahiyê/tarî ve diguhezin - her reng bi
+    paşxaneya heyî re têkildar e, ne nirxek sabît e. Wan li şûna rengên
+    hişk-kodkirî bikar bînin da ku desteka mijara otomatîk bistînin.
+  custom_config_file: Pelê Config-ê ya xwerû barkirin
+  data_folder: Peldanka daneyê
+  enable: Amûrên Pêşdebir çalak bikin
+  enable_description: >-
+    Amûrên pêşkeftî yên ji bo teftîşkirin û verastkirina hundurên UI-ya NAI OS
+    vedike. Ji bo karanîna birêkûpêk nayê armanc kirin.
+  icons: Îkonên Cached
+  install_folder: Peldanka sazkirinê
+  load: Dawetkirin
+  settings_file: Pelê Mîhengan
+  shared_components: Pêkhateyên Standard SLU
+  simulate_dialog:
+    label: Simulate Dialog
+    trigger: Kişok
+  simulate_perm:
+    label: Daxwaza Destûra Widgetê simule bikin
+    result_allowed: ✓ Destûr hat dayîn
+    result_denied: ✗ Destûr red kirin
+    trigger: Simulate
+    widget_id_placeholder: '@author/widget-name'
+  tools: Amûrên
+  unlock_shortcuts: Kurtenivîsên Tenê-Xwendinî vekin
+  unlock_shortcuts_description: >-
+    Destûrê bide guheztina kurtebirên ku bi gelemperî tenê-xwendewar in (mînak
+    guheztinên pergalê).
+  unstable_optimizations: Optimîzasyonên nestable
+  unstable_optimizations_description: >-
+    Alên Chromium-ê yên ceribandinê yên ku karanîna RAM-ê kêm dikin çalak bike.
+
+    Hişyarî: heke widgetek têk bibe, dê hemî widgetên ku heman barkerê parve
+    dikin bi hev re têk biçin.
+  widgets_debug:
+    actions: Actions
+    empty: Ne widgets barkirin. Refresh bikirtînin.
+    instance_id: Nimûne ID
+    monitor_id: Monitor ID
+    open_devtools: DevTools
+    refresh: Hênikkirin
+    status: Cî
+    tab: Widgets
+    widget_id: ID widget
+discord_banner:
+  message: >-
+    Bi bikarhênerên din ên NAI OS re têkilî daynin, alîkariyê bistînin,
+    mijaran parve bikin û bi nûçeyên herî dawî re bimînin.
+  title: Tevlî Civata me bibin
+extras:
+  backup_group: Cloud Backup
+  backup_last_sync: Hevdemkirina dawîn
+  backup_never_synced: Qet nehat senkronîzekirin
+  backup_sync: Mîhengên bi ewr re hevdeng bikin
+  backup_sync_description: Bi navgîniya ewr ve mîhengên xwe bixweber hilînin û sererast bikin.
+  clear_icons: Îkonên pergala zelal cache
+  clear_icons_tooltip: >-
+    Pêdivî ye ku ji nû ve destpêkirinê were xwestin ku bi tevahî li ser hemî
+    widgetan bandor bike
+  discord_rpc: Hebûna dewlemend a nakokiyê
+  discord_rpc_description: Ji her kesî re nîşan bide ku we stîla we heye!
+  exit: Qut / derketin
+  relaunch: Berxwedêr
+  streaming_mode: Mode Streaming
+  streaming_mode_description: >-
+    Agahiyên hesas (mînak e-name) bi cîhgiran diguhezîne da ku nepenîtiyê di
+    dema tomarkirin an dîmenan de biparêze.
+  version: Awa
+  version_fixed: >-
+    Serlêdan û guhertoyên WebView2 Runtime têne rast kirin. Ev tê vê wateyê ku
+    serîlêdan dê nûvekirinan wernegire û WebView2 Runtime dê bixweber bi
+    nûvekirinên Windows-ê re neyê nûve kirin.
+general:
+  accent_color: Rengê Accent
+  date_format: Formata Date
+  date_format_how_to: Meriv çawa formek tarîxê dinivîse?
+  hardware_acceleration: Hardware Acceleration
+  hardware_acceleration_description: >-
+    Neçalakkirina bilezkirina hardware dê karanîna bîranînê kêm bike. Heke hûn
+    anîmasyonên giran bikar neynin, neçalakkirina ewledar e, her çend widgetên
+    kesane hîn jî bêyî vê mîhengê zorê li karanîna GPU bikin.
+  icon_pack:
+    available: Pakêtên îkonê yên berdest
+    selected: Pakêtên Îkonên Çalak
+  language: Ziman
+  monday: Duşem
+  performance_mode:
+    label: Optimizations
+    on_battery: Li ser batterê
+    on_energy_saver: Li ser Saveravdêriya Enerjiyê
+    options:
+      disabled: Bêmecel
+      extreme: Bêfêhm zêde
+      minimal: Minimal
+    plugged: Plug kirin an drav kirin
+  polling_interval: Navbera dengdanê ya pergalê
+  polling_interval_description: >-
+    Çi caran (di çirkeyan de) NAI OS çavkaniyên pergalê yên wekî CPU, RAM,
+    torê, û çalakiya dîskê kontrol dike. Hejmarek piçûktir tê wateya nûvekirinên
+    pir caran, lê karanîna çavkaniyê hinekî bilindtir e.
+  saturday: Şemî
+  start_of_week: Destpêka Hefteyê
+  startup: Li ser destpêka bisekinin?
+  sunday: Yekşem
+  suspend_on_game_mode: Widgetan li ser Moda Lîstikê rawestînin
+  suspend_on_game_mode_description: >-
+    Dema ku Moda Lîstikê ya Windows-ê çalak e, hemî dîmenên webê yên widgetê
+    têne hilweşandin da ku CPU û bîranîna lîstikê azad bikin. Dema ku Moda
+    Lîstikê biqede, widgetan bixweber têne sererast kirin.
+  theme:
+    available: Mijarên Berdest
+    selected: Mijarên Çalak
+global: Cîhane
+header:
+  labels:
+    config: Mîhengên
+    developer: Ji bo pêşdebiran
+    extras: Ekstras
+    general: Giştî
+    home: Xane
+    iconpack: Packon icon
+    monitors: Çavdêr
+    plugin: Pêçanin
+    resources: Resourcesavkaniyên
+    session: Konto
+    shortcuts: Kurtefîlm
+    soundpack: Pakêtên deng
+    specific_apps: Mîhengên bi serîlêdanê
+    theme: Temas
+    virtual_desk: Desktopên Virtual
+    wallpaper: Wallpapers
+    widget: Widgets
+home:
+  new_resources: Resourcesavkaniyên nû
+inherit: Mîratgirtin
+inProgress: Ez teslîm nabim...
+insert: Lêzêdekirin
+join_us: Tevlî me bibin!
+loading: Loading ...
+miscellaneous: Lihevket
+monitors_configurations:
+  label: Monitor {{Index-}
+more: Zêde
+'no': Na
+open: Vekirî
+quit: Devjêberdan
+remove: Dûrxistin
+reset_all_to_default: Hemî nirxên xwerû resen bikin
+reset_configurations: Veavakirinan vegerîne
+reset_to_default: Reset bi nirxa xwerû
+resources:
+  affected_widgets: Widgetên bandorkirî
+  app_outdated: >-
+    Vê çavkaniyê guhertoyek nû ya NAI OS hewce dike ku bi rengek baş
+    bixebite.
+  coming_soon: Hema têm
+  corrupted_wallpaper: >-
+    Derxistina wêneya piçûk bi ser neket - formata vîdyoyê ya xerabûyî an nayê
+    piştgirî kirin
+  delete: Avkaniyê jêbirin
+  discover: Zêdetir çavkaniyên kifş bikin
+  has_update: Nûvekirinek heye
+  high_impact: Bandora bilind li ser performansê
+  import_wallpapers: Dîwarên herêmî yên import bikin
+  included_plugins: Pêvekên Tê de
+  modified: Hate guhertin
+  open_folder: Peldanka çavkaniya vekirî
+  outdated: >-
+    Vê çavkaniyê ji bo guhertoyek kevn a NAI OS hate çêkirin û dibe ku bi
+    rengek baş kar neke.
+  see_on_website: Li ser malperê bibînin
+  update_now: Rojanekirin
+  updates_available: Nûvekirinên Berdest in
+  updates_available_description: Çavkaniyên jêrîn nûvekirin hene.
+review_request:
+  not_now: Guhê xwe nedenê
+  sure: Emîn!
+  title: Ji NAI OS-ê kêfxweş dibin?
+save: Rizgarkirin
+save_and_restart: Save & Restart
+search: Gerr
+see_more: Bêtir bibînin
+session:
+  logout: Guhê xwe nedene
+  plan: Pîlan
+  sign_in: Têketin
+  sign_in_hint: Geroka we dê vebe da ku hûn bi ewlehî têkevinê.
+  upgrade_to: Upgrade to
+shortcuts:
+  disabled_tooltip: Widget û kurtebirên wê neçalak in
+  duplicate_error: Kurtebirên nakok hatin dîtin
+  duplicate_error_hint: >-
+    Hin kurtebir ji gelek çalakiyan re têne destnîşan kirin. Yek ji widgetên
+    nakok neçalak bike an ji bo çareserkirinê girêdana mifteya ducar ji nû ve
+    tayîn bike.
+  enable: Pergala kurtefîlmên çêkirî çalak bikin
+  enable_tooltip: >-
+    Heke hûn ê pergala kurteya xwe bi karanîna muwekîlê NAI OS bikar bînin
+    bicîh bikin
+  labels:
+    create_new_workspace: Karê nû nû çêbikin
+    create_new_workspace_row: Rêza Cihê Xebatê ya Nû biafirîne
+    destroy_current_workspace: Qada xebata heyî hilweşînin
+    misc_force_quit: Hêza Qedexe
+    misc_force_restart: Hêza Destpêkirin
+    move_to_workspace: Move to Workspace {{0}}
+    pause_toggle: Rawestandin/Destpêkirina Kurtebiran
+    send_to_next_workspace: Paceyê bişînin Cihê Xebatê ya Piştre
+    send_to_previous_workspace: Paceyê bişîne Qada Xebatê ya Berê
+    send_to_workspace: Ji bo Workspace {{0} bişînin.
+    send_to_workspace_down: Paceyê bişînin qada xebatê ya jêrîn
+    send_to_workspace_up: Paceyê bişînin qada xebatê ya jorîn
+    switch_to_next_workspace: Veguherînin qada xebata next
+    switch_to_previous_workspace: Vegere qada xebata berê
+    switch_to_workspace_down: Biguherînin Cihê Xebatê li jêr
+    switch_to_workspace_up: Veguheztin Cihê Karê Jorîn
+    switch_workspace: Switch to Workspace {{0}}
+  readonly_tooltip: Ev kurteyek xwendinê ye
+  reset: Reset to Default
+sides:
+  bottom: Erd
+  left: Çep
+  right: Rast
+  top: Kop
+toolbar:
+  auto_hide: Auto Hide
+  auto_hide_touch_disabled: Veşartina otomatîkî li ser cîhazên ekrana destikê peyda nabe
+  delay_to_hide: Dereng ji bo veşartinê
+  delay_to_show: Dereng nîşan bide
+  dock_side: Rewş
+  enable: Vebijêrkek Fancy Vebijêrin
+  hide_mode:
+    always: Herdem
+    never: Qet
+    on_overlap: Li ser hevgirtinê
+  item_size: Mezinahiya Babetê
+  label: Toolbar
+  margin: Mezinahiya Margin
+  padding: Padding Size
+  placeholder: {}
+update:
+  available: Nûvekirin!
+  downloading: Daxistin ...
+  channel: Kanala Nûve
+wall:
+  blur: Şîn
+  cancel: Bişûndekirin
+  close: Nêzîkî
+  collection_name: Navê Koleksiyonê
+  collections: Collections
+  contrast: Dijîtî
+  corrupted_wallpapers_message: 'Dîwarên xerabûyî, bifikire ku van jêbirin:'
+  coverage_pause_threshold: Bendavê rawestanê (vegirtina pencereyê)
+  create: Xûliqandin
+  create_collection: Koleksiyonê çêbikin
+  default_collection: Dîwar an berhevoka xwerû
+  default_collection_description: >-
+    Ji bo hemî çavdêr û cîhên xebatê yên ku xwedan sazûmanek berbiçav a taybetî
+    ne têne sepandin.
+  delete_collection: Koleksiyonê jêbirin
+  edit_collection: Edit Collection
+  extend: Seretayî dirêj bikin
+  fit:
+    contain: Bêdengman
+    cover: Lihêv
+    fill: Tijîkirin
+  flipHorizontal: Flip horizontî
+  flipVertical: Flip Vertical
+  generating_thumbnails: Çêkirina Thumbnails Wallpaper
+  hours: demjimêr
+  interval: Her kesê biguherînin
+  minutes: deqq
+  monitor_collection: Monitor Collection
+  multimonitor_behaviour: Behavior Multimonitor
+  muted: Dengê vîdyoyê qut bike
+  no_background: Slideshow vala, li şûna bikaranîna paşnavê mijarê.
+  no_collections: Hê berhevok nehatine çêkirin. Bişkojka + bikirtînin da ku yek çêbikin.
+  objectFit: Background Fit
+  objectPosition: Positiona paşîn
+  overlayColor: Rengê dorpêçkirî
+  overlayMixBlendMode: Overlay Mode Blend
+  per_monitor: Per monitor
+  per_monitor_config: Veavakirina Per-Monitor
+  playback: Leza Playback
+  position:
+    bottom: Erd
+    center: Navîne
+    left: Çep
+    right: Rast
+    top: Kop
+  processing_video: Vîdyoyê pêvajoyê
+  random: Slideshow Randomize
+  saturation: Satutionation
+  seconds: seconds
+  select_collection: Hilbijêre Collection
+  thumbnail_generation_complete: Nifşa Thumbnail Biqede
+  thumbnail_generation_finished: Çêkirina pîçikan bi serfirazî qediya
+  use_accent_color: Rengê devoka dîwarê dîwar bikar bînin
+  wallpaper_collection: Collection Wallpaper
+  wallpaper_settings: Mîhengên Wallpaper
+  wallpapers: Wallpapers
+  wallpapers_and_collections: Wallpaper & Collections
+  withOverlay: Bi sernav
+  workspace_collections: Koleksiyonên Cihê Xebatê
+weg:
+  auto_hide: Auto Hide
+  auto_hide_touch_disabled: Veşartina otomatîkî li ser cîhazên ekrana destikê peyda nabe
+  automation:
+    enabled: Balafirên kontrolê çalak bikin
+    flight_recorder: Flight recorder
+    label: Otomasyon (MCP / REST / CLI)
+    mcp_enabled: Pêşkêşkara MCP
+    rest_enabled: adapterê REST
+    rest_port: Porta REST (0 = otomatîk)
+  delay_to_hide: Dereng ji bo veşartinê
+  delay_to_show: Dereng nîşan bide
+  dock_side: Rewş
+  filtering: Filterkirina tiştê
+  gap: Qelîştok
+  hide_mode:
+    always: Herdem
+    never: Qet
+    on_overlap: Li ser hevgirtinê
+  import_error: Têkhatina hêmanên darika peywirê bi ser neket
+  import_from_taskbar:
+    button: Ji Taskbara Windows-ê derxînin
+    label: Tiştên Pînekirî Import
+  import_no_items: Tiştên pînekirî di barika peywirê ya Windows-ê de nehatin dîtin
+  import_success: Bi serketî {{hejmar}} tişt ji barika peywirê ya Windows-ê hat importkirin
+  items:
+    gap: Cîh di navbera tiştan de
+    label: Hevokên
+    middle_click_action:
+      close_app: App Close
+      label: Çalakiya Bitikîne Navîn
+      open_new_instance: Mînaka Nû vekin
+    pinned_visibility:
+      always: Herdem
+      label: Dîtina Tiştên Pînekirî
+      when_primary: Dema ku çavdêriya sereke ye
+    show_instance_counter: Counter Windows-ê vekirî nîşan bikin
+    show_window_title: Sernavê pencereyê vekirî nîşan bide (tenê horizontî)
+    size: Mezinahiya tiştê
+    split_windows: Windows-ê parçe bike (ji her pencereyê yek tişt)
+    temporal_visibility:
+      all: Gişt
+      label: Dîtina Tiştên Nepînekirî
+      on_monitor: Li ser Monitor
+  label: Dock / Taskbar
+  margin: Radihêj
+  mode:
+    full_width: Firehiya ekrana tevahî
+    min_content: Biçûk ku dikare bibe
+  padding: Padding
+  predictiveDock:
+    browser_title_change_features: Tabloyên gerokê jî pêşbînî bikin
+    browser_title_change_features_desc: >-
+      Sernavê tabloya geroka çalak wekî armancek pêşbîniyê bikar tîne (Chrome /
+      Firefox / Edge). Ji hêla xwerû OFF: Sernavên tabloyên gerokê li ser her
+      veguheztina tabloyê diguhezin, ji ber vê yekê çalakkirina vê yekê li şûna
+      pencereyan, tabloyan pêşbînî dike, ku metrîkên xweşiktir lê bi dengtir dide.
+      Pêdivî ye ku pêşbîniya asta pencereyê li ser be.
+    clipboard_change_feature: Taybetmendiya clipboard-guhertina
+    clipboard_change_feature_desc: >-
+      Nîşanek "klipboard guherî" wekî nîşanek pêşbîniyê zêde dike. Tenê rastiya ku
+      clipboard guherî tê bikar anîn - naveroka wê qet nayê xwendin an hilanîn.
+    debug_overlay: Zêdekirina çewtiyê
+    debug_overlay_desc: >-
+      Pêşniyarek xêz dike ku pêşbîniyên jorîn û pûanên wan nîşan dide, da ku hûn
+      karibin vekolîn bikin ka pêşbînker çi dike.
+    enabled: Doka pêşbînî çalak bike
+    enabled_desc: >-
+      Berhevkarê balê dimeşîne û pencereya weya paşîn pêşbîn dike. Heya ku
+      pêşbînger germ nebe û veguheztinên herî kêm negihîje, dîmen nayên nîşandan.
+    keyboard_rate_features: Taybetmendiyên rêjeya çalakiya Klavyeyê
+    keyboard_rate_features_desc: >-
+      Hûn çiqas zû dinivîsin wekî pêşnîyarek pêşbîniyê bikar tîne. Tenê rêjeyên
+      tevhev têne bikar anîn - nasnameya sereke qet nayê girtin.
+    label: Dock Pêşbînî
+    neural_lusi: Pêşbîniya neuralî (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Pîvana paşerojê ya neuralî wekî xerîdarek motora LUSI-ya hevpar
+      (Qwen3-Reranker rêça verastkirinê, NPU-yekemîn) dimeşe. NAI OS tu carî
+      modelan di pêvajoyê de bar nake - nûnerê Models xwediyê NPU ye. Li jor
+      "Promote neural" çalak bike da ku gava dergehê herêmî bimeşîne, jimareya
+      LUSI ji nû ve rêzê di pêşbîniya bingehîn de tevlihev bike; Wekî din, CPU
+      Markov bingehîn bingehîn dimîne.
+    neural_lusi_status: >-
+      Li ser rêça nûavakirina LUSI Engine (NPU → GPU → CPU) dimeşe. Hilbijêra
+      cîhaza cihêreng tune: deriyê hevpar xwedan rêça cîhazê ye.
+    min_transitions_for_visuals: Veguheztinên hindiktirîn berî dîmenan
+    min_transitions_for_visuals_desc: >-
+      Berî ku ew dest bi nîşandana pêşbîniyên xuyayî bike, pêdivî ye ku pêşbînker
+      çend guheztina balê bişopîne. Nirxên bilind wê muhafezekartir dike.
+    neural_primary: Neuralî pêşve bibin (LUSI NPU bikar bînin)
+    neural_primary_desc: >-
+      Pûana hedefa paşîn a motora LUSI-ê (NPU rerank) dixe nav pêşbîniya bingehîn.
+      Dema ku dergehê herêmî nexebite, bingeha pêbawer a CPU Markov bingehîn
+      dimîne û ev bandorek nake.
+    pointer_features: Taybetmendiyên trajektora Pointer
+    pointer_features_desc: >-
+      Dema ku hûn mişkê digerînin rêgezên nîşanker û îşaretên dûr-to-dokê bikar
+      tîne da ku pêşbîniyan safî bike.
+    shadow_only: Moda siyê (pêşbînîkirin, bê dîmen)
+    shadow_only_desc: >-
+      Ji bo berhevkirina daneyan bêyî ku ti dîmenan nîşan bide pêşbîniyê di paşîn
+      de dimeşîne. Vê yekê vekin da ku pêşbînker bêdeng germ bibe.
+    surface_predicted_window: Pencereya pêşbînîkirî di dokê de nîşan bide
+    surface_predicted_window_desc: >-
+      WINDOW-a pêşbînîkirî wekî çîpek demkî ya klîkkirî li tenişta îkona koma xwe
+      vedihewîne (klîkkirina wê li ser wê pencereya tam balê dikişîne). Ji bo
+      nîşanek bi tenê dîtbarî GIRTIN: Halo-îkona sepanê / ronahiya derveyî hîn jî
+      pêşbîniyê nîşan dide, lê tiştek zêde di dokê de nayê derzîkirin an
+      balkişandin.
+    strength_band_breath: Kêmtirîn banda nefesê (0-1)
+    strength_band_breath_desc: >-
+      Hêza ronîkirina hindiktirîn ku bandê dîtbarî ya yekem (nefes) çêdike. Jêrîn
+      = dok li ser pêşbîniyên qelstir reaksiyon dike.
+    strength_band_halo: Kêmtirîn band Halo (0-1)
+    strength_band_halo_desc: >-
+      Hêza ronîkirina hindiktirîn ji bo band halo. Pêdivî ye ku herî kêm li jorê
+      banda nefesê bimîne.
+    strength_band_strong: Bandora herî kêm (0-1)
+    strength_band_strong_desc: >-
+      Hêza ronîkirina hindiktirîn ji bo bandê bihêz. Pêdivî ye ku li ser herî kêm
+      band halo bimîne.
+    strength_band_pulse: Kêmtirîn band pulsê (0-1)
+    strength_band_pulse_desc: >-
+      Hêza ronîkirina herî kêm ji bo bandê ya herî bihêz (puls). Pêdivî ye ku li
+      ser kêmtirîn bandê bihêz bimîne.
+    activation_threshold: Nîşandana sînorê çalakkirinê (0-1)
+    activation_threshold_desc: >-
+      Baweriya pêşbîniyê (0-1, mînak. 0,38 = 38%) hewce ye ku DESTPÊ ronîkirina
+      pencereyek pêşbînkirî bidin. Ji bo gava ku dok tavilê bertek nîşan dide, bar
+      bilind dike / dadikeve. Li ser her recomputê zindî tê sepandin.
+    deactivation_threshold: Nîşandana sînorê neçalakkirinê (0-1)
+    deactivation_threshold_desc: >-
+      Baweriya pêşbîniyê ku li jêr roniyek çalak davêje (pêşniyaz 0.18). Ji bo
+      hîstereziya domdar wê bi zelalî li binê sînorê aktîfkirinê bihêlin.
+    window_level: Pêşbîniya asta pencereyê
+    window_level_desc: >-
+      Li şûna ku tenê sepanê bi xwe pêşbîn bike, pencereyên betonî di hundurê
+      sepanan de pêşbîn dike.
+    profiles: Profîlên pêşbîniyê
+    active_profile: Profîla çalak
+    active_profile_desc: >-
+      Profîl şablon in. Hilbijartina yek tixûbên xwe, granularbûna armanc,
+      hilbijartina modelê û polîtîkaya xweya-fokuskirinê li ser veavakirina zindî
+      bicîh tîne.
+    profile_actions: Profîlan birêve bibin
+    profile_edit: Profîla biguherîne
+    profile_duplicate: Cote
+    profile_delete: Jêbirin
+    profile_delete_confirm: Vê profîla xwerû jêbirin? Profîla çalak nayê jêbirin.
+    profile_saved: Profîl xilas bû.
+    profile_duplicated: Profîl dubare kirin.
+    profile_applied: Profîl hat sepandin.
+    profile_builtin: >-
+      Profîlên çêkirî tenê têne xwendin. Yekî dubare bikin da ku profîlek xwerû
+      biafirînin.
+    profile_modified_hint: >-
+      Guhertina nirxên profîla-kontrolkirî bi destan profîlek Xweser
+      diafirîne/nûve dike ji ber vê yekê veavakirina we tu carî bi bêdengî nayê
+      nivîsandin.
+    profile_export: Eksport
+    profile_import: Anîn
+    profile_import_hint: >-
+      Pêçek profîlek ku ji sazkirinek din a NAI OS-ê hatî hinardekirin bixin.
+      Nasnameyên çêkirî têne red kirin; li şûna wan wekî profîlên xwerû derxînin.
+    profile_imported: Profîlên îthalkirî.
+    profile_export_hint: Vê pakêtê kopî bikin da ku profîlên xweyên xwerû paşve bidin an biguhezînin.
+    profile_copy: Kopî
+    profile_reset: Vesazkirina kargehê
+    profile_reset_confirm: >-
+      Profîlên çêkirî vegerînin û Balansa bicîh bînin? Profîlên xwerû dê bêne
+      rakirin.
+    profile_reset_done: Profîl li gorî standardên kargehê vedigerin.
+    profile_name: Navê profîlê
+    profile_save: Rizgarkirin
+    profile_cancel: Bişûndekirin
+    target_label: Armanca pêşbîniyê
+    browser_tab_granularity: Giraniya armancê
+    browser_tab_granularity_desc: >-
+      Serlêdan hemî pencereyan hilweşîne; Window cîhên xebatê û paceyên ne-gerokê
+      pêşbînî dike; Tab di heman demê de nîşana malpera stabîl a tabloya geroka
+      çalak pêşbînî dike. Pencereyên taybet/necognito her gav têne derxistin.
+    browser_tab_granularity_app: Bikaranînî
+    browser_tab_granularity_window: Pace / cîhê xebatê
+    browser_tab_granularity_tab: Tabloya gerokê / malper
+    shadow_models: NAI Multi-Hop & nirxandin
+    shadow_model_enabled: Nirxandina siyê bimeşîne
+    shadow_model_enabled_desc: >-
+      Li ser her veguheztinê bêyî modela hilberînê modelek dijber dinirxîne.
+      Metrics di Inspector de xuya dibin.
+    shadow_model: Siya pêşbirkê
+    shadow_model_desc: >-
+      Motora NAI Multi-Hop (Multi-Hop-1) bi pêşbîniya hilberînê re paralel
+      dimeşîne. Ew tu carî balê bi xwe naguhere.
+    shadow_model_none: Netû
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + rêzikên bingehîn
+    multi_hop_enabled: NAI Multi-Hop çalak bike (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Motora NAI Multi-Hop (modela Multi-Hop-1, Multi-Hop grafikên niyeta
+      pir-hop, arXiv 2603.21653) wekî sîwan û/an bingehîn dimeşîne. Nuqteya
+      kontrolê ya bi hev re bêyî tedbîr kar dike.
+    multi_hop_hops: Multi-Hop hops (1-3)
+    multi_hop_hops_desc: >-
+      Hejmara grafikên danişîna pir-hopê ku di encamnameyê de têne bikar anîn. 3
+      mîmariya tam Multi-Hop-1 ye; 1 xêza bingehîn a rakirina hopê ye.
+    multi_hop_eta: Serê ETA fêrbûyî (Multi-Hop-1)
+    multi_hop_eta_desc: >-
+      Ji bo dem-veguhertinê serê Multi-Hop-1-ya demkî ya veqetandî bikar tîne. Bêyî
+      wê, ETA nayê nîşandan - qet cîhgirek domdar.
+    multi_hop_device: Multi-Hop cîhaza îcrakirinê (LUSI)
+    multi_hop_device_desc: >-
+      CPU di pêvajoyê de grafika tam Multi-Hop-1 dimeşîne (rêka LUSI hîna nehatiye
+      rêkirin). Hilbijartina NPU/GPU di riya hevpar LUSI/OpenVINO re gava ku ew
+      peyda dibe; Wekî din, dema xebitandinê sedema paşveçûna CPU-yê radigihîne.
+    multi_hop_device_cpu: CPU (Rust di pêvajoyê de)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: GPU veqetandî (LUSI/OpenVINO)
+    multi_hop_device_npu: Intel NPU (LUSI/OpenVINO)
+    multi_hop_primary: NAI Multi-Hop (Multi-Hop-1) wekî modela bingehîn bikar bînin
+    multi_hop_primary_desc: >-
+      Off by default. Tenê piştî ku Inspector nîşan dide Multi-Hop-1 li ser daneyên
+      rastîn xêzên bingehîn ên paceya berê/Markov dixe, çalak bike. Dergehên
+      kalibrasyonê bixweber bixweber bala xwe didin.
+    multi_hop_tagline: Sê hop li pêş we ne. 🐇
+    model_status: Rewşa modelê
+    model_checkpoint: Cihê berçavkirinê
+    model_train: Modela herêmî perwerde bikin
+    model_promote: Xala kontrolê çalak bike
+    model_rollback: Rollback
+    model_training_started: Perwerde di paşerojê de dest pê kir; pêşveçûn di Inspector de xuya dike.
+    model_promoted: Xala kontrolê hat aktîfkirin.
+    model_rolled_back: Nuqteya kontrolê ya berê hat restorekirin.
+    training_ready: Rahênerê herêmî yê PyTorch û amûrên perwerdehiya mîmariyê Multi-Hop- hene.
+    training_unavailable: 'Perwerde ne berdest: {{reason}}'
+    offline_metrics: >-
+      Dubarekirina negirêdayî · test acc@1 {{acc1}}% · acc@3 {{acc3}}% · rêve-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Kalibrasyon & bêparkirin
+    abstain_threshold: Di bin baweriyê de nemînin
+    abstain_threshold_desc: >-
+      Di bin vê îhtîmala xav de dema xebitandinê tu pêşbîniyek nîşan nade
+      (vegirtin dadikeve, bêbextî zêde dibe). Rêzkirin hîn jî navnîşa namzedê
+      tevahî bikar tîne.
+    min_calibration_samples: Nimûneyên herî kêm ji bo kalibrasyonê
+    min_calibration_samples_desc: >-
+      Ihtîmalek kalibrated tenê dema ku îhtîmala wê evqas encamên dîtbar hebe tê
+      derxistin. Heya wê gavê xala rêza xav wekî nekalîbrkirî tê nîşandan.
+    activation_requires_calibration: Ji bo baldariya otomatîkî kalibrasyon hewce dike
+    activation_requires_calibration_desc: >-
+      Fokuskirina otomatîkî tê red kirin heya ku qulika îhtimalê were pîvandin,
+      hetta dema ku bend tê daxistin.
+    auto_focus_label: Parastinên fokusê yên otomatîkî
+    automatic_focus_enabled: Destûrê bide fokusa otomatîk
+    automatic_focus_enabled_desc: >-
+      Ji hêla xwerû ve neçalak kirin. Moda WM AutoFocus jî hewce dike. Di dema
+      nivîsandinê/kişandinê de, di dema çarçoweya tev-ekran/modal/qefltkirinê de,
+      di dema sarbûnê de, an dema sekinandinê de qet naşewite.
+    automatic_focus_min_confidence: Kêmtirîn pêbaweriya kalibrated
+    automatic_focus_min_confidence_desc: >-
+      Fokuskirina otomatîkî bi kêmanî vê pêbaweriya pîvandî hewce dike. Ew bilind
+      bimîne.
+    automatic_focus_cooldown_ms: Di navbera aktîvkirinan de sarbûn (ms)
+    automatic_focus_cooldown_ms_desc: Dema herî kêm di navbera du çalakiyên baldariya bernameyê de.
+    automatic_focus_max_false_streak: Rawestandina piştî N activations çewt
+    automatic_focus_max_false_streak_desc: >-
+      Çalakiyên li pey hev bikarhêner tavilê betal kirin. Gihîştina vê yekê
+      baldariya otomatîk rawestîne.
+    automatic_focus_suspend_ms: Demjimêra sekinandinê (ms)
+    automatic_focus_suspend_ms_desc: Piştî ku xêza derewîn bigihîje, çiqasî baldariya otomatîkî ji holê radibe.
+    prediction_horizon_ms: Asoya pêşbîniyê (ms)
+    prediction_horizon_ms_desc: >-
+      Pencereya demê ji bo giraniya nêzîk û pêşandana ETA tê bikar anîn. Guhestina
+      Markov-di nav îhtîmalan de îşaretên ampîrîkî yên cihê dimînin.
+    legacy_neural_label: Legacy neural rerank
+  preview:
+    animated: Animated
+    animation_duration: Demjimêra anîmasyonê (ms)
+    app_aware_titles: Sernavên serîlêdanê-agahdar
+    aspect_fixed: Fixed
+    aspect_mode: Aspect ratio mode
+    aspect_ratio: Rêjeya sabît (hejmar)
+    aspect_source: Paceya çavkaniyê
+    auto_grid: Grid Auto
+    cache_enabled: Pêşdîtina cache
+    card_height: Bilindahiya kartê (px, 0 = otomatîk)
+    card_width: Firehiya kartê (px)
+    columns: Stûnên
+    compact_titles: Sernavên kompakt
+    gap: Ferqa di navbera kartan de (px)
+    grouped_click_label: Icon komkirî bitikîne
+    grouped_click_last_used: Herî dawî hatiye bikaranîn çalak bike
+    grouped_click_minimize_restore: Komê kêm bike / sererast bike
+    grouped_click_preview: Pêşdîtin veke
+    hover_open_delay: Derengiya vekirî bihêle (ms)
+    label: Pêşdîtina pencereyê
+    max_columns: stûnên Max
+    max_height: Bilindahiya herî zêde ya popupê (px)
+    max_rows: Rêzên herî zêde berî gerokê
+    max_width: Mezinahiya herî zêde ya popupê (px)
+    min_columns: Min stûnên
+    nearest_first: Pêşniyara herî nêzîk-yekemîn
+    ordering: Ordering
+    ordering_alphabetical: Elfabeyî
+    ordering_application_defined: Serlêdan diyar kirin
+    ordering_hybrid: Hybrid (pêşîn bi destan)
+    ordering_manual: Destî
+    ordering_mru: MRU
+    ordering_stable: Stewr
+    padding: Peldanka popupê (px)
+    prepared_entries: Budçeya bîranînê (KiB)
+    prewarm: Dîtina Prewarm
+    radius: Radyoya sînor (px)
+    stale_while_refresh: Stale-dema-teze
+    titles: Sernav
+    titles_hidden: Veşartî
+    titles_one_line: Yek rêz
+    titles_two_lines: Du rêz
+    trigger: Pêşdîtina tetikê
+    trigger_click: Bikirtînin
+    trigger_hover: Hover
+    trigger_hover_and_click: Hover + Bitikîne
+  show_end_task: Di peywira peywirê de peywira dawiyê nîşan bide
+  width: Berî
+welcome:
+  give_a_review: Bidin Review
+  message: >-
+    NAI OS ji bo Windows-ê hawîrdorek sermaseya belaş û çavkaniya vekirî ye.
+    Li vir kontrola we ya bêkêmasî heye ka sermaseya we çawa xuya dike û
+    tevdigere, ku dihêle hûn her hûrgulî xweş bikin da ku li gorî xebata xwe û
+    şêwaza xwe tevbigerin.
+  ok: Ka em dest pê bikin!
+  review: >-
+    Heke hûn ji karanîna NAI OS-yê hez dikin, bifikirin ku li ser firotgehê
+    nirxandinek bihêlin - nerînên we ji projeyê re dibe alîkar ku mezin bibe û
+    pêşve bibe.
+  title: Hûn bi xêr hatin NAI OS!
+widget:
+  default_instance: Mînaka Bingehîn
+  default_instance_hint: Her gav çalak e, veavakirina widgeta root bikar tîne
+  enable: Vê widgetê çalak bikin
+  enable_for_monitor: Li ser vê çavdêriyê çalak bikin
+  extra_instances: Mînakên Zêdeyî
+  instance: Mînak
+  instances: Mînak
+wm:
+  animations:
+    duration: Demjimêr anîmasyon (MS)
+    ease_function: Fonksiyona hêsankirina anîmasyonê
+    enable: Animasyonên Pencereyê çalak bikin
+  author: Nivîskar
+  auto_stack: Li gorî kategoriya sepanê stûna otomatîkî
+  border:
+    enable: Sînorê pencereyê çalak bike
+    offset: Berdewamiya sînor
+    width: Berfirehiya sînor
+  description: Terîf
+  drag_behavior: Drag Behavior
+  drag_behavior_options:
+    sort: Rêzkirin (dema dikişîne paceyan ji nû ve rêz bike)
+    swap: Swap (paceyên li ser dawiya kaşkirinê biguherînin)
+  floating:
+    height: Bilindahiya Windows-ê ya floating
+    title: Pîvana Windows-ê ya Pêdeng
+    width: Berfirehiya Windows-ê ya Pêdeng
+  layout: Rêz
+  resize_delta: Delta Resize (%)
+  space_between_containers: Cîhê di navbera konteyneran de
+  stack_bar_visibility: Visibility Bar Stack
+  stack_bar_visibility_options:
+    always: Herdem
+    as_needed: Wekî ku pêdivî ye
+  workspace_offset: Karûbarên Workspan (Margins)
+  workspace_padding: Karên xebitandinê
+'yes': Erê

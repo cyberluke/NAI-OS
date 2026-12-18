@@ -1,0 +1,244 @@
+/**
+ * The styles in this file are only structural for toolbar,
+ * all the design should be added to the default theme css.
+ */
+
+:root {
+  font-size: var(--config-item-size);
+}
+
+body {
+  overflow: hidden;
+  background: transparent;
+  width: 100vw;
+  height: 100vh;
+
+  font-size: clamp(11px, calc(var(--config-item-size) * 0.52), 13.5px);
+  font-weight: 500;
+  line-height: var(--config-item-size);
+
+  .svg-icon {
+    height: var(--config-item-size);
+    flex-shrink: 0;
+  }
+
+  button {
+    line-height: var(--config-item-size);
+  }
+}
+
+#root {
+  --item-padding: calc(var(--config-padding) / 2);
+
+  position: absolute;
+  width: 100vw;
+  transition: transform 0.2s ease-in-out;
+
+  &:has(.ft-bar.top) {
+    top: 0;
+  }
+
+  &:has(.ft-bar.bottom) {
+    bottom: 0;
+  }
+
+  &:not(:hover) {
+    &:has(.ft-bar-hidden.top) {
+      transform: translate3d(0, calc(var(--config-height) * -1), 0);
+    }
+
+    &:has(.ft-bar-hidden.bottom) {
+      transform: translate3d(0, calc(var(--config-height)), 0);
+    }
+  }
+}
+
+.ft-bar {
+  position: relative;
+  height: calc(var(--config-item-size) + var(--config-padding) * 2);
+  padding: var(--item-padding) calc(var(--config-padding) * 2);
+  margin: var(--config-margin);
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  figure,
+  img {
+    width: var(--config-item-size);
+    height: var(--config-item-size);
+    object-fit: contain;
+  }
+
+  .ft-bar-left,
+  .ft-bar-center,
+  .ft-bar-right {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .ft-bar-left {
+    flex: 1 1 auto;
+    overflow: hidden;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+
+  .ft-bar-center {
+    flex: 0 0 auto;
+    justify-content: center;
+    padding: 0 8px;
+    overflow: hidden;
+  }
+
+  .ft-bar-right {
+    flex: 1 1 auto;
+    overflow: hidden;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+}
+
+.ft-bar-separator {
+  width: 8px;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.ft-bar-item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 0;
+  overflow: hidden;
+  padding: var(--item-padding);
+
+  .ft-bar-item-content {
+    height: var(--config-item-size);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+
+    img,
+    figure {
+      flex-shrink: 0;
+    }
+
+    .ft-candy-icon {
+      width: calc(var(--config-item-size) * 0.88);
+      height: calc(var(--config-item-size) * 0.88);
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    > span {
+      text-wrap: nowrap;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      white-space: pre;
+      min-width: 0;
+    }
+
+    button {
+      height: 100%;
+      padding: 0 var(--item-padding);
+      border: 0;
+    }
+  }
+
+  .ft-item-ticker-viewport {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  }
+
+  .ft-item-ticker-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: pre;
+    width: max-content;
+    will-change: transform;
+  }
+
+  &[data-plugin-id="@seelen/tb-calendar-popup"] {
+    .ft-bar-item-content {
+      font-size: clamp(12px, calc(var(--config-item-size) * 0.62), 15px);
+      font-weight: 600;
+    }
+  }
+
+  &[data-plugin-id="@seelen/tb-user-menu"] {
+    max-width: 180px;
+    flex: 0 1 auto;
+
+    .ft-bar-item-content {
+      font-size: clamp(11px, calc(var(--config-item-size) * 0.5), 13px);
+      font-weight: 500;
+    }
+  }
+
+  &[data-plugin-id="@default/focused-app"] {
+    max-width: 210px;
+    flex: 0 1 auto;
+
+    .ft-bar-item-content {
+      font-size: clamp(11px, calc(var(--config-item-size) * 0.5), 13px);
+      font-weight: 600;
+    }
+  }
+
+  /* Focused window title reuses the global toolbarTicker inside a clipped
+     viewport so long titles scroll cleanly without ever overlapping neighbors. */
+  &[data-plugin-id="@default/focused-app-title"] {
+    max-width: min(32vw, 380px);
+    flex: 0 1 auto;
+
+    .ft-bar-item-content {
+      font-family: var(--nai-font-ui, "Segoe UI", sans-serif);
+      font-size: clamp(11px, calc(var(--config-item-size) * 0.48), 13px);
+      font-weight: var(--nai-weight-medium, 500);
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      opacity: 0.9;
+    }
+  }
+
+
+}
+
+.ft-corner-button {
+  position: absolute;
+  z-index: 1;
+  width: 10px;
+  height: 100%;
+
+  &:first-child {
+    left: 0;
+  }
+
+  &:last-child {
+    right: 0;
+  }
+}
+
+/* Native Lattice/predictor chips own their internal spacing. Removing the
+   item's horizontal padding makes the rendered row sit flush against the next
+   toolbar item instead of leaving an empty slot before the launcher. */
+.ft-bar-item-lattice,
+.ft-bar-item-predictor {
+  padding-inline: 0;
+}

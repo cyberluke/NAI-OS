@@ -1,0 +1,12 @@
+id: "@seelen/tb-quick-settings"
+metadata:
+  displayName: !extend i18n/display_name.yml
+  description: !extend i18n/description.yml
+icon: RiEqualizerLine
+target: "@seelen/fancy-toolbar"
+plugin:
+  tooltip: t("placeholder.settings")
+  template: |-
+    return candy("quick-controls");
+  onClickV2: |-
+    trigger("@seelen/quick-settings");

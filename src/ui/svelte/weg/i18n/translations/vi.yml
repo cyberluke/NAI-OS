@@ -1,0 +1,142 @@
+app_menu:
+  close: Đóng
+  close_multiple: Đóng tất cả cửa sổ
+  copy_handles: Sao chép mã định danh cửa sổ (HWND)
+  edit_app_icon: Đổi biểu tượng ứng dụng
+  kill: Buộc dừng tiến trình
+  kill_multiple: Buộc dừng tất cả tiến trình
+  open_file_location: Mở vị trí tệp
+  pin: Ghim vào Dock
+  pin_to_center: Ghim vào giữa
+  pin_to_left: Ghim sang trái
+  pin_to_right: Ghim sang phải
+  run_as: Chạy dưới quyền Quản trị viên (Run as administrator)
+  unpin: Bỏ ghim khỏi Dock
+context_menu:
+  edit_icon: Chỉnh sửa biểu tượng
+  remove_module: Xóa mô-đun
+  remove_separator: Xóa vạch phân cách
+  reorder_disable: Khóa vị trí thanh tác vụ
+  reorder_enable: Mở khóa vị trí thanh tác vụ
+media:
+  label: Trình phát đa phương tiện
+  not_playing: Không có nội dung đang phát
+show_desktop:
+  label: Hiển thị màn hình Desktop
+start:
+  label: Start Menu
+taskbar_menu:
+  add_file: Ghim tệp tùy chỉnh
+  add_separator: Thêm vạch phân cách
+  media: Trình phát đa phương tiện
+  modules: Các mô-đun
+  settings: Cài đặt
+  task_manager: Trình quản lý tác vụ (Task Manager)
+trash_bin:
+  empty_bin: Dọn sạch thùng rác
+  item_count: '{{0}} mục'
+  label: Thùng rác
+weg:
+  empty: Không có mục nào để hiển thị
+npilot:
+  label: Hỏi N-Pilot
+  placeholder_label: Hỏi N-Pilot bất cứ điều gì
+  thinking: Đang suy nghĩ…
+  vision_title: Hỏi về màn hình của bạn (chụp hoặc dán hình ảnh)
+  voice_title: Nói chuyện với N-Pilot (ghi âm cục bộ, phiên âm trên NPU LUSI Engine)
+  vision_picker_title: Chia sẻ những gì N-Pilot có thể nhìn thấy
+  vision_picker_sub: Bạn luôn chọn nguồn — N-Pilot không bao giờ theo dõi cửa sổ trước mà không có sự đồng ý của bạn
+  vision_picker_apps: Ứng dụng
+  vision_picker_screens: Màn hình
+  vision_picker_foreground: Đang trước
+  vision_share: Chia sẻ
+  vision_share_screen: Chia sẻ màn hình
+  vision_stop: Dừng Tầm nhìn
+  vision_stop_title: Dừng chia sẻ nguồn hiện tại và bỏ khung hình đã đính kèm
+  vision_hud_app: Tầm nhìn • {{title}}
+  vision_hud_screen: Tầm nhìn • Màn hình
+  vision_shared: Đang chia sẻ “{{title}}” — hãy hỏi về những gì nó hiển thị
+  vision_shared_screen: Đang chia sẻ màn hình của bạn — hãy hỏi về những gì nó hiển thị
+  vision_picker_empty: Hiện không có cửa sổ nào để chia sẻ
+  vision_hud_local: cục bộ
+  vision_describing: Đang đọc màn hình… (Florence-2, trên thiết bị)
+  vision_desc_unavailable: Không thể mô tả ảnh này cục bộ — mô hình thị giác có thể chưa được cài đặt
+  vision_desc_none: Chưa có mô tả
+  vision_redescribe: Mô tả lại
+  vision_mode_auto: Tự động
+  vision_mode_detailed: Chi tiết
+  vision_mode_more_detailed: Chi tiết hơn
+  vision_mode_ocr: Đọc chữ
+  voice_listening: Đang lắng nghe…
+  voice_stop: Dừng ghi âm
+  voice_status_listening: Đang lắng nghe… bấm lại để dừng
+  voice_status_transcribing: Đang phiên âm…
+  suggestion: Đề xuất N-Pilot
+  ask_about: Hỏi N-Pilot
+  ask_sub: Nhận câu trả lời từ N-Pilot
+  empty_hint: Hỏi bất cứ điều gì hoặc tìm ứng dụng của bạn
+  answered_by: Trả lời cục bộ qua {{model}}
+  new_question: Câu hỏi mới
+  try_again: Thử lại
+  action_failed: Không thể chạy hành động đó
+  agent_focus_failed: Không thể tập trung vào agent đó
+  agent_lane: Agent
+  agent_lane_hint: Tập trung vào một agent NAI đã đăng ký
+  action_mute: Tắt tiếng
+  action_mute_hint: Chuyển đổi tắt tiếng hệ thống
+  action_muted: Đã tắt tiếng
+  action_volume: Âm lượng
+  action_brightness: Độ sáng
+  action_night_light: Đèn ngủ
+  action_night_on: Bật
+  action_night_off: Tắt
+  action_open_settings: Mở Cài đặt
+  error_title: N-Pilot không thể trả lời
+  remove_image: Xóa hình ảnh
+  close: Đóng hội thoại
+  captured: Đã chụp màn hình — "{{title}}"
+  captured_screen: Đã chụp màn hình
+  vision_describe_only: chỉ mô tả trên thiết bị này — hãy hỏi sau khi ghép Kelvin hoặc bật mô hình vision đám mây
+  listening: Đang nghe… nhấp lại để dừng
+  recording_live: Đang ghi âm
+  on_kelvin: Đang chạy trên Kelvin AI Workstation của bạn
+  kelvin_hint: Ghép Kelvin trong cài đặt NAI để bật câu trả lời N-Pilot
+  vision_hint: Dán ảnh chụp màn hình (Ctrl+V) để hỏi về nó
+  vision_focus_target: Hãy tập trung vào cửa sổ bạn muốn chụp trước — camera sẽ không chụp chính N-Pilot
+  open_launcher: Mở trong trình khởi chạy NAI Apps
+  launcher_sub: Tìm ứng dụng xác định — không cần AI
+  pair_kelvin: Ghép Kelvin trong Cài đặt
+  setup_kelvin: Thiết lập Kelvin
+  provider_kelvin: Kelvin
+  provider_cloud: đám mây
+  provider_local: tích hợp
+  provider_local_device: tích hợp {{device}}
+  degraded: suy giảm
+  on_local: Đang chạy trên mô hình cục bộ tích hợp
+  on_cloud: tăng tốc đám mây bật
+  local_offline: Mô hình tích hợp ngoại tuyến — khởi động dịch vụ AI cục bộ hoặc ghép Kelvin
+  local_reachable: Mô hình tích hợp trực tuyến · {{baseUrl}}
+  kelvin_paired: Đã ghép Kelvin
+  kelvin_unpaired: Chưa ghép Kelvin
+  probe: Kiểm tra lại
+  backend: Backend AI
+  backend_auto: Tự động
+  backend_local: Tích hợp
+  backend_kelvin: Kelvin
+  cloud_boost: Cho phép tăng tốc đám mây có nhãn
+  no_vision_local: Mô hình tích hợp không có thị giác — bật tăng tốc đám mây hoặc ghép Kelvin
+  no_stt_local: Kênh thoại của engine tích hợp ngoại tuyến — Whisper và OpenVINO runtime chưa được cài đặt
+  transcribing: Đang nghe…
+  provider_aion: Aion
+  provider_aion_device: Aion · {{device}}
+  on_aion: Đang chạy trên Aion · NPU thiết bị
+  lusi_starting: Khởi động LUSI Engine…
+  lusi_starting_sub: Đang tải mô hình AI cục bộ trên NPU / GPU / CPU
+  lusi_starting_footer: Khởi động LUSI Engine…
+  ask_timed_out: N-Pilot đang trả lời quá lâu. Câu trả lời cục bộ đầu tiên có thể chậm khi mô hình tải trên NPU — nếu vẫn tiếp tục, hãy kiểm tra trạng thái LUSI Engine trong Cài đặt.
+prediction_overlay:
+  title: Dock dự đoán
+  rolling_top1: Top-1
+  lead_median: Dẫn trước (trung vị)
+  transitions: Chuyển đổi
+  empty: Chưa có dự đoán

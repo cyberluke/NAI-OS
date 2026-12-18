@@ -1,0 +1,696 @@
+action:
+  confirm: Vai esat pārliecināts?
+  confirm_body: Šo darbību nevar atsaukt.
+apps_configurations:
+  app:
+    bindings: Iesiešana (ņemiet vērā, ka ir vajadzīgas abas opcijas)
+    category: Kategorija
+    category_placeholder: Neviens
+    monitor: Kontrolēt
+    monitor_placeholder: Neviens
+    name: Nosaukt
+    ok_create: Radīt
+    ok_edit: Atjaunināt
+    ok_readonly: Rediģēt kā jaunu
+    options:
+      NoInteractive: Nav interaktīvu
+      VdPinned: Rādīt visās darbvietās
+      WmFloat: Twm — Sākt peldēt
+      WmForce: "Twm\_— piespiedu pārvaldība"
+      WmUnmanage: "Twm\_— nepārvaldīt"
+    options_label: Papildu iespējas
+    title_create: Izveidot {{name}}
+    title_edit: Rediģēšana {{name}}
+    title_readonly: Skatoties {{name}}
+    weg_options_label: Doka/uzdevumjoslas iespējas
+    wm_options_label: Logu pārvaldnieka opcijas
+    workspace: Darba vieta
+    workspace_placeholder: Neviens
+  bundled_msg: >-
+    Šīs komplektētās konfigurācijas nav rediģējamas un ir paredzētas, lai
+    sniegtu jums vislabāko pieredzi bez pielāgošanas. Tie automātiski konfigurē
+    jums visizplatītākās lietojumprogrammas.
+  bundled_title: Lietotnes konfigurācija, kas komplektēta ar NAI OS
+  confirm_delete: Vai esat pārliecināts, ka vēlaties izdzēst šo konfigurāciju/-as?
+  confirm_delete_title: Apstipriniet izdzēst
+  delete: Dzēst
+  export: Eksportēt
+  export_full: Eksportēt iestatījumus pēc lietojumprogrammas
+  extra_info: >-
+    NAI OS lietotāja saskarnē katrai lietotnei tiek izmantots tikai viens
+    identifikators (atrasta pirmā atbilstība), tāpēc ir svarīga secība, kādā tie
+    tiek norādīti, un jaunākajam pievienotajam tiks piešķirta prioritāte, jo
+    ņemiet vērā, ka tabula pēc noklusējuma tiek kārtota no jaunākā uz veco.
+  identifier:
+    add_block: Pievienot bloku
+    and: UN
+    id: Identifikators
+    kind: Identificēt ar
+    matching_strategy: Atbilstības stratēģija
+    matching_strategy_option:
+      contains: Satur
+      ends_with: Beidzas ar
+      equals: Vienāds
+      regex: Regulārā izteiksme
+      starts_with: Sākas ar
+    negation: Negatīva atbilstība
+    or: Vai
+    remove: Dzēst bloku
+    type:
+      class: Klase
+      exe: Exe
+      path: Ceļš
+      title: Nosaukums
+  import: Importēt
+  import_full: Iestatījumu importēšana pēc lietojumprogrammas
+  new: Jauns
+  search: Meklēt
+  swap: Apmaiņa
+cancel: Atcelt
+close: Tuvs
+delete: Dzēst
+devtools:
+  app_folders: Lietotņu mapes
+  color_palette: Krāsu palete
+  color_palette_note: >-
+    Šīs krāsas automātiski pielāgojas gaišajam/tumšajam režīmam — katrs tonis ir
+    kontrasts attiecībā pret pašreizējo fonu, nevis fiksēta vērtība. Izmantojiet
+    tās kodētu krāsu vietā, lai iegūtu automātisku motīvu atbalstu.
+  custom_config_file: Ielādēt pielāgotu konfigurācijas failu
+  data_folder: Datu mape
+  enable: Iespējot izstrādātāju rīkus
+  enable_description: >-
+    Atbloķē uzlabotus rīkus NAI OS iekšējo ierīču pārbaudei un atkļūdošanai.
+    Nav paredzēts regulārai lietošanai.
+  icons: Kešatmiņā saglabātās ikonas
+  install_folder: Instalēšanas mape
+  load: Slodze
+  settings_file: Iestatīšanas fails
+  shared_components: SLU standarta komponenti
+  simulate_dialog:
+    label: Simulēt dialogu
+    trigger: Sprūda
+  simulate_perm:
+    label: Simulēt logrīka atļaujas pieprasījumu
+    result_allowed: ✓ Atļauja piešķirta
+    result_denied: ✗ Atļauja liegta
+    trigger: Simulēt
+    widget_id_placeholder: '@autors/logrīka nosaukums'
+  tools: Rīki
+  unlock_shortcuts: Atbloķējiet tikai lasāmās saīsnes
+  unlock_shortcuts_description: >-
+    Atļaut rediģēt saīsnes, kas parasti ir tikai lasāmas (piemēram, sistēmas
+    ignorēšana).
+  unstable_optimizations: Nestabila optimizācija
+  unstable_optimizations_description: >-
+    Iespējojiet eksperimentālos Chromium karogus, kas samazina RAM lietojumu.
+
+    Brīdinājums: ja logrīks avarē, visi logrīki, kuriem ir viens un tas pats
+    ielādētājs, avarēs kopā.
+  widgets_debug:
+    actions: Darbības
+    empty: Nav ielādēts neviens logrīks. Noklikšķiniet uz Atsvaidzināt.
+    instance_id: "Gadījuma\_ID"
+    monitor_id: Monitora ID
+    open_devtools: DevTools
+    refresh: Atsvaidzināt
+    status: Statuss
+    tab: Logrīki
+    widget_id: "Logrīka\_ID"
+discord_banner:
+  message: >-
+    Sazinieties ar citiem NAI OS lietotājiem, saņemiet palīdzību, kopīgojiet
+    motīvus un esiet informēts par jaunākajām ziņām.
+  title: Pievienojieties mūsu kopienai
+extras:
+  backup_group: Mākoņa dublēšana
+  backup_last_sync: Pēdējā sinhronizācija
+  backup_never_synced: Nekad nav sinhronizēts
+  backup_sync: Sinhronizējiet iestatījumus ar mākoni
+  backup_sync_description: Automātiski dublējiet un atjaunojiet iestatījumus, izmantojot mākoni.
+  clear_icons: Iztīrīt sistēmas ikonu kešatmiņu
+  clear_icons_tooltip: >-
+    Varētu būt nepieciešams restartēt, lai tas pilnībā stātos spēkā visos
+    logrīkos.
+  discord_rpc: Nesaskaņu bagāta klātbūtne
+  discord_rpc_description: Parādiet visiem, ka jums ir stils!
+  exit: Atmest/iziet
+  relaunch: Atsākšana
+  streaming_mode: Straumēšanas režīms
+  streaming_mode_description: >-
+    Aizstāj sensitīvu informāciju (piem., e-pastus) ar vietturiem, lai
+    aizsargātu privātumu ierakstu vai ekrānuzņēmumu laikā.
+  version: Versija
+  version_fixed: >-
+    Lietojumprogramma un WebView2 Runtime versijas ir fiksētas. Tas nozīmē, ka
+    lietojumprogramma nesaņems atjauninājumus un WebView2 Runtime netiks
+    automātiski atjaunināts ar Windows atjauninājumiem.
+general:
+  accent_color: Akcents
+  date_format: Datuma formāts
+  date_format_how_to: Kā uzrakstīt datuma formātu?
+  hardware_acceleration: Aparatūras paātrinājums
+  hardware_acceleration_description: >-
+    Aparatūras paātrinājuma atspējošana samazinās atmiņas lietojumu. To var
+    droši atspējot, ja neizmantojat smagas animācijas, lai gan atsevišķi logrīki
+    joprojām var piespiest GPU izmantošanu neatkarīgi no šī iestatījuma.
+  icon_pack:
+    available: Pieejamie ikonu komplekti
+    selected: Aktīvās ikonu pakotnes
+  language: Valoda
+  monday: pirmdiena
+  performance_mode:
+    label: Optimizācijas
+    on_battery: Uz akumulatora
+    on_energy_saver: Par enerģijas taupīšanu
+    options:
+      disabled: Nespējīgs
+      extreme: Galējs
+      minimal: Minimāls
+    plugged: Pievienots vai uzlādēts
+  polling_interval: Sistēmas aptaujas intervāls
+  polling_interval_description: >-
+    Cik bieži (sekundēs) NAI OS pārbauda sistēmas resursus, piemēram, CPU,
+    RAM, tīkla un diska darbību. Mazāks skaitlis nozīmē biežākus atjauninājumus,
+    bet nedaudz lielāku resursu izmantošanu.
+  saturday: sestdiena
+  start_of_week: Nedēļas sākums
+  startup: Skriet startup?
+  sunday: svētdiena
+  suspend_on_game_mode: Apturēt logrīkus spēles režīmā
+  suspend_on_game_mode_description: >-
+    Kad Windows spēļu režīms ir aktīvs, visi logrīku tīmekļa skati tiek
+    iznīcināti, lai spēlei atbrīvotu CPU un atmiņu. Logrīki tiek automātiski
+    atjaunoti, kad spēles režīms beidzas.
+  theme:
+    available: Pieejamie motīvi
+    selected: Aktīvās tēmas
+global: Globāli
+header:
+  labels:
+    config: Konfigurācijas
+    developer: Izstrādātājiem
+    extras: Papildaprīkojums
+    general: Ģenerāldirektors
+    home: Mājas
+    iconpack: Ikonu paketes
+    monitors: Monitori
+    plugin: Spraudņi
+    resources: Resursi
+    session: Konts
+    shortcuts: Saīsnes
+    soundpack: Skaņu paketes
+    specific_apps: Iestatījumi pēc lietojumprogrammas
+    theme: Tēmas
+    virtual_desk: Virtuālie darbvirsmas
+    wallpaper: Tapetes
+    widget: Logrīki
+home:
+  new_resources: Jauni resursi
+inherit: Mantot
+inProgress: Notiek ...
+insert: Ievietot
+join_us: Pievienojies mums!
+loading: Iekraušana ...
+miscellaneous: Dažāds
+monitors_configurations:
+  label: Monitors {{indekss}}
+more: Vairāk
+'no': Ne
+open: Atvērt
+quit: Atmest
+remove: Noņemt
+reset_all_to_default: Visu noklusējuma vērtību atiestatīšana
+reset_configurations: Atiestatīt konfigurācijas
+reset_to_default: Atiestatīt noklusējuma vērtību
+resources:
+  affected_widgets: Ietekmētie logrīki
+  app_outdated: Lai šis resurss darbotos pareizi, nepieciešama jaunāka NAI OS versija.
+  coming_soon: Drīzumā
+  corrupted_wallpaper: "Neizdevās izvilkt sīktēlu\_— bojāts vai neatbalstīts video formāts"
+  delete: Dzēst resursu
+  discover: Atklājiet vairāk resursu
+  has_update: Ir pieejams atjauninājums
+  high_impact: Liela ietekme uz veiktspēju
+  import_wallpapers: Importēt vietējās tapetes
+  included_plugins: Iekļautie spraudņi
+  modified: Modificēts
+  open_folder: Atvērt resursu mapi
+  outdated: >-
+    Šis resurss ir izstrādāts vecākai NAI OS versijai un var nedarboties
+    pareizi.
+  see_on_website: Skatīt vietnē
+  update_now: Atjaunināt
+  updates_available: Pieejami atjauninājumi
+  updates_available_description: Šiem resursiem ir pieejami atjauninājumi.
+review_request:
+  not_now: Ne tagad
+  sure: Protams!
+  title: Vai jums patīk NAI OS?
+save: Ietaupīt
+save_and_restart: Saglabāt un restartēt
+search: Meklēt
+see_more: Skatīt vairāk
+session:
+  logout: Izrakstīties
+  plan: Plāns
+  sign_in: Pierakstīties
+  sign_in_hint: Tiks atvērta jūsu pārlūkprogramma, lai jūs varētu droši pierakstīties.
+  upgrade_to: Jaunināt uz
+shortcuts:
+  disabled_tooltip: Logrīks un tā īsceļi ir atspējoti
+  duplicate_error: Atklāti konfliktējoši īsinājumtaustiņi
+  duplicate_error_hint: >-
+    Daži īsinājumtaustiņi ir piešķirti vairākām darbībām. Atspējojiet vienu no
+    konfliktējošajiem logrīkiem vai atkārtoti piešķiriet dublikāta atslēgas
+    saistīšanu, lai to atrisinātu.
+  enable: Iespējot iebūvēto saīsņu sistēmu
+  enable_tooltip: >-
+    Atspējot, ja jūs ieviesīsit savu saīsņu sistēmu, izmantojot NAI OS
+    klientu
+  labels:
+    create_new_workspace: Izveidojiet jaunu darbvietu
+    create_new_workspace_row: Izveidojiet jaunu darbvietas rindu
+    destroy_current_workspace: Iznīcināt pašreizējo darbvietu
+    misc_force_quit: Spēks atmest
+    misc_force_restart: Piespiedu restartēšana
+    move_to_workspace: Pārvietojieties uz darbvietu {{0}}
+    pause_toggle: Pārtraukt/Atsākt saīsnes
+    send_to_next_workspace: Nosūtīt logu uz nākamo darbvietu
+    send_to_previous_workspace: Sūtīt logu uz iepriekšējo darbvietu
+    send_to_workspace: Nosūtīt uz darbvietu {{0}}
+    send_to_workspace_down: Nosūtiet logu uz zemāk esošo darbvietu
+    send_to_workspace_up: Nosūtīt logu uz darbvietu iepriekš
+    switch_to_next_workspace: Pārslēdzieties uz nākamo darbvietu
+    switch_to_previous_workspace: Pārslēdzieties uz iepriekšējo darbvietu
+    switch_to_workspace_down: Pārslēdzieties uz tālāk redzamo darbvietu
+    switch_to_workspace_up: Pārslēdzieties uz darbvietu augšpusē
+    switch_workspace: Pārslēdzieties uz darbvietu {{0}}
+  readonly_tooltip: Tas ir tikai lasāms saīsne
+  reset: Atiestatīt uz noklusējuma
+sides:
+  bottom: Dibens
+  left: Atstāts
+  right: Pa labi
+  top: Tops
+toolbar:
+  auto_hide: Auto paslēpt
+  auto_hide_touch_disabled: Automātiskā slēpšana nav pieejama skārienekrāna ierīcēs
+  delay_to_hide: Aizkavē paslēpties
+  delay_to_show: Kavēšanās parādīt
+  dock_side: Pozīcija
+  enable: Iespējot izdomātu rīkjoslu
+  hide_mode:
+    always: Vienmēr
+    never: Nekad
+    on_overlap: Uz pārklāšanās
+  item_size: Preces izmērs
+  label: Rīkjosla
+  margin: Piemales lielums
+  padding: Polsterējuma izmērs
+  placeholder: {}
+update:
+  available: Pieejams atjauninājums!
+  channel: Atjaunināt kanālu
+  downloading: Lejupielāde ...
+wall:
+  blur: Blur
+  cancel: Atcelt
+  close: Aizvērt
+  collection_name: Kolekcijas nosaukums
+  collections: Kolekcijas
+  contrast: Kontrasts
+  corrupted_wallpapers_message: 'Bojātas tapetes, apsveriet iespēju dzēst šīs tapetes:'
+  coverage_pause_threshold: Pauzes slieksnis (loga pārklājums)
+  create: Izveidot
+  create_collection: Izveidot kolekciju
+  default_collection: Noklusējuma fona tapete vai kolekcija
+  default_collection_description: >-
+    Attiecas uz visiem monitoriem un darbvietām, kurām nav noteiktas ignorēšanas
+    kopas.
+  delete_collection: Dzēst kolekciju
+  edit_collection: Rediģēt kolekciju
+  extend: Pagarināt primāro
+  fit:
+    contain: Satur
+    cover: Vāks
+    fill: Aizpildiet
+  flipHorizontal: Flip horizontāli
+  flipVertical: Flip vertikālais
+  generating_thumbnails: Tapešu sīktēlu ģenerēšana
+  hours: laiks
+  interval: Mainiet fona attēlus katru
+  minutes: protokols
+  monitor_collection: Monitoru kolekcija
+  multimonitor_behaviour: Vairāku monitoru uzvedība
+  muted: Izslēgt video audio
+  no_background: Tukša slaidrāde, tā vietā izmantojot tēmas fonu.
+  no_collections: >-
+    Vēl nav izveidota neviena kolekcija. Noklikšķiniet uz pogas +, lai to
+    izveidotu.
+  objectFit: Fona fona atbilstība
+  objectPosition: Pamatinformācija Pozīcija
+  overlayColor: Pārklājuma krāsa
+  overlayMixBlendMode: Pārklājuma sajaukšanas režīms
+  per_monitor: Uz monitoru
+  per_monitor_config: Viena monitora konfigurācija
+  playback: Atskaņošanas ātrums
+  position:
+    bottom: Apakšējā daļa
+    center: Centrs
+    left: Kreisā
+    right: Tiesības
+    top: Top
+  processing_video: Notiek video apstrāde
+  random: Randomizējiet slaidrādi
+  saturation: Piesātinājums
+  seconds: sekundes
+  select_collection: Atlasiet Kolekcija
+  thumbnail_generation_complete: Sīktēlu ģenerēšana ir pabeigta
+  thumbnail_generation_finished: Sīktēlu ģenerēšana ir veiksmīgi pabeigta
+  use_accent_color: Izmantojiet tapetes akcenta krāsu
+  wallpaper_collection: Tapešu kolekcija
+  wallpaper_settings: Tapetes iestatījumi
+  wallpapers: Tapetes
+  wallpapers_and_collections: Tapetes un kolekcijas
+  withOverlay: Ar pārklājumu
+  workspace_collections: Darbvietu kolekcijas
+weg:
+  auto_hide: Auto paslēpt
+  auto_hide_touch_disabled: Automātiskā slēpšana nav pieejama skārienekrāna ierīcēs
+  delay_to_hide: Aizkavē paslēpties
+  delay_to_show: Kavēšanās parādīt
+  dock_side: Pozīcija
+  filtering: Vienumu filtrēšana
+  gap: Plaisa
+  hide_mode:
+    always: Vienmēr
+    never: Nekad
+    on_overlap: Uz pārklāšanās
+  import_error: Neizdevās importēt uzdevumjoslas vienumus
+  import_from_taskbar:
+    button: Importēt no Windows uzdevumjoslas
+    label: Importēt piespraustos vienumus
+  import_no_items: Windows uzdevumjoslā nav atrasts neviens piesprausts vienums
+  import_success: "No Windows uzdevumjoslas veiksmīgi importēts(-i) {{count}}\_vienums(-i)."
+  items:
+    gap: Vieta starp priekšmetiem
+    label: Priekšmeti
+    middle_click_action:
+      close_app: Aizveriet lietotni
+      label: Vidējā klikšķa darbība
+      open_new_instance: Atveriet jaunu instanci
+    pinned_visibility:
+      always: Vienmēr
+      label: Piesprausto vienumu redzamība
+      when_primary: Kad monitors ir primārais
+    show_instance_counter: Rādīt atvērto logu skaitītāju
+    show_window_title: Rādīt atvērta loga virsrakstu (tikai horizontāli)
+    size: Vienuma izmērs
+    split_windows: Sadalīti logi (viens vienums katrā logā)
+    temporal_visibility:
+      all: Visi
+      label: Atsprausto vienumu redzamība
+      on_monitor: Uz monitora
+  label: Doks/uzdevumjosla
+  margin: Robeža
+  mode:
+    full_width: Pilna ekrāna platums
+    min_content: Cik mazs var būt
+  padding: Polsterējums
+  show_end_task: Parādīt beigu uzdevumu uzdevumjoslā
+  width: Platums
+  predictiveDock:
+    browser_title_change_features: Paredzēt arī pārlūkprogrammas cilnes
+    browser_title_change_features_desc: >-
+      Izmanto aktīvās pārlūkprogrammas cilnes virsrakstu kā prognozēšanas mērķi
+      (Chrome/Firefox/Edge). Pēc noklusējuma IZSLĒGTS: pārlūkprogrammas ciļņu
+      nosaukumi mainās katrā ciļņu slēdzī, tāpēc, iespējojot šo opciju, tiek
+      prognozētas cilnes, nevis logi, kas nodrošina precīzākus, bet trokšņainākus
+      rādītājus. Nepieciešams, lai loga līmeņa prognoze būtu ieslēgta.
+    clipboard_change_feature: Starpliktuves maiņas funkcija
+    clipboard_change_feature_desc: >-
+      Pievieno signālu "mainīta starpliktuve" kā paredzēšanas mājienu. Tiek
+      izmantots tikai fakts, ka starpliktuve ir mainīta - tās saturs nekad netiek
+      lasīts vai saglabāts.
+    debug_overlay: Atkļūdošanas pārklājums
+    debug_overlay_desc: >-
+      Uzzīmē pārklājumu, kurā tiek rādītas populārākās prognozes un to rezultāti,
+      lai jūs varētu pārbaudīt, ko prognozētājs dara.
+    enabled: Iespējot jutīgo doku
+    enabled_desc: >-
+      Palaiž fokusa savācēju un paredz nākamo logu. Vizuālie materiāli netiek
+      rādīti, kamēr prognozētājs nav iesildījies un ir sasniegtas minimālās
+      pārejas.
+    keyboard_rate_features: Tastatūras aktivitātes ātruma funkcijas
+    keyboard_rate_features_desc: >-
+      Tiek izmantots rakstīšanas ātrums kā paredzēšanas mājiens. Tiek izmantoti
+      tikai apkopotie rādītāji — atslēgas identitāte nekad netiek fiksēta.
+    label: Jutīgais doks
+    neural_lusi: Neironu prognozēšana (LUSI Engine NPU)
+    neural_lusi_desc: >-
+      Neironu nākamā fokusa vērtēšana tiek veikta kā koplietotā LUSI dzinēja
+      KLIENTS (Qwen3-Reranker pārkārtošanas josla, NPU-pirmais). NAI OS nekad
+      neielādē modeļus procesā — modeļu aģentam pieder NPU. Iespējojiet iepriekš
+      esošo opciju “Reklamēt neironu”, lai apvienotu LUSI pārkārtošanas rezultātu
+      primārajā prognozē, tiklīdz darbojas vietējā vārteja; pretējā gadījumā CPU
+      Markova bāzes līnija paliek primārā.
+    neural_lusi_status: >-
+      Darbojas LUSI dzinēja pārkārtošanas joslā (NPU → GPU → CPU). Nav atsevišķa
+      ierīces atlasītāja: koplietotajai vārtejai pieder ierīces maršrutēšana.
+    min_transitions_for_visuals: Minimālās pārejas pirms vizuālajiem materiāliem
+    min_transitions_for_visuals_desc: >-
+      Cik fokusa izmaiņu prognozētājam ir jānovēro, pirms tas sāk rādīt redzamas
+      prognozes. Augstākas vērtības padara to konservatīvāku.
+    neural_primary: Veicināt neironu (izmantojiet LUSI NPU)
+    neural_primary_desc: >-
+      Sajauc LUSI dzinēja (NPU pārkārtošanas) nākamā mērķa rezultātu primārajā
+      prognozē. Kad vietējā vārteja nedarbojas, uzticamais CPU Markov bāzes līnija
+      paliek primārais, un tam nav nekādas ietekmes.
+    pointer_features: Rādītāja trajektorijas iezīmes
+    pointer_features_desc: >-
+      Izmanto rādītāja trajektoriju un attāluma līdz dokai signālus, lai precizētu
+      prognozes, kamēr pārvietojat peli.
+    shadow_only: Ēnu režīms (paredzēt, bez vizuāliem materiāliem)
+    shadow_only_desc: >-
+      Palaiž prognozēšanu fonā datu vākšanai, nerādot nekādus vizuālos elementus.
+      Ieslēdziet to, lai prognozētājs klusi iesildītos.
+    surface_predicted_window: Rādīt paredzēto logu dokā
+    surface_predicted_window_desc: >-
+      Tiek parādīts paredzamais LOGS kā pagaidu noklikšķināma mikroshēma blakus
+      tās grupas ikonai (noklikšķinot uz tā, tiek fokusēts tieši šis logs).
+      Izslēdziet IZSLĒGTS, lai iegūtu tikai vizuālu norādi: lietotnes ikonas
+      oreols / ārējais spīdums joprojām parāda prognozi, taču nekas papildus
+      netiek ievadīts dokā vai fokusēts.
+    strength_band_breath: Elpošanas joslas minimums (0-1)
+    strength_band_breath_desc: >-
+      Minimālais izcelšanas stiprums, kas rada pirmo (elpojošo) vizuālo joslu.
+      Zemāks = doks reaģē uz vājākām prognozēm.
+    strength_band_halo: Halo joslas minimums (0-1)
+    strength_band_halo_desc: >-
+      Halo joslas minimālais izcelšanas stiprums. Jāpaliek virs elpas joslas
+      minimuma.
+    strength_band_strong: Spēcīgas joslas minimums (0-1)
+    strength_band_strong_desc: >-
+      Minimālais izcelšanas stiprums spēcīgai joslai. Jābūt virs halo joslas
+      minimuma.
+    strength_band_pulse: Pulsa joslas minimums (0-1)
+    strength_band_pulse_desc: >-
+      Minimālais izcelšanas stiprums spēcīgākajai (pulsa) joslai. Jāpaliek virs
+      stiprās joslas minimuma.
+    activation_threshold: Izcelt aktivizācijas slieksni (0-1)
+    activation_threshold_desc: >-
+      Prognožu ticamība (0–1, piemēram, 0,38 = 38%), kas nepieciešama, lai SĀKTu
+      izcelt paredzēto logu. Paceļ/nolaiž stieni, kad doks reaģē nekavējoties.
+      Tiek lietots tiešraidē katrā pārrēķināšanā.
+    deactivation_threshold: Izcelt deaktivizēšanas slieksni (0-1)
+    deactivation_threshold_desc: >-
+      Prognozes ticamība, zem kuras aktīvais izcēlums tiek atmests (noklusējuma
+      vērtība 0,18). Turiet to skaidri zem aktivizācijas sliekšņa, lai nodrošinātu
+      stabilu histerēzi.
+    window_level: Prognoze loga līmenī
+    window_level_desc: Prognozē konkrētus logus lietotnēs, nevis tikai prognozē pašu lietotni.
+    profiles: Prognožu profili
+    active_profile: Aktīvs profils
+    active_profile_desc: >-
+      Profili ir veidnes. Izvēloties vienu, tiešraides konfigurācijai tiek
+      piemēroti tā sliekšņi, mērķa precizitāte, modeļa atlase un automātiskās
+      fokusēšanas politika.
+    profile_actions: Pārvaldīt profilus
+    profile_edit: Rediģēt profilu
+    profile_duplicate: Dublikāts
+    profile_delete: Dzēst
+    profile_delete_confirm: Vai dzēst šo pielāgoto profilu? Aktīvo profilu nevar izdzēst.
+    profile_saved: Profils saglabāts.
+    profile_duplicated: Profils ir dublēts.
+    profile_applied: Profils lietots.
+    profile_builtin: >-
+      Iebūvētie profili ir tikai lasāmi. Dublēt vienu, lai izveidotu pielāgotu
+      profilu.
+    profile_modified_hint: >-
+      Mainot profila kontrolētās vērtības manuāli, tiek izveidots/atjaunināts
+      pielāgots profils, lai jūsu konfigurācija nekad netiktu klusi pārrakstīta.
+    profile_export: Eksportēt
+    profile_import: Importēt
+    profile_import_hint: "Ielīmējiet profilu komplektu, kas eksportēts no citas NAI\_OS instalācijas. Iebūvētie ID tiek noraidīti; tā vietā importējiet tos kā pielāgotus profilus."
+    profile_imported: Profili importēti.
+    profile_export_hint: Kopējiet šo komplektu, lai dublētu vai pārvietotu savus pielāgotos profilus.
+    profile_copy: Kopēt
+    profile_reset: Rūpnīcas atiestatīšana
+    profile_reset_confirm: >-
+      Atjaunot iebūvētos profilus un lietot Balanced? Pielāgotie profili tiks
+      noņemti.
+    profile_reset_done: Profili ir atiestatīti uz rūpnīcas noklusējuma iestatījumiem.
+    profile_name: Profila nosaukums
+    profile_save: Saglabāt
+    profile_cancel: Atcelt
+    target_label: Prognozes mērķis
+    browser_tab_granularity: Mērķa precizitāte
+    browser_tab_granularity_desc: >-
+      Lietojumprogramma sakļauj visus logus; Logs paredz darbvietas un logus, kas
+      nav pārlūkprogrammas; Tab papildus paredz aktīvās pārlūkprogrammas cilnes
+      stabilās vietnes pilnvaru. Privātie/inkognito logi vienmēr tiek izslēgti.
+    browser_tab_granularity_app: Pieteikums
+    browser_tab_granularity_window: Logs / darbvieta
+    browser_tab_granularity_tab: Pārlūka cilne / vietne
+    shadow_models: NAI Multi-Hop un novērtējums
+    shadow_model_enabled: Palaist ēnu novērtēšanu
+    shadow_model_enabled_desc: >-
+      Novērtē izaicinātāja modeli katrā pārejā neatkarīgi no ražošanas modeļa.
+      Metrika parādās inspektorā.
+    shadow_model: Ēnu izaicinātājs
+    shadow_model_desc: >-
+      Palaiž NAI Multi-Hop dzinēju (Multi-Hop-1) paralēli ražošanas
+      prognozētājam. Tas nekad nemaina fokusu pats par sevi.
+    shadow_model_none: Nav
+    shadow_model_multi_hop: NAI Multi-Hop
+    shadow_model_multi_hop_baselines: NAI Multi-Hop + bāzes līnijas
+    multi_hop_enabled: Iespējot NAI Multi-Hop (Multi-Hop-1)
+    multi_hop_enabled_desc: >-
+      Palaiž dzinēju NAI Multi-Hop (modelis Multi-Hop-1, Multi-Hop vairāku
+      apgriezienu nolūku diagrammas, arXiv 2603.21653) kā ēnu un/vai primāro.
+      Komplektētais kontrolpunkts darbojas bez nodrošinājuma.
+    multi_hop_hops: Multi-Hop apiņi (1-3)
+    multi_hop_hops_desc: >-
+      Secinājumam izmantoto vairāku apiņu sesiju grafiku skaits. 3 ir pilna
+      Multi-Hop-1 arhitektūra; 1 ir apiņu ablācijas bāzes līnija.
+    multi_hop_eta: Apgūts ETA vadītājs (Multi-Hop-1)
+    multi_hop_eta_desc: "Lai pārslēgtos, tiek izmantota Multi-Hop-1 atsevišķi apmācīta pagaidu galva. Bez tā netiek rādīts ETA\_— tas nekad nav pastāvīgs vietturis."
+    multi_hop_device: Multi-Hop izpildes ierīce (LUSI)
+    multi_hop_device_desc: >-
+      CPU procesa laikā izpilda precīzu Multi-Hop-1 grafiku (josla LUSI vēl nav
+      maršrutēta). NPU/GPU atlases maršruti caur koplietoto LUSI/OpenVINO joslu,
+      ja tā ir pieejama; pretējā gadījumā izpildlaiks ziņo CPU atkāpšanās iemeslu.
+    multi_hop_device_cpu: CPU (procesa rūsa)
+    multi_hop_device_xe: Intel GPU (LUSI/OpenVINO)
+    multi_hop_device_dgpu: Diskrēts GPU (LUSI/OpenVINO)
+    multi_hop_device_npu: "Intel\_NPU (LUSI/OpenVINO)"
+    multi_hop_primary: Izmantojiet NAI Multi-Hop (Multi-Hop-1) kā primāro modeli
+    multi_hop_primary_desc: >-
+      Pēc noklusējuma izslēgts. Iespējojiet tikai pēc tam, kad inspektors parāda
+      Multi-Hop-1, kas pārspēj iepriekšējā loga/Markova bāzes līnijas uz reāliem
+      datiem. Kalibrēšanas vārti neatkarīgi no automātiskās fokusēšanas.
+    multi_hop_tagline: Trīs apiņi tev priekšā. 🐇
+    model_status: Modeļa statuss
+    model_checkpoint: Kontrolpunkts
+    model_train: Apmācīt vietējo modeli
+    model_promote: Aktivizēt kontrolpunktu
+    model_rollback: Atcelšana
+    model_training_started: Mācības sākās fonā; progress parādās inspektorā.
+    model_promoted: Kontrolpunkts ir aktivizēts.
+    model_rolled_back: Atjaunots iepriekšējais kontrolpunkts.
+    training_ready: >-
+      Ir pieejams vietējais PyTorch treneris un Multi-Hop-arhitektūras apmācības
+      rīki.
+    training_unavailable: 'Apmācība nav pieejama: {{reason}}'
+    offline_metrics: >-
+      Atkārtots bezsaistē · tests acc@1 {{acc1}}% · acc@3 {{acc3}}% · staigāt-fwd
+      {{walk}}% · n={{n}}
+    calibration_label: Kalibrēšana un atturēšanās
+    abstain_threshold: Atturieties zem pārliecības
+    abstain_threshold_desc: >-
+      Zem šīs neapstrādātās varbūtības izpildlaikā netiek prognozēta (aptvērums
+      samazinās, atturēšanās palielinās). Ranking joprojām izmanto pilnu kandidātu
+      sarakstu.
+    min_calibration_samples: Minimālais paraugu skaits vienā kalibrēšanas tvertnē
+    min_calibration_samples_desc: >-
+      Kalibrēta varbūtība tiek emitēta tikai tad, ja tās varbūtības tvertnē ir tik
+      daudz novēroto rezultātu. Līdz tam neapstrādātais ranga rezultāts tiek
+      rādīts kā nekalibrēts.
+    activation_requires_calibration: Nepieciešama kalibrēšana automātiskai fokusēšanai
+    activation_requires_calibration_desc: >-
+      Automātiskā fokusēšana tiek atteikta, līdz tiek kalibrēta varbūtības
+      tvertne, pat ja slieksnis ir pazemināts.
+    auto_focus_label: Automātiskie fokusa aizsardzības līdzekļi
+    automatic_focus_enabled: Atļaut automātisko fokusu
+    automatic_focus_enabled_desc: >-
+      Atspējots pēc noklusējuma. Nepieciešams arī WM automātiskā fokusa režīms.
+      Nekad netiek aktivizēts, rakstot/velkot, pilnekrāna/modāla/bloķēšanas
+      kontekstā, atdzišanas laikā vai aizturēšanas laikā.
+    automatic_focus_min_confidence: Minimālā kalibrētā pārliecība
+    automatic_focus_min_confidence_desc: >-
+      Automātiskajai fokusēšanai ir nepieciešama vismaz šī kalibrētā pārliecība.
+      Turiet to augstu.
+    automatic_focus_cooldown_ms: Atdzesēšana starp aktivizēšanu (ms)
+    automatic_focus_cooldown_ms_desc: Minimālais laiks starp divām programmatiskām fokusēšanas darbībām.
+    automatic_focus_max_false_streak: "Apturēt pēc N\_nepareizas aktivizēšanas"
+    automatic_focus_max_false_streak_desc: >-
+      Secīgas aktivizēšanas lietotājs nekavējoties atsauc. Sasniedzot šo punktu,
+      automātiskais fokuss tiek apturēts.
+    automatic_focus_suspend_ms: Apturēšanas ilgums (ms)
+    automatic_focus_suspend_ms_desc: >-
+      Cik ilgi automātiskais fokuss paliek izslēgts pēc viltus svītras
+      sasniegšanas.
+    prediction_horizon_ms: Prognozes horizonts (ms)
+    prediction_horizon_ms_desc: >-
+      Laika logs, kas tiek izmantots nenovēršamajam svērumam un ETA prezentācijai.
+      Markova slēdža robežās varbūtības paliek atsevišķi empīriski signāli.
+    legacy_neural_label: Mantotais neironu pārkārtojums
+welcome:
+  give_a_review: Sniedziet atsauksmi
+  message: >-
+    NAI OS ir bezmaksas atvērtā koda darbvirsmas vide operētājsistēmai
+    Windows. Šeit jums ir pilnīga kontrole pār jūsu darbvirsmas izskatu un
+    darbību, ļaujot pielāgot katru detaļu, lai tā atbilstu jūsu darbplūsmai un
+    stilam.
+  ok: Sāksim!
+  review: "Ja jums patīk izmantot NAI OS, apsveriet iespēju atstāt atsauksmi par veikalu\_— jūsu atsauksmes palīdz projektam augt un uzlaboties."
+  title: Laipni lūdzam NAI OS lietotāja saskarnē!
+widget:
+  default_instance: Noklusējuma instance
+  default_instance_hint: Vienmēr aktīvs, izmanto saknes logrīka konfigurāciju
+  enable: Ieslēgt šo logrīku
+  enable_for_monitor: Ieslēgt šajā monitorā
+  extra_instances: Papildu gadījumi
+  instance: Piemērs
+  instances: Instances
+wm:
+  animations:
+    duration: Animācijas ilgums (MS)
+    ease_function: Animācijas atvieglošanas funkcija
+    enable: Iespējot loga animācijas
+  author: Autors
+  auto_stack: Automātiska sakraušana pēc lietotņu kategorijas
+  border:
+    enable: Iespējot loga robežu
+    offset: Robežas kompensācija
+    width: Apmales platums
+  description: Apraksts
+  drag_behavior: Vilkšanas uzvedība
+  drag_behavior_options:
+    sort: Kārtot (pārkārtot logus, velkot)
+    swap: Apmainīt (apmainīt logus vilkšanas beigās)
+  floating:
+    height: Peldošs logu augstums
+    title: Peldošais Windows izmērs
+    width: Peldošs logu platums
+  layout: Izkārtojums
+  resize_delta: Delta izmēra maiņa (%)
+  space_between_containers: Telpa starp konteineriem
+  stack_bar_visibility: Stack Bar redzamība
+  stack_bar_visibility_options:
+    always: Vienmēr
+    as_needed: Pēc vajadzības
+  workspace_offset: Darbvietu kompensācija (malas)
+  workspace_padding: Darbvietas polsterējums
+'yes': Jā

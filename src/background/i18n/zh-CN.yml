@@ -1,0 +1,171 @@
+auth:
+  login_failed_body: 登录期间出现问题。如果这种情况仍然存在，请确保 Windows「凭据管理器」服务（VaultSvc）已启用并正在运行，然后重试。
+  login_failed_title: 登录失败
+cancel: 取消
+done: 完成
+elevated:
+  description: |-
+    NAI OS 正在以管理员权限运行。
+    这不会添加或改进任何功能，并且可能会带来安全风险。
+    为了更好的安全性，请在没有管理员权限的情况下重新启动它。
+  title: 以管理员身份运行
+file_explorer: 文件浏览器
+resource:
+  added: 已添加新资源
+  download_failed_body: 下载资源时出现问题，请向 NAI OS 开发团队报告。
+  download_failed_title: 资源下载失败
+  downloading: 正在下载资源...
+  downloading_body: 这可能需要几秒钟，请不要关闭窗口。
+  enable: 启用
+  login_required_action: 登录
+  login_required_body: 您需要登录才能下载此资源。
+  login_required_title: 需要登录
+runtime:
+  corrupted_data: 数据损坏
+  corrupted_file: 配置文件已损坏，正在使用默认值。
+  corrupted_file_path: 损坏的文件路径
+  download: 前往下载页面
+  files_integrity: |-
+    我们无法验证应用文件的完整性。
+    文件被修改、损坏或安装不完整时，都可能出现这种情况。
+    出于安全考虑，NAI OS 无法继续运行。
+    请从官方网站重新安装。
+  files_integrity_title: 安全警报：文件完整性检查失败
+  not_found: 未找到 WebView2 运行时
+  not_found_description: NAI OS 需要 Webview2 运行时。请安装它。
+  outdated: WebView2 运行时版本过旧
+  outdated_description: NAI OS 需要 Webview2 运行时 %{min_version} 或更高版本。请更新它。
+service:
+  not_running: NAI OS 服务未运行
+  not_running_description: NAI OS 服务（nai-os-service）是应用正常运行的依赖组件。
+  not_running_ok: 启动服务
+shortcut:
+  conflicts:
+    body: 部分快捷键被分配给了多个操作，请重新分配。
+    dismiss: 忽略
+    review: 查看
+    title: 检测到快捷键冲突
+  register:
+    placeholder: 按下任意组合键
+    title: 注册新快捷键
+widget_liveness:
+  failed_description: |-
+    部件「%{widget_name}」停止响应的次数过多。
+
+    您可以尝试重新启动应用。
+  failed_title: 部件错误
+widget_permissions:
+  perm_open_file: 打开文件
+  perm_run: 运行程序
+  request_description: |-
+    部件「%{widget_name}」正在请求 %{command} 的权限。
+
+    是否允许？
+  request_title: 部件权限请求
+
+setup:
+  app:
+    name: "NAI OS  ·  SETUP CENTER"
+  buttons:
+    install: 安装
+    repair: 修复
+    launch: 启动
+    quit: 退出
+    retry: 重试
+    close: 关闭
+    show_details: 显示详细信息
+    setup_details: 安装详情
+    copy_error: 复制错误
+    copied: 已复制
+    open_logs: 打开日志
+  welcome:
+    title: 欢迎使用 NAI OS
+    phrase: 尊享席位。请自带电脑。
+  ready:
+    phrase: 商务舱。无需登机牌。
+    headline: 完整体验
+    attention_optional: 可选组件需要处理。必需组件已就绪。
+    attention_component: "{0} 需要处理。必需组件已就绪。"
+  error:
+    title: 安装需要重试
+    verify: 验证发现需要处理的组件。
+    unverified: 无法验证必需组件的状态。
+    incomplete: 安装未能完成。请重试。
+    copied_notice: 错误信息已复制到剪贴板。
+    needs_attention_single: "{0} 需要处理。"
+    needs_attention_multiple: "{0} 需要处理。"
+    open_details_hint: 打开详情查看完整错误和日志路径。
+  stage:
+    checking: 正在检查您的电脑
+    planning: 正在生成新的安装计划…
+    verifying: 正在验证已安装的组件…
+    installing: 正在安装您的体验
+    starting: 正在启动 NAI OS…
+    lighting: 正在点亮您的桌面…
+    preparing: 正在准备您的体验
+    authorizing: 需要一次 Windows 授权
+    provisioning: 正在完成您的体验配置
+    preparing_launch: 正在准备启动…
+    recovering: 正在恢复您的安装
+  state:
+    installed: 已安装
+    preparing: 准备中
+    verifying: 验证中
+    installing: 安装中
+    recovering: 恢复中
+    needs_attention: 需要处理
+    blocked: 已阻止
+    queued: 已排队
+  activity:
+    ready: 随时可以开始。
+    installed: 所有内容均已安装。
+    blocked: "{0} 个组件需要先处理。"
+    looking_at_machine: 正在检查您的电脑
+    working_details: 正在处理详情
+    needs_attention_details: "{0}  ·  需要处理 · 打开详情"
+  alliance:
+    title: 选择您的盟友
+    establishing: 正在建立通信连接...
+    established: 通信连接已建立。
+    offline: 通信离线。新的构建选项。
+  details:
+    plan: 计划
+    error: 错误
+    components: 组件
+    activity: 活动
+    source: 来源
+    manifest: 清单
+    run: 运行 ID
+    state: 状态
+    worker: 工作进程
+    plan_label: 计划
+    verify: 验证
+    disk: 磁盘
+    not_run_yet: 尚未运行
+    no_plan_yet: 暂无计划
+  disk:
+    free: 剩余 {0}
+    needs: "需要 {0}，{2} 上可用 {1}。"
+    install_drive: 安装驱动器
+    unavailable: 可用空间未知
+  components:
+    sovereign-certificates: 建立信任
+    vcredist-2015-2022-x64: Visual C++ 2015-2022 可再发行组件 (x64)
+    webview2-evergreen: Microsoft Edge WebView2 运行时
+    python-3.13: Python 3.13 (x64)
+    powershell: PowerShell 7
+    nai-os: NAI OS
+    nai-files: NAI 文件
+    nai-lattice: NAI Lattice
+    lusi-host: LUSI 主机
+    lusi-runtime-addon: LUSI 运行时扩展包
+    beehive: Beehive OSS 原生引擎
+    lfm2.5-350m-qad-q4_0: LiquidAI LFM 2.5 350M 模型
+    chatgpt-desktop: ChatGPT
+    codex-cli: Codex CLI
+    claude-desktop: Claude
+    claude-code: Claude Code CLI
+    qwen-code-desktop: Qwen Code Desktop
+    qwen-code-cli: Qwen Code CLI
+    google-antigravity: Antigravity 2.0 Desktop
+    google-antigravity-cli: Antigravity CLI
